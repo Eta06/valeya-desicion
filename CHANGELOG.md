@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v293 | Compared matched close-option training. Both fast arms score 17/36 on fresh requests, while the new data arm ranks 2/12 exact sets with known count versus 1/12. [Report](docs/releases/v293.md) |
 | v292 | Compared synthetic requests with matched ordinary replay. The authored arm rises from 18/36 to 22/36 on fresh product requests and from 56/209 to 70/209 on natural replay. [Report](docs/releases/v292.md) |
 | v291 | Encoded an entire candidate menu at once. Matched V257 at 46/209 on the natural replay with warm p95 6.26 ms. Scored 13/36 on the new operational panel. [Report](docs/releases/v291.md) |
 | v290 | Split resolution and positive count. Contextual count and a selective NOTA gate reach 51/209 on natural replay and show no gain over V257 on fresh product requests. [Report](docs/releases/v290.md) |
