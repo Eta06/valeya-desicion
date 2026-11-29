@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v286 | Eight-language contrast panel. V257 scores 32/48 versus original pooled-v4 at 16/48. Expanding the pending guard introduces two false clarifications across fresh and replay panels. [Report](docs/releases/v286.md) |
 | v285 | Trained a MiniLM span verifier. Its calibrated gate adds no changes to the V284 replay. Verified local media execution with external d1-omni-600M. |
 | v284 | Stock evidence-fragment alignment reaches 29/39 against 25/39 for V257 on action alignment. Its warm p95 is 86.29 ms. The learned projection does not improve the fresh panel. |
 | v283 | Separate count and resolution heads improve the natural V282 replay from 26/209 to 54/209. The contextual arm scores 19/39 on the new variable-count panel. |
