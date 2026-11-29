@@ -1,0 +1,10 @@
+{
+  "version": "v279",
+  "base_model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "base_revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "base_sha256": "91b323ccf247ec1e3b5925d566230bae7c52de8147e6062b42e250089a3fc80b",
+  "weights_sha256": "277be005c74d04f926f54274a573dfc37f5e515c9832f447d107b8733e022858",
+  "count_decoders": [],
+  "archive": "valeya-v279-model.zip",
+  "archive_sha256": "d73bed363aeb48693b2991615a790dbe87a01c6e754ff87d6a748b0085afa313"
+}
