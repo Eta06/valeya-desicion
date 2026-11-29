@@ -2,7 +2,7 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The portable checkpoints build on a pinned 107M-parameter multilingual MiniLMv2 encoder.
 
-**Start with [v283](https://github.com/Eta06/valeya-desicion/releases/tag/v283)** for the downloadable count and resolution experiment. **[v288](docs/releases/v288.md)** is the latest research report.
+**Start with [v283](https://github.com/Eta06/valeya-desicion/releases/tag/v283)** for the downloadable count and resolution experiment. **[v289](docs/releases/v289.md)** is the latest research report.
 
 ## Capabilities
 
@@ -50,5 +50,6 @@ The chart compares identical inputs on Apple M4 Max. These are research workflow
 | v286 | Tested eight-language decision contrasts | [Report](docs/releases/v286.md) |
 | v287 | Trained an exclusion veto for pending evidence | [Report](docs/releases/v287.md) |
 | v288 | Continued candidate-state training on mixed evidence clauses | [Report](docs/releases/v288.md) |
+| v289 | Compared state supervision and pairwise ranking on two-positive menus | [Report](docs/releases/v289.md) |
 
 [Research changelog](CHANGELOG.md) · [Model card](docs/model-card.md) · [Version reporting](docs/versioning.md)

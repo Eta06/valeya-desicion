@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v289 | Matched two-positive training yields 19/36 with state loss and 18/36 with pairwise loss. Pairwise raises natural NOTA and reduces exact selected sets. [Report](docs/releases/v289.md) |
 | v288 | Continued candidate-state training with mixed clauses. Fresh exactness improves from 11/36 to 15/36 over the matched V282 readout, with weaker known-count ranking. [Report](docs/releases/v288.md) |
 | v287 | Fit a parent-aware exclusion veto. It repairs one false clarification on 30 new decisions. V257 remains ahead on that panel. [Report](docs/releases/v287.md) |
 | v286 | Eight-language contrast panel. V257 scores 32/48 versus original pooled-v4 at 16/48. Expanding the pending guard introduces two false clarifications across fresh and replay panels. [Report](docs/releases/v286.md) |
