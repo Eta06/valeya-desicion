@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v297 | On the same hard labels, adding Elephant option probabilities ties the control on both product panels and moves natural exactness from 66/209 to 65/209. [Report](docs/releases/v297.md) |
 | v296 | Tested direct evidence verdicts. With supplied evidence, mixed training improves from 71/115 to 84/115 option labels and from 7/23 to 8/23 complete decisions. [Report](docs/releases/v296.md) |
 | v295 | Fused option-specific evidence into the set head. It ties uniform passage pooling at 19/36 on fresh requests. The annotated-span intervention does not lift the earlier panel. [Report](docs/releases/v295.md) |
 | v294 | Matched option-evidence gradient test. Both fast arms produce the same decisions across 317 fresh and replay questions. [Report](docs/releases/v294.md) |

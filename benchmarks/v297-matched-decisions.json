@@ -1,0 +1,409 @@
+{
+  "hardware": "Apple M4 Max",
+  "measure": "Exact status and selected set, including pre-cap set when annotated",
+  "panels": {
+    "product-eval-v296-verbatim-verdict.json": {
+      "sha256": "2c60561d7e0c353f0e65d9e7bf30ff5a3331c6fb9416fce20a95c480396029e4",
+      "methods": {
+        "GPT-6 Luna Decisions": {
+          "correct": 30,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 350.85,
+            "p95_ms": 565.11
+          },
+          "environment": "OpenAI API",
+          "refusals": null
+        },
+        "baseten/bison-1-20261120": {
+          "correct": 30,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 329.22,
+            "p95_ms": 408.01
+          },
+          "environment": "OpenRouter API",
+          "refusals": 0
+        },
+        "liquid/d1.2-ultra-20261116": {
+          "correct": 30,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 316.8,
+            "p95_ms": 439.79
+          },
+          "environment": "OpenRouter API",
+          "refusals": 0
+        },
+        "perplexity/pplx-decider-v1.3-20261112": {
+          "correct": 29,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 297.97,
+            "p95_ms": 376.52
+          },
+          "environment": "OpenRouter API",
+          "refusals": 0
+        },
+        "typesafe/jev-1.14-20261014": {
+          "correct": 28,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 263.69,
+            "p95_ms": 298.83
+          },
+          "environment": "OpenRouter API",
+          "refusals": 0
+        },
+        "baselabs/elephant-1 via 0x36 MLX 4-bit": {
+          "correct": 29,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 1576.22,
+            "p95_ms": 1888.37
+          },
+          "environment": "local MLX",
+          "refusals": null
+        },
+        "LiquidAI/d1-Omni-2B MLX 8-bit": {
+          "correct": 19,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 295.97,
+            "p95_ms": 1154.54
+          },
+          "environment": "local MLX",
+          "refusals": null
+        },
+        "packed-minilm-v292-synthetic": {
+          "correct": 16,
+          "decisions": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 30.76,
+            "p95_ms": 90.88
+          },
+          "environment": "local MPS, another GPU task active",
+          "refusals": null
+        },
+        "packed-minilm-v297-teacher-control": {
+          "correct": 18,
+          "decisions": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 33.44,
+            "p95_ms": 157.13
+          },
+          "environment": "local MPS, another GPU task active",
+          "refusals": null
+        },
+        "packed-minilm-v297-elephant-distilled": {
+          "correct": 18,
+          "decisions": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 22.6,
+            "p95_ms": 79.8
+          },
+          "environment": "local MPS, another GPU task active",
+          "refusals": null
+        },
+        "Laya Multilingual": {
+          "correct": 13,
+          "decisions": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 58.13,
+            "p95_ms": 80.6
+          },
+          "environment": "local MPS, earlier run",
+          "refusals": null
+        },
+        "gemma-4-e2b-it 4-bit": {
+          "correct": 15,
+          "decisions": 36,
+          "latency": {
+            "requests": 23,
+            "p50_ms": 952.1,
+            "p95_ms": 1251.13
+          },
+          "environment": "local MLX, generated JSON",
+          "refusals": null
+        },
+        "qwen35-2b 4-bit": {
+          "correct": 8,
+          "decisions": 36,
+          "latency": {
+            "requests": 23,
+            "p50_ms": 775.36,
+            "p95_ms": 1111.42
+          },
+          "environment": "local MLX, generated JSON",
+          "refusals": null
+        },
+        "lfm3-1.7b 4-bit": {
+          "correct": 9,
+          "decisions": 36,
+          "latency": {
+            "requests": 23,
+            "p50_ms": 620.79,
+            "p95_ms": 2874.8
+          },
+          "environment": "local MLX, generated JSON",
+          "refusals": null
+        }
+      }
+    },
+    "product-eval-v292-synthetic-transfer.json": {
+      "sha256": "897c81ef3fd791a3e17d89a14fc3125c4881f43ae197ed542ed260935ab93591",
+      "methods": {
+        "GPT-6 Luna Decisions": {
+          "correct": 26,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 317.06,
+            "p95_ms": 518.9
+          },
+          "environment": "OpenAI API",
+          "refusals": null
+        },
+        "baseten/bison-1-20261120": {
+          "correct": 29,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 325.59,
+            "p95_ms": 478.13
+          },
+          "environment": "OpenRouter API",
+          "refusals": 0
+        },
+        "liquid/d1.2-ultra-20261116": {
+          "correct": 24,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 326.85,
+            "p95_ms": 525.97
+          },
+          "environment": "OpenRouter API",
+          "refusals": 0
+        },
+        "perplexity/pplx-decider-v1.3-20261112": {
+          "correct": 24,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 297.87,
+            "p95_ms": 469.95
+          },
+          "environment": "OpenRouter API",
+          "refusals": 0
+        },
+        "typesafe/jev-1.14-20261014": {
+          "correct": 26,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 251.61,
+            "p95_ms": 320.55
+          },
+          "environment": "OpenRouter API",
+          "refusals": 0
+        },
+        "baselabs/elephant-1 via 0x36 MLX 4-bit": {
+          "correct": 23,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 1854.82,
+            "p95_ms": 2441.73
+          },
+          "environment": "local MLX",
+          "refusals": null
+        },
+        "LiquidAI/d1-Omni-2B MLX 8-bit": {
+          "correct": 20,
+          "decisions": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 383.64,
+            "p95_ms": 1375.35
+          },
+          "environment": "local MLX",
+          "refusals": null
+        },
+        "packed-minilm-v292-synthetic": {
+          "correct": 22,
+          "decisions": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 31.79,
+            "p95_ms": 141.2
+          },
+          "environment": "local MPS, another GPU task active",
+          "refusals": null
+        },
+        "packed-minilm-v297-teacher-control": {
+          "correct": 21,
+          "decisions": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 29.95,
+            "p95_ms": 94.67
+          },
+          "environment": "local MPS, another GPU task active",
+          "refusals": null
+        },
+        "packed-minilm-v297-elephant-distilled": {
+          "correct": 21,
+          "decisions": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 21.83,
+            "p95_ms": 58.94
+          },
+          "environment": "local MPS, another GPU task active",
+          "refusals": null
+        },
+        "Laya Multilingual": {
+          "correct": 16,
+          "decisions": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 37.32,
+            "p95_ms": 46.15
+          },
+          "environment": "local MPS, earlier run",
+          "refusals": null
+        }
+      }
+    },
+    "product-eval-v282-natural-multiselect.json": {
+      "sha256": "c77cce2241931dad514862db91b1cce709cc5ba38e060755ecf79a51a0b8706f",
+      "methods": {
+        "GPT-6 Luna Decisions": {
+          "correct": 129,
+          "decisions": 209,
+          "latency": {
+            "requests": 209,
+            "p50_ms": 315.25,
+            "p95_ms": 707.99
+          },
+          "environment": "OpenAI API",
+          "refusals": 1
+        },
+        "typesafe/jev-1.14-20261014": {
+          "correct": 143,
+          "decisions": 209,
+          "latency": {
+            "requests": 209,
+            "p50_ms": 269.11,
+            "p95_ms": 354.36
+          },
+          "environment": "OpenRouter API",
+          "refusals": 0
+        },
+        "LiquidAI/d1-Omni-2B MLX 8-bit": {
+          "correct": 84,
+          "decisions": 209,
+          "latency": {
+            "requests": 209,
+            "p50_ms": 1047.5,
+            "p95_ms": 3153.12
+          },
+          "environment": "local MLX",
+          "refusals": null
+        },
+        "packed-minilm-v292-synthetic": {
+          "correct": 70,
+          "decisions": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 15.81,
+            "p95_ms": 29.36
+          },
+          "environment": "local MPS, another GPU task active",
+          "refusals": null
+        },
+        "packed-minilm-v297-teacher-control": {
+          "correct": 66,
+          "decisions": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 8.5,
+            "p95_ms": 33.3
+          },
+          "environment": "local MPS, another GPU task active",
+          "refusals": null
+        },
+        "packed-minilm-v297-elephant-distilled": {
+          "correct": 65,
+          "decisions": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 6.25,
+            "p95_ms": 26.06
+          },
+          "environment": "local MPS, another GPU task active",
+          "refusals": null
+        },
+        "Laya Multilingual": {
+          "correct": 29,
+          "decisions": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 53.68,
+            "p95_ms": 108.07
+          },
+          "environment": "local MPS, earlier run",
+          "refusals": null
+        }
+      }
+    }
+  },
+  "image_smoke": {
+    "gemma-4-e2b-it-mlx-4bit": {
+      "correct": 6,
+      "total": 6,
+      "cases": {
+        "red": true,
+        "blue": true,
+        "green": true,
+        "yellow": true,
+        "gray": true,
+        "ocr": true
+      }
+    },
+    "qwen35-2b-mlx-4bit": {
+      "correct": 4,
+      "total": 6,
+      "cases": {
+        "red": true,
+        "blue": true,
+        "green": true,
+        "yellow": false,
+        "gray": false,
+        "ocr": true
+      }
+    }
+  },
+  "audio_smoke": {
+    "model": "gemma-4-e2b-it-mlx-4bit",
+    "synthetic": true,
+    "correct": 4,
+    "total": 4,
+    "locales": [
+      "en",
+      "tr"
+    ]
+  }
+}
