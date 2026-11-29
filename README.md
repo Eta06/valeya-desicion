@@ -36,7 +36,7 @@ The response includes selected IDs and per-candidate support scores. Those score
 
 ![Exact decisions and p95 latency on the V284 Mac panel](benchmarks/v284-comparison.svg)
 
-The chart compares identical inputs on Apple M4 Max. These are research workflow measurements, including the workflow router and single-question reviewer. The release runner packages the portable multiple-selection component. [Benchmark protocol and other models](docs/benchmarks.md) · [Machine-readable measurements](benchmarks/mac-matched.json)
+The chart compares identical inputs on Apple M4 Max. These are research workflow measurements, including the workflow router and single-question reviewer. The release runner packages the portable multiple-selection component. [Benchmark protocol and other models](docs/benchmarks.md) · [Valeya and Laya on matched Mac inputs](docs/laya-comparison-v292.md) · [Machine-readable measurements](benchmarks/mac-matched.json)
 
 ## Versions
 

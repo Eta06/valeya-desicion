@@ -1,0 +1,783 @@
+{
+  "benchmarks": {
+    "product-eval-v292-synthetic-transfer.json": {
+      "sha256": "897c81ef3fd791a3e17d89a14fc3125c4881f43ae197ed542ed260935ab93591",
+      "requests": 24,
+      "arms": {
+        "Valeya V257": {
+          "correct": 23,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 19.68,
+            "p95_ms": 81.07
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 1,
+            "single/total": 12,
+            "single/exact": 12,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 4,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 5,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 5,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 1
+          }
+        },
+        "Valeya V292 replay": {
+          "correct": 18,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 13.65,
+            "p95_ms": 26.52
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 1,
+            "single/total": 12,
+            "single/exact": 12,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 2,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 3,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 2,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 1
+          }
+        },
+        "Valeya V292 fast": {
+          "correct": 22,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 13.79,
+            "p95_ms": 24.89
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 1,
+            "single/total": 12,
+            "single/exact": 12,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 4,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 5,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 4,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 1
+          }
+        },
+        "Valeya V292 gated": {
+          "correct": 23,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 23.58,
+            "p95_ms": 87.14
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 1,
+            "single/total": 12,
+            "single/exact": 12,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 4,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 5,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 5,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 1
+          }
+        },
+        "Laya Multilingual previous adapter": {
+          "correct": 16,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 37.32,
+            "p95_ms": 46.15
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 0,
+            "single/total": 12,
+            "single/exact": 11,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 0,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 5,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Laya Multilingual": {
+          "correct": 16,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 35.09,
+            "p95_ms": 43.11
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 0,
+            "single/total": 12,
+            "single/exact": 11,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 0,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 5,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Laya Vega 0.8B": {
+          "correct": 13,
+          "total": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 764.52,
+            "p95_ms": 978.17
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 0,
+            "single/total": 12,
+            "single/exact": 8,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 0,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 5,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        }
+      }
+    },
+    "product-eval-v291-packed-menu.json": {
+      "sha256": "caeee065db90f4456f2e3c38b1001081a4017ef4da92498d2eb931e61dad3437",
+      "requests": 24,
+      "arms": {
+        "Valeya V257": {
+          "correct": 17,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 70.78,
+            "p95_ms": 87.12
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 1,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 4,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 1,
+            "single/total": 12,
+            "single/exact": 10,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 1,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 1
+          }
+        },
+        "Valeya V292 replay": {
+          "correct": 12,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 13.44,
+            "p95_ms": 23.84
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 2,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 0,
+            "single/total": 12,
+            "single/exact": 10,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 1,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Valeya V292 fast": {
+          "correct": 13,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 13.56,
+            "p95_ms": 26.27
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 2,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 1,
+            "single/total": 12,
+            "single/exact": 10,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 2,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Valeya V292 gated": {
+          "correct": 18,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 70.4,
+            "p95_ms": 92.36
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 1,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 4,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 2,
+            "single/total": 12,
+            "single/exact": 10,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 2,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 1
+          }
+        },
+        "Laya Multilingual previous adapter": {
+          "correct": 18,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 41.52,
+            "p95_ms": 51.98
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 6,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 0,
+            "single/total": 12,
+            "single/exact": 12,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 3,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Laya Multilingual": {
+          "correct": 18,
+          "total": 36,
+          "latency": {
+            "requests": 72,
+            "p50_ms": 39.17,
+            "p95_ms": 51.14
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 6,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 0,
+            "single/total": 12,
+            "single/exact": 12,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 3,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Laya Vega 0.8B": {
+          "correct": 17,
+          "total": 36,
+          "latency": {
+            "requests": 24,
+            "p50_ms": 857.93,
+            "p95_ms": 1278.47
+          },
+          "slices": {
+            "selected/total": 6,
+            "selected/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 5,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 0,
+            "single/total": 12,
+            "single/exact": 12,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 3,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        }
+      }
+    },
+    "product-eval-v290-status-count.json": {
+      "sha256": "e99da173be588f54e982fae70b32ce9efbc891f034230468790c9aad76cc255a",
+      "requests": 30,
+      "arms": {
+        "Valeya V257": {
+          "correct": 21,
+          "total": 42,
+          "latency": {
+            "requests": 90,
+            "p50_ms": 16.68,
+            "p95_ms": 82.8
+          },
+          "slices": {
+            "selected/total": 12,
+            "selected/exact": 1,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 3,
+            "single/total": 12,
+            "single/exact": 11,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 3,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 6,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Valeya V292 replay": {
+          "correct": 18,
+          "total": 42,
+          "latency": {
+            "requests": 90,
+            "p50_ms": 5.52,
+            "p95_ms": 23.09
+          },
+          "slices": {
+            "selected/total": 12,
+            "selected/exact": 0,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 1,
+            "single/total": 12,
+            "single/exact": 11,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 1,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 6,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Valeya V292 fast": {
+          "correct": 19,
+          "total": 42,
+          "latency": {
+            "requests": 90,
+            "p50_ms": 5.59,
+            "p95_ms": 24.7
+          },
+          "slices": {
+            "selected/total": 12,
+            "selected/exact": 0,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 2,
+            "single/total": 12,
+            "single/exact": 11,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 2,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 6,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Valeya V292 gated": {
+          "correct": 22,
+          "total": 42,
+          "latency": {
+            "requests": 90,
+            "p50_ms": 21.33,
+            "p95_ms": 85.71
+          },
+          "slices": {
+            "selected/total": 12,
+            "selected/exact": 1,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 4,
+            "single/total": 12,
+            "single/exact": 11,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 4,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 6,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Laya Multilingual previous adapter": {
+          "correct": 16,
+          "total": 42,
+          "latency": {
+            "requests": 90,
+            "p50_ms": 35.9,
+            "p95_ms": 46.62
+          },
+          "slices": {
+            "selected/total": 12,
+            "selected/exact": 0,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 0,
+            "single/total": 12,
+            "single/exact": 11,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 5,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Laya Multilingual": {
+          "correct": 18,
+          "total": 42,
+          "latency": {
+            "requests": 90,
+            "p50_ms": 36.45,
+            "p95_ms": 48.75
+          },
+          "slices": {
+            "selected/total": 12,
+            "selected/exact": 0,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 1,
+            "single/total": 12,
+            "single/exact": 11,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 1,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 6,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        },
+        "Laya Vega 0.8B": {
+          "correct": 14,
+          "total": 42,
+          "latency": {
+            "requests": 30,
+            "p50_ms": 831.29,
+            "p95_ms": 1178.05
+          },
+          "slices": {
+            "selected/total": 12,
+            "selected/exact": 0,
+            "needs_clarification/total": 6,
+            "needs_clarification/exact": 0,
+            "single/total": 12,
+            "single/exact": 8,
+            "two_question_requests/total": 12,
+            "two_question_requests/exact": 0,
+            "none_of_the_above/total": 6,
+            "none_of_the_above/exact": 6,
+            "constraint_conflict/total": 6,
+            "constraint_conflict/exact": 0
+          }
+        }
+      }
+    },
+    "product-eval-v282-natural-multiselect.json": {
+      "sha256": "c77cce2241931dad514862db91b1cce709cc5ba38e060755ecf79a51a0b8706f",
+      "requests": 209,
+      "arms": {
+        "Valeya V257": {
+          "correct": 46,
+          "total": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 9.38,
+            "p95_ms": 123.41
+          },
+          "slices": {
+            "constraint_conflict/total": 35,
+            "constraint_conflict/exact": 5,
+            "none_of_the_above/total": 41,
+            "none_of_the_above/exact": 20,
+            "selected/total": 133,
+            "selected/exact": 21
+          }
+        },
+        "Valeya V292 replay": {
+          "correct": 56,
+          "total": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 5.55,
+            "p95_ms": 6.42
+          },
+          "slices": {
+            "constraint_conflict/total": 35,
+            "constraint_conflict/exact": 9,
+            "none_of_the_above/total": 41,
+            "none_of_the_above/exact": 25,
+            "selected/total": 133,
+            "selected/exact": 22
+          }
+        },
+        "Valeya V292 fast": {
+          "correct": 70,
+          "total": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 5.49,
+            "p95_ms": 6.2
+          },
+          "slices": {
+            "constraint_conflict/total": 35,
+            "constraint_conflict/exact": 9,
+            "none_of_the_above/total": 41,
+            "none_of_the_above/exact": 37,
+            "selected/total": 133,
+            "selected/exact": 24
+          }
+        },
+        "Valeya V292 gated": {
+          "correct": 46,
+          "total": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 15.58,
+            "p95_ms": 136.86
+          },
+          "slices": {
+            "constraint_conflict/total": 35,
+            "constraint_conflict/exact": 5,
+            "none_of_the_above/total": 41,
+            "none_of_the_above/exact": 20,
+            "selected/total": 133,
+            "selected/exact": 21
+          }
+        },
+        "Laya Multilingual previous adapter": {
+          "correct": 29,
+          "total": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 53.68,
+            "p95_ms": 108.07
+          },
+          "slices": {
+            "constraint_conflict/total": 35,
+            "constraint_conflict/exact": 0,
+            "none_of_the_above/total": 41,
+            "none_of_the_above/exact": 23,
+            "selected/total": 133,
+            "selected/exact": 6
+          }
+        },
+        "Laya Multilingual": {
+          "correct": 30,
+          "total": 209,
+          "latency": {
+            "requests": 627,
+            "p50_ms": 56.14,
+            "p95_ms": 117.35
+          },
+          "slices": {
+            "constraint_conflict/total": 35,
+            "constraint_conflict/exact": 1,
+            "none_of_the_above/total": 41,
+            "none_of_the_above/exact": 25,
+            "selected/total": 133,
+            "selected/exact": 4
+          }
+        },
+        "Laya Vega 0.8B": {
+          "correct": 32,
+          "total": 209,
+          "latency": {
+            "requests": 209,
+            "p50_ms": 1288.01,
+            "p95_ms": 2809.84
+          },
+          "slices": {
+            "constraint_conflict/total": 35,
+            "constraint_conflict/exact": 2,
+            "none_of_the_above/total": 41,
+            "none_of_the_above/exact": 26,
+            "selected/total": 133,
+            "selected/exact": 4
+          }
+        }
+      }
+    }
+  },
+  "product_aggregate": {
+    "Valeya V257": {
+      "selected/total": 24,
+      "selected/exact": 3,
+      "single/total": 36,
+      "single/exact": 33,
+      "needs_clarification/total": 18,
+      "needs_clarification/exact": 8,
+      "two_question_requests/total": 36,
+      "two_question_requests/exact": 9,
+      "none_of_the_above/total": 18,
+      "none_of_the_above/exact": 15,
+      "constraint_conflict/total": 18,
+      "constraint_conflict/exact": 2,
+      "all/total": 114,
+      "all/exact": 61,
+      "panels": 3
+    },
+    "Valeya V292 replay": {
+      "selected/total": 24,
+      "selected/exact": 1,
+      "single/total": 36,
+      "single/exact": 33,
+      "needs_clarification/total": 18,
+      "needs_clarification/exact": 3,
+      "two_question_requests/total": 36,
+      "two_question_requests/exact": 5,
+      "none_of_the_above/total": 18,
+      "none_of_the_above/exact": 10,
+      "constraint_conflict/total": 18,
+      "constraint_conflict/exact": 1,
+      "all/total": 114,
+      "all/exact": 48,
+      "panels": 3
+    },
+    "Valeya V292 fast": {
+      "selected/total": 24,
+      "selected/exact": 1,
+      "single/total": 36,
+      "single/exact": 33,
+      "needs_clarification/total": 18,
+      "needs_clarification/exact": 7,
+      "two_question_requests/total": 36,
+      "two_question_requests/exact": 9,
+      "none_of_the_above/total": 18,
+      "none_of_the_above/exact": 12,
+      "constraint_conflict/total": 18,
+      "constraint_conflict/exact": 1,
+      "all/total": 114,
+      "all/exact": 54,
+      "panels": 3
+    },
+    "Valeya V292 gated": {
+      "selected/total": 24,
+      "selected/exact": 3,
+      "single/total": 36,
+      "single/exact": 33,
+      "needs_clarification/total": 18,
+      "needs_clarification/exact": 10,
+      "two_question_requests/total": 36,
+      "two_question_requests/exact": 11,
+      "none_of_the_above/total": 18,
+      "none_of_the_above/exact": 15,
+      "constraint_conflict/total": 18,
+      "constraint_conflict/exact": 2,
+      "all/total": 114,
+      "all/exact": 63,
+      "panels": 3
+    },
+    "Laya Multilingual previous adapter": {
+      "selected/total": 24,
+      "selected/exact": 0,
+      "single/total": 36,
+      "single/exact": 34,
+      "needs_clarification/total": 18,
+      "needs_clarification/exact": 0,
+      "two_question_requests/total": 36,
+      "two_question_requests/exact": 3,
+      "none_of_the_above/total": 18,
+      "none_of_the_above/exact": 16,
+      "constraint_conflict/total": 18,
+      "constraint_conflict/exact": 0,
+      "all/total": 114,
+      "all/exact": 50,
+      "panels": 3
+    },
+    "Laya Multilingual": {
+      "selected/total": 24,
+      "selected/exact": 0,
+      "single/total": 36,
+      "single/exact": 34,
+      "needs_clarification/total": 18,
+      "needs_clarification/exact": 1,
+      "two_question_requests/total": 36,
+      "two_question_requests/exact": 4,
+      "none_of_the_above/total": 18,
+      "none_of_the_above/exact": 17,
+      "constraint_conflict/total": 18,
+      "constraint_conflict/exact": 0,
+      "all/total": 114,
+      "all/exact": 52,
+      "panels": 3
+    },
+    "Laya Vega 0.8B": {
+      "selected/total": 24,
+      "selected/exact": 0,
+      "single/total": 36,
+      "single/exact": 28,
+      "needs_clarification/total": 18,
+      "needs_clarification/exact": 0,
+      "two_question_requests/total": 36,
+      "two_question_requests/exact": 3,
+      "none_of_the_above/total": 18,
+      "none_of_the_above/exact": 16,
+      "constraint_conflict/total": 18,
+      "constraint_conflict/exact": 0,
+      "all/total": 114,
+      "all/exact": 44,
+      "panels": 3
+    }
+  },
+  "laya": {
+    "Laya Multilingual previous adapter": {
+      "snapshot": "1c5edc17a7acd8701df6fc341c0d179f1c62c982",
+      "laya_sdk": "0.3.6",
+      "model_sha256": "9d628fd971b700382ac6f65920a86f149777b2e748e0c955fb3b19695aa8f204",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "device": "mps",
+      "repeats": 3,
+      "protocol": "Status choice plus one binary membership question per candidate, issued together to the SDK."
+    },
+    "Laya Multilingual": {
+      "snapshot": "1c5edc17a7acd8701df6fc341c0d179f1c62c982",
+      "model_sha256": "9d628fd971b700382ac6f65920a86f149777b2e748e0c955fb3b19695aa8f204",
+      "laya_sdk": "0.3.6",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "device": "mps",
+      "repeats": 3,
+      "status_menu": true,
+      "protocol": "Status choice plus one binary membership question per candidate, issued together to the SDK."
+    },
+    "Laya Vega 0.8B": {
+      "engine": "vega",
+      "vegaml_sdk": "0.20.2",
+      "model": "nandakishorm/vega-U",
+      "laya_sdk": "0.5.7",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "device": "mps",
+      "repeats": 1,
+      "status_menu": true,
+      "protocol": "Status choice plus one binary membership question per candidate, issued together to the SDK."
+    }
+  }
+}
