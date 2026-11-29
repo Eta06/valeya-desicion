@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v287 | Fit a parent-aware exclusion veto. It repairs one false clarification on 30 new decisions. V257 remains ahead on that panel. [Report](docs/releases/v287.md) |
 | v286 | Eight-language contrast panel. V257 scores 32/48 versus original pooled-v4 at 16/48. Expanding the pending guard introduces two false clarifications across fresh and replay panels. [Report](docs/releases/v286.md) |
 | v285 | Trained a MiniLM span verifier. Its calibrated gate adds no changes to the V284 replay. Verified local media execution with external d1-omni-600M. |
 | v284 | Stock evidence-fragment alignment reaches 29/39 against 25/39 for V257 on action alignment. Its warm p95 is 86.29 ms. The learned projection does not improve the fresh panel. |
