@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v292 | Compared synthetic requests with matched ordinary replay. The authored arm rises from 18/36 to 22/36 on fresh product requests and from 56/209 to 70/209 on natural replay. [Report](docs/releases/v292.md) |
 | v291 | Encoded an entire candidate menu at once. Matched V257 at 46/209 on the natural replay with warm p95 6.26 ms. Scored 13/36 on the new operational panel. [Report](docs/releases/v291.md) |
 | v290 | Split resolution and positive count. Contextual count and a selective NOTA gate reach 51/209 on natural replay and show no gain over V257 on fresh product requests. [Report](docs/releases/v290.md) |
 | v289 | Matched two-positive training yields 19/36 with state loss and 18/36 with pairwise loss. Pairwise raises natural NOTA and reduces exact selected sets. [Report](docs/releases/v289.md) |
