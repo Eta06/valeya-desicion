@@ -1,0 +1,162 @@
+{
+  "model": "LiquidAI/d1-omni-600M",
+  "weights_sha256": "0713bb05270c2685ad106522f4092bceeeb3a93cf79b401f399a712296c911e1",
+  "device": "mps",
+  "synthetic": true,
+  "timing": "single calls including media preprocessing, cold calls included",
+  "counts": {
+    "image/correct": 1,
+    "image/total": 3,
+    "ordered_images/correct": 1,
+    "ordered_images/total": 2,
+    "audio_en/correct": 2,
+    "audio_en/total": 3,
+    "audio_tr/correct": 1,
+    "audio_tr/total": 3
+  },
+  "rows": [
+    {
+      "group": "image",
+      "id": "red",
+      "correct": false,
+      "expected": "red",
+      "choice": "blue",
+      "scores": {
+        "red": 0.11963948607444763,
+        "blue": 0.7893435955047607,
+        "green": 0.09101691842079163
+      },
+      "latency_ms": 718.83
+    },
+    {
+      "group": "image",
+      "id": "blue",
+      "correct": false,
+      "expected": "blue",
+      "choice": "green",
+      "scores": {
+        "red": 0.0006839667912572622,
+        "blue": 0.07311467826366425,
+        "green": 0.9262012839317322
+      },
+      "latency_ms": 51.33
+    },
+    {
+      "group": "image",
+      "id": "green",
+      "correct": true,
+      "expected": "green",
+      "choice": "green",
+      "scores": {
+        "red": 9.115930879488587e-06,
+        "blue": 9.259485523216426e-06,
+        "green": 0.9999816417694092
+      },
+      "latency_ms": 47.64
+    },
+    {
+      "group": "ordered_images",
+      "id": "0",
+      "correct": true,
+      "expected": "blue",
+      "choice": "blue",
+      "scores": {
+        "red": 0.006621146108955145,
+        "blue": 0.9702687859535217,
+        "green": 0.02311006933450699
+      },
+      "latency_ms": 85.57
+    },
+    {
+      "group": "ordered_images",
+      "id": "1",
+      "correct": false,
+      "expected": "red",
+      "choice": "blue",
+      "scores": {
+        "red": 0.004033341538161039,
+        "blue": 0.98602294921875,
+        "green": 0.009943697601556778
+      },
+      "latency_ms": 78.86
+    },
+    {
+      "group": "audio_en",
+      "id": "0",
+      "correct": true,
+      "expected": "billing",
+      "choice": "billing",
+      "scores": {
+        "billing": 0.6714110970497131,
+        "technical": 0.02179427444934845,
+        "delivery": 0.3067946135997772
+      },
+      "latency_ms": 764.36
+    },
+    {
+      "group": "audio_en",
+      "id": "1",
+      "correct": false,
+      "expected": "technical",
+      "choice": "delivery",
+      "scores": {
+        "billing": 0.1385418325662613,
+        "technical": 0.4071970582008362,
+        "delivery": 0.4542611539363861
+      },
+      "latency_ms": 204.82
+    },
+    {
+      "group": "audio_en",
+      "id": "2",
+      "correct": true,
+      "expected": "delivery",
+      "choice": "delivery",
+      "scores": {
+        "billing": 6.0779242630815133e-05,
+        "technical": 0.020487308502197266,
+        "delivery": 0.9794518947601318
+      },
+      "latency_ms": 83.76
+    },
+    {
+      "group": "audio_tr",
+      "id": "0",
+      "correct": true,
+      "expected": "billing",
+      "choice": "billing",
+      "scores": {
+        "billing": 0.5653919577598572,
+        "technical": 0.04143964871764183,
+        "delivery": 0.3931683897972107
+      },
+      "latency_ms": 97.87
+    },
+    {
+      "group": "audio_tr",
+      "id": "1",
+      "correct": false,
+      "expected": "technical",
+      "choice": "delivery",
+      "scores": {
+        "billing": 0.4398888051509857,
+        "technical": 0.06745912879705429,
+        "delivery": 0.4926520884037018
+      },
+      "latency_ms": 69.13
+    },
+    {
+      "group": "audio_tr",
+      "id": "2",
+      "correct": false,
+      "expected": "delivery",
+      "choice": "billing",
+      "scores": {
+        "billing": 0.4951428472995758,
+        "technical": 0.27992838621139526,
+        "delivery": 0.22492878139019012
+      },
+      "latency_ms": 86.95
+    }
+  ]
+}

@@ -15,7 +15,7 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 | Single-choice workflow | Evaluated in the internal workflow. Standalone single-choice inference is planned. |
 | Generating a new option, phrasing a clarification, double verification | Planned |
 | Tool selection and arguments | Tool names can be input options. Typed arguments and execution are planned. |
-| Images, audio and video | Research target. The downloadable runner accepts text inputs. |
+| Images, audio and video | Research track. The downloadable runner accepts text inputs. [Open model comparison and Mac media probe](docs/multimodal.md) |
 
 Recent workflow panels used English, Turkish, Spanish, French, German, Indonesian, Portuguese, Dutch, Japanese, Simplified Chinese and Arabic. The v282 natural evaluation also covers Bengali, Finnish, Korean, Russian, Swahili and Telugu. These are tested language slices with variable accuracy. [Benchmark coverage](docs/benchmarks.md)
 
