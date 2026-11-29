@@ -1,0 +1,42 @@
+{
+  "id": "v279-de-drachen-clear",
+  "group": "de-drachen",
+  "input": {
+    "locale": "de",
+    "text": "Aus dem Schrank kommen nur das Werkzeug mit zwei Schneiden und die dünne geflochtene Leine. Das Werkzeug zum Greifen und das abrollbare Längenmaß liegen bereits auf dem Tisch."
+  },
+  "questions": [
+    {
+      "id": "v279-de-drachen-clear-q0",
+      "question": "Was soll für den Drachenbau aus dem Schrank geholt werden?",
+      "options": [
+        {
+          "id": "v279-de-drachen-clear-a1",
+          "label": "Schnur",
+          "description": "Schnur"
+        },
+        {
+          "id": "v279-de-drachen-clear-a2",
+          "label": "Zange",
+          "description": "Zange"
+        },
+        {
+          "id": "v279-de-drachen-clear-a3",
+          "label": "Maßband",
+          "description": "Maßband"
+        },
+        {
+          "id": "v279-de-drachen-clear-a0",
+          "label": "Schere",
+          "description": "Schere"
+        }
+      ],
+      "config": {
+        "selection_mode": "multiple",
+        "max_selections": null,
+        "ask_clarification": true,
+        "none_of_the_above": true
+      }
+    }
+  ]
+}

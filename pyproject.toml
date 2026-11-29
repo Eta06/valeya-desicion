@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valeya-desicion"
+version = "0.1.0"
+description = "Research inference runner for multilingual typed decisions"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.4", "transformers>=4.48,<6", "safetensors>=0.4.5", "sentencepiece>=0.2"]
+
+[project.scripts]
+valeya-desicion = "valeya.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["valeya*"]
