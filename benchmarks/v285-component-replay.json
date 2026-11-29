@@ -1,0 +1,117 @@
+{
+  "version": "v285",
+  "hardware": "Apple M4 Max",
+  "checkpoint_sha256": "8dd6871272fdc706a1b3ca0b3ae6d232249c51cc783db26a082e38ee8c28d729",
+  "frozen_dev_correct": 331,
+  "tuned_dev_correct": 377,
+  "development_examples": 1186,
+  "training_pairs": 9503,
+  "epochs": 2,
+  "calibration": {
+    "threshold": 0.95,
+    "correct": 114,
+    "incorrect": 20
+  },
+  "replay": {
+    "product-eval-v284-action-alignment.json": {
+      "fixture_sha256": "269fead830f306d0f2193c44aa356df11b9eea373cde9ba801291dc514f7b20c",
+      "arms": {
+        "v257": {
+          "correct": 25,
+          "total": 39,
+          "accepted": 0,
+          "latency": {
+            "requests": 99,
+            "p50_ms": 7.13,
+            "p95_ms": 73.24
+          }
+        },
+        "cross_span": {
+          "correct": 25,
+          "total": 39,
+          "accepted": 0,
+          "latency": {
+            "requests": 99,
+            "p50_ms": 18.74,
+            "p95_ms": 79.63
+          }
+        }
+      }
+    },
+    "product-eval-v283-cardinality-resolution.json": {
+      "fixture_sha256": "c63b22cd56a52fe8cf0b352832267215a4667628b5903181b5a7e84a5a647d3d",
+      "arms": {
+        "v257": {
+          "correct": 22,
+          "total": 39,
+          "accepted": 0,
+          "latency": {
+            "requests": 99,
+            "p50_ms": 7.25,
+            "p95_ms": 80.33
+          }
+        },
+        "cross_span": {
+          "correct": 22,
+          "total": 39,
+          "accepted": 0,
+          "latency": {
+            "requests": 99,
+            "p50_ms": 19.97,
+            "p95_ms": 93.66
+          }
+        }
+      }
+    },
+    "product-eval-v281-operational-decisions.json": {
+      "fixture_sha256": "3bc4690603a350b3da2087b43faf0594c90ee4efab9a2ae8cf5cb3a74b1565cf",
+      "arms": {
+        "v257": {
+          "correct": 21,
+          "total": 39,
+          "accepted": 0,
+          "latency": {
+            "requests": 99,
+            "p50_ms": 6.47,
+            "p95_ms": 69.27
+          }
+        },
+        "cross_span": {
+          "correct": 21,
+          "total": 39,
+          "accepted": 0,
+          "latency": {
+            "requests": 99,
+            "p50_ms": 17.78,
+            "p95_ms": 80.48
+          }
+        }
+      }
+    },
+    "product-eval-v232-roster-evidence.json": {
+      "fixture_sha256": "8d24a9a078b0699eb2c7c4e4f4b4b794b93bcf61ee5124210f3c644f87dd3ce4",
+      "arms": {
+        "v257": {
+          "correct": 35,
+          "total": 40,
+          "accepted": 0,
+          "latency": {
+            "requests": 45,
+            "p50_ms": 67.66,
+            "p95_ms": 118.43
+          }
+        },
+        "cross_span": {
+          "correct": 33,
+          "total": 40,
+          "accepted": 2,
+          "latency": {
+            "requests": 45,
+            "p50_ms": 39.36,
+            "p95_ms": 137.45
+          }
+        }
+      }
+    }
+  }
+}
