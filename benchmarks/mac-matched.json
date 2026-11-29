@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "hardware": "Apple M4 Max (Mac16,6)",
+  "device": "Apple Silicon MPS, with CPU and MLX components depending on path",
+  "methodology": "Three warm passes per request. Exact status and option set. Exact pre-cap witness set when annotated.",
+  "notes": "Results include the research workflow routing and single-question reviewer. Published portable checkpoints implement the multiple-selection component.",
+  "panels": [
+    {
+      "version": "v275",
+      "panel": "Paraphrase split",
+      "fixture_sha256": "20eed46339ed2f88aebb510984b809318092c2ad27849991671bff715c3d18d4",
+      "results": [
+        {
+          "method": "v257",
+          "correct": 20,
+          "total": 39,
+          "p50_ms": 6.02,
+          "p95_ms": 64.86,
+          "timed_requests": 99
+        },
+        {
+          "method": "reference_tuned",
+          "correct": 19,
+          "total": 39,
+          "p50_ms": 9.23,
+          "p95_ms": 38.98,
+          "timed_requests": 99
+        },
+        {
+          "method": "broad_tuned",
+          "correct": 27,
+          "total": 39,
+          "p50_ms": 6.24,
+          "p95_ms": 22.55,
+          "timed_requests": 99
+        },
+        {
+          "method": "bounded_tuned",
+          "correct": 27,
+          "total": 39,
+          "p50_ms": 6.57,
+          "p95_ms": 23.54,
+          "timed_requests": 99
+        },
+        {
+          "method": "bounded_tuned_guarded",
+          "correct": 26,
+          "total": 39,
+          "p50_ms": 11.62,
+          "p95_ms": 22.42,
+          "timed_requests": 99
+        },
+        {
+          "method": "laya_multilingual",
+          "correct": 19,
+          "total": 39,
+          "p50_ms": 26.44,
+          "p95_ms": 34.07,
+          "timed_requests": 99
+        }
+      ]
+    },
+    {
+      "version": "v276",
+      "panel": "Automatic phrase retrieval",
+      "fixture_sha256": "d70a1902f468a2c117dbbbeee0d35979407c99e04ffeaa1290f8e08b473c042f",
+      "results": [
+        {
+          "method": "positive_v257",
+          "correct": 24,
+          "total": 39,
+          "p50_ms": 23.09,
+          "p95_ms": 87.86,
+          "timed_requests": 99
+        },
+        {
+          "method": "positive_v275",
+          "correct": 27,
+          "total": 39,
+          "p50_ms": 23.85,
+          "p95_ms": 41.98,
+          "timed_requests": 99
+        },
+        {
+          "method": "laya_multilingual",
+          "correct": 18,
+          "total": 39,
+          "p50_ms": 26.75,
+          "p95_ms": 34.96,
+          "timed_requests": 99
+        }
+      ]
+    },
+    {
+      "version": "v277",
+      "panel": "Pending relevance",
+      "fixture_sha256": "5cb9169a9a9c3e0662a6ddc9cbabbb6350d68a8c13fa7885c827d14086d529d6",
+      "results": [
+        {
+          "method": "v257",
+          "correct": 17,
+          "total": 39,
+          "p50_ms": 7.66,
+          "p95_ms": 70.07,
+          "timed_requests": 99
+        },
+        {
+          "method": "v275",
+          "correct": 15,
+          "total": 39,
+          "p50_ms": 6.46,
+          "p95_ms": 24.08,
+          "timed_requests": 99
+        },
+        {
+          "method": "paraphrase_v257",
+          "correct": 17,
+          "total": 39,
+          "p50_ms": 26.97,
+          "p95_ms": 90.95,
+          "timed_requests": 99
+        },
+        {
+          "method": "pending_v257",
+          "correct": 17,
+          "total": 39,
+          "p50_ms": 23.97,
+          "p95_ms": 89.91,
+          "timed_requests": 99
+        },
+        {
+          "method": "laya_multilingual",
+          "correct": 17,
+          "total": 39,
+          "p50_ms": 28.71,
+          "p95_ms": 36.2,
+          "timed_requests": 99
+        }
+      ]
+    },
+    {
+      "version": "v278",
+      "panel": "Temporal counterfactuals",
+      "fixture_sha256": "2190f709f6d646bd6794d4110006bf87bc71bd302bd3197c50cb7e9b9e9ec6f9",
+      "results": [
+        {
+          "method": "v275",
+          "correct": 26,
+          "total": 66,
+          "p50_ms": 6.85,
+          "p95_ms": 10.22,
+          "timed_requests": 132
+        },
+        {
+          "method": "temporal_v275",
+          "correct": 32,
+          "total": 66,
+          "p50_ms": 6.1,
+          "p95_ms": 18.46,
+          "timed_requests": 132
+        },
+        {
+          "method": "batched_temporal_v275",
+          "correct": 32,
+          "total": 66,
+          "p50_ms": 6.33,
+          "p95_ms": 8.41,
+          "timed_requests": 132
+        },
+        {
+          "method": "laya_multilingual",
+          "correct": 24,
+          "total": 66,
+          "p50_ms": 30.13,
+          "p95_ms": 73.2,
+          "timed_requests": 132
+        }
+      ]
+    },
+    {
+      "version": "v279",
+      "panel": "Dynamic menu interventions",
+      "fixture_sha256": "b0b5fe3834f584fd07371321d6d1f7a90b25f2e2357dbba8b5583a2af26a97ab",
+      "results": [
+        {
+          "method": "v257",
+          "correct": 22,
+          "total": 52,
+          "p50_ms": 6.5,
+          "p95_ms": 70.23,
+          "timed_requests": 132
+        },
+        {
+          "method": "v275",
+          "correct": 28,
+          "total": 52,
+          "p50_ms": 6.6,
+          "p95_ms": 23.78,
+          "timed_requests": 132
+        },
+        {
+          "method": "batched_temporal_v275",
+          "correct": 28,
+          "total": 52,
+          "p50_ms": 6.6,
+          "p95_ms": 23.96,
+          "timed_requests": 132
+        },
+        {
+          "method": "candidate-paraphrase-v279-request",
+          "correct": 29,
+          "total": 52,
+          "p50_ms": 5.72,
+          "p95_ms": 22.74,
+          "timed_requests": 132
+        },
+        {
+          "method": "candidate-paraphrase-v279-request_guarded",
+          "correct": 22,
+          "total": 52,
+          "p50_ms": 6.42,
+          "p95_ms": 70.87,
+          "timed_requests": 132
+        },
+        {
+          "method": "candidate-paraphrase-v279-spans",
+          "correct": 27,
+          "total": 52,
+          "p50_ms": 5.68,
+          "p95_ms": 22.72,
+          "timed_requests": 132
+        },
+        {
+          "method": "candidate-paraphrase-v279-spans_guarded",
+          "correct": 22,
+          "total": 52,
+          "p50_ms": 12.2,
+          "p95_ms": 75.61,
+          "timed_requests": 132
+        },
+        {
+          "method": "laya_multilingual",
+          "correct": 19,
+          "total": 52,
+          "p50_ms": 29.44,
+          "p95_ms": 37.48,
+          "timed_requests": 132
+        }
+      ]
+    },
+    {
+      "version": "v281",
+      "panel": "Operational decisions",
+      "fixture_sha256": "3bc4690603a350b3da2087b43faf0594c90ee4efab9a2ae8cf5cb3a74b1565cf",
+      "results": [
+        {
+          "method": "v257",
+          "correct": 21,
+          "total": 39,
+          "p50_ms": 6.7,
+          "p95_ms": 71.74,
+          "timed_requests": 99
+        },
+        {
+          "method": "batched_temporal_v275",
+          "correct": 25,
+          "total": 39,
+          "p50_ms": 6.46,
+          "p95_ms": 23.31,
+          "timed_requests": 99
+        },
+        {
+          "method": "candidate-paraphrase-v279-request",
+          "correct": 21,
+          "total": 39,
+          "p50_ms": 5.59,
+          "p95_ms": 22.33,
+          "timed_requests": 99
+        },
+        {
+          "method": "candidate-paraphrase-v281-hard",
+          "correct": 19,
+          "total": 39,
+          "p50_ms": 5.65,
+          "p95_ms": 22.24,
+          "timed_requests": 99
+        },
+        {
+          "method": "candidate-paraphrase-v281-rank",
+          "correct": 19,
+          "total": 39,
+          "p50_ms": 5.63,
+          "p95_ms": 22.68,
+          "timed_requests": 99
+        },
+        {
+          "method": "laya_multilingual",
+          "correct": 15,
+          "total": 39,
+          "p50_ms": 28.08,
+          "p95_ms": 37.18,
+          "timed_requests": 99
+        }
+      ]
+    },
+    {
+      "version": "v282",
+      "panel": "Natural multi-selection",
+      "fixture_sha256": "c77cce2241931dad514862db91b1cce709cc5ba38e060755ecf79a51a0b8706f",
+      "results": [
+        {
+          "method": "v257",
+          "correct": 46,
+          "total": 209,
+          "p50_ms": 9.24,
+          "p95_ms": 128.74,
+          "timed_requests": 627
+        },
+        {
+          "method": "batched_temporal_v275",
+          "correct": 25,
+          "total": 209,
+          "p50_ms": 7.2,
+          "p95_ms": 8.51,
+          "timed_requests": 627
+        },
+        {
+          "method": "candidate-paraphrase-v279-request",
+          "correct": 27,
+          "total": 209,
+          "p50_ms": 6.41,
+          "p95_ms": 8.01,
+          "timed_requests": 627
+        },
+        {
+          "method": "candidate-paraphrase-v282-natural",
+          "correct": 26,
+          "total": 209,
+          "p50_ms": 6.35,
+          "p95_ms": 7.83,
+          "timed_requests": 627
+        },
+        {
+          "method": "laya_multilingual",
+          "correct": 29,
+          "total": 209,
+          "p50_ms": 58.02,
+          "p95_ms": 117.59,
+          "timed_requests": 627
+        }
+      ]
+    },
+    {
+      "version": "v283",
+      "panel": "Selection count and resolution",
+      "fixture_sha256": "c63b22cd56a52fe8cf0b352832267215a4667628b5903181b5a7e84a5a647d3d",
+      "results": [
+        {
+          "method": "v257",
+          "correct": 22,
+          "total": 39,
+          "p50_ms": 7.23,
+          "p95_ms": 80.44,
+          "timed_requests": 99
+        },
+        {
+          "method": "batched_temporal_v275",
+          "correct": 21,
+          "total": 39,
+          "p50_ms": 6.9,
+          "p95_ms": 24.75,
+          "timed_requests": 99
+        },
+        {
+          "method": "candidate-paraphrase-v282-natural",
+          "correct": 21,
+          "total": 39,
+          "p50_ms": 5.96,
+          "p95_ms": 23.75,
+          "timed_requests": 99
+        },
+        {
+          "method": "cardinality_scalar",
+          "correct": 17,
+          "total": 39,
+          "p50_ms": 7.18,
+          "p95_ms": 25.1,
+          "timed_requests": 99
+        },
+        {
+          "method": "cardinality_context",
+          "correct": 19,
+          "total": 39,
+          "p50_ms": 6.99,
+          "p95_ms": 24.36,
+          "timed_requests": 99
+        },
+        {
+          "method": "laya_multilingual",
+          "correct": 18,
+          "total": 39,
+          "p50_ms": 31.5,
+          "p95_ms": 38.69,
+          "timed_requests": 99
+        }
+      ]
+    },
+    {
+      "version": "v284",
+      "panel": "Action alignment",
+      "fixture_sha256": "269fead830f306d0f2193c44aa356df11b9eea373cde9ba801291dc514f7b20c",
+      "results": [
+        {
+          "method": "v257",
+          "correct": 25,
+          "total": 39,
+          "p50_ms": 7.91,
+          "p95_ms": 73.78,
+          "timed_requests": 99
+        },
+        {
+          "method": "batched_temporal_v275",
+          "correct": 23,
+          "total": 39,
+          "p50_ms": 6.24,
+          "p95_ms": 22.25,
+          "timed_requests": 99
+        },
+        {
+          "method": "alignment_stock",
+          "correct": 29,
+          "total": 39,
+          "p50_ms": 22.57,
+          "p95_ms": 86.29,
+          "timed_requests": 99
+        },
+        {
+          "method": "alignment_projected",
+          "correct": 25,
+          "total": 39,
+          "p50_ms": 23.97,
+          "p95_ms": 86.75,
+          "timed_requests": 99
+        },
+        {
+          "method": "alignment_stock_positive",
+          "correct": 27,
+          "total": 39,
+          "p50_ms": 22.61,
+          "p95_ms": 85.54,
+          "timed_requests": 99
+        },
+        {
+          "method": "alignment_projected_positive",
+          "correct": 25,
+          "total": 39,
+          "p50_ms": 25.03,
+          "p95_ms": 89.97,
+          "timed_requests": 99
+        },
+        {
+          "method": "laya_multilingual",
+          "correct": 15,
+          "total": 39,
+          "p50_ms": 26.33,
+          "p95_ms": 35.64,
+          "timed_requests": 99
+        }
+      ]
+    }
+  ]
+}

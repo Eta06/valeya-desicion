@@ -1,0 +1,27 @@
+# Benchmark protocol
+
+The matched Mac runs use the same held-out requests for each method in a panel. The scorer requires the exact status and selected set, plus the exact pre-cap set when it is annotated. Timings are end to end for the named workflow, after warm-up, with three measured passes. Laya runs through a text workflow adapter; its multiple-selection mode combines one status question and per-option membership questions. Local runtimes and API leaderboard measurements have different costs and latencies.
+
+The [JSON snapshot](../benchmarks/mac-matched.json) records the fixture SHA-256, sample counts and p50/p95 per arm. A percentage on one panel describes that panel. Compare methods on the same panel.
+
+| Same-panel Mac comparison | Method | Exact | Warm p50 / p95 |
+| --- | --- | ---: | ---: |
+| V284 action alignment, mixed text requests | V284 stock fragment alignment | 29/39 | 22.57 / 86.29 ms |
+| V284 action alignment, mixed text requests | Laya multilingual | 15/39 | 26.33 / 35.64 ms |
+| V282 natural multi-selection | V282 candidate ranker | 26/209 | 6.35 / 7.83 ms |
+| V282 natural multi-selection | Laya multilingual | 29/209 | 58.02 / 117.59 ms |
+| V252 known-answer singles, clarification disabled | DecisionAI V249 | 45/50 | 5.36 / 7.49 ms |
+| V252 known-answer singles, clarification disabled | OneJev 1.6 0.8B INT8, four-thread CPU | 32/50 | 81.15 / 100.40 ms |
+| V252 known-answer singles, clarification disabled | Laya multilingual 0.3.6, MPS | 28/50 | 12.50 / 15.65 ms |
+| V274 encoder transfer, mixed text requests | Horizon mean pooling | 23/39 | 13.67 / 31.09 ms |
+| V274 encoder transfer, mixed text requests | XLM-R, tuned top two layers | 17/39 | 12.00 / 28.86 ms |
+| V274 encoder transfer, mixed text requests | D1 Omni q8 ONNX, four-thread CPU | 17/39 | 320.50 / 462.91 ms |
+| V274 encoder transfer, mixed text requests | Laya multilingual | 16/39 | 25.22 / 31.33 ms |
+
+The V252 questions are related menu variants. V274 includes different backbones and runtime choices, so its timings compare full measured configurations.
+
+## Language coverage
+
+- The V284 action-alignment panel has 33 requests in `ar, de, en, es, fr, id, ja, nl, pt, tr, zh`. Six of the 39 decisions are independent sibling questions.
+- The V282 natural panel has 209 cases across `ar, bn, en, es, fi, id, ko, ru, sw, te`. Its pieces are the official SemEval test split and document-family-held-out TyDi examples from the upstream training archive.
+- Visual decision and computer-use tests are future tracks. Relevant external suites include [ImageJevBench](https://benchmarkheaven.com/image-jev-bench), [HakemBench](https://arxiv.org/abs/2610.02293), [When2Call](https://github.com/NVIDIA/When2Call) and [BFCL](https://gorilla.cs.berkeley.edu/leaderboard.html).

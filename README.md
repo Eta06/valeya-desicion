@@ -1,0 +1,50 @@
+# Valeya Desicion
+
+Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The portable checkpoints build on a pinned 107M-parameter multilingual MiniLMv2 encoder.
+
+**Start with [v283](https://github.com/Eta06/valeya-desicion/releases/tag/v283)** for the downloadable count and resolution experiment. **[v284](docs/releases/v284.md)** is the latest research report.
+
+## Capabilities
+
+| Capability | Published status |
+| --- | --- |
+| Dynamic options and descriptions | Available, 2–8 options per question |
+| Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
+| Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
+| Multiple questions in one request | Available for multiple-selection questions sharing one text input |
+| Single-choice workflow | Evaluated in the internal workflow. Standalone single-choice inference is planned. |
+| Generating a new option, phrasing a clarification, double verification | Planned |
+| Tool selection and arguments | Tool names can be input options. Typed arguments and execution are planned. |
+| Images, audio and video | Research target. The downloadable runner accepts text inputs. |
+
+Recent workflow panels used English, Turkish, Spanish, French, German, Indonesian, Portuguese, Dutch, Japanese, Simplified Chinese and Arabic. The v282 natural evaluation also covers Bengali, Finnish, Korean, Russian, Swahili and Telugu. These are tested language slices with variable accuracy. [Benchmark coverage](docs/benchmarks.md)
+
+## Run locally
+
+Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` file from [Releases](https://github.com/Eta06/valeya-desicion/releases).
+
+```bash
+python -m pip install .
+valeya-desicion --bundle /path/to/unzipped-model --request examples/text-decision.json
+```
+
+The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. The published runner was smoke-tested on macOS with MPS. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
+
+The response includes selected IDs and per-candidate support scores. Those scores represent independent candidate membership and do not sum to one. Treat them as research outputs. Read [the model card](docs/model-card.md) before using them as confidence thresholds.
+
+## Benchmarks
+
+![Exact decisions and p95 latency on the V284 Mac panel](benchmarks/v284-comparison.svg)
+
+The chart compares identical inputs on Apple M4 Max. These are research workflow measurements, including the workflow router and single-question reviewer. The release runner packages the portable multiple-selection component. [Benchmark protocol and other models](docs/benchmarks.md) · [Machine-readable measurements](benchmarks/mac-matched.json)
+
+## Versions
+
+| Version | Change | Artifacts |
+| --- | --- | --- |
+| v279 | Added direct candidate supervision and menu-intervention tests | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v279) · [Report](docs/releases/v279.md) |
+| v282 | Added natural multilingual multi-selection training | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v282) · [Report](docs/releases/v282.md) |
+| v283 | Added separate resolution and selection-count heads on v282 | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v283) · [Report](docs/releases/v283.md) |
+| v284 | Compared stock embedding alignment and a learned residual on evidence fragments | [Research release](https://github.com/Eta06/valeya-desicion/releases/tag/v284) · [Report](docs/releases/v284.md) |
+
+[Research changelog](CHANGELOG.md) · [Model card](docs/model-card.md) · [Version reporting](docs/versioning.md)

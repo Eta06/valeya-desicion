@@ -1,0 +1,19 @@
+# Model card
+
+## Base and weights
+
+The runner loads [MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli](https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli) at revision `0a71e92a985b6e1ad1828cf67ce9c459639c1dca`. The upstream model card lists MIT. Each model ZIP contains a manifest with the base revision and checksums and the Valeya delta in Safetensors format. The runner verifies the delta hash and checks the base hash when you supply a local base. Upstream model weights and source datasets are obtained separately under their respective terms.
+
+The serialized deltas contain the adapted last three backbone layers and the candidate head. Layer 3 comes from the prior contextual checkpoint. Layers 4 and 5 and the head come from the corresponding experiment. v283 also includes both fixed-ranker count heads.
+
+## Input and output
+
+One request supplies a text, a locale and one or more questions. Each question supplies a unique ID, the question text, 2–8 candidate options with unique IDs, and a config with `selection_mode: "multiple"`. Optional settings are `ask_clarification`, `none_of_the_above` and `max_selections`. Option descriptions are optional. The model scores a separate question/candidate pair, with a 224-token limit per pair and truncation. The runner uses lightweight lexical and relative-time scope rules on applicable requests.
+
+Each answer contains a status, a list of selected IDs, and per-option support scores. A cap conflict includes `supported_ids_before_cap`. The candidate scores are independent values. On v283, the count decoder can pick an option with a low individual score when its predicted count is too high. The score and set can therefore disagree.
+
+## Intended use and limitations
+
+These artifacts are text-only research checkpoints for comparing bounded choice behavior. They can abstain or over-select on unfamiliar prompts and differ across languages, menu phrasing and domains. Exact sets and caps are substantially harder than detecting a known omission. The research benchmark includes separate routing, fallback and single-question components. Use the benchmark records as measurements for those named configurations.
+
+v279 used authored and annotated candidate evidence. v282 added 2,578 training cases built from SemEval emotion and TyDi answer annotations, with generated menus. v283 fitted selection count and resolution heads on frozen v282 representations. Training source data and research workflow traces are separate from the downloadable weight bundles.

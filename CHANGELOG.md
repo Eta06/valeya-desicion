@@ -1,0 +1,16 @@
+# Research changelog
+
+Each result below belongs to the named experiment's panel. See [matched Mac data](benchmarks/mac-matched.json) for same-panel comparisons.
+
+| Experiment | Change and outcome |
+| --- | --- |
+| v284 | Stock evidence-fragment alignment reaches 29/39 against 25/39 for V257 on action alignment. Its warm p95 is 86.29 ms. The learned projection does not improve the fresh panel. |
+| v283 | Separate count and resolution heads improve the natural V282 replay from 26/209 to 54/209. The contextual arm scores 19/39 on the new variable-count panel. |
+| v282 | 2,578 generated menus over SemEval and TyDi annotations. Known-count ranking improves from 46/168 to 60/168. End-to-end exactness is 26/209. |
+| v281 | Compared hard labels with an additional teacher ranking loss on the same pilot. Both score 19/39 on fresh operational requests. |
+| v280 | Gemma E2B ranks 14/22 nonempty sets correctly given the true count on the V279 fixture. The source-checked pilot retains 71 training questions in eight languages. |
+| v279 | Candidate-state supervision reaches 29/52 on fresh menu interventions. Auxiliary fragment supervision yields 27/52. |
+| v278 | Question-relative time scope raises V275 from 26/66 to 32/66 on matched passages. Batching removes repeated forwards on shared requests. |
+| v277 | Pending relevance veto repairs a prior Indonesian clarification error and introduces a new Arabic cap error. Both the veto and V257 score 17/39 on the new panel. |
+| v276 | Automatic phrase extraction with V275 fallback yields 27/39 on the fresh panel. It improves some nonempty sets and regresses on the older roster panel. |
+| v275 | Manual paraphrase triplets with a count head yield 27/39 on the fresh panel. Exact nonempty sets still need stronger grounding. |
