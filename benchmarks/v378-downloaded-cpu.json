@@ -1,0 +1,129 @@
+{
+  "device": "cpu",
+  "phase": "downloaded",
+  "init_seconds": 3.5261293750081677,
+  "archive_sha256": "ff8afdc585c24c5dd0158a9646c60b481e29f897ca7ab77008c2c91fb53209e4",
+  "checks": {
+    "documents": {
+      "n": 127,
+      "requests": 127,
+      "fixture": "d3a6a45d93035817d6fe21a73ea85088f12351dc1122d44d1d281765481cdf54",
+      "reversed": 127,
+      "changes": 0,
+      "exact": 122,
+      "expected": 122,
+      "max_error": 0.008204638957977295,
+      "order_error": 0.0,
+      "predictions": "87580d6cea58894f68cded7b5db53fe55672ed380b65e9c9f9a9dd51cae732d5"
+    },
+    "shared": {
+      "n": 135,
+      "requests": 135,
+      "fixture": "f3be5f4de2f7506c41d4f27361eb40cb9e5f470e39ae9a4f4ec1bb153c2fbe83",
+      "reversed": 135,
+      "changes": 0,
+      "exact": 112,
+      "expected": 112,
+      "max_error": 0.0009327977895736694,
+      "order_error": 0.0,
+      "predictions": "2537b1dac6bca3ae873b451489f0e88f0fe5621550e7daa70d4efc81e36e2be7"
+    },
+    "visible": {
+      "n": 135,
+      "requests": 135,
+      "fixture": "44d74acae986865653a87c7cdddc3674d78c0fe7f21cf21a26b8959a04817003",
+      "reversed": 135,
+      "changes": 0,
+      "exact": 114,
+      "expected": 114,
+      "max_error": 0.008206874132156372,
+      "order_error": 0.0,
+      "predictions": "c22a0cae905b6e374915d398f50a4247d96d2b3db33f4da263615474ffa8b05d"
+    },
+    "archive": {
+      "n": 281,
+      "requests": 257,
+      "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+      "reversed": 209,
+      "changes": 0,
+      "exact": 201,
+      "expected": 201,
+      "max_error": 0.0033618807792663574,
+      "order_error": 0.0,
+      "predictions": "978fedc663845064629d4eae06192ce84b5dfd2a35d8f0ea80bc111e7988967b"
+    },
+    "diagnostic": {
+      "n": 160,
+      "requests": 160,
+      "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+      "reversed": 0,
+      "changes": 0,
+      "exact": 46,
+      "expected": 46,
+      "max_error": 2.5033950805664062e-06,
+      "order_error": 0.0,
+      "predictions": "45958bef9ccdc85854244992b0de85d1fb58040ae1a8201d81fbad200c96ff69"
+    },
+    "product": {
+      "n": 353,
+      "requests": 305,
+      "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+      "reversed": 209,
+      "changes": 0,
+      "exact": 241,
+      "expected": 241,
+      "max_error": 0.0033618807792663574,
+      "order_error": 0.0,
+      "predictions": "5fe42fcb3930471dff08ee9e8eba1107e2dbb916d6451b6922e0ff8f9b83227d"
+    },
+    "turkish": {
+      "n": 608,
+      "requests": 608,
+      "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+      "reversed": 0,
+      "changes": 0,
+      "exact": 272,
+      "expected": 272,
+      "max_error": 4.4405460357666016e-06,
+      "order_error": 0.0,
+      "predictions": "96ea3da6ba5ad968f89aaa23dff8bd8526f5c78e1a7a7a5a1d7b58226b1305c6"
+    },
+    "labels": {
+      "n": 384,
+      "requests": 384,
+      "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+      "reversed": 384,
+      "changes": 0,
+      "exact": 217,
+      "expected": 217,
+      "max_error": 0.0020783543586730957,
+      "order_error": 0.0,
+      "predictions": "0bee9d42f9684996e29dcc0bb2c82e52bfaa4db9cccc180c6471ea909a859191"
+    },
+    "contrast": {
+      "n": 120,
+      "requests": 120,
+      "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+      "reversed": 0,
+      "changes": 0,
+      "exact": 47,
+      "expected": 47,
+      "max_error": 2.473592758178711e-06,
+      "order_error": 0.0,
+      "predictions": "3749b716160ffda387776a70129edcccc969d24ff3fea5cd784bb21f8ec0d4b3"
+    },
+    "multiple": {
+      "n": 4412,
+      "requests": 3490,
+      "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+      "reversed": 0,
+      "changes": 0,
+      "exact": 1488,
+      "expected": 1488,
+      "max_error": 1.0669231414794922e-05,
+      "order_error": 0.0,
+      "predictions": "b6acb0d2bd4770cdaecfb6ee067b52abdd47fe77f79d2e4f082257a8506e44d7"
+    }
+  },
+  "api_calls": 0
+}
