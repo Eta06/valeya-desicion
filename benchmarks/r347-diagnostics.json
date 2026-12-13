@@ -1,0 +1,625 @@
+{
+  "sets": {
+    "v339": {
+      "n": 160,
+      "correct": 46,
+      "macro_lang": 0.2875,
+      "brier": 0.19642626847721265,
+      "p50_p95_ms": [
+        5.7295,
+        6.8173395999999995
+      ],
+      "timed": 480,
+      "by": {
+        "locale": {
+          "tr": [
+            3,
+            8
+          ],
+          "en": [
+            2,
+            8
+          ],
+          "es": [
+            2,
+            8
+          ],
+          "fr": [
+            1,
+            8
+          ],
+          "de": [
+            4,
+            8
+          ],
+          "ja": [
+            1,
+            8
+          ],
+          "ar": [
+            4,
+            8
+          ],
+          "id": [
+            3,
+            8
+          ],
+          "pt": [
+            2,
+            8
+          ],
+          "nl": [
+            3,
+            8
+          ],
+          "zh": [
+            3,
+            8
+          ],
+          "it": [
+            2,
+            8
+          ],
+          "ru": [
+            2,
+            8
+          ],
+          "ko": [
+            2,
+            8
+          ],
+          "hi": [
+            1,
+            8
+          ],
+          "bn": [
+            2,
+            8
+          ],
+          "ur": [
+            3,
+            8
+          ],
+          "vi": [
+            2,
+            8
+          ],
+          "sw": [
+            1,
+            8
+          ],
+          "pl": [
+            3,
+            8
+          ]
+        },
+        "subject": {
+          "constraints": [
+            8,
+            16
+          ],
+          "computer-use": [
+            4,
+            16
+          ],
+          "documents": [
+            4,
+            16
+          ],
+          "math": [
+            4,
+            16
+          ],
+          "classification": [
+            5,
+            16
+          ],
+          "general-knowledge": [
+            4,
+            16
+          ],
+          "model-routing": [
+            2,
+            16
+          ],
+          "software": [
+            4,
+            16
+          ],
+          "logic": [
+            6,
+            16
+          ],
+          "tools": [
+            5,
+            16
+          ]
+        },
+        "outcome": {
+          "selected": [
+            0,
+            40
+          ],
+          "constraint_conflict": [
+            2,
+            40
+          ],
+          "needs_clarification": [
+            18,
+            40
+          ],
+          "none_of_the_above": [
+            26,
+            40
+          ]
+        },
+        "count": {
+          "4": [
+            0,
+            40
+          ],
+          "3": [
+            2,
+            40
+          ],
+          "pending": [
+            18,
+            40
+          ],
+          "0": [
+            26,
+            40
+          ]
+        }
+      },
+      "confusion": {
+        "selected": {
+          "none_of_the_above": 30,
+          "needs_clarification": 5,
+          "selected": 5
+        },
+        "constraint_conflict": {
+          "constraint_conflict": 5,
+          "none_of_the_above": 26,
+          "selected": 3,
+          "needs_clarification": 6
+        },
+        "needs_clarification": {
+          "needs_clarification": 18,
+          "none_of_the_above": 14,
+          "selected": 8
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 26,
+          "selected": 8,
+          "needs_clarification": 6
+        }
+      },
+      "batch_disagreement": 0,
+      "checkpoint": "b88e3a1cedcd01fac25b3226cbdab89dfffe9cf4e75ea8ca20c2e30f20230d0b"
+    },
+    "valeya": {
+      "n": 160,
+      "correct": 66,
+      "macro_lang": 0.4125,
+      "brier": 0.22426193550060267,
+      "p50_p95_ms": [
+        5.490667,
+        6.190174999999999
+      ],
+      "timed": 480,
+      "by": {
+        "locale": {
+          "tr": [
+            3,
+            8
+          ],
+          "en": [
+            3,
+            8
+          ],
+          "es": [
+            3,
+            8
+          ],
+          "fr": [
+            3,
+            8
+          ],
+          "de": [
+            4,
+            8
+          ],
+          "ja": [
+            2,
+            8
+          ],
+          "ar": [
+            5,
+            8
+          ],
+          "id": [
+            3,
+            8
+          ],
+          "pt": [
+            2,
+            8
+          ],
+          "nl": [
+            4,
+            8
+          ],
+          "zh": [
+            4,
+            8
+          ],
+          "it": [
+            4,
+            8
+          ],
+          "ru": [
+            5,
+            8
+          ],
+          "ko": [
+            4,
+            8
+          ],
+          "hi": [
+            2,
+            8
+          ],
+          "bn": [
+            2,
+            8
+          ],
+          "ur": [
+            4,
+            8
+          ],
+          "vi": [
+            2,
+            8
+          ],
+          "sw": [
+            2,
+            8
+          ],
+          "pl": [
+            5,
+            8
+          ]
+        },
+        "subject": {
+          "constraints": [
+            9,
+            16
+          ],
+          "computer-use": [
+            7,
+            16
+          ],
+          "documents": [
+            5,
+            16
+          ],
+          "math": [
+            6,
+            16
+          ],
+          "classification": [
+            7,
+            16
+          ],
+          "general-knowledge": [
+            6,
+            16
+          ],
+          "model-routing": [
+            4,
+            16
+          ],
+          "software": [
+            7,
+            16
+          ],
+          "logic": [
+            9,
+            16
+          ],
+          "tools": [
+            6,
+            16
+          ]
+        },
+        "outcome": {
+          "selected": [
+            7,
+            40
+          ],
+          "constraint_conflict": [
+            11,
+            40
+          ],
+          "needs_clarification": [
+            23,
+            40
+          ],
+          "none_of_the_above": [
+            25,
+            40
+          ]
+        },
+        "count": {
+          "4": [
+            9,
+            40
+          ],
+          "3": [
+            9,
+            40
+          ],
+          "pending": [
+            23,
+            40
+          ],
+          "0": [
+            25,
+            40
+          ]
+        }
+      },
+      "confusion": {
+        "selected": {
+          "selected": 19,
+          "none_of_the_above": 16,
+          "needs_clarification": 5
+        },
+        "constraint_conflict": {
+          "constraint_conflict": 15,
+          "none_of_the_above": 18,
+          "selected": 3,
+          "needs_clarification": 4
+        },
+        "needs_clarification": {
+          "needs_clarification": 23,
+          "constraint_conflict": 1,
+          "selected": 8,
+          "none_of_the_above": 8
+        },
+        "none_of_the_above": {
+          "needs_clarification": 5,
+          "none_of_the_above": 25,
+          "selected": 9,
+          "constraint_conflict": 1
+        }
+      },
+      "batch_disagreement": 0,
+      "checkpoint": "9d128064dc20ba090392fb9f18a125e585439c8c93883b11c30983869b8bd837",
+      "paired": {
+        "v339": {
+          "gained": 28,
+          "lost": 8,
+          "net": 20,
+          "ci95_pp": [
+            6.25,
+            18.75
+          ]
+        },
+        "V292": {
+          "gained": 35,
+          "lost": 8,
+          "net": 27,
+          "ci95_pp": [
+            10.0,
+            24.375
+          ]
+        },
+        "valeya": {
+          "gained": 15,
+          "lost": 15,
+          "net": 0,
+          "ci95_pp": [
+            -6.875000000000001,
+            6.875000000000001
+          ]
+        }
+      }
+    }
+  },
+  "contrast": {
+    "v339": {
+      "scores": {
+        "n": 120,
+        "correct": 47,
+        "families": 40,
+        "complete": 2,
+        "distinct_codes": {
+          "3": 3,
+          "1": 20,
+          "2": 17
+        },
+        "distinct_statuses": {
+          "3": 3,
+          "1": 20,
+          "2": 17
+        },
+        "correct_by": {
+          "role": {
+            "selected": 6,
+            "none": 20,
+            "pending": 21
+          },
+          "lang": {
+            "tr": 1,
+            "en": 2,
+            "es": 1,
+            "fr": 2,
+            "de": 2,
+            "ja": 2,
+            "ar": 3,
+            "id": 3,
+            "pt": 2,
+            "nl": 2,
+            "it": 3,
+            "ru": 3,
+            "ko": 4,
+            "hi": 2,
+            "bn": 1,
+            "ur": 2,
+            "vi": 2,
+            "sw": 2,
+            "pl": 3,
+            "zh": 5
+          },
+          "category": {
+            "computer-use": 6,
+            "documents": 5,
+            "math": 5,
+            "classification": 4,
+            "general-knowledge": 5,
+            "software": 6,
+            "model-routing": 4,
+            "tools": 4,
+            "logic": 5,
+            "constraints": 3
+          }
+        },
+        "confusion": {
+          "selected": {
+            "none": 23,
+            "pending": 8,
+            "multiple": 3,
+            "selected": 6
+          },
+          "none": {
+            "selected": 5,
+            "pending": 11,
+            "none": 20,
+            "multiple": 4
+          },
+          "pending": {
+            "pending": 21,
+            "none": 16,
+            "selected": 2,
+            "multiple": 1
+          }
+        },
+        "brier": 0.2595577191243223,
+        "batch_disagreement": 0,
+        "ms_p50_p95": [
+          5.6551455,
+          6.62182565
+        ],
+        "checkpoint": "b88e3a1cedcd01fac25b3226cbdab89dfffe9cf4e75ea8ca20c2e30f20230d0b"
+      },
+      "paired": {
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "fixture": "2e234a1bd41f09082e5b42c21678b71752e0dd7e99ee5636794704c143e4ce74"
+    },
+    "valeya": {
+      "scores": {
+        "n": 120,
+        "correct": 54,
+        "families": 40,
+        "complete": 2,
+        "distinct_codes": {
+          "2": 23,
+          "1": 11,
+          "3": 6
+        },
+        "distinct_statuses": {
+          "2": 21,
+          "1": 13,
+          "3": 6
+        },
+        "correct_by": {
+          "role": {
+            "selected": 6,
+            "none": 21,
+            "pending": 27
+          },
+          "lang": {
+            "tr": 4,
+            "en": 2,
+            "es": 1,
+            "fr": 2,
+            "de": 2,
+            "ja": 2,
+            "ar": 2,
+            "id": 3,
+            "pt": 4,
+            "nl": 3,
+            "it": 2,
+            "ru": 5,
+            "ko": 3,
+            "hi": 2,
+            "bn": 1,
+            "ur": 4,
+            "vi": 2,
+            "sw": 3,
+            "pl": 3,
+            "zh": 4
+          },
+          "category": {
+            "computer-use": 8,
+            "documents": 5,
+            "math": 4,
+            "classification": 5,
+            "general-knowledge": 6,
+            "software": 7,
+            "model-routing": 5,
+            "tools": 5,
+            "logic": 5,
+            "constraints": 4
+          }
+        },
+        "confusion": {
+          "selected": {
+            "none": 24,
+            "pending": 6,
+            "selected": 7,
+            "multiple": 3
+          },
+          "none": {
+            "none": 21,
+            "selected": 6,
+            "multiple": 5,
+            "pending": 8
+          },
+          "pending": {
+            "pending": 27,
+            "selected": 2,
+            "multiple": 2,
+            "none": 9
+          }
+        },
+        "brier": 0.23457494039434923,
+        "batch_disagreement": 0,
+        "ms_p50_p95": [
+          6.004645999999999,
+          10.18730385
+        ],
+        "checkpoint": "9d128064dc20ba090392fb9f18a125e585439c8c93883b11c30983869b8bd837"
+      },
+      "paired": {
+        "gained": 19,
+        "lost": 12,
+        "net": 7,
+        "ci95_pp": [
+          -2.5,
+          14.166666666666666
+        ]
+      }
+    }
+  },
+  "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363"
+}

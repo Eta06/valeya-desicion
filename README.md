@@ -2,6 +2,8 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
 
+**[Training experiments R347–R350](docs/r347-r350.md)** · We added 640 checked training decisions. R350 improved independent emotion selection by 40/384 and lost 12 product decisions. The recommended weights remain v339.
+
 **[Faster inference on Apple silicon](docs/r348-mlx.md)** · Run v339 with `--device mlx`. Median Turkish latency fell from 5.824 ms to 2.486 ms on M4 Max. The two backends agreed on all decisions across four panels. [Latency chart](benchmarks/r348-speed.svg)
 
 **[Jev and d1.3 Ultra comparison](docs/r341-r346.md)** · On the same 281 decisions, d1.3 Ultra scored 199, Jev 1.14 scored 197 and v339 scored 167. R346 improved multi-select accuracy on a separate diagnostic and missed the release criteria.

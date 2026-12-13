@@ -1,0 +1,601 @@
+{
+  "valeya": {
+    "variants": {
+      "fixed": {
+        "checkpoint": "2dbf2f42f18fb6f8d8692f4086b0aae465f6d6974dfd6f68adf8772bb58337b5",
+        "order": "6d12992275d25bc164b67879de4c47136fb335123c5145d5722e0c901b2e4f21",
+        "data": "b047076475d086578c541b9c594e00335fdaff9c38cb8b093d94ff4db7406779",
+        "best": {
+          "branch": "fixed",
+          "epoch": 2,
+          "rule": "joint",
+          "dev": {
+            "old": {
+              "n": 215,
+              "exact": 120,
+              "groups": {
+                "supported": [
+                  30,
+                  111
+                ],
+                "none": [
+                  25,
+                  29
+                ],
+                "pending": [
+                  65,
+                  75
+                ]
+              },
+              "macro": 0.6663353008180595,
+              "nll": 1.4159823656082153,
+              "brier": 0.20187602937221527
+            },
+            "new": {
+              "n": 160,
+              "exact": 69,
+              "groups": {
+                "supported": [
+                  2,
+                  80
+                ],
+                "none": [
+                  36,
+                  40
+                ],
+                "pending": [
+                  31,
+                  40
+                ]
+              },
+              "macro": 0.5666666666666667,
+              "nll": 2.14202880859375,
+              "brier": 0.2284601926803589
+            },
+            "exact": 189,
+            "nll": 1.7257623672485352,
+            "score": 0.549063165109777
+          }
+        },
+        "parameters": 3548928,
+        "l2": 0.44118313029290424,
+        "trials": 24,
+        "eligible": 0,
+        "checks": {
+          "net_positive": true,
+          "old_retained": false,
+          "new_retained": true,
+          "supported": false,
+          "pending": true,
+          "none": true,
+          "old_none": false,
+          "old_supported": false,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": false,
+          "new_pending": true
+        },
+        "seconds": 49.45967620902229,
+        "by_rule": {
+          "joint": {
+            "branch": "fixed",
+            "epoch": 2,
+            "rule": "joint",
+            "dev": {
+              "old": {
+                "n": 215,
+                "exact": 120,
+                "groups": {
+                  "supported": [
+                    30,
+                    111
+                  ],
+                  "none": [
+                    25,
+                    29
+                  ],
+                  "pending": [
+                    65,
+                    75
+                  ]
+                },
+                "macro": 0.6663353008180595,
+                "nll": 1.4159823656082153,
+                "brier": 0.20187602937221527
+              },
+              "new": {
+                "n": 160,
+                "exact": 69,
+                "groups": {
+                  "supported": [
+                    2,
+                    80
+                  ],
+                  "none": [
+                    36,
+                    40
+                  ],
+                  "pending": [
+                    31,
+                    40
+                  ]
+                },
+                "macro": 0.5666666666666667,
+                "nll": 2.14202880859375,
+                "brier": 0.2284601926803589
+              },
+              "exact": 189,
+              "nll": 1.7257623672485352,
+              "score": 0.549063165109777
+            }
+          },
+          "action": {
+            "branch": "fixed",
+            "epoch": 8,
+            "rule": "action",
+            "dev": {
+              "old": {
+                "n": 215,
+                "exact": 119,
+                "groups": {
+                  "supported": [
+                    28,
+                    111
+                  ],
+                  "none": [
+                    24,
+                    29
+                  ],
+                  "pending": [
+                    67,
+                    75
+                  ]
+                },
+                "macro": 0.6577239308273791,
+                "nll": 1.780658483505249,
+                "brier": 0.2412964552640915
+              },
+              "new": {
+                "n": 160,
+                "exact": 64,
+                "groups": {
+                  "supported": [
+                    14,
+                    80
+                  ],
+                  "none": [
+                    18,
+                    40
+                  ],
+                  "pending": [
+                    32,
+                    40
+                  ]
+                },
+                "macro": 0.47500000000000003,
+                "nll": 2.318570375442505,
+                "brier": 0.1911727488040924
+              },
+              "exact": 183,
+              "nll": 2.0101675987243652,
+              "score": 0.5244824905900287
+            }
+          },
+          "nested": {
+            "branch": "fixed",
+            "epoch": 6,
+            "rule": "nested",
+            "dev": {
+              "old": {
+                "n": 215,
+                "exact": 113,
+                "groups": {
+                  "supported": [
+                    26,
+                    111
+                  ],
+                  "none": [
+                    23,
+                    29
+                  ],
+                  "pending": [
+                    64,
+                    75
+                  ]
+                },
+                "macro": 0.6268903386144765,
+                "nll": 1.7110601663589478,
+                "brier": 0.22906021773815155
+              },
+              "new": {
+                "n": 160,
+                "exact": 66,
+                "groups": {
+                  "supported": [
+                    14,
+                    80
+                  ],
+                  "none": [
+                    24,
+                    40
+                  ],
+                  "pending": [
+                    28,
+                    40
+                  ]
+                },
+                "macro": 0.49166666666666664,
+                "nll": 2.199441432952881,
+                "brier": 0.1934058964252472
+              },
+              "exact": 179,
+              "nll": 1.9194362163543701,
+              "score": 0.51270704862842
+            }
+          }
+        }
+      },
+      "shuffled": {
+        "checkpoint": "ff5a2c6c029db919825fc6c1461ad878e67446381146c80b59da47df88e404ea",
+        "order": "6d12992275d25bc164b67879de4c47136fb335123c5145d5722e0c901b2e4f21",
+        "data": "b047076475d086578c541b9c594e00335fdaff9c38cb8b093d94ff4db7406779",
+        "best": {
+          "branch": "shuffled",
+          "epoch": 2,
+          "rule": "joint",
+          "dev": {
+            "old": {
+              "n": 215,
+              "exact": 114,
+              "groups": {
+                "supported": [
+                  27,
+                  111
+                ],
+                "none": [
+                  24,
+                  29
+                ],
+                "pending": [
+                  63,
+                  75
+                ]
+              },
+              "macro": 0.6369431500465983,
+              "nll": 1.3970237970352173,
+              "brier": 0.18836556375026703
+            },
+            "new": {
+              "n": 160,
+              "exact": 70,
+              "groups": {
+                "supported": [
+                  3,
+                  80
+                ],
+                "none": [
+                  37,
+                  40
+                ],
+                "pending": [
+                  30,
+                  40
+                ]
+              },
+              "macro": 0.5708333333333334,
+              "nll": 2.1707935333251953,
+              "brier": 0.22427351772785187
+            },
+            "exact": 184,
+            "nll": 1.7271655797958374,
+            "score": 0.5342154258508709
+          }
+        },
+        "parameters": 3548928,
+        "l2": 0.44200445105416314,
+        "trials": 24,
+        "eligible": 0,
+        "checks": {
+          "net_positive": false,
+          "old_retained": false,
+          "new_retained": true,
+          "supported": false,
+          "pending": true,
+          "none": true,
+          "old_none": false,
+          "old_supported": false,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": false,
+          "new_pending": true
+        },
+        "seconds": 58.59781150097842,
+        "by_rule": {
+          "joint": {
+            "branch": "shuffled",
+            "epoch": 2,
+            "rule": "joint",
+            "dev": {
+              "old": {
+                "n": 215,
+                "exact": 114,
+                "groups": {
+                  "supported": [
+                    27,
+                    111
+                  ],
+                  "none": [
+                    24,
+                    29
+                  ],
+                  "pending": [
+                    63,
+                    75
+                  ]
+                },
+                "macro": 0.6369431500465983,
+                "nll": 1.3970237970352173,
+                "brier": 0.18836556375026703
+              },
+              "new": {
+                "n": 160,
+                "exact": 70,
+                "groups": {
+                  "supported": [
+                    3,
+                    80
+                  ],
+                  "none": [
+                    37,
+                    40
+                  ],
+                  "pending": [
+                    30,
+                    40
+                  ]
+                },
+                "macro": 0.5708333333333334,
+                "nll": 2.1707935333251953,
+                "brier": 0.22427351772785187
+              },
+              "exact": 184,
+              "nll": 1.7271655797958374,
+              "score": 0.5342154258508709
+            }
+          },
+          "action": {
+            "branch": "shuffled",
+            "epoch": 7,
+            "rule": "action",
+            "dev": {
+              "old": {
+                "n": 215,
+                "exact": 113,
+                "groups": {
+                  "supported": [
+                    26,
+                    111
+                  ],
+                  "none": [
+                    25,
+                    29
+                  ],
+                  "pending": [
+                    62,
+                    75
+                  ]
+                },
+                "macro": 0.6409899554727141,
+                "nll": 1.7791523933410645,
+                "brier": 0.24097684025764465
+              },
+              "new": {
+                "n": 160,
+                "exact": 65,
+                "groups": {
+                  "supported": [
+                    12,
+                    80
+                  ],
+                  "none": [
+                    20,
+                    40
+                  ],
+                  "pending": [
+                    33,
+                    40
+                  ]
+                },
+                "macro": 0.49166666666666664,
+                "nll": 2.4306693077087402,
+                "brier": 0.21049368381500244
+              },
+              "exact": 178,
+              "nll": 2.0571329593658447,
+              "score": 0.5140429681686498
+            }
+          },
+          "nested": {
+            "branch": "shuffled",
+            "epoch": 7,
+            "rule": "nested",
+            "dev": {
+              "old": {
+                "n": 215,
+                "exact": 114,
+                "groups": {
+                  "supported": [
+                    27,
+                    111
+                  ],
+                  "none": [
+                    25,
+                    29
+                  ],
+                  "pending": [
+                    62,
+                    75
+                  ]
+                },
+                "macro": 0.643992958475717,
+                "nll": 1.8182854652404785,
+                "brier": 0.24313700199127197
+              },
+              "new": {
+                "n": 160,
+                "exact": 64,
+                "groups": {
+                  "supported": [
+                    11,
+                    80
+                  ],
+                  "none": [
+                    20,
+                    40
+                  ],
+                  "pending": [
+                    33,
+                    40
+                  ]
+                },
+                "macro": 0.4875,
+                "nll": 2.4050867557525635,
+                "brier": 0.19986478984355927
+              },
+              "exact": 178,
+              "nll": 2.0686540603637695,
+              "score": 0.5142792189543192
+            }
+          }
+        }
+      }
+    },
+    "chosen": {
+      "branch": "fixed",
+      "epoch": 2,
+      "rule": "joint",
+      "dev": {
+        "old": {
+          "n": 215,
+          "exact": 120,
+          "groups": {
+            "supported": [
+              30,
+              111
+            ],
+            "none": [
+              25,
+              29
+            ],
+            "pending": [
+              65,
+              75
+            ]
+          },
+          "macro": 0.6663353008180595,
+          "nll": 1.4159823656082153,
+          "brier": 0.20187602937221527
+        },
+        "new": {
+          "n": 160,
+          "exact": 69,
+          "groups": {
+            "supported": [
+              2,
+              80
+            ],
+            "none": [
+              36,
+              40
+            ],
+            "pending": [
+              31,
+              40
+            ]
+          },
+          "macro": 0.5666666666666667,
+          "nll": 2.14202880859375,
+          "brier": 0.2284601926803589
+        },
+        "exact": 189,
+        "nll": 1.7257623672485352,
+        "score": 0.549063165109777
+      }
+    },
+    "advance": false,
+    "order": "6d12992275d25bc164b67879de4c47136fb335123c5145d5722e0c901b2e4f21",
+    "calibration": {
+      "raw": {
+        "n": 375,
+        "correct": 189,
+        "brier": 0.21321862936019897,
+        "ece": 0.0781383067369461,
+        "nll": 1.7257623672485352,
+        "mean": 0.5723945498466492
+      },
+      "crossfit": {
+        "n": 375,
+        "correct": 189,
+        "brier": 0.2093755304813385,
+        "ece": 0.04031446576118469,
+        "nll": 1.697371244430542,
+        "mean": 0.480680912733078
+      },
+      "temperatures": [
+        1.3,
+        1.25,
+        1.2,
+        1.3,
+        1.25
+      ],
+      "temperature": 1.25
+    },
+    "baseline": {
+      "old": {
+        "n": 215,
+        "exact": 133,
+        "groups": {
+          "supported": [
+            41,
+            111
+          ],
+          "none": [
+            26,
+            29
+          ],
+          "pending": [
+            66,
+            75
+          ]
+        },
+        "macro": 0.7153070311691002,
+        "nll": 1.6328879594802856,
+        "brier": 0.24304211139678955
+      },
+      "new": {
+        "n": 160,
+        "exact": 54,
+        "groups": {
+          "supported": [
+            5,
+            80
+          ],
+          "none": [
+            25,
+            40
+          ],
+          "pending": [
+            24,
+            40
+          ]
+        },
+        "macro": 0.4291666666666667,
+        "nll": 5.572894096374512,
+        "brier": 0.4242628216743469
+      },
+      "exact": 187,
+      "nll": 3.313957691192627,
+      "score": 0.5393036238323327
+    }
+  }
+}

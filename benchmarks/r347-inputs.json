@@ -1,0 +1,52 @@
+{
+  "combined": "b047076475d086578c541b9c594e00335fdaff9c38cb8b093d94ff4db7406779",
+  "prior": "62cfe54a8f58bb5131ada5076db70a023d0c94dc1d8fce4527925ac7d8d7b345",
+  "languages": {
+    "tr": 32,
+    "en": 32,
+    "es": 32,
+    "fr": 32,
+    "de": 32,
+    "ja": 32,
+    "ar": 32,
+    "id": 32,
+    "pt": 32,
+    "nl": 32,
+    "zh": 32,
+    "it": 32,
+    "ru": 32,
+    "ko": 32,
+    "hi": 32,
+    "bn": 32,
+    "ur": 32,
+    "vi": 32,
+    "sw": 32,
+    "pl": 32
+  },
+  "topics": {
+    "documents": 64,
+    "tools": 64,
+    "software": 64,
+    "classification": 64,
+    "general-knowledge": 64,
+    "logic": 64,
+    "math": 64,
+    "model-routing": 64,
+    "constraints": 64,
+    "computer-use": 64
+  },
+  "training": 3185,
+  "development": 375,
+  "additional": 640,
+  "held_out_added": 0,
+  "epochs": 8,
+  "steps": 80,
+  "diagnostic": "df24ca3f2eb6ae0f76dee933c76a50657bca79d6d66dd959f980f6e40e7da56c",
+  "counts": {
+    "ask": 160,
+    "0": 160,
+    "2": 80,
+    "3": 160,
+    "4": 80
+  }
+}

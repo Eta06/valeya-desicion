@@ -1,0 +1,124 @@
+{
+  "raw": 731,
+  "agreed": 707,
+  "disagreement": 10,
+  "invalid": 5,
+  "authored": 722,
+  "reviewed": 722,
+  "usage": {
+    "sol": {
+      "reported": 114,
+      "input": 483557,
+      "output": 178447,
+      "cached": 256510,
+      "hits": 113,
+      "usd": 2.265349999999999
+    },
+    "astra": {
+      "reported": 76,
+      "input": 279447,
+      "output": 58325,
+      "cached": 149025,
+      "hits": 75,
+      "usd": 3.4399600000000015
+    }
+  },
+  "estimate_usd": 5.70531,
+  "round_reserved": 0,
+  "accepted": 640,
+  "sha256": "524e4c2a574c9e464f7e36535379cc1a2e18e403b91af456c215a48589fe0132",
+  "inventory": {
+    "benchmark_fixtures": {
+      "file_count": 315,
+      "requests": 10347,
+      "decisions": 15246,
+      "unique_requests": 9990,
+      "unique_decisions": 14518
+    },
+    "synthetic_candidate_training": {
+      "file_count": 14,
+      "requests": 12382,
+      "decisions": 12390,
+      "unique_requests": 12382,
+      "unique_decisions": 12390
+    },
+    "historical_api_staging": {
+      "file_count": 3,
+      "requests": 90,
+      "decisions": 90,
+      "unique_requests": 90,
+      "unique_decisions": 90
+    }
+  },
+  "exact_overlap": 0,
+  "history": 28298,
+  "center": 0.7982079982757568,
+  "maximum": {
+    "lexical_history": 0.5333877801895142,
+    "semantic_history": 0.8521894812583923,
+    "semantic_unrelated": 0.8373289704322815,
+    "centered_history": 0.5393329858779907,
+    "centered_unrelated": 0.5399330854415894,
+    "lexical_unrelated": 0.44038572907447815,
+    "masked_unrelated": 0.5698042511940002,
+    "masked_history": 0.5927780270576477
+  },
+  "rejections": {
+    "semantic": 50,
+    "template": 10,
+    "lexical": 7
+  },
+  "languages": {
+    "tr": 32,
+    "en": 32,
+    "es": 32,
+    "fr": 32,
+    "de": 32,
+    "ja": 32,
+    "ar": 32,
+    "id": 32,
+    "pt": 32,
+    "nl": 32,
+    "zh": 32,
+    "it": 32,
+    "ru": 32,
+    "ko": 32,
+    "hi": 32,
+    "bn": 32,
+    "ur": 32,
+    "vi": 32,
+    "sw": 32,
+    "pl": 32
+  },
+  "categories": {
+    "documents": 64,
+    "tools": 64,
+    "software": 64,
+    "classification": 64,
+    "general-knowledge": 64,
+    "logic": 64,
+    "math": 64,
+    "model-routing": 64,
+    "constraints": 64,
+    "computer-use": 64
+  },
+  "statuses": {
+    "needs_clarification": 160,
+    "none_of_the_above": 160,
+    "constraint_conflict": 160,
+    "selected": 160
+  },
+  "distribution": {
+    "train": 640
+  },
+  "counts": {
+    "train": {
+      "clarify": 160,
+      "0": 160,
+      "2": 80,
+      "3": 160,
+      "4": 80
+    },
+    "dev": {}
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "valeya": {
+    "data": "b047076475d086578c541b9c594e00335fdaff9c38cb8b093d94ff4db7406779",
+    "parent": "28d72d9c46661115a376f6e74e2b42f039ac6692636e765181ee088bd3c5ac66",
+    "checkpoint": "a44740515d3d703a759004bfdf00e4766fa9cbeba69d09da2b32adee030be600",
+    "selected": 8,
+    "baseline": {
+      "old": {
+        "n": 215,
+        "exact": 130,
+        "groups": {
+          "supported": [
+            39,
+            111
+          ],
+          "none": [
+            25,
+            29
+          ],
+          "pending": [
+            66,
+            75
+          ]
+        },
+        "macro": 0.6978067722895309,
+        "nll": 1.7966524362564087,
+        "brier": 0.2546713054180145
+      },
+      "new": {
+        "n": 160,
+        "exact": 48,
+        "groups": {
+          "supported": [
+            3,
+            80
+          ],
+          "none": [
+            22,
+            40
+          ],
+          "pending": [
+            23,
+            40
+          ]
+        },
+        "macro": 0.3875,
+        "nll": 6.253807067871094,
+        "brier": 0.4673090875148773
+      },
+      "exact": 178,
+      "nll": 3.698371648788452,
+      "score": 0.5146033756691736
+    },
+    "before": {
+      "old": {
+        "n": 215,
+        "exact": 127,
+        "groups": {
+          "supported": [
+            38,
+            111
+          ],
+          "none": [
+            25,
+            29
+          ],
+          "pending": [
+            64,
+            75
+          ]
+        },
+        "macro": 0.685914880397639,
+        "nll": 1.8204056024551392,
+        "brier": 0.2369384467601776
+      },
+      "new": {
+        "n": 160,
+        "exact": 69,
+        "groups": {
+          "supported": [
+            9,
+            80
+          ],
+          "none": [
+            33,
+            40
+          ],
+          "pending": [
+            27,
+            40
+          ]
+        },
+        "macro": 0.5375,
+        "nll": 3.1850619316101074,
+        "brier": 0.3351462781429291
+      },
+      "exact": 196,
+      "nll": 2.4026589393615723,
+      "score": 0.5617892179067601
+    },
+    "after": {
+      "old": {
+        "n": 215,
+        "exact": 127,
+        "groups": {
+          "supported": [
+            38,
+            111
+          ],
+          "none": [
+            25,
+            29
+          ],
+          "pending": [
+            64,
+            75
+          ]
+        },
+        "macro": 0.685914880397639,
+        "nll": 1.9185924530029297,
+        "brier": 0.24147480726242065
+      },
+      "new": {
+        "n": 160,
+        "exact": 79,
+        "groups": {
+          "supported": [
+            15,
+            80
+          ],
+          "none": [
+            28,
+            40
+          ],
+          "pending": [
+            36,
+            40
+          ]
+        },
+        "macro": 0.5958333333333333,
+        "nll": 2.399704933166504,
+        "brier": 0.2397564947605133
+      },
+      "exact": 206,
+      "nll": 2.1238670349121094,
+      "score": 0.5862058845734266
+    },
+    "replay_error": 0.0,
+    "encoder_lr": 1.6e-05,
+    "head_lr": 0.00038,
+    "epochs": 8,
+    "parameters": 3548928,
+    "l2": 1.033522111753829,
+    "tensors_changed": 32,
+    "order": "6d12992275d25bc164b67879de4c47136fb335123c5145d5722e0c901b2e4f21",
+    "training_seconds": 49.344974000006914,
+    "eligible": [],
+    "advance": false,
+    "checks": {
+      "net_positive": true,
+      "old_retained": false,
+      "new_retained": true,
+      "supported": true,
+      "pending": true,
+      "none": true,
+      "old_none": true,
+      "old_supported": false,
+      "old_pending": false,
+      "new_none": true,
+      "new_supported": true,
+      "new_pending": true
+    },
+    "calibration": {
+      "raw": {
+        "n": 375,
+        "correct": 206,
+        "brier": 0.24074165523052216,
+        "ece": 0.17216534912586212,
+        "nll": 2.1238670349121094,
+        "mean": 0.7214986681938171
+      },
+      "crossfit": {
+        "n": 375,
+        "correct": 206,
+        "brier": 0.22465360164642334,
+        "ece": 0.10575266182422638,
+        "nll": 1.6984881162643433,
+        "mean": 0.4744592010974884
+      },
+      "temperatures": [
+        2.3,
+        1.95,
+        2.1,
+        2.4,
+        2.15
+      ],
+      "temperature": 2.2
+    },
+    "limit": 320,
+    "retention": {
+      "sha256": "a971416e77d105be439840b84d5f91a7f79091bcd0e74eb13b15823de009d2c3",
+      "weight": 6.0,
+      "candidates": 1080,
+      "used": 784,
+      "empty": 310,
+      "ask": 474
+    }
+  }
+}
