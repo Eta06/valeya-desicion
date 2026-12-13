@@ -1,5 +1,6 @@
 """Render the V312 public chart from verified aggregate records."""
 
+import argparse
 import json
 from pathlib import Path
 import matplotlib
@@ -9,8 +10,20 @@ import matplotlib.pyplot as plt
 
 folder = Path(__file__).resolve().parents[1] / "benchmarks"
 data = json.loads((folder / "v312-laya.json").read_bytes())["measurements"]
+parser = argparse.ArgumentParser()
+parser.add_argument("--with-policy", action="store_true")
+include_policy = parser.parse_args().with_policy
 names = list(data)
 order = [names[i] for i in [0, 1, 3, 4, 2, 5]]
+if include_policy:
+    slices = json.loads((folder / "r313-slices.json").read_bytes())
+    if (
+        slices["live_sha256"]
+        != json.loads((folder / "v312-laya.json").read_bytes())["live_sha256"]
+    ):
+        raise ValueError("Different panels")
+    data["V312 + R313"] = slices
+    order.insert(4, "V312 + R313")
 plt.rcParams.update({"font.family": "DejaVu Sans", "svg.hashsalt": "valeya312"})
 fig, axes = plt.subplots(1, 2, figsize=(11, 5.3), sharey=True)
 fig.subplots_adjust(left=0.225, right=0.97, top=0.72, bottom=0.20, wspace=0.18)
@@ -25,7 +38,11 @@ fig.text(
 fig.text(
     0.038,
     0.825,
-    "The natural panel accounts for all 23 additional correct answers from V292 direct to V312 direct.",
+    (
+        "The optional R313 reader adds 38 correct answers on the other menus, all in single-choice questions."
+        if include_policy
+        else "The natural panel accounts for all 23 additional correct answers from V292 direct to V312 direct."
+    ),
     size=11,
     color="#46596d",
 )
@@ -38,7 +55,7 @@ for ax, natural, title, limit in zip(
     ax.tick_params(length=0, pad=8, labelsize=10, colors="#385470")
     ax.grid(axis="x", color="#e3eaf0", linewidth=0.75)
     ax.set_axisbelow(True)
-    ax.set_yticks(range(5, -1, -1), order)
+    ax.set_yticks(range(len(order) - 1, -1, -1), order)
     for sp in ax.spines.values():
         sp.set_visible(False)
     ax.axhline(1.5, color="#c0cdd9", linewidth=0.8)
@@ -51,15 +68,15 @@ for ax, natural, title, limit in zip(
         val = 100 * count / total
         color = (
             "#007564"
-            if name == "V312 direct"
+            if name == ("V312 + R313" if include_policy else "V312 direct")
             else "#275987"
             if "workflow" in name
             else "#8599ab"
         )
-        ax.barh(5 - j, val, height=0.58, color=color)
+        ax.barh(len(order) - 1 - j, val, height=0.58, color=color)
         ax.text(
             val + 1.6,
-            5 - j,
+            len(order) - 1 - j,
             f"{count}  ({val:.1f}%)",
             va="center",
             color="#1c3043",
@@ -73,7 +90,7 @@ fig.text(
     size=10,
     color="#445970",
 )
-path = folder / "v312.svg"
+path = folder / ("r313.svg" if include_policy else "v312.svg")
 fig.savefig(path, metadata={"Date": None}, facecolor="white")
 path.write_text(
     "\n".join(line.rstrip() for line in path.read_text().splitlines()) + "\n"

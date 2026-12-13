@@ -1,0 +1,245 @@
+{
+  "public_zip": "8c3cb6032cc23f499d874823118f4cd5e76011d9ffceaf83ffe73bd3b5bb5615",
+  "fixture": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "device": "Apple M4 Max, MPS",
+  "measurements": {
+    "product": {
+      "exact": [
+        167,
+        353
+      ],
+      "requests_exact": [
+        126,
+        305
+      ],
+      "multi_question": [
+        11,
+        48
+      ],
+      "p50_ms": 5.042,
+      "p95_ms": 9.249,
+      "timed_requests": 610,
+      "paired": {
+        "gained": 38,
+        "lost": 0,
+        "net": 38,
+        "ci95_pp": [
+          7.85,
+          13.66
+        ]
+      },
+      "status": {
+        "selected": [
+          85,
+          201
+        ],
+        "none_of_the_above": [
+          58,
+          67
+        ],
+        "needs_clarification": [
+          11,
+          26
+        ],
+        "constraint_conflict": [
+          13,
+          59
+        ]
+      },
+      "mode": {
+        "single": [
+          40,
+          48
+        ],
+        "multiple": [
+          127,
+          305
+        ]
+      },
+      "locale": {
+        "ar": [
+          20,
+          65
+        ],
+        "bn": [
+          6,
+          16
+        ],
+        "en": [
+          28,
+          63
+        ],
+        "es": [
+          11,
+          30
+        ],
+        "fi": [
+          13,
+          16
+        ],
+        "fr": [
+          12,
+          24
+        ],
+        "id": [
+          18,
+          34
+        ],
+        "ja": [
+          13,
+          24
+        ],
+        "ko": [
+          4,
+          10
+        ],
+        "ru": [
+          8,
+          16
+        ],
+        "sw": [
+          8,
+          15
+        ],
+        "te": [
+          14,
+          16
+        ],
+        "tr": [
+          12,
+          24
+        ]
+      },
+      "predicted_none": 177,
+      "by_passage": {
+        "gained": 38,
+        "lost": 0,
+        "net": 38,
+        "ci95_pp": [
+          7.78,
+          13.71
+        ]
+      },
+      "readers": {
+        "single_span": 39,
+        "menu": 174,
+        "span": 137,
+        "mentions": 3
+      }
+    },
+    "turkish": {
+      "exact": [
+        273,
+        608
+      ],
+      "requests_exact": [
+        273,
+        608
+      ],
+      "multi_question": [
+        0,
+        0
+      ],
+      "p50_ms": 4.98,
+      "p95_ms": 8.655,
+      "timed_requests": 1216,
+      "paired": {
+        "gained": 70,
+        "lost": 11,
+        "net": 59,
+        "ci95_pp": [
+          6.91,
+          12.5
+        ]
+      },
+      "status": {
+        "selected": [
+          98,
+          286
+        ],
+        "none_of_the_above": [
+          87,
+          125
+        ],
+        "needs_clarification": [
+          85,
+          152
+        ],
+        "constraint_conflict": [
+          3,
+          45
+        ]
+      },
+      "mode": {
+        "single": [
+          118,
+          183
+        ],
+        "multiple": [
+          155,
+          425
+        ]
+      },
+      "locale": {
+        "tr": [
+          273,
+          608
+        ]
+      },
+      "predicted_none": 238,
+      "by_passage": {
+        "gained": 70,
+        "lost": 11,
+        "net": 59,
+        "ci95_pp": [
+          6.92,
+          12.5
+        ]
+      },
+      "readers": {
+        "menu": 178,
+        "single_span": 92,
+        "mentions": 338
+      }
+    },
+    "belebele": {
+      "exact": [
+        91,
+        384
+      ],
+      "v312": [
+        85,
+        384
+      ],
+      "gained": 13,
+      "lost": 7,
+      "calls": 62
+    },
+    "absent": {
+      "exact": [
+        337,
+        384
+      ],
+      "v312": [
+        382,
+        384
+      ],
+      "gained": 0,
+      "lost": 45,
+      "calls": 45
+    },
+    "when2call": {
+      "exact": [
+        830,
+        3423
+      ],
+      "v312": [
+        830,
+        3423
+      ],
+      "gained": 0,
+      "lost": 0,
+      "calls": 0
+    }
+  }
+}

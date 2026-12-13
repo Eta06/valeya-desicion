@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 import unittest
 import torch
+from valeya.direct import select_span, single_candidates
 from valeya.direct import DirectModel, decode, distribution, inputs, parse, route, spans
 
 EXAMPLE = Path(__file__).resolve().parents[1] / "examples/span-pairs.json"
@@ -58,6 +59,24 @@ class DirectTest(unittest.TestCase):
         self.assertEqual(
             list(spans("lima lima", [(0, 0), (0, 2), (2, 4), (5, 6)], "lima")), [(1, 2)]
         )
+
+    def test_single_evidence_rejects_ambiguous_or_weak_spans(self):
+        row = self.row
+        row["config"]["selection_mode"] = "single"
+        row["choices"] = [{"id": "a", "label": "Porto"}, {"id": "b", "label": "Lisbon"}]
+        candidates = single_candidates(row)
+        self.assertEqual(candidates, [(0, "porto"), (1, "lisbon")])
+        self.assertIsNone(select_span(row, candidates, [-0.2, -0.7], -2.25))
+        self.assertIsNone(select_span(row, candidates, [-2.5, -8], -2.25))
+        pred = select_span(row, candidates, [-4, -0.2], -2.25)
+        self.assertEqual(pred["selected_ids"], ["b"])
+        self.assertNotIn("probability", pred)
+
+    def test_single_evidence_respects_ascii_word_boundaries_and_mode(self):
+        self.row["choices"] = [{"label": "Port"}, {"label": "Lisbon"}]
+        self.assertEqual(single_candidates(self.row), [])
+        self.row["config"]["selection_mode"] = "single"
+        self.assertEqual(single_candidates(self.row), [(1, "lisbon")])
 
     def test_duplicate_ids_rejected(self):
         q = self.case["questions"][0]

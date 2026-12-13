@@ -1,0 +1,505 @@
+{
+  "manifest": {
+    "archive_hash": "513976ad989adc10743bb6241d6a2376cdd378623f72af9a26994b9a4cfc71d0",
+    "file_hash": "961371fcbfa21f6e3b689fac8cbaf1a7fcd260b182c026ef3e825b71a9c1cee5",
+    "live": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+    "passages": 2921,
+    "languages": 20,
+    "blocked": 25554,
+    "decisions": 3504
+  },
+  "cutoff": -2.25,
+  "measurements": {
+    "archive": {
+      "V312": {
+        "exact": [
+          525,
+          3504
+        ],
+        "paired": {
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            178,
+            557
+          ],
+          "none_of_the_above": [
+            340,
+            447
+          ],
+          "selected": [
+            7,
+            2500
+          ]
+        },
+        "outcomes": {
+          "none_of_the_above": 2451,
+          "needs_clarification": 997,
+          "selected": 56
+        },
+        "by_mentions": {
+          "0": [
+            244,
+            741
+          ],
+          "1": [
+            140,
+            1684
+          ],
+          "2": [
+            141,
+            1079
+          ]
+        },
+        "replacements": 0
+      },
+      "V292": {
+        "exact": [
+          535,
+          3504
+        ],
+        "paired": {
+          "gained": 114,
+          "lost": 104,
+          "net": 10,
+          "ci95_pp": [
+            -0.54,
+            1.09
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            123,
+            557
+          ],
+          "none_of_the_above": [
+            340,
+            447
+          ],
+          "selected": [
+            72,
+            2500
+          ]
+        },
+        "outcomes": {
+          "none_of_the_above": 2667,
+          "selected": 365,
+          "needs_clarification": 472
+        },
+        "by_mentions": {
+          "0": [
+            247,
+            741
+          ],
+          "1": [
+            153,
+            1684
+          ],
+          "2": [
+            135,
+            1079
+          ]
+        },
+        "replacements": 0
+      },
+      "literal": {
+        "exact": [
+          1802,
+          3504
+        ],
+        "paired": {
+          "gained": 1414,
+          "lost": 137,
+          "net": 1277,
+          "ci95_pp": [
+            34.56,
+            38.3
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            131,
+            557
+          ],
+          "none_of_the_above": [
+            250,
+            447
+          ],
+          "selected": [
+            1421,
+            2500
+          ]
+        },
+        "outcomes": {
+          "selected": 1721,
+          "none_of_the_above": 1187,
+          "needs_clarification": 596
+        },
+        "by_mentions": {
+          "0": [
+            244,
+            741
+          ],
+          "1": [
+            1417,
+            1684
+          ],
+          "2": [
+            141,
+            1079
+          ]
+        },
+        "replacements": 1677
+      },
+      "span": {
+        "exact": [
+          2361,
+          3504
+        ],
+        "paired": {
+          "gained": 1943,
+          "lost": 107,
+          "net": 1836,
+          "ci95_pp": [
+            50.5,
+            54.31
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            118,
+            557
+          ],
+          "none_of_the_above": [
+            293,
+            447
+          ],
+          "selected": [
+            1950,
+            2500
+          ]
+        },
+        "outcomes": {
+          "selected": 2262,
+          "none_of_the_above": 972,
+          "needs_clarification": 270
+        },
+        "by_mentions": {
+          "0": [
+            244,
+            741
+          ],
+          "1": [
+            1340,
+            1684
+          ],
+          "2": [
+            777,
+            1079
+          ]
+        },
+        "replacements": 2216
+      },
+      "confirmed": {
+        "exact": [
+          1725,
+          3504
+        ],
+        "paired": {
+          "gained": 1252,
+          "lost": 52,
+          "net": 1200,
+          "ci95_pp": [
+            32.5,
+            35.95
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            153,
+            557
+          ],
+          "none_of_the_above": [
+            313,
+            447
+          ],
+          "selected": [
+            1259,
+            2500
+          ]
+        },
+        "outcomes": {
+          "selected": 1419,
+          "none_of_the_above": 1411,
+          "needs_clarification": 674
+        },
+        "by_mentions": {
+          "0": [
+            244,
+            741
+          ],
+          "1": [
+            1340,
+            1684
+          ],
+          "2": [
+            141,
+            1079
+          ]
+        },
+        "replacements": 1371
+      }
+    },
+    "product": {
+      "V312": {
+        "exact": [
+          2,
+          48
+        ],
+        "paired": {
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            0,
+            2
+          ],
+          "none_of_the_above": [
+            1,
+            2
+          ],
+          "selected": [
+            1,
+            44
+          ]
+        },
+        "outcomes": {
+          "needs_clarification": 10,
+          "none_of_the_above": 32,
+          "selected": 6
+        },
+        "by_mentions": {
+          "0": [
+            1,
+            6
+          ],
+          "1": [
+            1,
+            42
+          ],
+          "2": [
+            0,
+            0
+          ]
+        },
+        "replacements": 0
+      },
+      "V292": {
+        "exact": [
+          1,
+          48
+        ],
+        "paired": {
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "ci95_pp": [
+            -6.25,
+            0.0
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            0,
+            2
+          ],
+          "none_of_the_above": [
+            1,
+            2
+          ],
+          "selected": [
+            0,
+            44
+          ]
+        },
+        "outcomes": {
+          "none_of_the_above": 35,
+          "needs_clarification": 8,
+          "selected": 5
+        },
+        "by_mentions": {
+          "0": [
+            1,
+            6
+          ],
+          "1": [
+            0,
+            42
+          ],
+          "2": [
+            0,
+            0
+          ]
+        },
+        "replacements": 0
+      },
+      "literal": {
+        "exact": [
+          43,
+          48
+        ],
+        "paired": {
+          "gained": 41,
+          "lost": 0,
+          "net": 41,
+          "ci95_pp": [
+            75.0,
+            93.75
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            0,
+            2
+          ],
+          "none_of_the_above": [
+            1,
+            2
+          ],
+          "selected": [
+            42,
+            44
+          ]
+        },
+        "outcomes": {
+          "selected": 44,
+          "none_of_the_above": 4
+        },
+        "by_mentions": {
+          "0": [
+            1,
+            6
+          ],
+          "1": [
+            42,
+            42
+          ],
+          "2": [
+            0,
+            0
+          ]
+        },
+        "replacements": 41
+      },
+      "span": {
+        "exact": [
+          40,
+          48
+        ],
+        "paired": {
+          "gained": 38,
+          "lost": 0,
+          "net": 38,
+          "ci95_pp": [
+            66.67,
+            89.58
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            0,
+            2
+          ],
+          "none_of_the_above": [
+            1,
+            2
+          ],
+          "selected": [
+            39,
+            44
+          ]
+        },
+        "outcomes": {
+          "selected": 43,
+          "none_of_the_above": 5
+        },
+        "by_mentions": {
+          "0": [
+            1,
+            6
+          ],
+          "1": [
+            39,
+            42
+          ],
+          "2": [
+            0,
+            0
+          ]
+        },
+        "replacements": 38
+      },
+      "confirmed": {
+        "exact": [
+          40,
+          48
+        ],
+        "paired": {
+          "gained": 38,
+          "lost": 0,
+          "net": 38,
+          "ci95_pp": [
+            66.67,
+            89.58
+          ]
+        },
+        "status": {
+          "needs_clarification": [
+            0,
+            2
+          ],
+          "none_of_the_above": [
+            1,
+            2
+          ],
+          "selected": [
+            39,
+            44
+          ]
+        },
+        "outcomes": {
+          "selected": 43,
+          "none_of_the_above": 5
+        },
+        "by_mentions": {
+          "0": [
+            1,
+            6
+          ],
+          "1": [
+            39,
+            42
+          ],
+          "2": [
+            0,
+            0
+          ]
+        },
+        "replacements": 38
+      }
+    }
+  }
+}

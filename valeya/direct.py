@@ -280,6 +280,42 @@ def spans(text, offsets, answer):
             yield matches[0], matches[-1]
 
 
+def single_candidates(row):
+    """Only attempt extractive scoring when at least one option occurs in the text."""
+    if row["config"]["selection_mode"] != "single":
+        return []
+    text = clean(row["text"])
+    options = []
+    for i, opt in enumerate(row["choices"]):
+        label = clean(opt["label"])
+        if not 2 <= len(label) <= 120 or not any(c.isalnum() for c in label):
+            continue
+        pattern = re.escape(label)
+        if label.isascii():
+            if label[0].isalnum():
+                pattern = r"(?<!\w)" + pattern
+            if label[-1].isalnum():
+                pattern += r"(?!\w)"
+        if re.search(pattern, text):
+            options.append((i, label))
+    return options
+
+
+def select_span(row, options, scores, cutoff):
+    ranked = sorted(zip(scores, options, strict=True), reverse=True)
+    if not ranked or ranked[0][0] < cutoff:
+        return None
+    if len(ranked) > 1 and ranked[0][0] - ranked[1][0] < 1.0:
+        return None
+    value, (index, _) = ranked[0]
+    return dict(
+        status="selected",
+        selected_ids=[row["choices"][index]["id"]],
+        reader="single_span",
+        span_score=value,
+    )
+
+
 class SpanReader:
     def __init__(self, enc, tok, out, device):
         self.enc = enc
@@ -558,13 +594,26 @@ class DirectModel:
         )
 
     @torch.inference_mode()
-    def predict(self, case):
+    def predict(self, case, *, single_evidence=False):
         rows = inputs(case)
         groups = {"menu": [], "mentions": [], "span": []}
+        results = {}
         for r in rows:
+            if single_evidence and (options := single_candidates(r)):
+                question = clean(r["question"])
+                if (
+                    len(self.tok(question, add_special_tokens=False)["input_ids"])
+                    <= LENGTH - 16
+                ):
+                    scores = self.span.score(
+                        [(clean(r["text"]), question, a) for _, a in options]
+                    )
+                    selected = select_span(r, options, scores, self.cutoff)
+                    if selected is not None:
+                        results[r["qid"]] = selected
+                        continue
             mode = "span" if parse(r) else "mentions" if route(r) else "menu"
             groups[mode].append(r)
-        results = {}
         for mode, group in groups.items():
             if not group:
                 continue
@@ -576,4 +625,7 @@ class DirectModel:
                 scores = self.packed(group, mode == "mentions")
             for r, z in zip(group, scores, strict=True):
                 results[r["qid"]] = dict(**decode(r, z), reader=mode)
-        return dict(version=self.version, answers=results)
+        result = dict(version=self.version, answers=results)
+        if single_evidence:
+            result["policy"] = "r313-single-evidence"
+        return result

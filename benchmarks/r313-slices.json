@@ -1,0 +1,25 @@
+{
+  "by_source": {
+    "product-eval-v282-natural-multiselect.json": [
+      93,
+      209
+    ],
+    "product-eval-v292-synthetic-transfer.json": [
+      20,
+      36
+    ],
+    "product-eval-v293-close-options.json": [
+      18,
+      36
+    ],
+    "product-eval-v294-evidence-transfer.json": [
+      17,
+      36
+    ],
+    "product-eval-v295-evidence-pooling.json": [
+      19,
+      36
+    ]
+  },
+  "live_sha256": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab"
+}

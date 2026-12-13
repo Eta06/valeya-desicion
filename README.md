@@ -4,6 +4,8 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 
 **Try [v312](https://github.com/Eta06/valeya-desicion/releases/tag/v312)** for multilingual text decisions. The downloadable model scored 129/353 on the product panel and 214/608 on the Turkish archive. Its gains came from natural text and named options. Single-choice accuracy remains low. [Results, limitations and example](docs/releases/v312.md) · [Open model catalog](docs/open-model-inputs.md)
 
+**[R313 single-choice option](docs/releases/policy-r313.md)** reuses the v312 weights. With `--single-evidence` the runner reached 167/353 and 273/608. It made more mistakes when the correct answer was missing, so the option defaults to off.
+
 **[R309 tool specialist](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309)** ranks supplied English replies for requests already known to require a tool. It scored 2,379/3,423 on the local When2Call panel. It can reject simple factual questions even when the correct answer is supplied. [Usage and limits](docs/releases/tool-r309.md)
 
 ## Capabilities
@@ -14,7 +16,7 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 | Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
 | Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
-| Single choice | Experimental in v312. Only 2/48 correct on the product panel. |
+| Single choice | 2/48 in v312 and 40/48 with the R313 option on the product panel. |
 | Passage-based QA pairs | v312 scores multiple explicit `Question? → answer` labels against the passage. |
 | Generating a new option, phrasing a clarification, double verification | Planned |
 | Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
@@ -37,7 +39,7 @@ V312 returns selected IDs, the active reader and model scores for the complete d
 
 ## Benchmarks
 
-![V312 and matched alternatives by menu type](benchmarks/v312.svg)
+![V312, optional R313 and matched alternatives by menu type](benchmarks/r313.svg)
 
 On identical product questions, V312 direct reached 129/353, V292 direct 106 and the historical Laya adapter 92. V312 trailed Laya on the 144 questions outside the natural text panel. Its warm median was 5.09 ms and p95 was 7.91 ms on Apple M4 Max. The internal research workflow used additional components and reached 175/353. V292 remains the general reference after regressions in tool choice and reading. [V312 study](docs/releases/v312.md) · [Matched scores](benchmarks/v312-laya.json) · [Earlier backbone study](docs/paired-backbones.md)
 
@@ -51,6 +53,7 @@ The chart compares identical inputs on Apple M4 Max. These are research workflow
 
 | Version | Change | Artifacts |
 | --- | --- | --- |
+| policy-r313 | Optional answer extraction for single choices | [Runner and measurements](docs/releases/policy-r313.md) |
 | v312 | Direct scorer with named-option evidence and extractive QA | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v312) · [Report](docs/releases/v312.md) |
 | tool-r309 | Standalone English tool reply ranker, Python standard library | [Weights and runner](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309) · [Report](docs/releases/tool-r309.md) |
 | v279 | Added direct candidate supervision and menu-intervention tests | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v279) · [Report](docs/releases/v279.md) |

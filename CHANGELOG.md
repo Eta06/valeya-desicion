@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| policy-r313 | Added optional single-answer extraction to v312. Single-choice accuracy rose from 2/48 to 40/48. Correct abstentions on the answer-removal check fell from 382/384 to 337/384. [Report](docs/releases/policy-r313.md) |
 | v312 | Published the direct text scorer. The extracted bundle reproduced 961/961 decisions. Product accuracy rose from 106 to 129 out of 353 versus V292 direct. Tool choice fell from 996 to 830 out of 3,423. [Report](docs/releases/v312.md) |
 | R310–R311 | Fine-tuned both bodies on annotated evidence. Turkish archive gains for Valeya. The lexical QA reader lowered Valeya product accuracy. [Results](docs/releases/v312.md#training-and-validation) |
 | tool-r309 | Separate English tool ranker. 2,379/3,423 on a local When2Call reconstruction. The portable model reproduced all winning indices. [Report](docs/releases/tool-r309.md) |
