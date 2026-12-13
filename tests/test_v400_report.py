@@ -15,6 +15,43 @@ def report(name):
 
 
 class Release400(unittest.TestCase):
+    def test_release_replay(self):
+        manifest = report("model-manifest")
+        for profile in ("pro", "flash"):
+            for backend in ("cpu", "mlx"):
+                with self.subTest(profile=profile, backend=backend):
+                    name = f"{backend}-{profile}"
+                    first = report("local-" + name)
+                    replay = report("downloaded-" + name)
+                    self.assertEqual(replay["phase"], "downloaded")
+                    self.assertEqual(
+                        replay["archive_sha256"], manifest["archive_sha256"]
+                    )
+                    self.assertEqual(
+                        (replay["device"], replay["profile"], replay["api_calls"]),
+                        (backend, profile, 0),
+                    )
+                    self.assertEqual(replay["checks"].keys(), first["checks"].keys())
+                    self.assertEqual(
+                        sum(v["n"] for v in replay["checks"].values()), 6715
+                    )
+                    for panel, observed in replay["checks"].items():
+                        for field in (
+                            "predictions",
+                            "n",
+                            "requests",
+                            "fixture",
+                            "exact",
+                            "changes",
+                        ):
+                            self.assertEqual(
+                                observed[field],
+                                first["checks"][panel][field],
+                                (panel, field),
+                            )
+                        self.assertEqual(len(observed["predictions"]), 64)
+                        self.assertEqual(observed["reversed"], 0)
+
     def test_bundle_and_execution(self):
         m = report("model-manifest")
         comp = report("comparison")
