@@ -4,9 +4,13 @@
 
 The runner loads [MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli](https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli) at revision `0a71e92a985b6e1ad1828cf67ce9c459639c1dca`. The upstream model card lists MIT. Each model ZIP contains a manifest with the base revision and checksums and the Valeya delta in Safetensors format. The runner verifies the delta hash and checks the base hash when you supply a local base. Upstream model weights and source datasets are obtained separately under their respective terms.
 
-The serialized deltas contain the adapted last three backbone layers and the candidate head. Layer 3 comes from the prior contextual checkpoint. Layers 4 and 5 and the head come from the corresponding experiment. v283 also includes both fixed-ranker count heads.
+[V312](releases/v312.md) uses a shared embedding table and separate branches for general menus, named choices and question–answer pairs. It accepts text-only single and multiple selection with 2–8 options. The exposed scores refer to whole decisions. They are uncalibrated. The model performed poorly on single-choice tasks and tool selection. See the [measured limits](releases/v312.md#regressions-and-scope) before use.
 
-## Input and output
+## Earlier checkpoints
+
+The older serialized deltas contain the adapted last three backbone layers and the candidate head. Layer 3 comes from the prior contextual checkpoint. Layers 4 and 5 and the head come from the corresponding experiment. v283 also includes both fixed-ranker count heads.
+
+### Input and output through v283
 
 One request supplies a text, a locale and one or more questions. Each question supplies a unique ID, the question text, 2–8 candidate options with unique IDs, and a config with `selection_mode: "multiple"`. Optional settings are `ask_clarification`, `none_of_the_above` and `max_selections`. Option descriptions are optional. The model scores a separate question/candidate pair, with a 224-token limit per pair and truncation. The runner uses lightweight lexical and relative-time scope rules on applicable requests.
 

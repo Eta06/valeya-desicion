@@ -2,7 +2,7 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
 
-**Start with [v283](https://github.com/Eta06/valeya-desicion/releases/tag/v283)** for the downloadable count and resolution experiment. The [R306–R308 study](docs/option-studies.md) compares Valeya and Bilge. V292 remains the general workflow reference. [Open-weight model input catalog](docs/open-model-inputs.md).
+**Try [v312](https://github.com/Eta06/valeya-desicion/releases/tag/v312)** for multilingual text decisions. The downloadable model scored 129/353 on the product panel and 214/608 on the Turkish archive. Its gains came from natural text and named options. Single-choice accuracy remains low. [Results, limitations and example](docs/releases/v312.md) · [Open model catalog](docs/open-model-inputs.md)
 
 **[R309 tool specialist](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309)** ranks supplied English replies for requests already known to require a tool. It scored 2,379/3,423 on the local When2Call panel. It can reject simple factual questions even when the correct answer is supplied. [Usage and limits](docs/releases/tool-r309.md)
 
@@ -14,7 +14,8 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 | Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
 | Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
-| Single-choice workflow | Evaluated in the internal workflow. Standalone single-choice inference is planned. |
+| Single choice | Experimental in v312. Only 2/48 correct on the product panel. |
+| Passage-based QA pairs | v312 scores multiple explicit `Question? → answer` labels against the passage. |
 | Generating a new option, phrasing a clarification, double verification | Planned |
 | Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
 | Images, audio and video | Research track. The downloadable runner accepts text inputs. [Open model comparison and Mac media probe](docs/multimodal.md) |
@@ -27,18 +28,18 @@ Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` f
 
 ```bash
 python -m pip install .
-valeya-desicion --bundle /path/to/unzipped-model --request examples/text-decision.json
+valeya-desicion --bundle /path/to/unzipped-v312 --request examples/span-pairs.json
 ```
 
 The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. The published runner was smoke-tested on macOS with MPS. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
 
-The response includes selected IDs and per-candidate support scores. Those scores represent independent candidate membership and do not sum to one. Treat them as research outputs. Read [the model card](docs/model-card.md) before using them as confidence thresholds.
+V312 returns selected IDs, the active reader and model scores for the complete decision, abstention and clarification. Older versions report independent candidate support. Read [the model card](docs/model-card.md) before using these scores.
 
 ## Benchmarks
 
-![Valeya workflow on two matched panels](benchmarks/r302-r304.svg)
+![V312 and matched alternatives by menu type](benchmarks/v312.svg)
 
-R304 scored 153/353 on the product panel and 272/608 on the Turkish archive, compared with 150/353 and 252/608 for V292. The product difference remains uncertain. V292 stays the workflow reference. The [study](docs/paired-backbones.md) compares the direct MiniLM and Bilge decision networks, the complete workflow and reading comprehension. It covers 20 training languages and 13 product test languages. [Aggregate data](benchmarks/r302-r304.json).
+On identical product questions, V312 direct reached 129/353, V292 direct 106 and the historical Laya adapter 92. V312 trailed Laya on the 144 questions outside the natural text panel. Its warm median was 5.09 ms and p95 was 7.91 ms on Apple M4 Max. The internal research workflow used additional components and reached 175/353. V292 remains the general reference after regressions in tool choice and reading. [V312 study](docs/releases/v312.md) · [Matched scores](benchmarks/v312-laya.json) · [Earlier backbone study](docs/paired-backbones.md)
 
 ### Earlier V284 comparison
 
@@ -50,6 +51,7 @@ The chart compares identical inputs on Apple M4 Max. These are research workflow
 
 | Version | Change | Artifacts |
 | --- | --- | --- |
+| v312 | Direct scorer with named-option evidence and extractive QA | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v312) · [Report](docs/releases/v312.md) |
 | tool-r309 | Standalone English tool reply ranker, Python standard library | [Weights and runner](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309) · [Report](docs/releases/tool-r309.md) |
 | v279 | Added direct candidate supervision and menu-intervention tests | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v279) · [Report](docs/releases/v279.md) |
 | v282 | Added natural multilingual multi-selection training | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v282) · [Report](docs/releases/v282.md) |

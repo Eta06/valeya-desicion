@@ -14,7 +14,12 @@ def main():
     parser.add_argument("--device", default="auto")
     parser.add_argument("--decoder", default="context", choices=("scalar", "context"))
     args = parser.parse_args()
-    model = DecisionModel(args.bundle, base_dir=args.base_dir, device=args.device, decoder=args.decoder)
+    version = json.loads((args.bundle / "manifest.json").read_bytes())["version"]
+    if version == "v312":
+        from .direct import DirectModel
+        model = DirectModel(args.bundle, base_dir=args.base_dir, device=args.device)
+    else:
+        model = DecisionModel(args.bundle, base_dir=args.base_dir, device=args.device, decoder=args.decoder)
     print(json.dumps(model.predict(json.loads(args.request.read_bytes())), ensure_ascii=False, indent=2))
 
 

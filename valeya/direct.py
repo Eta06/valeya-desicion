@@ -1,0 +1,579 @@
+"""Text-only V312 direct scorer. The three readers share the base embedding table."""
+
+import copy
+import json
+import math
+import re
+import unicodedata
+from pathlib import Path
+from safetensors.torch import load_file
+import torch
+from torch import nn
+from torch.nn import functional as F
+from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from .model import BASE, BASE_HASH, REVISION, digest, resolve, validated
+
+MAX_TOKENS = 320
+MAX_OPTIONS = 8
+PENDING = 256
+SLOTS = 7
+LENGTH = 352
+WEIGHTS = "77d56d0e9acae15c5ce262269461fec4aa510f7a1dd46c56d6aabccb8de7fb2f"
+
+
+def batches(items, size):
+    for i in range(0, len(items), size):
+        yield items[i : i + size]
+
+
+def trim_menu_options(options, budget):
+    """Apply the largest common token limit that leaves room for every option."""
+    lower, upper = 1, max(map(len, options))
+    while lower < upper:
+        cap = (lower + upper + 1) // 2
+        if sum(min(cap, len(option)) for option in options) <= budget:
+            lower = cap
+        else:
+            upper = cap - 1
+    return [option[:lower] for option in options]
+
+
+def pack_menu(tokenizer, text, q, *, with_offsets=False, compact_overflow=False):
+    contents = [
+        o["label"] + " — " + o["description"]
+        if o["description"] and o["description"] != o["label"]
+        else o["label"]
+        for o in q["options"]
+    ]
+    tokens = tokenizer(
+        [text, q["question"], *contents],
+        add_special_tokens=False,
+        verbose=False,
+        return_offsets_mapping=with_offsets,
+    )
+    passage, question, *options = tokens["input_ids"]
+    reserved = len(question) + sum(len(o) + 1 for o in options) + 3
+    if not all(options):
+        return None
+    if reserved > MAX_TOKENS - 32:
+        if not compact_overflow or not 2 <= len(options) <= MAX_OPTIONS:
+            return None
+        question = question[:64]
+        option_budget = MAX_TOKENS - 96 - len(question) - len(options) - 3
+        options = trim_menu_options(options, option_budget)
+        reserved = len(question) + sum(len(o) + 1 for o in options) + 3
+    end = tokenizer.eos_token_id
+    ids = [
+        tokenizer.bos_token_id,
+        *passage[: MAX_TOKENS - reserved],
+        end,
+        end,
+        *question,
+    ]
+    slots = []
+    for option in options:
+        ids.extend((end, *option))
+        slots.append(len(ids) - 1)
+    item = (ids, slots, min(len(passage), MAX_TOKENS - reserved))
+    return (
+        (item, tokens["offset_mapping"][0][: MAX_TOKENS - reserved])
+        if with_offsets
+        else item
+    )
+
+
+def menu_tensors(ready, pad, device):
+    width = max(len(ids) for ids, _, _ in ready)
+    batch = len(ready)
+    tokens = torch.full((batch, width), pad, dtype=torch.long)
+    mask = torch.zeros((batch, width), dtype=torch.long)
+    slots = torch.zeros((batch, MAX_OPTIONS), dtype=torch.long)
+    valid = torch.zeros((batch, MAX_OPTIONS), dtype=torch.bool)
+    passage = torch.zeros((batch, width), dtype=torch.bool)
+    for i, (ids, marks, length) in enumerate(ready):
+        tokens[i, : len(ids)] = torch.tensor(ids)
+        mask[i, : len(ids)] = 1
+        slots[i, : len(marks)] = torch.tensor(marks)
+        valid[i, : len(marks)] = True
+        passage[i, 1 : length + 1] = True
+    return tuple(t.to(device) for t in (tokens, mask, slots, valid, passage))
+
+
+def locate(text, label):
+    if not label.strip():
+        return []
+    return [m.span() for m in re.finditer(re.escape(label.strip()), text, re.I)]
+
+
+def route(row):
+    return (
+        row["config"]["selection_mode"] == "multiple"
+        and sum(bool(locate(row["text"], o["label"])) for o in row["choices"]) >= 2
+    )
+
+
+def prepare(tok, row):
+    q = dict(question=row["question"], options=row["choices"])
+    (tokens, ends, n), offsets = pack_menu(
+        tok, row["text"], q, compact_overflow=True, with_offsets=True
+    )
+    ix = []
+    attrs = []
+    for o, end in zip(row["choices"], ends, strict=True):
+        occurrences = locate(row["text"], o["label"])
+        spans = []
+        for a, b in occurrences:
+            if offsets and b <= offsets[-1][1]:
+                matched = [j for j, (i, k) in enumerate(offsets, 1) if k > a and i < b]
+                if matched:
+                    spans.append((min(matched), max(matched)))
+        if spans:
+            l, r = spans[-1]
+            ix.append(
+                [
+                    end,
+                    r,
+                    max(l - 1, 1),
+                    min(r + 1, n),
+                    max(1, l - 2),
+                    min(r + 2, n),
+                    spans[0][1],
+                ]
+            )
+            attrs.append(
+                [
+                    1.0,
+                    min(len(spans), 4) * 0.25,
+                    l / n,
+                    spans[0][0] / n,
+                    (r - spans[0][0]) / n,
+                ]
+            )
+        else:
+            ix.append([end] * SLOTS)
+            attrs.append([0.0] * 5)
+    return tokens, ix, attrs
+
+
+def mention_tensors(batch, pad, device):
+    n = len(batch)
+    w = (max(len(x[0]) for x in batch) + 15) // 16 * 16
+    ids = torch.full((n, w), pad, dtype=torch.long)
+    mask = torch.zeros_like(ids, dtype=torch.bool)
+    valid = torch.zeros(n, 8, dtype=torch.bool)
+    idx = torch.zeros(n, 8, SLOTS, dtype=torch.long)
+    attrs = torch.zeros(n, 8, 5)
+    for i, (tokens, ix, features) in enumerate(batch):
+        ids[i, : len(tokens)] = torch.tensor(tokens)
+        mask[i, : len(tokens)] = True
+        idx[i, : len(ix)] = torch.tensor(ix)
+        attrs[i, : len(ix)] = torch.tensor(features)
+        valid[i, : len(ix)] = True
+    return tuple(t.to(device) for t in (ids, mask, idx.flatten(1), attrs, valid))
+
+
+class Support(nn.Module):
+    def __init__(self, width):
+        super().__init__()
+        self.local = nn.Sequential(
+            nn.LayerNorm(width), nn.Linear(width, 64), nn.GELU(), nn.Dropout(0.12)
+        )
+        self.mix = nn.Sequential(
+            nn.Linear(64 * SLOTS + 5, 144),
+            nn.LayerNorm(144),
+            nn.GELU(),
+            nn.Dropout(0.10),
+        )
+        self.vote = nn.Sequential(nn.Linear(144 * 3, 72), nn.GELU(), nn.Linear(72, 3))
+        self.count = nn.Sequential(
+            nn.Linear(144 * 2 + 7, 96), nn.GELU(), nn.Linear(96, 10)
+        )
+        codes = torch.arange(PENDING)
+        bits = (codes[:, None] >> torch.arange(8)) & 1
+        self.register_buffer("codes", codes)
+        self.register_buffer("bits", bits.float())
+        self.register_buffer("sizes", bits.sum(1))
+
+    def forward(self, h, attr, mask):
+        x = self.local(h).reshape(len(h), 8, -1)
+        x = self.mix(torch.cat([x, attr], 2))
+        n = mask.sum(1, keepdim=True)
+        avg = (x * mask[:, :, None]).sum(1) / n
+        peak = x.masked_fill(~mask[:, :, None], -100.0).amax(1)
+        state = self.vote(torch.cat([x, x - avg[:, None], x * peak[:, None]], 2))
+        support = state[:, :, 1] - state[:, :, 0]
+        p = state.softmax(2)
+        summary = torch.cat(
+            [
+                avg,
+                peak,
+                (p * mask[:, :, None]).sum(1),
+                (p * mask[:, :, None]).amax(1),
+                n / 5,
+            ],
+            1,
+        )
+        cardinality = self.count(summary)
+        z = support @ self.bits.T + cardinality[:, :-1][:, self.sizes]
+        z = z.masked_fill(self.codes[None, :] >= (1 << n), -1e4)
+        # Independent pending gate also sees the most uncertain option.
+        pending = (state[:, :, 2] - state[:, :, :2].logsumexp(2)).masked_fill(
+            ~mask, -1e4
+        )
+        gate = cardinality[:, -1:] + pending.amax(1, keepdim=True)
+        z = F.log_softmax(z, 1) + F.logsigmoid(-gate)
+        return torch.cat([z, F.logsigmoid(gate)], 1), state
+
+
+def clean(text):
+    return " ".join(unicodedata.normalize("NFKC", text).casefold().split())
+
+
+def parse(r):
+    if r["config"]["selection_mode"] != "multiple" or not 2 <= len(r["choices"]) <= 8:
+        return None
+    parts = []
+    for o in r["choices"]:
+        fields = o["label"].split("→")
+        if len(fields) != 2 or not all(f.strip() for f in fields):
+            return None
+        q, a = map(clean, fields)
+        if (
+            len(q) < 5
+            or len(q) > 400
+            or len(a) > 200
+            or not any(c in q for c in "?？؟")
+        ):
+            return None
+        parts.append((q, a))
+    return parts
+
+
+def pack(tok, text, q):
+    pair = tok(
+        q,
+        text,
+        truncation="only_second",
+        max_length=LENGTH,
+        return_offsets_mapping=True,
+        return_attention_mask=False,
+    )
+    offsets = [
+        o if k == 1 else (0, 0)
+        for o, k in zip(pair["offset_mapping"], pair.sequence_ids())
+    ]
+    return pair["input_ids"], offsets
+
+
+def spans(text, offsets, answer):
+    start = 0
+    while True:
+        pos = text.find(answer, start)
+        if pos < 0:
+            return
+        end = pos + len(answer)
+        start = pos + 1
+        matches = [
+            i for i, (a, b) in enumerate(offsets) if b > pos and a < end and b > a
+        ]
+        if matches and offsets[matches[0]][0] <= pos and offsets[matches[-1]][1] >= end:
+            yield matches[0], matches[-1]
+
+
+class SpanReader:
+    def __init__(self, enc, tok, out, device):
+        self.enc = enc
+        self.tok = tok
+        self.out = out
+        self.device = device
+        self.drop = nn.Identity()
+
+    def forward(self, packed):
+        n = 32 * math.ceil(max(len(ids) for ids, _ in packed) / 32)
+        ids = torch.tensor(
+            [s + [self.tok.pad_token_id] * (n - len(s)) for s, _ in packed],
+            device=self.device,
+        )
+        usable = torch.tensor(
+            [[b > a for a, b in off] + [False] * (n - len(off)) for _, off in packed],
+            device=self.device,
+        )
+        x = self.enc(
+            input_ids=ids, attention_mask=ids.ne(self.tok.pad_token_id).long()
+        ).last_hidden_state
+        z = self.out(self.drop(x)).transpose(1, 2)
+        return z.masked_fill(~usable[:, None], -1e4)
+
+    @torch.no_grad()
+    def score(self, keys):
+        self.drop.eval()
+        self.enc.eval()
+        inputs = list(dict.fromkeys((t, q) for t, q, a in keys))
+        ix = {k: i for i, k in enumerate(inputs)}
+        packed = [pack(self.tok, *k) for k in inputs]
+        scores = []
+        for chunk in batches(packed, 24):
+            z = self.forward(chunk).float().cpu()
+            z = z - z.amax(-1, keepdim=True)
+            scores.extend(z.numpy())
+        values = []
+        for t, q, a in keys:
+            j = ix[t, q]
+            s = scores[j]
+            values.append(
+                max(
+                    (
+                        float(s[0, left] + s[1, right])
+                        for left, right in spans(t, packed[j][1], a)
+                    ),
+                    default=-40.0,
+                )
+            )
+        return values
+
+
+def menu_scores(reader, rows):
+    allkeys = [[(clean(r["text"]), q, a) for q, a in parse(r)] for r in rows]
+    unique = list(dict.fromkeys(k for group in allkeys for k in group))
+    scored = dict(zip(unique, reader.score(unique), strict=True))
+    return [[scored[k] for k in group] for group in allkeys]
+
+
+def distribution(scores, cutoff):
+    odds = [(s - cutoff) * 0.5 + 1.0e-6 for s in scores]
+    energies = [
+        sum(w for j, w in enumerate(odds) if k >> j & 1)
+        for k in range(1 << len(scores))
+    ]
+    return torch.tensor(
+        energies + [-1e4] * (PENDING + 1 - len(energies)), dtype=torch.float32
+    )
+
+
+class MenuHead(nn.Module):
+    def __init__(self, width):
+        super().__init__()
+        self.encoder = nn.Sequential(
+            nn.LayerNorm(width), nn.Linear(width, 80), nn.GELU()
+        )
+        self.option = nn.Sequential(nn.Linear(240, 64), nn.GELU(), nn.Linear(64, 1))
+        self.clarify = nn.Sequential(nn.Linear(160, 64), nn.GELU(), nn.Linear(64, 1))
+        self.cardinality = nn.Sequential(
+            nn.Linear(160, 48), nn.GELU(), nn.Linear(48, 9)
+        )
+        codes = torch.arange(PENDING)
+        bits = (codes[:, None] >> torch.arange(8)) & 1
+        self.register_buffer("codes", codes, persistent=False)
+        self.register_buffer("bits", bits.float(), persistent=False)
+        self.register_buffer("sizes", bits.sum(1), persistent=False)
+
+    def forward(self, items, valid):
+        widths = valid.sum(1)
+        z = self.encoder(items)
+        mean = (z * valid.unsqueeze(-1)).sum(1) / widths.unsqueeze(1)
+        peak = z.masked_fill(~valid.unsqueeze(-1), -100.0).amax(dim=1)
+        global_features = torch.cat((mean, peak), -1)
+        interaction = torch.cat(
+            (z, mean.unsqueeze(1).expand_as(z), z * peak.unsqueeze(1)), -1
+        )
+        totals = self.option(interaction).squeeze(-1) @ self.bits.T
+        legal = self.codes[None, :] < (1 << widths[:, None])
+        totals = totals.masked_fill(~legal, -1e4)
+        counts = torch.arange(9, device=items.device)
+        cardinality = self.cardinality(global_features).masked_fill(
+            counts[None, :] > widths[:, None], -1e4
+        )
+        grouped = totals[:, None, :].masked_fill(
+            self.sizes[None, None, :] != counts[None, :, None], -1e4
+        )
+        within = totals - grouped.logsumexp(-1)[:, self.sizes]
+        conditional = (
+            within + F.log_softmax(cardinality, 1)[:, self.sizes]
+        ).masked_fill(~legal, -1e4)
+        pending = self.clarify(global_features)
+        return torch.cat(
+            (conditional + F.logsigmoid(-pending), F.logsigmoid(pending)), 1
+        )
+
+
+def decode(row, scores):
+    cfg = row["config"]
+    ids = [o["id"] for o in row["choices"]]
+    legal = [
+        k
+        for k in range(1, 1 << len(ids))
+        if cfg["selection_mode"] == "multiple" or k.bit_count() == 1
+    ]
+    if cfg.get("none_of_the_above"):
+        legal.append(0)
+    if cfg.get("ask_clarification"):
+        legal.append(PENDING)
+    p = torch.zeros_like(scores)
+    p[legal] = scores[legal].softmax(-1)
+    if not torch.isfinite(p).all():
+        raise ValueError("Invalid posterior")
+    code = int(p.argmax())
+    picks = [key for j, key in enumerate(ids) if code >> j & 1]
+    return dict(
+        **resolve(cfg, picks, code == PENDING),
+        probability=float(p[code]),
+        none_probability=float(p[0]),
+        clarify_probability=float(p[PENDING]),
+    )
+
+
+def inputs(case):
+    src, questions = validated(case, allow_single=True)
+    rows = []
+    for q in questions:
+        if not isinstance(q.get("question"), str) or not q["question"].strip():
+            raise ValueError("Missing question")
+        if not all(
+            isinstance(o.get("label"), str)
+            and o["label"].strip()
+            and isinstance(o["description"], str)
+            for o in q["options"]
+        ):
+            raise ValueError("Supply option labels and optional text descriptions")
+        choices = sorted(
+            q["options"],
+            key=lambda o: (o["label"].casefold(), o["description"].casefold(), o["id"]),
+        )
+        rows.append(
+            dict(
+                choices=choices,
+                config=q["config"],
+                qid=q["id"],
+                text=src["text"],
+                question=q["question"],
+            )
+        )
+    return rows
+
+
+class DirectModel:
+    """V312. Use the supplied status score as a ranking signal, not calibrated confidence."""
+
+    def __init__(self, bundle, *, base_dir=None, device="auto"):
+        bundle = Path(bundle)
+        meta = json.loads((bundle / "manifest.json").read_bytes())
+        fp = bundle / "valeya.safetensors"
+        if (
+            meta["version"],
+            meta["base_model"],
+            meta["base_revision"],
+            meta["base_sha256"],
+            meta["weights_sha256"],
+            meta["span_threshold"],
+        ) != ("v312", BASE, REVISION, BASE_HASH, WEIGHTS, -2.25) or digest(
+            fp
+        ) != WEIGHTS:
+            raise ValueError("V312 manifest or weight mismatch")
+        if base_dir is None:
+            from huggingface_hub import snapshot_download
+
+            base_dir = snapshot_download(
+                BASE,
+                revision=REVISION,
+                allow_patterns=["*.json", "model.safetensors", "*.model"],
+            )
+        if digest(Path(base_dir) / "model.safetensors") != BASE_HASH:
+            raise ValueError("Unexpected base weights")
+        if device == "auto":
+            device = (
+                "cuda"
+                if torch.cuda.is_available()
+                else "mps"
+                if torch.backends.mps.is_available()
+                else "cpu"
+            )
+        self.device = torch.device(device)
+        self.version = meta["version"]
+        self.cutoff = meta["span_threshold"]
+        self.tok = AutoTokenizer.from_pretrained(str(base_dir), local_files_only=True)
+        if not self.tok.is_fast:
+            raise ValueError("Token offsets require the fast tokenizer")
+        enc = (
+            AutoModelForSequenceClassification.from_pretrained(
+                str(base_dir), local_files_only=True, use_safetensors=True
+            )
+            .roberta.eval()
+            .to(device)
+        )
+        delta = load_file(str(fp))
+
+        def restore(module, prefix):
+            module.load_state_dict(
+                {k[len(prefix) :]: v for k, v in delta.items() if k.startswith(prefix)},
+                strict=True,
+            )
+            return module.eval().to(device)
+
+        # Span scoring changes layers 1–5, the other two readers share layers 0–3.
+        def branch(start):
+            shared = [enc.embeddings, *enc.encoder.layer[:start]]
+            return copy.deepcopy(enc, {id(x): x for x in shared})
+
+        span = branch(1)
+        restore(span.encoder.layer[1:], "span.body.")
+        self.span = SpanReader(
+            span, self.tok, restore(nn.Linear(384, 2), "span.head."), device
+        )
+        restore(enc.encoder.layer[3], "shared.")
+        self.mentions = branch(4)
+        restore(self.mentions.encoder.layer[-2:], "mentions.body.")
+        self.support = restore(Support(384), "mentions.head.")
+        self.enc = enc
+        restore(self.enc.encoder.layer[-2:], "menu.body.")
+        self.menu = restore(MenuHead(384), "menu.head.")
+
+    def packed(self, rows, mentioned):
+        if mentioned:
+            ids, mask, idx, attr, valid = mention_tensors(
+                [prepare(self.tok, r) for r in rows], self.tok.pad_token_id, self.device
+            )
+            encoder = self.mentions
+        else:
+            packed = [
+                pack_menu(
+                    self.tok,
+                    r["text"],
+                    dict(question=r["question"], options=r["choices"]),
+                    compact_overflow=True,
+                )
+                for r in rows
+            ]
+            if any(p is None for p in packed):
+                raise ValueError("Invalid menu tokens")
+            ids, mask, idx, valid, _ = menu_tensors(
+                packed, self.tok.pad_token_id, self.device
+            )
+            encoder = self.enc
+        h = encoder(input_ids=ids, attention_mask=mask).last_hidden_state
+        v = h.gather(1, idx[:, :, None].expand(-1, -1, h.shape[-1]))
+        return (
+            (self.support(v, attr, valid)[0] if mentioned else self.menu(v, valid))
+            .float()
+            .cpu()
+        )
+
+    @torch.inference_mode()
+    def predict(self, case):
+        rows = inputs(case)
+        groups = {"menu": [], "mentions": [], "span": []}
+        for r in rows:
+            mode = "span" if parse(r) else "mentions" if route(r) else "menu"
+            groups[mode].append(r)
+        results = {}
+        for mode, group in groups.items():
+            if not group:
+                continue
+            if mode == "span":
+                scores = [
+                    distribution(v, self.cutoff) for v in menu_scores(self.span, group)
+                ]
+            else:
+                scores = self.packed(group, mode == "mentions")
+            for r, z in zip(group, scores, strict=True):
+                results[r["qid"]] = dict(**decode(r, z), reader=mode)
+        return dict(version=self.version, answers=results)

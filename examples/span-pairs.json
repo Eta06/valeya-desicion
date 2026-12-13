@@ -1,0 +1,22 @@
+{
+  "input": {
+    "text": "In 1987 the summer festival moved to Porto. Its first winter edition took place in Lisbon in 2004.",
+    "locale": "en"
+  },
+  "questions": [
+    {
+      "id": "locations",
+      "question": "Which pairs are supported by the passage?",
+      "config": {
+        "selection_mode": "multiple",
+        "none_of_the_above": true
+      },
+      "options": [
+        {"id": "summer_porto", "label": "Where did the summer festival move in 1987? → Porto"},
+        {"id": "summer_lisbon", "label": "Where did the summer festival move in 1987? → Lisbon"},
+        {"id": "winter_porto", "label": "Where was the first winter edition held? → Porto"},
+        {"id": "winter_lisbon", "label": "Where was the first winter edition held? → Lisbon"}
+      ]
+    }
+  ]
+}

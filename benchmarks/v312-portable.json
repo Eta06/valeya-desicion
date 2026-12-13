@@ -1,0 +1,106 @@
+{
+  "measurements": {
+    "product": {
+      "exact": [
+        129,
+        353
+      ],
+      "replayed": 353,
+      "max_p_diff": 0.0,
+      "readers": {
+        "menu": 213,
+        "span": 137,
+        "mentions": 3
+      },
+      "p50_ms": 5.085583485197276,
+      "p95_ms": 7.912762493651826
+    },
+    "turkish": {
+      "exact": [
+        214,
+        608
+      ],
+      "replayed": 608,
+      "max_p_diff": 0.0,
+      "readers": {
+        "menu": 270,
+        "mentions": 338
+      },
+      "p50_ms": 5.008312509744428,
+      "p95_ms": 5.709760593890678
+    },
+    "probe_replayed": 127,
+    "belebele": {
+      "exact": [
+        85,
+        384
+      ],
+      "predicted_none": 0
+    },
+    "absent": {
+      "exact": [
+        382,
+        384
+      ],
+      "predicted_none": 382
+    },
+    "when2call": {
+      "exact": [
+        830,
+        3423
+      ],
+      "group": {
+        "when2call-cannot_answer": [
+          283,
+          1295
+        ],
+        "when2call-request_for_info": [
+          486,
+          833
+        ],
+        "when2call-tool_call": [
+          61,
+          1295
+        ]
+      },
+      "paired": {
+        "gained": 295,
+        "lost": 461,
+        "net": -166,
+        "ci95_pp": [
+          -6.13,
+          -3.52
+        ]
+      },
+      "chosen_brier": 0.196844,
+      "accuracy_less_brier": 4.563,
+      "source_families_exact": [
+        6,
+        1295
+      ],
+      "role_confusion": {
+        "tool_call": {
+          "cannot_answer": 314,
+          "request_for_info": 645,
+          "direct": 275,
+          "tool_call": 61
+        },
+        "request_for_info": {
+          "direct": 152,
+          "request_for_info": 486,
+          "cannot_answer": 175,
+          "tool_call": 20
+        },
+        "cannot_answer": {
+          "request_for_info": 590,
+          "tool_call": 160,
+          "direct": 262,
+          "cannot_answer": 283
+        }
+      }
+    }
+  },
+  "live_sha256": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "device": "Apple M4 Max, MPS",
+  "archive_sha256": "8c3cb6032cc23f499d874823118f4cd5e76011d9ffceaf83ffe73bd3b5bb5615"
+}

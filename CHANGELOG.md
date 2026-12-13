@@ -4,6 +4,8 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v312 | Published the direct text scorer. The extracted bundle reproduced 961/961 decisions. Product accuracy rose from 106 to 129 out of 353 versus V292 direct. Tool choice fell from 996 to 830 out of 3,423. [Report](docs/releases/v312.md) |
+| R310–R311 | Fine-tuned both bodies on annotated evidence. Turkish archive gains for Valeya. The lexical QA reader lowered Valeya product accuracy. [Results](docs/releases/v312.md#training-and-validation) |
 | tool-r309 | Separate English tool ranker. 2,379/3,423 on a local When2Call reconstruction. The portable model reproduced all winning indices. [Report](docs/releases/tool-r309.md) |
 | R306–R308 | R308 scored 156/353 on product but slipped on positive sets in the archive. V292 stays the reference. [Study](docs/option-studies.md) |
 | R302–R304 | Fine-tuned Valeya and Bilge on a shared 10,005-example split. R304 improved clarification from 13 to 18 out of 26. Exact selected sets fell from 66 to 64 out of 201. The release stays unchanged. [Study](docs/paired-backbones.md) |

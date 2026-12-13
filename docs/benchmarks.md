@@ -1,5 +1,7 @@
 # Benchmark protocol
 
+The [V312 report](releases/v312.md) compares direct and reviewed workflows on 353 product questions and 608 Turkish archive questions. The [Laya comparison](../benchmarks/v312-laya.json) rechecks all 353 product decisions against stored fixture hashes and expected answers. The [portable replay](../benchmarks/v312-portable.json) includes independent reading and tool-choice results.
+
 The matched Mac runs use the same held-out requests for each method in a panel. The scorer requires the exact status and selected set, plus the exact pre-cap set when it is annotated. Timings are end to end for the named workflow, after warm-up, with three measured passes. Laya runs through a text workflow adapter; its multiple-selection mode combines one status question and per-option membership questions. Local runtimes and API leaderboard measurements have different costs and latencies.
 
 The [JSON snapshot](../benchmarks/mac-matched.json) records the fixture SHA-256, sample counts and p50/p95 per arm. A percentage on one panel describes that panel. Compare methods on the same panel.

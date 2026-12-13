@@ -52,7 +52,7 @@ def resolve(config, picks, pending):
     return {"status": status, "selected_ids": []}
 
 
-def validated(case):
+def validated(case, *, allow_single=False):
     source = case["input"]
     if any(source.get(key) for key in ("media", "image", "images", "audio", "video")):
         raise ValueError("Published checkpoints accept text inputs.")
@@ -64,7 +64,9 @@ def validated(case):
     result = []
     for question in questions:
         cfg = question["config"]
-        if cfg.get("selection_mode") != "multiple":
+        if allow_single and cfg.get("selection_mode") not in ("single", "multiple"):
+            raise ValueError("Expected single or multiple selection.")
+        if not allow_single and cfg.get("selection_mode") != "multiple":
             raise ValueError("Published checkpoints use selection_mode=multiple. Use a cap of 1 to detect conflicts.")
         if any(cfg.get(flag) for flag in ("additional_option_creator", "double_verify")):
             raise ValueError("This checkpoint only scores the supplied options.")

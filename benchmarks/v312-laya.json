@@ -1,0 +1,399 @@
+{
+  "laya": {
+    "snapshot": "1c5edc17a7acd8701df6fc341c0d179f1c62c982",
+    "sha256": "9d628fd971b700382ac6f65920a86f149777b2e748e0c955fb3b19695aa8f204",
+    "sdk": "0.3.6",
+    "adapter": "status_menu",
+    "device": "mps",
+    "repeats": 3,
+    "fixtures": {
+      "product-eval-v292-synthetic-transfer.json": {
+        "sha256": "897c81ef3fd791a3e17d89a14fc3125c4881f43ae197ed542ed260935ab93591",
+        "requests": 72,
+        "p50_ms": 35.09,
+        "p95_ms": 43.11
+      },
+      "product-eval-v282-natural-multiselect.json": {
+        "sha256": "c77cce2241931dad514862db91b1cce709cc5ba38e060755ecf79a51a0b8706f",
+        "requests": 627,
+        "p50_ms": 56.14,
+        "p95_ms": 117.35
+      },
+      "product-eval-v293-close-options.json": {
+        "sha256": "b2cfe6321b8e7d8e9b3aba6daf84574be3d6e9e31a6a95c6a998c64285b1eafb",
+        "requests": 72,
+        "p50_ms": 41.27,
+        "p95_ms": 54.63
+      },
+      "product-eval-v294-evidence-transfer.json": {
+        "sha256": "0460adb4808c1c8065ec140804ce5bc22693c92bc56c61f79f754ba0e71bddc3",
+        "requests": 72,
+        "p50_ms": 77.7,
+        "p95_ms": 110.1
+      },
+      "product-eval-v295-evidence-pooling.json": {
+        "sha256": "9241e895e7e8e90596c6adb38a06f73375b7a9db1c46289147602434f29755ac",
+        "requests": 72,
+        "p50_ms": 41.73,
+        "p95_ms": 52.53
+      }
+    }
+  },
+  "live_sha256": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "measurements": {
+    "Laya Multilingual": {
+      "exact": [
+        92,
+        353
+      ],
+      "whole_requests": [
+        50,
+        305
+      ],
+      "by_source": {
+        "product-eval-v292-synthetic-transfer.json": [
+          16,
+          36
+        ],
+        "product-eval-v282-natural-multiselect.json": [
+          30,
+          209
+        ],
+        "product-eval-v293-close-options.json": [
+          16,
+          36
+        ],
+        "product-eval-v294-evidence-transfer.json": [
+          14,
+          36
+        ],
+        "product-eval-v295-evidence-pooling.json": [
+          16,
+          36
+        ]
+      },
+      "by_status": {
+        "constraint_conflict": [
+          1,
+          59
+        ],
+        "needs_clarification": [
+          0,
+          26
+        ],
+        "none_of_the_above": [
+          49,
+          67
+        ],
+        "selected": [
+          42,
+          201
+        ]
+      },
+      "vs_laya_by_passage": {
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "V292 direct": {
+      "exact": [
+        106,
+        353
+      ],
+      "whole_requests": [
+        92,
+        305
+      ],
+      "by_source": {
+        "product-eval-v292-synthetic-transfer.json": [
+          10,
+          36
+        ],
+        "product-eval-v282-natural-multiselect.json": [
+          70,
+          209
+        ],
+        "product-eval-v293-close-options.json": [
+          8,
+          36
+        ],
+        "product-eval-v294-evidence-transfer.json": [
+          11,
+          36
+        ],
+        "product-eval-v295-evidence-pooling.json": [
+          7,
+          36
+        ]
+      },
+      "by_status": {
+        "constraint_conflict": [
+          10,
+          59
+        ],
+        "needs_clarification": [
+          11,
+          26
+        ],
+        "none_of_the_above": [
+          60,
+          67
+        ],
+        "selected": [
+          25,
+          201
+        ]
+      },
+      "vs_laya_by_passage": {
+        "gained": 61,
+        "lost": 47,
+        "net": 14,
+        "ci95_pp": [
+          -1.44,
+          9.64
+        ]
+      }
+    },
+    "V292 workflow": {
+      "exact": [
+        150,
+        353
+      ],
+      "whole_requests": [
+        105,
+        305
+      ],
+      "by_source": {
+        "product-eval-v292-synthetic-transfer.json": [
+          22,
+          36
+        ],
+        "product-eval-v282-natural-multiselect.json": [
+          70,
+          209
+        ],
+        "product-eval-v293-close-options.json": [
+          18,
+          36
+        ],
+        "product-eval-v294-evidence-transfer.json": [
+          21,
+          36
+        ],
+        "product-eval-v295-evidence-pooling.json": [
+          19,
+          36
+        ]
+      },
+      "by_status": {
+        "constraint_conflict": [
+          10,
+          59
+        ],
+        "needs_clarification": [
+          13,
+          26
+        ],
+        "none_of_the_above": [
+          61,
+          67
+        ],
+        "selected": [
+          66,
+          201
+        ]
+      },
+      "vs_laya_by_passage": {
+        "gained": 69,
+        "lost": 11,
+        "net": 58,
+        "ci95_pp": [
+          11.63,
+          21.33
+        ]
+      }
+    },
+    "Bilge plus reader": {
+      "exact": [
+        119,
+        353
+      ],
+      "whole_requests": [
+        100,
+        305
+      ],
+      "by_source": {
+        "product-eval-v292-synthetic-transfer.json": [
+          10,
+          36
+        ],
+        "product-eval-v282-natural-multiselect.json": [
+          91,
+          209
+        ],
+        "product-eval-v293-close-options.json": [
+          6,
+          36
+        ],
+        "product-eval-v294-evidence-transfer.json": [
+          6,
+          36
+        ],
+        "product-eval-v295-evidence-pooling.json": [
+          6,
+          36
+        ]
+      },
+      "by_status": {
+        "constraint_conflict": [
+          12,
+          59
+        ],
+        "needs_clarification": [
+          17,
+          26
+        ],
+        "none_of_the_above": [
+          46,
+          67
+        ],
+        "selected": [
+          44,
+          201
+        ]
+      },
+      "vs_laya_by_passage": {
+        "gained": 85,
+        "lost": 58,
+        "net": 27,
+        "ci95_pp": [
+          1.08,
+          14.57
+        ]
+      }
+    },
+    "V312 direct": {
+      "exact": [
+        129,
+        353
+      ],
+      "whole_requests": [
+        115,
+        305
+      ],
+      "by_source": {
+        "product-eval-v292-synthetic-transfer.json": [
+          10,
+          36
+        ],
+        "product-eval-v282-natural-multiselect.json": [
+          93,
+          209
+        ],
+        "product-eval-v293-close-options.json": [
+          8,
+          36
+        ],
+        "product-eval-v294-evidence-transfer.json": [
+          11,
+          36
+        ],
+        "product-eval-v295-evidence-pooling.json": [
+          7,
+          36
+        ]
+      },
+      "by_status": {
+        "constraint_conflict": [
+          13,
+          59
+        ],
+        "needs_clarification": [
+          11,
+          26
+        ],
+        "none_of_the_above": [
+          58,
+          67
+        ],
+        "selected": [
+          47,
+          201
+        ]
+      },
+      "vs_laya_by_passage": {
+        "gained": 84,
+        "lost": 47,
+        "net": 37,
+        "ci95_pp": [
+          4.07,
+          17.43
+        ]
+      }
+    },
+    "R312 workflow": {
+      "exact": [
+        175,
+        353
+      ],
+      "whole_requests": [
+        130,
+        305
+      ],
+      "by_source": {
+        "product-eval-v292-synthetic-transfer.json": [
+          22,
+          36
+        ],
+        "product-eval-v282-natural-multiselect.json": [
+          93,
+          209
+        ],
+        "product-eval-v293-close-options.json": [
+          19,
+          36
+        ],
+        "product-eval-v294-evidence-transfer.json": [
+          22,
+          36
+        ],
+        "product-eval-v295-evidence-pooling.json": [
+          19,
+          36
+        ]
+      },
+      "by_status": {
+        "constraint_conflict": [
+          13,
+          59
+        ],
+        "needs_clarification": [
+          15,
+          26
+        ],
+        "none_of_the_above": [
+          60,
+          67
+        ],
+        "selected": [
+          87,
+          201
+        ]
+      },
+      "vs_laya_by_passage": {
+        "gained": 94,
+        "lost": 11,
+        "net": 83,
+        "ci95_pp": [
+          17.87,
+          29.49
+        ]
+      }
+    }
+  }
+}
