@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| R448 and R456 | R448 used local Inkling scores to gain 251 exact answers over v443. The smaller R456 approximation gained 71. Both lost ground on contrast. [Full comparison](docs/inkling.md) · [Error analysis](docs/decision-errors.md) |
 | v443 | Read option descriptions with a second pair of heads, combined named choices using member agreement and mapped both input tables. On 4,412 common decisions, 258 gains and 90 losses against v431. [Report](docs/releases/v443.md) · [Download](https://github.com/Eta06/valeya-desicion/releases/tag/v443) |
 | v431 | Added an optional local Expert extension. It gained 368 multi-select decisions over Pro at higher latency. The ZIP contains only Valeya heads, statistics, calibration and notices. [Setup and measurements](docs/releases/v431.md) · [Extension](https://github.com/Eta06/valeya-desicion/releases/tag/v431) |
 | R431–R437 | Recovered 408 complete answers over Pro at a higher compute cost. The fourth reader improved Turkish and multi-question results, with 13 fewer correct clarification decisions than Pro. [Full results](docs/decision-recovery.md) · [Chart](benchmarks/r431-r437.svg) |
