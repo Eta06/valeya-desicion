@@ -1,0 +1,7133 @@
+{
+  "method": "Relative to v356 with the experimental named reader only. Run v378 separately. No answers from the benchmark were used to fit the set models.",
+  "api_calls": 0,
+  "runs": {
+    "R379": {
+      "source": "22272dd847a6ce0301ec656d7f134653a01d5d35bd25478ce015cc5482270e79",
+      "panels": {
+        "archive": {
+          "exact": {
+            "total": 281,
+            "reference": 171,
+            "candidate": 172,
+            "gained": 1,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 281,
+              "reference": 171,
+              "candidate": 172,
+              "gained": 1,
+              "lost": 0
+            },
+            "selected": {
+              "total": 165,
+              "reference": 94,
+              "candidate": 94,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 14,
+              "reference": 7,
+              "candidate": 7,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 55,
+              "reference": 46,
+              "candidate": 47,
+              "gained": 1,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 47,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 51,
+              "reference": 28,
+              "candidate": 28,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 5,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 12,
+              "reference": 6,
+              "candidate": 6,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 22,
+              "reference": 17,
+              "candidate": 18,
+              "gained": 1,
+              "lost": 0
+            },
+            "ja": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 5,
+              "gained": 0,
+              "lost": 0
+            },
+            "ar": {
+              "total": 53,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 2
+          },
+          "multi_question": {
+            "requests": 24,
+            "reference": 9,
+            "candidate": 9
+          },
+          "grouped_by_text": 178,
+          "ci95_pp": [
+            0.0,
+            1.119507798088209
+          ],
+          "confidence_n": 263,
+          "brier": [
+            0.1255239305337309,
+            0.12698949268372972
+          ],
+          "accuracy_minus_brier": [
+            45.62251188959274,
+            45.856183811474985
+          ],
+          "requests": 257,
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              3.3253749999999997,
+              6.6617085
+            ],
+            [
+              3.409375,
+              7.252041499999999
+            ]
+          ]
+        },
+        "diagnostic": {
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 64,
+            "gained": 21,
+            "lost": 3
+          },
+          "actions": {
+            "all": {
+              "total": 160,
+              "reference": 46,
+              "candidate": 64,
+              "gained": 21,
+              "lost": 3
+            },
+            "selected": {
+              "total": 40,
+              "reference": 0,
+              "candidate": 5,
+              "gained": 5,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 40,
+              "reference": 2,
+              "candidate": 6,
+              "gained": 5,
+              "lost": 1
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 18,
+              "candidate": 26,
+              "gained": 8,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 26,
+              "candidate": 27,
+              "gained": 3,
+              "lost": 2
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "en": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "es": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "de": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 1
+            },
+            "ja": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "ar": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 1
+            },
+            "id": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "pt": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 1
+            },
+            "nl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "zh": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "it": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ru": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ko": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "hi": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "bn": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ur": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "vi": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "pl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 45
+          },
+          "multi_question": {},
+          "grouped_by_text": 160,
+          "ci95_pp": [
+            5.625,
+            16.875
+          ],
+          "confidence_n": 160,
+          "brier": [
+            0.1964262434958583,
+            0.23044355149790063
+          ],
+          "accuracy_minus_brier": [
+            9.107375650414168,
+            16.955644850209943
+          ],
+          "requests": 160,
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              4.400166499999999,
+              5.506998249999999
+            ],
+            [
+              77.4619375,
+              102.46363095
+            ]
+          ]
+        },
+        "product": {
+          "exact": {
+            "total": 353,
+            "reference": 211,
+            "candidate": 211,
+            "gained": 0,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 353,
+              "reference": 211,
+              "candidate": 211,
+              "gained": 0,
+              "lost": 0
+            },
+            "selected": {
+              "total": 201,
+              "reference": 116,
+              "candidate": 116,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 26,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 67,
+              "reference": 60,
+              "candidate": 60,
+              "gained": 0,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 59,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 63,
+              "reference": 33,
+              "candidate": 33,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 24,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 13,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 13,
+              "gained": 0,
+              "lost": 0
+            },
+            "ar": {
+              "total": 65,
+              "reference": 30,
+              "candidate": 30,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 34,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {},
+          "multi_question": {
+            "requests": 48,
+            "reference": 11,
+            "candidate": 11
+          },
+          "grouped_by_text": 226,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "confidence_n": 314,
+          "brier": [
+            0.1377975122632227,
+            0.1377975122632227
+          ],
+          "accuracy_minus_brier": [
+            40.997318837371985,
+            40.997318837371985
+          ],
+          "requests": 305,
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.9139999999999997,
+              5.8675624999999965
+            ],
+            [
+              2.9462919999999997,
+              5.5790038
+            ]
+          ]
+        },
+        "turkish": {
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 297,
+            "gained": 34,
+            "lost": 9
+          },
+          "actions": {
+            "all": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 297,
+              "gained": 34,
+              "lost": 9
+            },
+            "selected": {
+              "total": 286,
+              "reference": 99,
+              "candidate": 117,
+              "gained": 22,
+              "lost": 4
+            },
+            "constraint_conflict": {
+              "total": 45,
+              "reference": 4,
+              "candidate": 6,
+              "gained": 4,
+              "lost": 2
+            },
+            "none_of_the_above": {
+              "total": 125,
+              "reference": 86,
+              "candidate": 86,
+              "gained": 3,
+              "lost": 3
+            },
+            "needs_clarification": {
+              "total": 152,
+              "reference": 83,
+              "candidate": 88,
+              "gained": 5,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 297,
+              "gained": 34,
+              "lost": 9
+            }
+          },
+          "changed": {
+            "mentions": 84
+          },
+          "multi_question": {},
+          "grouped_by_text": 607,
+          "ci95_pp": [
+            2.134646962233169,
+            6.25
+          ],
+          "confidence_n": 516,
+          "brier": [
+            0.24317832667302303,
+            0.24858938776218642
+          ],
+          "accuracy_minus_brier": [
+            14.44185725517833,
+            18.745712386572066
+          ],
+          "requests": 608,
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              3.4369379999999996,
+              6.094683
+            ],
+            [
+              4.9719165,
+              65.47533379999999
+            ]
+          ]
+        },
+        "contrast": {
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 58,
+            "gained": 17,
+            "lost": 6
+          },
+          "actions": {
+            "all": {
+              "total": 120,
+              "reference": 47,
+              "candidate": 58,
+              "gained": 17,
+              "lost": 6
+            },
+            "selected": {
+              "total": 40,
+              "reference": 6,
+              "candidate": 6,
+              "gained": 3,
+              "lost": 3
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 20,
+              "candidate": 21,
+              "gained": 4,
+              "lost": 3
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 21,
+              "candidate": 31,
+              "gained": 10,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "en": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "fr": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 1
+            },
+            "de": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ar": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "id": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "pt": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "nl": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 1
+            },
+            "it": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 1
+            },
+            "ko": {
+              "total": 6,
+              "reference": 4,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 1
+            },
+            "hi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 1
+            },
+            "bn": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "ur": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "vi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "pl": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "zh": {
+              "total": 6,
+              "reference": 5,
+              "candidate": 4,
+              "gained": 0,
+              "lost": 1
+            }
+          },
+          "changed": {
+            "mentions": 29
+          },
+          "multi_question": {},
+          "grouped_by_text": 120,
+          "ci95_pp": [
+            1.6666666666666667,
+            16.666666666666664
+          ],
+          "confidence_n": 120,
+          "brier": [
+            0.259557716251602,
+            0.26609563893824373
+          ],
+          "accuracy_minus_brier": [
+            13.210895041506449,
+            21.723769439508953
+          ],
+          "requests": 120,
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              3.9982915,
+              5.1533104000000005
+            ],
+            [
+              63.317770499999995,
+              97.25610065
+            ]
+          ]
+        },
+        "labels": {
+          "exact": {
+            "total": 384,
+            "reference": 125,
+            "candidate": 125,
+            "gained": 0,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 384,
+              "reference": 125,
+              "candidate": 125,
+              "gained": 0,
+              "lost": 0
+            },
+            "selected": {
+              "total": 266,
+              "reference": 21,
+              "candidate": 21,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 118,
+              "reference": 104,
+              "candidate": 104,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "ar": {
+              "total": 128,
+              "reference": 35,
+              "candidate": 35,
+              "gained": 0,
+              "lost": 0
+            },
+            "en": {
+              "total": 128,
+              "reference": 37,
+              "candidate": 37,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 128,
+              "reference": 53,
+              "candidate": 53,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {},
+          "multi_question": {},
+          "grouped_by_text": 384,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "confidence_n": 384,
+          "brier": [
+            0.21948228147463042,
+            0.21948228147463042
+          ],
+          "accuracy_minus_brier": [
+            10.60385518587032,
+            10.60385518587032
+          ],
+          "requests": 384,
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              2.0711874999999997,
+              2.4306419
+            ],
+            [
+              2.0539994999999998,
+              2.4038830499999997
+            ]
+          ]
+        },
+        "multiple": {
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 1738,
+            "gained": 398,
+            "lost": 148
+          },
+          "actions": {
+            "all": {
+              "total": 4412,
+              "reference": 1488,
+              "candidate": 1738,
+              "gained": 398,
+              "lost": 148
+            },
+            "selected": {
+              "total": 2190,
+              "reference": 327,
+              "candidate": 392,
+              "gained": 157,
+              "lost": 92
+            },
+            "constraint_conflict": {
+              "total": 438,
+              "reference": 43,
+              "candidate": 79,
+              "gained": 49,
+              "lost": 13
+            },
+            "needs_clarification": {
+              "total": 1049,
+              "reference": 607,
+              "candidate": 773,
+              "gained": 166,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 735,
+              "reference": 511,
+              "candidate": 494,
+              "gained": 26,
+              "lost": 43
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 906,
+              "reference": 235,
+              "candidate": 295,
+              "gained": 93,
+              "lost": 33
+            },
+            "es": {
+              "total": 736,
+              "reference": 234,
+              "candidate": 273,
+              "gained": 54,
+              "lost": 15
+            },
+            "de": {
+              "total": 344,
+              "reference": 126,
+              "candidate": 141,
+              "gained": 30,
+              "lost": 15
+            },
+            "fr": {
+              "total": 658,
+              "reference": 197,
+              "candidate": 234,
+              "gained": 56,
+              "lost": 19
+            },
+            "ja": {
+              "total": 452,
+              "reference": 174,
+              "candidate": 219,
+              "gained": 56,
+              "lost": 11
+            },
+            "hi": {
+              "total": 190,
+              "reference": 65,
+              "candidate": 65,
+              "gained": 17,
+              "lost": 17
+            },
+            "ar": {
+              "total": 296,
+              "reference": 109,
+              "candidate": 120,
+              "gained": 21,
+              "lost": 10
+            },
+            "pt": {
+              "total": 96,
+              "reference": 48,
+              "candidate": 52,
+              "gained": 6,
+              "lost": 2
+            },
+            "ko": {
+              "total": 98,
+              "reference": 52,
+              "candidate": 52,
+              "gained": 8,
+              "lost": 8
+            },
+            "id": {
+              "total": 382,
+              "reference": 134,
+              "candidate": 150,
+              "gained": 25,
+              "lost": 9
+            },
+            "uk": {
+              "total": 11,
+              "reference": 4,
+              "candidate": 5,
+              "gained": 1,
+              "lost": 0
+            },
+            "zh": {
+              "total": 58,
+              "reference": 28,
+              "candidate": 32,
+              "gained": 4,
+              "lost": 0
+            },
+            "nl": {
+              "total": 62,
+              "reference": 33,
+              "candidate": 37,
+              "gained": 4,
+              "lost": 0
+            },
+            "fi": {
+              "total": 1,
+              "reference": 0,
+              "candidate": 0,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 2,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "ne": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 5,
+              "gained": 1,
+              "lost": 1
+            },
+            "bn": {
+              "total": 45,
+              "reference": 16,
+              "candidate": 18,
+              "gained": 8,
+              "lost": 6
+            },
+            "vi": {
+              "total": 33,
+              "reference": 13,
+              "candidate": 18,
+              "gained": 6,
+              "lost": 1
+            },
+            "pl": {
+              "total": 24,
+              "reference": 8,
+              "candidate": 15,
+              "gained": 7,
+              "lost": 0
+            },
+            "sw": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "it": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "sv": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 0,
+              "gained": 0,
+              "lost": 1
+            },
+            "fa": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 954
+          },
+          "multi_question": {
+            "requests": 922,
+            "reference": 35,
+            "candidate": 76
+          },
+          "grouped_by_text": 3490,
+          "ci95_pp": [
+            4.687491112059158,
+            6.636603879918297
+          ],
+          "confidence_n": 4412,
+          "brier": [
+            0.22165807284106462,
+            0.216979594254315
+          ],
+          "accuracy_minus_brier": [
+            11.560393985159298,
+            17.694606304396274
+          ],
+          "requests": 3490,
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              3.6620209999999997,
+              7.0788893999999996
+            ],
+            [
+              36.602937,
+              112.79771599999998
+            ]
+          ]
+        }
+      },
+      "reader_parameters": 568374418
+    },
+    "R380": {
+      "source": "0cb26a5c2bd91655642c71eadc1accd82a35a833b7cae98929fd35716751d486",
+      "panels": {
+        "archive": {
+          "exact": {
+            "total": 281,
+            "reference": 171,
+            "candidate": 172,
+            "gained": 1,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 281,
+              "reference": 171,
+              "candidate": 172,
+              "gained": 1,
+              "lost": 0
+            },
+            "selected": {
+              "total": 165,
+              "reference": 94,
+              "candidate": 94,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 14,
+              "reference": 7,
+              "candidate": 7,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 55,
+              "reference": 46,
+              "candidate": 47,
+              "gained": 1,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 47,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 51,
+              "reference": 28,
+              "candidate": 28,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 5,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 12,
+              "reference": 6,
+              "candidate": 6,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 22,
+              "reference": 17,
+              "candidate": 18,
+              "gained": 1,
+              "lost": 0
+            },
+            "ja": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 5,
+              "gained": 0,
+              "lost": 0
+            },
+            "ar": {
+              "total": 53,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 2
+          },
+          "multi_question": {
+            "requests": 24,
+            "reference": 9,
+            "candidate": 9
+          },
+          "grouped_by_text": 178,
+          "ci95_pp": [
+            0.0,
+            1.119507798088209
+          ],
+          "confidence_n": 263,
+          "brier": [
+            0.1255239305337309,
+            0.12740789483798715
+          ],
+          "accuracy_minus_brier": [
+            45.62251188959274,
+            45.81434359604925
+          ],
+          "requests": 257,
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.600125,
+              4.680312
+            ],
+            [
+              2.708583,
+              6.012959
+            ]
+          ]
+        },
+        "diagnostic": {
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 70,
+            "gained": 25,
+            "lost": 1
+          },
+          "actions": {
+            "all": {
+              "total": 160,
+              "reference": 46,
+              "candidate": 70,
+              "gained": 25,
+              "lost": 1
+            },
+            "selected": {
+              "total": 40,
+              "reference": 0,
+              "candidate": 5,
+              "gained": 5,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 40,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 1
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 18,
+              "candidate": 30,
+              "gained": 12,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 26,
+              "candidate": 33,
+              "gained": 7,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "en": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "fr": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 4,
+              "gained": 3,
+              "lost": 0
+            },
+            "de": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 4,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "ar": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 1
+            },
+            "id": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "pt": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "nl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "zh": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "it": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ru": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ko": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "hi": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "bn": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ur": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "vi": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "sw": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "pl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 43
+          },
+          "multi_question": {},
+          "grouped_by_text": 160,
+          "ci95_pp": [
+            9.375,
+            20.625
+          ],
+          "confidence_n": 160,
+          "brier": [
+            0.1964262434958583,
+            0.23911435679941487
+          ],
+          "accuracy_minus_brier": [
+            9.107375650414168,
+            19.838564320058506
+          ],
+          "requests": 160,
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.5380624999999997,
+              3.2855309499999996
+            ],
+            [
+              6.6009995,
+              8.786635099999996
+            ]
+          ]
+        },
+        "product": {
+          "exact": {
+            "total": 353,
+            "reference": 211,
+            "candidate": 211,
+            "gained": 0,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 353,
+              "reference": 211,
+              "candidate": 211,
+              "gained": 0,
+              "lost": 0
+            },
+            "selected": {
+              "total": 201,
+              "reference": 116,
+              "candidate": 116,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 26,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 67,
+              "reference": 60,
+              "candidate": 60,
+              "gained": 0,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 59,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 63,
+              "reference": 33,
+              "candidate": 33,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 24,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 13,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 13,
+              "gained": 0,
+              "lost": 0
+            },
+            "ar": {
+              "total": 65,
+              "reference": 30,
+              "candidate": 30,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 34,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {},
+          "multi_question": {
+            "requests": 48,
+            "reference": 11,
+            "candidate": 11
+          },
+          "grouped_by_text": 226,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "confidence_n": 314,
+          "brier": [
+            0.1377975122632227,
+            0.1377975122632227
+          ],
+          "accuracy_minus_brier": [
+            40.997318837371985,
+            40.997318837371985
+          ],
+          "requests": 305,
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.5913749999999998,
+              5.840437499999998
+            ],
+            [
+              2.677875,
+              5.9653208
+            ]
+          ]
+        },
+        "turkish": {
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 300,
+            "gained": 34,
+            "lost": 6
+          },
+          "actions": {
+            "all": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 300,
+              "gained": 34,
+              "lost": 6
+            },
+            "selected": {
+              "total": 286,
+              "reference": 99,
+              "candidate": 118,
+              "gained": 19,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 45,
+              "reference": 4,
+              "candidate": 12,
+              "gained": 9,
+              "lost": 1
+            },
+            "none_of_the_above": {
+              "total": 125,
+              "reference": 86,
+              "candidate": 83,
+              "gained": 2,
+              "lost": 5
+            },
+            "needs_clarification": {
+              "total": 152,
+              "reference": 83,
+              "candidate": 87,
+              "gained": 4,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 300,
+              "gained": 34,
+              "lost": 6
+            }
+          },
+          "changed": {
+            "mentions": 95
+          },
+          "multi_question": {},
+          "grouped_by_text": 607,
+          "ci95_pp": [
+            2.6359143327841847,
+            6.578947368421052
+          ],
+          "confidence_n": 516,
+          "brier": [
+            0.24317832667302303,
+            0.24903426181401414
+          ],
+          "accuracy_minus_brier": [
+            14.44185725517833,
+            19.282620330226493
+          ],
+          "requests": 608,
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.438313,
+              4.4234544499999995
+            ],
+            [
+              5.6045005,
+              7.496104449999999
+            ]
+          ]
+        },
+        "contrast": {
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 58,
+            "gained": 13,
+            "lost": 2
+          },
+          "actions": {
+            "all": {
+              "total": 120,
+              "reference": 47,
+              "candidate": 58,
+              "gained": 13,
+              "lost": 2
+            },
+            "selected": {
+              "total": 40,
+              "reference": 6,
+              "candidate": 5,
+              "gained": 1,
+              "lost": 2
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 20,
+              "candidate": 27,
+              "gained": 7,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 21,
+              "candidate": 26,
+              "gained": 5,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "en": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "fr": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "de": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "ar": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "pt": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "nl": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "it": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "ru": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "ko": {
+              "total": 6,
+              "reference": 4,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 1
+            },
+            "hi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "ur": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "vi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "pl": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "zh": {
+              "total": 6,
+              "reference": 5,
+              "candidate": 4,
+              "gained": 0,
+              "lost": 1
+            }
+          },
+          "changed": {
+            "mentions": 23
+          },
+          "multi_question": {},
+          "grouped_by_text": 120,
+          "ci95_pp": [
+            3.3333333333333335,
+            15.833333333333332
+          ],
+          "confidence_n": 120,
+          "brier": [
+            0.259557716251602,
+            0.26740487301342863
+          ],
+          "accuracy_minus_brier": [
+            13.210895041506449,
+            21.592846031990465
+          ],
+          "requests": 120,
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              2.7977084999999997,
+              3.50197675
+            ],
+            [
+              7.022062,
+              7.941631249999999
+            ]
+          ]
+        },
+        "labels": {
+          "exact": {
+            "total": 384,
+            "reference": 125,
+            "candidate": 125,
+            "gained": 0,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 384,
+              "reference": 125,
+              "candidate": 125,
+              "gained": 0,
+              "lost": 0
+            },
+            "selected": {
+              "total": 266,
+              "reference": 21,
+              "candidate": 21,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 118,
+              "reference": 104,
+              "candidate": 104,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "ar": {
+              "total": 128,
+              "reference": 35,
+              "candidate": 35,
+              "gained": 0,
+              "lost": 0
+            },
+            "en": {
+              "total": 128,
+              "reference": 37,
+              "candidate": 37,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 128,
+              "reference": 53,
+              "candidate": 53,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {},
+          "multi_question": {},
+          "grouped_by_text": 384,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "confidence_n": 384,
+          "brier": [
+            0.21948228147463042,
+            0.21948228147463042
+          ],
+          "accuracy_minus_brier": [
+            10.60385518587032,
+            10.60385518587032
+          ],
+          "requests": 384,
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              1.9001044999999999,
+              3.350074949999998
+            ],
+            [
+              1.9225835,
+              3.149384949999998
+            ]
+          ]
+        },
+        "multiple": {
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 1779,
+            "gained": 400,
+            "lost": 109
+          },
+          "actions": {
+            "all": {
+              "total": 4412,
+              "reference": 1488,
+              "candidate": 1779,
+              "gained": 400,
+              "lost": 109
+            },
+            "selected": {
+              "total": 2190,
+              "reference": 327,
+              "candidate": 457,
+              "gained": 200,
+              "lost": 70
+            },
+            "constraint_conflict": {
+              "total": 438,
+              "reference": 43,
+              "candidate": 126,
+              "gained": 90,
+              "lost": 7
+            },
+            "needs_clarification": {
+              "total": 1049,
+              "reference": 607,
+              "candidate": 684,
+              "gained": 77,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 735,
+              "reference": 511,
+              "candidate": 512,
+              "gained": 33,
+              "lost": 32
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 906,
+              "reference": 235,
+              "candidate": 294,
+              "gained": 83,
+              "lost": 24
+            },
+            "es": {
+              "total": 736,
+              "reference": 234,
+              "candidate": 282,
+              "gained": 61,
+              "lost": 13
+            },
+            "de": {
+              "total": 344,
+              "reference": 126,
+              "candidate": 147,
+              "gained": 34,
+              "lost": 13
+            },
+            "fr": {
+              "total": 658,
+              "reference": 197,
+              "candidate": 228,
+              "gained": 48,
+              "lost": 17
+            },
+            "ja": {
+              "total": 452,
+              "reference": 174,
+              "candidate": 218,
+              "gained": 51,
+              "lost": 7
+            },
+            "hi": {
+              "total": 190,
+              "reference": 65,
+              "candidate": 78,
+              "gained": 21,
+              "lost": 8
+            },
+            "ar": {
+              "total": 296,
+              "reference": 109,
+              "candidate": 133,
+              "gained": 31,
+              "lost": 7
+            },
+            "pt": {
+              "total": 96,
+              "reference": 48,
+              "candidate": 54,
+              "gained": 7,
+              "lost": 1
+            },
+            "ko": {
+              "total": 98,
+              "reference": 52,
+              "candidate": 59,
+              "gained": 10,
+              "lost": 3
+            },
+            "id": {
+              "total": 382,
+              "reference": 134,
+              "candidate": 150,
+              "gained": 22,
+              "lost": 6
+            },
+            "uk": {
+              "total": 11,
+              "reference": 4,
+              "candidate": 4,
+              "gained": 0,
+              "lost": 0
+            },
+            "zh": {
+              "total": 58,
+              "reference": 28,
+              "candidate": 29,
+              "gained": 1,
+              "lost": 0
+            },
+            "nl": {
+              "total": 62,
+              "reference": 33,
+              "candidate": 34,
+              "gained": 2,
+              "lost": 1
+            },
+            "fi": {
+              "total": 1,
+              "reference": 0,
+              "candidate": 0,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 2,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "ne": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 5,
+              "gained": 1,
+              "lost": 1
+            },
+            "bn": {
+              "total": 45,
+              "reference": 16,
+              "candidate": 24,
+              "gained": 14,
+              "lost": 6
+            },
+            "vi": {
+              "total": 33,
+              "reference": 13,
+              "candidate": 18,
+              "gained": 7,
+              "lost": 2
+            },
+            "pl": {
+              "total": 24,
+              "reference": 8,
+              "candidate": 15,
+              "gained": 7,
+              "lost": 0
+            },
+            "sw": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "it": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "sv": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "fa": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 981
+          },
+          "multi_question": {
+            "requests": 922,
+            "reference": 35,
+            "candidate": 86
+          },
+          "grouped_by_text": 3490,
+          "ci95_pp": [
+            5.662941715397841,
+            7.542918541081491
+          ],
+          "confidence_n": 4412,
+          "brier": [
+            0.22165807284106462,
+            0.22319109621543723
+          ],
+          "accuracy_minus_brier": [
+            11.560393985159298,
+            18.002739879816225
+          ],
+          "requests": 3490,
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              2.7286875,
+              5.416414549999998
+            ],
+            [
+              6.5901455,
+              12.84836045
+            ]
+          ]
+        }
+      },
+      "reader_parameters": 117770867
+    },
+    "R381": {
+      "source": "e1c1f20e23c884ed9d10e36dae6d17d17dbe1361ede30ea3f39cd12cdc1b235f",
+      "panels": {
+        "archive": {
+          "exact": {
+            "total": 281,
+            "reference": 171,
+            "candidate": 173,
+            "gained": 2,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 281,
+              "reference": 171,
+              "candidate": 173,
+              "gained": 2,
+              "lost": 0
+            },
+            "selected": {
+              "total": 165,
+              "reference": 94,
+              "candidate": 94,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 14,
+              "reference": 7,
+              "candidate": 7,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 55,
+              "reference": 46,
+              "candidate": 48,
+              "gained": 2,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 47,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 51,
+              "reference": 28,
+              "candidate": 28,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 5,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 12,
+              "reference": 6,
+              "candidate": 6,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 22,
+              "reference": 17,
+              "candidate": 18,
+              "gained": 1,
+              "lost": 0
+            },
+            "ja": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 6,
+              "gained": 1,
+              "lost": 0
+            },
+            "ar": {
+              "total": 53,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 6
+          },
+          "multi_question": {
+            "requests": 24,
+            "reference": 9,
+            "candidate": 9
+          },
+          "grouped_by_text": 178,
+          "ci95_pp": [
+            0.0,
+            1.8117588932806301
+          ],
+          "confidence_n": 263,
+          "brier": [
+            0.1255239305337309,
+            0.1259116271677256
+          ],
+          "accuracy_minus_brier": [
+            45.62251188959274,
+            46.344198499957535
+          ],
+          "requests": 257,
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.9055,
+              5.5234375
+            ],
+            [
+              2.95225,
+              6.537729
+            ]
+          ]
+        },
+        "diagnostic": {
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 77,
+            "gained": 33,
+            "lost": 2
+          },
+          "actions": {
+            "all": {
+              "total": 160,
+              "reference": 46,
+              "candidate": 77,
+              "gained": 33,
+              "lost": 2
+            },
+            "selected": {
+              "total": 40,
+              "reference": 0,
+              "candidate": 5,
+              "gained": 5,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 40,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 1
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 18,
+              "candidate": 33,
+              "gained": 15,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 26,
+              "candidate": 36,
+              "gained": 11,
+              "lost": 1
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "en": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "es": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "fr": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "de": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 4,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "ar": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 1
+            },
+            "id": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "pt": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "nl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 1
+            },
+            "zh": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "it": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "ko": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "hi": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 4,
+              "gained": 3,
+              "lost": 0
+            },
+            "bn": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ur": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "vi": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "sw": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "pl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 64
+          },
+          "multi_question": {},
+          "grouped_by_text": 160,
+          "ci95_pp": [
+            13.125,
+            26.25
+          ],
+          "confidence_n": 160,
+          "brier": [
+            0.1964262434958583,
+            0.21215848038660043
+          ],
+          "accuracy_minus_brier": [
+            9.107375650414168,
+            26.909151961339973
+          ],
+          "requests": 160,
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.5201459999999996,
+              2.9996922999999995
+            ],
+            [
+              8.468145499999999,
+              9.620233649999998
+            ]
+          ]
+        },
+        "product": {
+          "exact": {
+            "total": 353,
+            "reference": 211,
+            "candidate": 210,
+            "gained": 0,
+            "lost": 1
+          },
+          "actions": {
+            "all": {
+              "total": 353,
+              "reference": 211,
+              "candidate": 210,
+              "gained": 0,
+              "lost": 1
+            },
+            "selected": {
+              "total": 201,
+              "reference": 116,
+              "candidate": 116,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 26,
+              "reference": 11,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 1
+            },
+            "none_of_the_above": {
+              "total": 67,
+              "reference": 60,
+              "candidate": 60,
+              "gained": 0,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 59,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 63,
+              "reference": 33,
+              "candidate": 33,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 24,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 13,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 1
+            },
+            "ar": {
+              "total": 65,
+              "reference": 30,
+              "candidate": 30,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 34,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 1
+          },
+          "multi_question": {
+            "requests": 48,
+            "reference": 11,
+            "candidate": 10
+          },
+          "grouped_by_text": 226,
+          "ci95_pp": [
+            -0.8645533141210375,
+            0.0
+          ],
+          "confidence_n": 314,
+          "brier": [
+            0.1377975122632227,
+            0.13419126494671088
+          ],
+          "accuracy_minus_brier": [
+            40.997318837371985,
+            41.03947223144354
+          ],
+          "requests": 305,
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.6778329999999997,
+              5.868758799999998
+            ],
+            [
+              2.7457499999999997,
+              5.874062499999999
+            ]
+          ]
+        },
+        "turkish": {
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 323,
+            "gained": 69,
+            "lost": 18
+          },
+          "actions": {
+            "all": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 323,
+              "gained": 69,
+              "lost": 18
+            },
+            "selected": {
+              "total": 286,
+              "reference": 99,
+              "candidate": 135,
+              "gained": 40,
+              "lost": 4
+            },
+            "constraint_conflict": {
+              "total": 45,
+              "reference": 4,
+              "candidate": 14,
+              "gained": 11,
+              "lost": 1
+            },
+            "none_of_the_above": {
+              "total": 125,
+              "reference": 86,
+              "candidate": 84,
+              "gained": 7,
+              "lost": 9
+            },
+            "needs_clarification": {
+              "total": 152,
+              "reference": 83,
+              "candidate": 90,
+              "gained": 11,
+              "lost": 4
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 323,
+              "gained": 69,
+              "lost": 18
+            }
+          },
+          "changed": {
+            "mentions": 143
+          },
+          "multi_question": {},
+          "grouped_by_text": 607,
+          "ci95_pp": [
+            5.573770491803279,
+            11.202635914332784
+          ],
+          "confidence_n": 516,
+          "brier": [
+            0.24317832667302303,
+            0.24425042972499295
+          ],
+          "accuracy_minus_brier": [
+            14.44185725517833,
+            24.218367880213894
+          ],
+          "requests": 608,
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.5390625,
+              4.5645599
+            ],
+            [
+              7.1372085,
+              10.604058049999994
+            ]
+          ]
+        },
+        "contrast": {
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 72,
+            "gained": 30,
+            "lost": 5
+          },
+          "actions": {
+            "all": {
+              "total": 120,
+              "reference": 47,
+              "candidate": 72,
+              "gained": 30,
+              "lost": 5
+            },
+            "selected": {
+              "total": 40,
+              "reference": 6,
+              "candidate": 9,
+              "gained": 6,
+              "lost": 3
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 20,
+              "candidate": 32,
+              "gained": 13,
+              "lost": 1
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 21,
+              "candidate": 31,
+              "gained": 11,
+              "lost": 1
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "en": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "es": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "fr": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "de": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "ja": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "ar": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "pt": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 3,
+              "lost": 1
+            },
+            "nl": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "it": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "ru": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 6,
+              "reference": 4,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 1
+            },
+            "hi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "bn": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "ur": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "vi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 1
+            },
+            "sw": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "pl": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 1
+            },
+            "zh": {
+              "total": 6,
+              "reference": 5,
+              "candidate": 4,
+              "gained": 0,
+              "lost": 1
+            }
+          },
+          "changed": {
+            "mentions": 47
+          },
+          "multi_question": {},
+          "grouped_by_text": 120,
+          "ci95_pp": [
+            11.666666666666666,
+            30.0
+          ],
+          "confidence_n": 120,
+          "brier": [
+            0.259557716251602,
+            0.20469470606125217
+          ],
+          "accuracy_minus_brier": [
+            13.210895041506449,
+            39.53052939387481
+          ],
+          "requests": 120,
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              2.9078749999999998,
+              3.4272830499999998
+            ],
+            [
+              9.3431245,
+              10.959290249999999
+            ]
+          ]
+        },
+        "labels": {
+          "exact": {
+            "total": 384,
+            "reference": 125,
+            "candidate": 125,
+            "gained": 0,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 384,
+              "reference": 125,
+              "candidate": 125,
+              "gained": 0,
+              "lost": 0
+            },
+            "selected": {
+              "total": 266,
+              "reference": 21,
+              "candidate": 21,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 118,
+              "reference": 104,
+              "candidate": 104,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "ar": {
+              "total": 128,
+              "reference": 35,
+              "candidate": 35,
+              "gained": 0,
+              "lost": 0
+            },
+            "en": {
+              "total": 128,
+              "reference": 37,
+              "candidate": 37,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 128,
+              "reference": 53,
+              "candidate": 53,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {},
+          "multi_question": {},
+          "grouped_by_text": 384,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "confidence_n": 384,
+          "brier": [
+            0.21948228147463042,
+            0.21948228147463042
+          ],
+          "accuracy_minus_brier": [
+            10.60385518587032,
+            10.60385518587032
+          ],
+          "requests": 384,
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              1.9123545,
+              2.2060589499999996
+            ],
+            [
+              1.8962499999999998,
+              2.2280580999999997
+            ]
+          ]
+        },
+        "multiple": {
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 2118,
+            "gained": 825,
+            "lost": 195
+          },
+          "actions": {
+            "all": {
+              "total": 4412,
+              "reference": 1488,
+              "candidate": 2118,
+              "gained": 825,
+              "lost": 195
+            },
+            "selected": {
+              "total": 2190,
+              "reference": 327,
+              "candidate": 690,
+              "gained": 436,
+              "lost": 73
+            },
+            "constraint_conflict": {
+              "total": 438,
+              "reference": 43,
+              "candidate": 197,
+              "gained": 163,
+              "lost": 9
+            },
+            "needs_clarification": {
+              "total": 1049,
+              "reference": 607,
+              "candidate": 658,
+              "gained": 133,
+              "lost": 82
+            },
+            "none_of_the_above": {
+              "total": 735,
+              "reference": 511,
+              "candidate": 573,
+              "gained": 93,
+              "lost": 31
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 906,
+              "reference": 235,
+              "candidate": 388,
+              "gained": 199,
+              "lost": 46
+            },
+            "es": {
+              "total": 736,
+              "reference": 234,
+              "candidate": 326,
+              "gained": 131,
+              "lost": 39
+            },
+            "de": {
+              "total": 344,
+              "reference": 126,
+              "candidate": 183,
+              "gained": 73,
+              "lost": 16
+            },
+            "fr": {
+              "total": 658,
+              "reference": 197,
+              "candidate": 270,
+              "gained": 100,
+              "lost": 27
+            },
+            "ja": {
+              "total": 452,
+              "reference": 174,
+              "candidate": 259,
+              "gained": 95,
+              "lost": 10
+            },
+            "hi": {
+              "total": 190,
+              "reference": 65,
+              "candidate": 98,
+              "gained": 42,
+              "lost": 9
+            },
+            "ar": {
+              "total": 296,
+              "reference": 109,
+              "candidate": 151,
+              "gained": 54,
+              "lost": 12
+            },
+            "pt": {
+              "total": 96,
+              "reference": 48,
+              "candidate": 56,
+              "gained": 12,
+              "lost": 4
+            },
+            "ko": {
+              "total": 98,
+              "reference": 52,
+              "candidate": 65,
+              "gained": 19,
+              "lost": 6
+            },
+            "id": {
+              "total": 382,
+              "reference": 134,
+              "candidate": 162,
+              "gained": 44,
+              "lost": 16
+            },
+            "uk": {
+              "total": 11,
+              "reference": 4,
+              "candidate": 8,
+              "gained": 4,
+              "lost": 0
+            },
+            "zh": {
+              "total": 58,
+              "reference": 28,
+              "candidate": 30,
+              "gained": 3,
+              "lost": 1
+            },
+            "nl": {
+              "total": 62,
+              "reference": 33,
+              "candidate": 36,
+              "gained": 5,
+              "lost": 2
+            },
+            "fi": {
+              "total": 1,
+              "reference": 0,
+              "candidate": 1,
+              "gained": 1,
+              "lost": 0
+            },
+            "ru": {
+              "total": 2,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "ne": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 8,
+              "gained": 3,
+              "lost": 0
+            },
+            "bn": {
+              "total": 45,
+              "reference": 16,
+              "candidate": 29,
+              "gained": 17,
+              "lost": 4
+            },
+            "vi": {
+              "total": 33,
+              "reference": 13,
+              "candidate": 24,
+              "gained": 14,
+              "lost": 3
+            },
+            "pl": {
+              "total": 24,
+              "reference": 8,
+              "candidate": 16,
+              "gained": 8,
+              "lost": 0
+            },
+            "sw": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "it": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "sv": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "fa": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 1766
+          },
+          "multi_question": {
+            "requests": 922,
+            "reference": 35,
+            "candidate": 189
+          },
+          "grouped_by_text": 3490,
+          "ci95_pp": [
+            12.912692088340046,
+            15.652738169693253
+          ],
+          "confidence_n": 4412,
+          "brier": [
+            0.22165807284106462,
+            0.2439212604481826
+          ],
+          "accuracy_minus_brier": [
+            11.560393985159298,
+            23.613313665063934
+          ],
+          "requests": 3490,
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              2.782917,
+              5.355229349999998
+            ],
+            [
+              8.6792915,
+              18.608008299999995
+            ]
+          ]
+        }
+      },
+      "reader_parameters": 277781747
+    },
+    "R387 one": {
+      "source": "2cc87677e595fe51597b6937d9362060522c6571e28e5de17311c3de4c7216f6",
+      "panels": {
+        "archive": {
+          "exact": {
+            "total": 281,
+            "reference": 171,
+            "candidate": 173,
+            "gained": 2,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 281,
+              "reference": 171,
+              "candidate": 173,
+              "gained": 2,
+              "lost": 0
+            },
+            "selected": {
+              "total": 165,
+              "reference": 94,
+              "candidate": 94,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 14,
+              "reference": 7,
+              "candidate": 7,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 55,
+              "reference": 46,
+              "candidate": 48,
+              "gained": 2,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 47,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 51,
+              "reference": 28,
+              "candidate": 28,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 5,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 12,
+              "reference": 6,
+              "candidate": 6,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 22,
+              "reference": 17,
+              "candidate": 18,
+              "gained": 1,
+              "lost": 0
+            },
+            "ja": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 6,
+              "gained": 1,
+              "lost": 0
+            },
+            "ar": {
+              "total": 53,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 6
+          },
+          "multi_question": {
+            "requests": 24,
+            "reference": 9,
+            "candidate": 9
+          },
+          "grouped_by_text": 178,
+          "ci95_pp": [
+            0.0,
+            1.8117588932806301
+          ],
+          "confidence_n": 263,
+          "brier": [
+            0.1255239305337309,
+            0.12473623574456859
+          ],
+          "accuracy_minus_brier": [
+            45.62251188959274,
+            46.461737642273235
+          ],
+          "requests": 257,
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              3.0655419999999998,
+              6.9790005
+            ],
+            [
+              3.164875,
+              8.2511665
+            ]
+          ]
+        },
+        "diagnostic": {
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 70,
+            "gained": 25,
+            "lost": 1
+          },
+          "actions": {
+            "all": {
+              "total": 160,
+              "reference": 46,
+              "candidate": 70,
+              "gained": 25,
+              "lost": 1
+            },
+            "selected": {
+              "total": 40,
+              "reference": 0,
+              "candidate": 1,
+              "gained": 1,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 40,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 1
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 18,
+              "candidate": 30,
+              "gained": 12,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 26,
+              "candidate": 37,
+              "gained": 11,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "en": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "fr": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "de": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 4,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "ar": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 1
+            },
+            "id": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "pt": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "nl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "zh": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "it": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "ko": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "hi": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "bn": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ur": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "vi": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "sw": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "pl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 46
+          },
+          "multi_question": {},
+          "grouped_by_text": 160,
+          "ci95_pp": [
+            9.375,
+            20.625
+          ],
+          "confidence_n": 160,
+          "brier": [
+            0.1964262434958583,
+            0.19324988204998605
+          ],
+          "accuracy_minus_brier": [
+            9.107375650414168,
+            24.4250117950014
+          ],
+          "requests": 160,
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.7374374999999995,
+              3.4750318999999994
+            ],
+            [
+              8.9557295,
+              12.261849999999999
+            ]
+          ]
+        },
+        "product": {
+          "exact": {
+            "total": 353,
+            "reference": 211,
+            "candidate": 210,
+            "gained": 0,
+            "lost": 1
+          },
+          "actions": {
+            "all": {
+              "total": 353,
+              "reference": 211,
+              "candidate": 210,
+              "gained": 0,
+              "lost": 1
+            },
+            "selected": {
+              "total": 201,
+              "reference": 116,
+              "candidate": 116,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 26,
+              "reference": 11,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 1
+            },
+            "none_of_the_above": {
+              "total": 67,
+              "reference": 60,
+              "candidate": 60,
+              "gained": 0,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 59,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 63,
+              "reference": 33,
+              "candidate": 33,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 24,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 13,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 1
+            },
+            "ar": {
+              "total": 65,
+              "reference": 30,
+              "candidate": 30,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 34,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 1
+          },
+          "multi_question": {
+            "requests": 48,
+            "reference": 11,
+            "candidate": 10
+          },
+          "grouped_by_text": 226,
+          "ci95_pp": [
+            -0.8645533141210375,
+            0.0
+          ],
+          "confidence_n": 314,
+          "brier": [
+            0.1377975122632227,
+            0.13390810045070337
+          ],
+          "accuracy_minus_brier": [
+            40.997318837371985,
+            41.0677886810443
+          ],
+          "requests": 305,
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              4.084916,
+              8.148732899999999
+            ],
+            [
+              4.18825,
+              8.205570799999997
+            ]
+          ]
+        },
+        "turkish": {
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 320,
+            "gained": 61,
+            "lost": 13
+          },
+          "actions": {
+            "all": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 320,
+              "gained": 61,
+              "lost": 13
+            },
+            "selected": {
+              "total": 286,
+              "reference": 99,
+              "candidate": 135,
+              "gained": 40,
+              "lost": 4
+            },
+            "constraint_conflict": {
+              "total": 45,
+              "reference": 4,
+              "candidate": 10,
+              "gained": 7,
+              "lost": 1
+            },
+            "none_of_the_above": {
+              "total": 125,
+              "reference": 86,
+              "candidate": 89,
+              "gained": 6,
+              "lost": 3
+            },
+            "needs_clarification": {
+              "total": 152,
+              "reference": 83,
+              "candidate": 86,
+              "gained": 8,
+              "lost": 5
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 320,
+              "gained": 61,
+              "lost": 13
+            }
+          },
+          "changed": {
+            "mentions": 111
+          },
+          "multi_question": {},
+          "grouped_by_text": 607,
+          "ci95_pp": [
+            5.263157894736842,
+            10.69078947368421
+          ],
+          "confidence_n": 516,
+          "brier": [
+            0.24317832667302303,
+            0.23697281930262942
+          ],
+          "accuracy_minus_brier": [
+            14.44185725517833,
+            24.364733573613044
+          ],
+          "requests": 608,
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.6321250000000003,
+              4.701726849999999
+            ],
+            [
+              7.3924375,
+              10.735202699999997
+            ]
+          ]
+        },
+        "contrast": {
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 71,
+            "gained": 27,
+            "lost": 3
+          },
+          "actions": {
+            "all": {
+              "total": 120,
+              "reference": 47,
+              "candidate": 71,
+              "gained": 27,
+              "lost": 3
+            },
+            "selected": {
+              "total": 40,
+              "reference": 6,
+              "candidate": 6,
+              "gained": 3,
+              "lost": 3
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 20,
+              "candidate": 33,
+              "gained": 13,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 21,
+              "candidate": 32,
+              "gained": 11,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "en": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "es": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "fr": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "de": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ja": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "ar": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "pt": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 1
+            },
+            "nl": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "it": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "ru": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "ko": {
+              "total": 6,
+              "reference": 4,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 1
+            },
+            "hi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "bn": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "ur": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "vi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "sw": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "pl": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "zh": {
+              "total": 6,
+              "reference": 5,
+              "candidate": 4,
+              "gained": 0,
+              "lost": 1
+            }
+          },
+          "changed": {
+            "mentions": 42
+          },
+          "multi_question": {},
+          "grouped_by_text": 120,
+          "ci95_pp": [
+            12.5,
+            28.333333333333332
+          ],
+          "confidence_n": 120,
+          "brier": [
+            0.259557716251602,
+            0.21334081608461405
+          ],
+          "accuracy_minus_brier": [
+            13.210895041506449,
+            37.832585058205275
+          ],
+          "requests": 120,
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              2.9984374999999996,
+              4.01342535
+            ],
+            [
+              9.723416499999999,
+              13.082708649999999
+            ]
+          ]
+        },
+        "labels": {
+          "exact": {
+            "total": 384,
+            "reference": 125,
+            "candidate": 125,
+            "gained": 0,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 384,
+              "reference": 125,
+              "candidate": 125,
+              "gained": 0,
+              "lost": 0
+            },
+            "selected": {
+              "total": 266,
+              "reference": 21,
+              "candidate": 21,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 118,
+              "reference": 104,
+              "candidate": 104,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "ar": {
+              "total": 128,
+              "reference": 35,
+              "candidate": 35,
+              "gained": 0,
+              "lost": 0
+            },
+            "en": {
+              "total": 128,
+              "reference": 37,
+              "candidate": 37,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 128,
+              "reference": 53,
+              "candidate": 53,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {},
+          "multi_question": {},
+          "grouped_by_text": 384,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "confidence_n": 384,
+          "brier": [
+            0.21948228147463042,
+            0.21948228147463042
+          ],
+          "accuracy_minus_brier": [
+            10.60385518587032,
+            10.60385518587032
+          ],
+          "requests": 384,
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              1.938875,
+              2.3168151999999997
+            ],
+            [
+              1.904354,
+              2.25656875
+            ]
+          ]
+        },
+        "multiple": {
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 2061,
+            "gained": 737,
+            "lost": 164
+          },
+          "actions": {
+            "all": {
+              "total": 4412,
+              "reference": 1488,
+              "candidate": 2061,
+              "gained": 737,
+              "lost": 164
+            },
+            "selected": {
+              "total": 2190,
+              "reference": 327,
+              "candidate": 670,
+              "gained": 416,
+              "lost": 73
+            },
+            "constraint_conflict": {
+              "total": 438,
+              "reference": 43,
+              "candidate": 162,
+              "gained": 128,
+              "lost": 9
+            },
+            "needs_clarification": {
+              "total": 1049,
+              "reference": 607,
+              "candidate": 633,
+              "gained": 101,
+              "lost": 75
+            },
+            "none_of_the_above": {
+              "total": 735,
+              "reference": 511,
+              "candidate": 596,
+              "gained": 92,
+              "lost": 7
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 906,
+              "reference": 235,
+              "candidate": 369,
+              "gained": 176,
+              "lost": 42
+            },
+            "es": {
+              "total": 736,
+              "reference": 234,
+              "candidate": 323,
+              "gained": 121,
+              "lost": 32
+            },
+            "de": {
+              "total": 344,
+              "reference": 126,
+              "candidate": 171,
+              "gained": 58,
+              "lost": 13
+            },
+            "fr": {
+              "total": 658,
+              "reference": 197,
+              "candidate": 254,
+              "gained": 83,
+              "lost": 26
+            },
+            "ja": {
+              "total": 452,
+              "reference": 174,
+              "candidate": 257,
+              "gained": 91,
+              "lost": 8
+            },
+            "hi": {
+              "total": 190,
+              "reference": 65,
+              "candidate": 96,
+              "gained": 40,
+              "lost": 9
+            },
+            "ar": {
+              "total": 296,
+              "reference": 109,
+              "candidate": 148,
+              "gained": 48,
+              "lost": 9
+            },
+            "pt": {
+              "total": 96,
+              "reference": 48,
+              "candidate": 60,
+              "gained": 13,
+              "lost": 1
+            },
+            "ko": {
+              "total": 98,
+              "reference": 52,
+              "candidate": 64,
+              "gained": 18,
+              "lost": 6
+            },
+            "id": {
+              "total": 382,
+              "reference": 134,
+              "candidate": 159,
+              "gained": 37,
+              "lost": 12
+            },
+            "uk": {
+              "total": 11,
+              "reference": 4,
+              "candidate": 8,
+              "gained": 4,
+              "lost": 0
+            },
+            "zh": {
+              "total": 58,
+              "reference": 28,
+              "candidate": 31,
+              "gained": 3,
+              "lost": 0
+            },
+            "nl": {
+              "total": 62,
+              "reference": 33,
+              "candidate": 37,
+              "gained": 5,
+              "lost": 1
+            },
+            "fi": {
+              "total": 1,
+              "reference": 0,
+              "candidate": 0,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 2,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "ne": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 10,
+              "gained": 5,
+              "lost": 0
+            },
+            "bn": {
+              "total": 45,
+              "reference": 16,
+              "candidate": 32,
+              "gained": 18,
+              "lost": 2
+            },
+            "vi": {
+              "total": 33,
+              "reference": 13,
+              "candidate": 22,
+              "gained": 11,
+              "lost": 2
+            },
+            "pl": {
+              "total": 24,
+              "reference": 8,
+              "candidate": 12,
+              "gained": 5,
+              "lost": 1
+            },
+            "sw": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "it": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "sv": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "fa": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 1509
+          },
+          "multi_question": {
+            "requests": 922,
+            "reference": 35,
+            "candidate": 200
+          },
+          "grouped_by_text": 3490,
+          "ci95_pp": [
+            11.662475268334047,
+            14.289054112626278
+          ],
+          "confidence_n": 4412,
+          "brier": [
+            0.22165807284106462,
+            0.22346550526655867
+          ],
+          "accuracy_minus_brier": [
+            11.560393985159298,
+            24.366958086218034
+          ],
+          "requests": 3490,
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              2.891021,
+              5.434791299999999
+            ],
+            [
+              9.052979,
+              19.55607049999995
+            ]
+          ]
+        }
+      },
+      "reader_parameters": 277781747
+    },
+    "R387 two": {
+      "source": "7d28a00926c03f28940618a43c5ed1eef70319be57c9a2dad2fe1c092a8e21c2",
+      "panels": {
+        "archive": {
+          "exact": {
+            "total": 281,
+            "reference": 171,
+            "candidate": 173,
+            "gained": 2,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 281,
+              "reference": 171,
+              "candidate": 173,
+              "gained": 2,
+              "lost": 0
+            },
+            "selected": {
+              "total": 165,
+              "reference": 94,
+              "candidate": 94,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 14,
+              "reference": 7,
+              "candidate": 7,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 55,
+              "reference": 46,
+              "candidate": 48,
+              "gained": 2,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 47,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 51,
+              "reference": 28,
+              "candidate": 28,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 5,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 12,
+              "reference": 6,
+              "candidate": 6,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 22,
+              "reference": 17,
+              "candidate": 18,
+              "gained": 1,
+              "lost": 0
+            },
+            "ja": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 6,
+              "gained": 1,
+              "lost": 0
+            },
+            "ar": {
+              "total": 53,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 6
+          },
+          "multi_question": {
+            "requests": 24,
+            "reference": 9,
+            "candidate": 9
+          },
+          "grouped_by_text": 178,
+          "ci95_pp": [
+            0.0,
+            1.8117588932806301
+          ],
+          "confidence_n": 263,
+          "brier": [
+            0.1255239305337309,
+            0.12438994647558735
+          ],
+          "accuracy_minus_brier": [
+            45.62251188959274,
+            46.49636656917136
+          ],
+          "requests": 257,
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.814167,
+              5.8120625
+            ],
+            [
+              2.873125,
+              6.633312999999999
+            ]
+          ]
+        },
+        "diagnostic": {
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 86,
+            "gained": 41,
+            "lost": 1
+          },
+          "actions": {
+            "all": {
+              "total": 160,
+              "reference": 46,
+              "candidate": 86,
+              "gained": 41,
+              "lost": 1
+            },
+            "selected": {
+              "total": 40,
+              "reference": 0,
+              "candidate": 7,
+              "gained": 7,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 40,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 18,
+              "candidate": 36,
+              "gained": 19,
+              "lost": 1
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 26,
+              "candidate": 38,
+              "gained": 12,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "en": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "es": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "fr": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 4,
+              "gained": 3,
+              "lost": 0
+            },
+            "de": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 4,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "ar": {
+              "total": 8,
+              "reference": 4,
+              "candidate": 6,
+              "gained": 2,
+              "lost": 0
+            },
+            "id": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "pt": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 1
+            },
+            "nl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "zh": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "it": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "ru": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "ko": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "hi": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 5,
+              "gained": 4,
+              "lost": 0
+            },
+            "bn": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "ur": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 1,
+              "lost": 0
+            },
+            "vi": {
+              "total": 8,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "sw": {
+              "total": 8,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "pl": {
+              "total": 8,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 79
+          },
+          "multi_question": {},
+          "grouped_by_text": 160,
+          "ci95_pp": [
+            18.125,
+            31.874999999999996
+          ],
+          "confidence_n": 160,
+          "brier": [
+            0.1964262434958583,
+            0.19242256528773605
+          ],
+          "accuracy_minus_brier": [
+            9.107375650414168,
+            34.50774347122644
+          ],
+          "requests": 160,
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.609896,
+              3.1383704999999997
+            ],
+            [
+              12.7665835,
+              15.379064249999997
+            ]
+          ]
+        },
+        "product": {
+          "exact": {
+            "total": 353,
+            "reference": 211,
+            "candidate": 210,
+            "gained": 0,
+            "lost": 1
+          },
+          "actions": {
+            "all": {
+              "total": 353,
+              "reference": 211,
+              "candidate": 210,
+              "gained": 0,
+              "lost": 1
+            },
+            "selected": {
+              "total": 201,
+              "reference": 116,
+              "candidate": 116,
+              "gained": 0,
+              "lost": 0
+            },
+            "needs_clarification": {
+              "total": 26,
+              "reference": 11,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 1
+            },
+            "none_of_the_above": {
+              "total": 67,
+              "reference": 60,
+              "candidate": 60,
+              "gained": 0,
+              "lost": 0
+            },
+            "constraint_conflict": {
+              "total": 59,
+              "reference": 24,
+              "candidate": 24,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 63,
+              "reference": 33,
+              "candidate": 33,
+              "gained": 0,
+              "lost": 0
+            },
+            "tr": {
+              "total": 24,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "fr": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 13,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 30,
+              "reference": 11,
+              "candidate": 11,
+              "gained": 0,
+              "lost": 0
+            },
+            "ja": {
+              "total": 24,
+              "reference": 13,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 1
+            },
+            "ar": {
+              "total": 65,
+              "reference": 30,
+              "candidate": 30,
+              "gained": 0,
+              "lost": 0
+            },
+            "id": {
+              "total": 34,
+              "reference": 23,
+              "candidate": 23,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 16,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "fi": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            },
+            "ko": {
+              "total": 10,
+              "reference": 10,
+              "candidate": 10,
+              "gained": 0,
+              "lost": 0
+            },
+            "ru": {
+              "total": 16,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "sw": {
+              "total": 15,
+              "reference": 12,
+              "candidate": 12,
+              "gained": 0,
+              "lost": 0
+            },
+            "te": {
+              "total": 16,
+              "reference": 16,
+              "candidate": 16,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 1
+          },
+          "multi_question": {
+            "requests": 48,
+            "reference": 11,
+            "candidate": 10
+          },
+          "grouped_by_text": 226,
+          "ci95_pp": [
+            -0.8645533141210375,
+            0.0
+          ],
+          "confidence_n": 314,
+          "brier": [
+            0.1377975122632227,
+            0.13395372098722222
+          ],
+          "accuracy_minus_brier": [
+            40.997318837371985,
+            41.0632266273924
+          ],
+          "requests": 305,
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.6277909999999998,
+              5.316662599999996
+            ],
+            [
+              2.6595,
+              5.458320599999997
+            ]
+          ]
+        },
+        "turkish": {
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 334,
+            "gained": 81,
+            "lost": 19
+          },
+          "actions": {
+            "all": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 334,
+              "gained": 81,
+              "lost": 19
+            },
+            "selected": {
+              "total": 286,
+              "reference": 99,
+              "candidate": 147,
+              "gained": 51,
+              "lost": 3
+            },
+            "constraint_conflict": {
+              "total": 45,
+              "reference": 4,
+              "candidate": 19,
+              "gained": 16,
+              "lost": 1
+            },
+            "none_of_the_above": {
+              "total": 125,
+              "reference": 86,
+              "candidate": 79,
+              "gained": 4,
+              "lost": 11
+            },
+            "needs_clarification": {
+              "total": 152,
+              "reference": 83,
+              "candidate": 89,
+              "gained": 10,
+              "lost": 4
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 608,
+              "reference": 272,
+              "candidate": 334,
+              "gained": 81,
+              "lost": 19
+            }
+          },
+          "changed": {
+            "mentions": 166
+          },
+          "multi_question": {},
+          "grouped_by_text": 607,
+          "ci95_pp": [
+            7.236842105263158,
+            13.464696223316913
+          ],
+          "confidence_n": 516,
+          "brier": [
+            0.24317832667302303,
+            0.2534734357197377
+          ],
+          "accuracy_minus_brier": [
+            14.44185725517833,
+            25.42785022647585
+          ],
+          "requests": 608,
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "reference_error": 0.0,
+          "repeats": 3,
+          "p50_p95_ms": [
+            [
+              2.469583,
+              4.4623607
+            ],
+            [
+              10.4578125,
+              14.763318699999997
+            ]
+          ]
+        },
+        "contrast": {
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 74,
+            "gained": 34,
+            "lost": 7
+          },
+          "actions": {
+            "all": {
+              "total": 120,
+              "reference": 47,
+              "candidate": 74,
+              "gained": 34,
+              "lost": 7
+            },
+            "selected": {
+              "total": 40,
+              "reference": 6,
+              "candidate": 10,
+              "gained": 6,
+              "lost": 2
+            },
+            "none_of_the_above": {
+              "total": 40,
+              "reference": 20,
+              "candidate": 32,
+              "gained": 15,
+              "lost": 3
+            },
+            "needs_clarification": {
+              "total": 40,
+              "reference": 21,
+              "candidate": 32,
+              "gained": 13,
+              "lost": 2
+            }
+          },
+          "languages": {
+            "tr": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 4,
+              "gained": 3,
+              "lost": 0
+            },
+            "en": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "es": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 3,
+              "gained": 2,
+              "lost": 0
+            },
+            "fr": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "de": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 0
+            },
+            "ja": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "ar": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 1,
+              "lost": 1
+            },
+            "id": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 0
+            },
+            "pt": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "nl": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 6,
+              "gained": 4,
+              "lost": 0
+            },
+            "it": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 1
+            },
+            "ru": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 0
+            },
+            "ko": {
+              "total": 6,
+              "reference": 4,
+              "candidate": 5,
+              "gained": 2,
+              "lost": 1
+            },
+            "hi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "bn": {
+              "total": 6,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "ur": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 5,
+              "gained": 3,
+              "lost": 0
+            },
+            "vi": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 1
+            },
+            "sw": {
+              "total": 6,
+              "reference": 2,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 0
+            },
+            "pl": {
+              "total": 6,
+              "reference": 3,
+              "candidate": 4,
+              "gained": 2,
+              "lost": 1
+            },
+            "zh": {
+              "total": 6,
+              "reference": 5,
+              "candidate": 3,
+              "gained": 0,
+              "lost": 2
+            }
+          },
+          "changed": {
+            "mentions": 53
+          },
+          "multi_question": {},
+          "grouped_by_text": 120,
+          "ci95_pp": [
+            12.5,
+            32.5
+          ],
+          "confidence_n": 120,
+          "brier": [
+            0.259557716251602,
+            0.20238566326847654
+          ],
+          "accuracy_minus_brier": [
+            13.210895041506449,
+            41.42810033981906
+          ],
+          "requests": 120,
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              2.7920415,
+              3.5988958499999995
+            ],
+            [
+              13.2200625,
+              18.223143149999995
+            ]
+          ]
+        },
+        "labels": {
+          "exact": {
+            "total": 384,
+            "reference": 125,
+            "candidate": 125,
+            "gained": 0,
+            "lost": 0
+          },
+          "actions": {
+            "all": {
+              "total": 384,
+              "reference": 125,
+              "candidate": 125,
+              "gained": 0,
+              "lost": 0
+            },
+            "selected": {
+              "total": 266,
+              "reference": 21,
+              "candidate": 21,
+              "gained": 0,
+              "lost": 0
+            },
+            "none_of_the_above": {
+              "total": 118,
+              "reference": 104,
+              "candidate": 104,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "languages": {
+            "ar": {
+              "total": 128,
+              "reference": 35,
+              "candidate": 35,
+              "gained": 0,
+              "lost": 0
+            },
+            "en": {
+              "total": 128,
+              "reference": 37,
+              "candidate": 37,
+              "gained": 0,
+              "lost": 0
+            },
+            "es": {
+              "total": 128,
+              "reference": 53,
+              "candidate": 53,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {},
+          "multi_question": {},
+          "grouped_by_text": 384,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "confidence_n": 384,
+          "brier": [
+            0.21948228147463042,
+            0.21948228147463042
+          ],
+          "accuracy_minus_brier": [
+            10.60385518587032,
+            10.60385518587032
+          ],
+          "requests": 384,
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              1.9466665,
+              3.332718699999999
+            ],
+            [
+              1.9430209999999999,
+              3.5546277499999963
+            ]
+          ]
+        },
+        "multiple": {
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 2181,
+            "gained": 885,
+            "lost": 192
+          },
+          "actions": {
+            "all": {
+              "total": 4412,
+              "reference": 1488,
+              "candidate": 2181,
+              "gained": 885,
+              "lost": 192
+            },
+            "selected": {
+              "total": 2190,
+              "reference": 327,
+              "candidate": 738,
+              "gained": 486,
+              "lost": 75
+            },
+            "constraint_conflict": {
+              "total": 438,
+              "reference": 43,
+              "candidate": 223,
+              "gained": 187,
+              "lost": 7
+            },
+            "needs_clarification": {
+              "total": 1049,
+              "reference": 607,
+              "candidate": 686,
+              "gained": 141,
+              "lost": 62
+            },
+            "none_of_the_above": {
+              "total": 735,
+              "reference": 511,
+              "candidate": 534,
+              "gained": 71,
+              "lost": 48
+            }
+          },
+          "languages": {
+            "en": {
+              "total": 906,
+              "reference": 235,
+              "candidate": 393,
+              "gained": 203,
+              "lost": 45
+            },
+            "es": {
+              "total": 736,
+              "reference": 234,
+              "candidate": 341,
+              "gained": 144,
+              "lost": 37
+            },
+            "de": {
+              "total": 344,
+              "reference": 126,
+              "candidate": 183,
+              "gained": 75,
+              "lost": 18
+            },
+            "fr": {
+              "total": 658,
+              "reference": 197,
+              "candidate": 273,
+              "gained": 103,
+              "lost": 27
+            },
+            "ja": {
+              "total": 452,
+              "reference": 174,
+              "candidate": 275,
+              "gained": 109,
+              "lost": 8
+            },
+            "hi": {
+              "total": 190,
+              "reference": 65,
+              "candidate": 105,
+              "gained": 51,
+              "lost": 11
+            },
+            "ar": {
+              "total": 296,
+              "reference": 109,
+              "candidate": 157,
+              "gained": 60,
+              "lost": 12
+            },
+            "pt": {
+              "total": 96,
+              "reference": 48,
+              "candidate": 60,
+              "gained": 14,
+              "lost": 2
+            },
+            "ko": {
+              "total": 98,
+              "reference": 52,
+              "candidate": 70,
+              "gained": 22,
+              "lost": 4
+            },
+            "id": {
+              "total": 382,
+              "reference": 134,
+              "candidate": 162,
+              "gained": 46,
+              "lost": 18
+            },
+            "uk": {
+              "total": 11,
+              "reference": 4,
+              "candidate": 7,
+              "gained": 3,
+              "lost": 0
+            },
+            "zh": {
+              "total": 58,
+              "reference": 28,
+              "candidate": 30,
+              "gained": 2,
+              "lost": 0
+            },
+            "nl": {
+              "total": 62,
+              "reference": 33,
+              "candidate": 41,
+              "gained": 9,
+              "lost": 1
+            },
+            "fi": {
+              "total": 1,
+              "reference": 0,
+              "candidate": 1,
+              "gained": 1,
+              "lost": 0
+            },
+            "ru": {
+              "total": 2,
+              "reference": 1,
+              "candidate": 2,
+              "gained": 1,
+              "lost": 0
+            },
+            "ne": {
+              "total": 12,
+              "reference": 5,
+              "candidate": 11,
+              "gained": 6,
+              "lost": 0
+            },
+            "bn": {
+              "total": 45,
+              "reference": 16,
+              "candidate": 25,
+              "gained": 14,
+              "lost": 5
+            },
+            "vi": {
+              "total": 33,
+              "reference": 13,
+              "candidate": 23,
+              "gained": 13,
+              "lost": 3
+            },
+            "pl": {
+              "total": 24,
+              "reference": 8,
+              "candidate": 16,
+              "gained": 9,
+              "lost": 1
+            },
+            "sw": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            },
+            "it": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "sv": {
+              "total": 1,
+              "reference": 1,
+              "candidate": 1,
+              "gained": 0,
+              "lost": 0
+            },
+            "fa": {
+              "total": 2,
+              "reference": 2,
+              "candidate": 2,
+              "gained": 0,
+              "lost": 0
+            }
+          },
+          "changed": {
+            "mentions": 1830
+          },
+          "multi_question": {
+            "requests": 922,
+            "reference": 35,
+            "candidate": 203
+          },
+          "grouped_by_text": 3490,
+          "ci95_pp": [
+            14.350296340931246,
+            17.08905146050131
+          ],
+          "confidence_n": 4412,
+          "brier": [
+            0.22165807284106462,
+            0.2460315883378898
+          ],
+          "accuracy_minus_brier": [
+            11.560393985159298,
+            24.830204720154867
+          ],
+          "requests": 3490,
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "reference_error": 0.0,
+          "repeats": 1,
+          "p50_p95_ms": [
+            [
+              2.7897914999999998,
+              5.3212917
+            ],
+            [
+              12.771999999999998,
+              26.019510449999977
+            ]
+          ]
+        }
+      },
+      "reader_parameters": 395552614
+    }
+  },
+  "diagnostic_comparisons": {
+    "R387 one": {
+      "n": 160,
+      "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+      "local_exact": 70,
+      "status": {
+        "selected": 1,
+        "constraint_conflict": 2,
+        "needs_clarification": 30,
+        "none_of_the_above": 37
+      },
+      "local_brier": 0.1932498820499862,
+      "p50_p95_ms": [
+        8.9557295,
+        12.261849999999999
+      ],
+      "providers": {
+        "jev": {
+          "exact": 80,
+          "actions": {
+            "selected": 27,
+            "constraint_conflict": 29,
+            "needs_clarification": 2,
+            "none_of_the_above": 22
+          },
+          "local_minus_rival": {
+            "distinct_texts": 160,
+            "net": -10,
+            "gained": 47,
+            "lost": 57,
+            "bootstrap_seed": 374205,
+            "draws": 20000,
+            "interval_pp": [
+              -18.75,
+              6.25
+            ]
+          },
+          "p50_p95_ms": [
+            449.1843335,
+            678.63779855
+          ],
+          "usd": 0.00469749,
+          "model": "typesafe/jev-1.14-20261014"
+        },
+        "ultra": {
+          "exact": 94,
+          "actions": {
+            "selected": 28,
+            "constraint_conflict": 23,
+            "needs_clarification": 8,
+            "none_of_the_above": 35
+          },
+          "local_minus_rival": {
+            "distinct_texts": 160,
+            "net": -24,
+            "gained": 31,
+            "lost": 55,
+            "bootstrap_seed": 374205,
+            "draws": 20000,
+            "interval_pp": [
+              -26.25,
+              -3.75
+            ]
+          },
+          "p50_p95_ms": [
+            522.8736455000001,
+            555.1690937499998
+          ],
+          "usd": 0.002665446,
+          "model": "liquid/d1.3-ultra-20261130"
+        },
+        "laya": {
+          "exact": 41,
+          "actions": {
+            "selected": 7,
+            "constraint_conflict": 5,
+            "needs_clarification": 2,
+            "none_of_the_above": 27
+          },
+          "local_minus_rival": {
+            "distinct_texts": 160,
+            "net": 29,
+            "gained": 43,
+            "lost": 14,
+            "bootstrap_seed": 374205,
+            "draws": 20000,
+            "interval_pp": [
+              9.375,
+              26.875
+            ]
+          }
+        }
+      },
+      "calls": 0
+    },
+    "R387 two": {
+      "n": 160,
+      "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+      "local_exact": 86,
+      "status": {
+        "selected": 7,
+        "constraint_conflict": 5,
+        "needs_clarification": 36,
+        "none_of_the_above": 38
+      },
+      "local_brier": 0.19242256528773616,
+      "p50_p95_ms": [
+        12.7665835,
+        15.379064249999997
+      ],
+      "providers": {
+        "jev": {
+          "exact": 80,
+          "actions": {
+            "selected": 27,
+            "constraint_conflict": 29,
+            "needs_clarification": 2,
+            "none_of_the_above": 22
+          },
+          "local_minus_rival": {
+            "distinct_texts": 160,
+            "net": 6,
+            "gained": 54,
+            "lost": 48,
+            "bootstrap_seed": 374205,
+            "draws": 20000,
+            "interval_pp": [
+              -8.75,
+              16.25
+            ]
+          },
+          "p50_p95_ms": [
+            449.1843335,
+            678.63779855
+          ],
+          "usd": 0.00469749,
+          "model": "typesafe/jev-1.14-20261014"
+        },
+        "ultra": {
+          "exact": 94,
+          "actions": {
+            "selected": 28,
+            "constraint_conflict": 23,
+            "needs_clarification": 8,
+            "none_of_the_above": 35
+          },
+          "local_minus_rival": {
+            "distinct_texts": 160,
+            "net": -8,
+            "gained": 37,
+            "lost": 45,
+            "bootstrap_seed": 374205,
+            "draws": 20000,
+            "interval_pp": [
+              -16.25,
+              6.25
+            ]
+          },
+          "p50_p95_ms": [
+            522.8736455000001,
+            555.1690937499998
+          ],
+          "usd": 0.002665446,
+          "model": "liquid/d1.3-ultra-20261130"
+        },
+        "laya": {
+          "exact": 41,
+          "actions": {
+            "selected": 7,
+            "constraint_conflict": 5,
+            "needs_clarification": 2,
+            "none_of_the_above": 27
+          },
+          "local_minus_rival": {
+            "distinct_texts": 160,
+            "net": 45,
+            "gained": 56,
+            "lost": 11,
+            "bootstrap_seed": 374205,
+            "draws": 20000,
+            "interval_pp": [
+              19.375,
+              36.875
+            ]
+          }
+        }
+      },
+      "calls": 0
+    }
+  },
+  "development": {
+    "previous": {
+      "old": {
+        "n": 215,
+        "exact": 133,
+        "groups": {
+          "supported": [
+            41,
+            111
+          ],
+          "none": [
+            26,
+            29
+          ],
+          "pending": [
+            66,
+            75
+          ]
+        },
+        "macro": 0.7153070311691002,
+        "nll": 1.6328879594802856,
+        "brier": 0.24304211139678955
+      },
+      "new": {
+        "n": 160,
+        "exact": 54,
+        "groups": {
+          "supported": [
+            5,
+            80
+          ],
+          "none": [
+            25,
+            40
+          ],
+          "pending": [
+            24,
+            40
+          ]
+        },
+        "macro": 0.4291666666666667,
+        "nll": 5.572894096374512,
+        "brier": 0.4242628216743469
+      },
+      "exact": 187,
+      "nll": 3.313957691192627,
+      "score": 0.5393036238323327
+    },
+    "variants": 1368,
+    "r387": {
+      "overall": {
+        "rank": [
+          true,
+          0.6730110603683652,
+          272,
+          -1.0688049793243408
+        ],
+        "full": {
+          "old": {
+            "n": 215,
+            "exact": 183,
+            "groups": {
+              "supported": [
+                89,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                68,
+                75
+              ]
+            },
+            "macro": 0.8683400642021332,
+            "nll": 0.5021469593048096,
+            "brier": 0.08960622549057007
+          },
+          "new": {
+            "n": 160,
+            "exact": 89,
+            "groups": {
+              "supported": [
+                14,
+                80
+              ],
+              "none": [
+                38,
+                40
+              ],
+              "pending": [
+                37,
+                40
+              ]
+            },
+            "macro": 0.6833333333333332,
+            "nll": 1.7592378854751587,
+            "brier": 0.20271964371204376
+          },
+          "exact": 272,
+          "nll": 1.0385057926177979,
+          "score": 0.7545965685212077
+        },
+        "cv": {
+          "old": {
+            "n": 215,
+            "exact": 183,
+            "groups": {
+              "supported": [
+                89,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                68,
+                75
+              ]
+            },
+            "macro": 0.8683400642021332,
+            "nll": 0.5203260183334351,
+            "brier": 0.09290182590484619
+          },
+          "new": {
+            "n": 160,
+            "exact": 89,
+            "groups": {
+              "supported": [
+                14,
+                80
+              ],
+              "none": [
+                38,
+                40
+              ],
+              "pending": [
+                37,
+                40
+              ]
+            },
+            "macro": 0.6833333333333332,
+            "nll": 1.805823564529419,
+            "brier": 0.20747821033000946
+          },
+          "exact": 272,
+          "nll": 1.0688049793243408,
+          "score": 0.7545965685212077
+        },
+        "checks": [
+          {
+            "net_positive": true,
+            "old_retained": true,
+            "new_retained": true,
+            "supported": true,
+            "pending": true,
+            "none": true,
+            "old_none": true,
+            "old_supported": true,
+            "old_pending": true,
+            "new_none": true,
+            "new_supported": true,
+            "new_pending": true,
+            "total": true,
+            "nll": true,
+            "brier": true,
+            "support": true
+          },
+          {
+            "net_positive": true,
+            "old_retained": true,
+            "new_retained": true,
+            "supported": true,
+            "pending": true,
+            "none": true,
+            "old_none": true,
+            "old_supported": true,
+            "old_pending": true,
+            "new_none": true,
+            "new_supported": true,
+            "new_pending": true,
+            "total": true,
+            "nll": true,
+            "brier": true,
+            "support": true
+          }
+        ],
+        "scheme": "cohort",
+        "adjust": true,
+        "protect": "off",
+        "legacy": true
+      },
+      "n1": {
+        "rank": [
+          true,
+          0.6133644771983364,
+          248,
+          -1.2597306966781616
+        ],
+        "full": {
+          "old": {
+            "n": 215,
+            "exact": 167,
+            "groups": {
+              "supported": [
+                75,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.8174091332712022,
+            "nll": 0.7092024087905884,
+            "brier": 0.11675851792097092
+          },
+          "new": {
+            "n": 160,
+            "exact": 83,
+            "groups": {
+              "supported": [
+                14,
+                80
+              ],
+              "none": [
+                36,
+                40
+              ],
+              "pending": [
+                33,
+                40
+              ]
+            },
+            "macro": 0.6333333333333333,
+            "nll": 1.9400157928466797,
+            "brier": 0.21875278651714325
+          },
+          "exact": 250,
+          "nll": 1.2343494892120361,
+          "score": 0.6981278172117587
+        },
+        "cv": {
+          "old": {
+            "n": 215,
+            "exact": 168,
+            "groups": {
+              "supported": [
+                75,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                67,
+                75
+              ]
+            },
+            "macro": 0.8218535777156467,
+            "nll": 0.7088936567306519,
+            "brier": 0.1187513992190361
+          },
+          "new": {
+            "n": 160,
+            "exact": 80,
+            "groups": {
+              "supported": [
+                12,
+                80
+              ],
+              "none": [
+                36,
+                40
+              ],
+              "pending": [
+                32,
+                40
+              ]
+            },
+            "macro": 0.6166666666666667,
+            "nll": 1.999917984008789,
+            "brier": 0.22036990523338318
+          },
+          "exact": 248,
+          "nll": 1.2597306966781616,
+          "score": 0.6936667707001307
+        },
+        "checks": [
+          {
+            "net_positive": true,
+            "old_retained": true,
+            "new_retained": true,
+            "supported": true,
+            "pending": true,
+            "none": true,
+            "old_none": true,
+            "old_supported": true,
+            "old_pending": true,
+            "new_none": true,
+            "new_supported": true,
+            "new_pending": true,
+            "total": true,
+            "nll": true,
+            "brier": true,
+            "support": true
+          },
+          {
+            "net_positive": true,
+            "old_retained": true,
+            "new_retained": true,
+            "supported": true,
+            "pending": true,
+            "none": true,
+            "old_none": true,
+            "old_supported": true,
+            "old_pending": true,
+            "new_none": true,
+            "new_supported": true,
+            "new_pending": true,
+            "total": true,
+            "nll": true,
+            "brier": true,
+            "support": true
+          }
+        ],
+        "scheme": "cohort",
+        "adjust": true,
+        "protect": "empty",
+        "legacy": true
+      }
+    }
+  },
+  "source_study": {
+    "arms": {
+      "both": {
+        "score": {
+          "old": {
+            "n": 215,
+            "exact": 165,
+            "groups": {
+              "supported": [
+                77,
+                111
+              ],
+              "none": [
+                23,
+                29
+              ],
+              "pending": [
+                65,
+                75
+              ]
+            },
+            "macro": 0.7844879362120741,
+            "nll": 0.6755706071853638,
+            "brier": 0.13111552596092224
+          },
+          "new": {
+            "n": 160,
+            "exact": 78,
+            "groups": {
+              "supported": [
+                13,
+                80
+              ],
+              "none": [
+                30,
+                40
+              ],
+              "pending": [
+                35,
+                40
+              ]
+            },
+            "macro": 0.5958333333333333,
+            "nll": 2.43495512008667,
+            "brier": 0.2551332414150238
+          },
+          "exact": 243,
+          "nll": 1.426241159439087,
+          "score": 0.6742114588525976,
+          "brier": 0.1840297430753708
+        },
+        "decisions": "6fbc2f582bc79b596101f4211f0ac9930eaa7330437bbaa6f7e48edf8819fba3",
+        "epochs": [
+          "1c18533a784f1a5660bdc1e36eea4c6b54c3601a8d2858d6b76a52aee8d554a9",
+          "087fcdb71b006f281af565071e309853507557427d1601ec617947ff46f4ef2d",
+          "dc6cd8af18b95f4bb66b1e993b4b00070c6907065a4f77e8648f551fdfa144ef",
+          "29b78b3e7723999f3a9fed4fbd396e411b7cf1aa8832a8ddfade719b9fa99a59",
+          "ee318cfa8b925bbdfbe74e6269d1d9bc411fb3a660e5281a6844e8f81af582d0",
+          "09ca16769fe6d8095fe112333040ffc1e1d44b53ef2e7c26a665263d1e785952",
+          "55e7219761e9be42360d2c49322ed4c2ac7ed08799b950d390c4fbf3559c957f",
+          "733604f3615528b3403265d2c46a27d35df5c65ffeb810672ff834dbca50b723"
+        ],
+        "rows": 375
+      },
+      "r347": {
+        "score": {
+          "old": {
+            "n": 215,
+            "exact": 168,
+            "groups": {
+              "supported": [
+                77,
+                111
+              ],
+              "none": [
+                22,
+                29
+              ],
+              "pending": [
+                69,
+                75
+              ]
+            },
+            "macro": 0.7907714611162887,
+            "nll": 0.6610321998596191,
+            "brier": 0.13545386493206024
+          },
+          "new": {
+            "n": 160,
+            "exact": 85,
+            "groups": {
+              "supported": [
+                14,
+                80
+              ],
+              "none": [
+                35,
+                40
+              ],
+              "pending": [
+                36,
+                40
+              ]
+            },
+            "macro": 0.65,
+            "nll": 2.533921003341675,
+            "brier": 0.27580949664115906
+          },
+          "exact": 253,
+          "nll": 1.4601315259933472,
+          "score": 0.6999311928809322,
+          "brier": 0.19533894956111908
+        },
+        "decisions": "a70ea4e7958c16847d150bc55e3e616180c68b7cbd4da2ea80726130e3668008",
+        "epochs": [
+          "2f9df4c2acf50dd9d5e93b69c5cf64de7afe7269e55bac5abf1acb80691defca",
+          "443b6cf44b6a4a96c52b75dca6b379b1c73894573dfd66239d28abcad88503b5",
+          "e22c3c035d51892f1613cd6ca21f09f61ec17cc4d4ec5d68058f56671eaecddb",
+          "20a68c9faa47d7602795b0ce9cdc4c8a83e2b5c4d86fd84eabdf56d5b68d0c93",
+          "9b1f1001455f3307ccab50759070c34db4591ca4a2c37eb9c9e91a7cc62b59bd",
+          "fbf15178b6f0693907b1a3079b18a78cfd67ddc690be3a2373043db66ec76da8",
+          "22e4b215f392f1a5d833f534ee1752146a0f77509071d4ab0881bb9be6ee016e",
+          "7050113ec1cb1eab7296af1757732c550825cccf9700158e1aac0911834ade8b"
+        ],
+        "rows": 375
+      },
+      "r360": {
+        "score": {
+          "old": {
+            "n": 215,
+            "exact": 170,
+            "groups": {
+              "supported": [
+                77,
+                111
+              ],
+              "none": [
+                23,
+                29
+              ],
+              "pending": [
+                70,
+                75
+              ]
+            },
+            "macro": 0.8067101584342963,
+            "nll": 0.6726353168487549,
+            "brier": 0.1187405064702034
+          },
+          "new": {
+            "n": 160,
+            "exact": 64,
+            "groups": {
+              "supported": [
+                11,
+                80
+              ],
+              "none": [
+                23,
+                40
+              ],
+              "pending": [
+                30,
+                40
+              ]
+            },
+            "macro": 0.4875,
+            "nll": 2.7371554374694824,
+            "brier": 0.2818828523159027
+          },
+          "exact": 234,
+          "nll": 1.5534974336624146,
+          "score": 0.650031226294458,
+          "brier": 0.1883479207754135
+        },
+        "decisions": "5382dbde6858ecb02255f3a521f8aeb1d846c7bd685e22392c37d1201663b14b",
+        "epochs": [
+          "c403224c63684890c5de48a648d194d9d1956b9ef7d73515c7dc077cabb52ae2",
+          "866cc3c9d3891a09e6ffd223f490a6e019a84d2b740b5b833521c530afaccb5a",
+          "d74e0371c3c2fa7628eac94f960322ebbe32fc118d2ee30302385e500da79135",
+          "33db9e39715ab89a8054e6ec101f3499af58e4b52abd050bb2bfaa76da2be7f5",
+          "ae9372f9fd564b9607c4232cfd2ad3dcef6beb90f214e2f3928cd4878ecdaf06",
+          "9be0c73c772bc1e481876a1e308b957b6e251d52b75fe2daca504f23b44699ac",
+          "9802277436723ab9c850fc881b6d8989f3e8bb9bb12d6544581956636790940b",
+          "6c1e5bbfd54978e5e20c43ea394caf319e8d111c692878cade227d5a1cd26369"
+        ],
+        "rows": 375
+      },
+      "legacy": {
+        "score": {
+          "old": {
+            "n": 215,
+            "exact": 174,
+            "groups": {
+              "supported": [
+                79,
+                111
+              ],
+              "none": [
+                24,
+                29
+              ],
+              "pending": [
+                71,
+                75
+              ]
+            },
+            "macro": 0.8286548617583099,
+            "nll": 0.6442304849624634,
+            "brier": 0.1156289353966713
+          },
+          "new": {
+            "n": 160,
+            "exact": 76,
+            "groups": {
+              "supported": [
+                14,
+                80
+              ],
+              "none": [
+                29,
+                40
+              ],
+              "pending": [
+                33,
+                40
+              ]
+            },
+            "macro": 0.575,
+            "nll": 2.7675247192382812,
+            "brier": 0.28888049721717834
+          },
+          "exact": 250,
+          "nll": 1.5501692295074463,
+          "score": 0.6936454279459894,
+          "brier": 0.18954959511756897
+        },
+        "decisions": "6f9f046ead6da2ba16bf6fad08af3f576cb8a4f2861062fbc352b8d3a56929da",
+        "epochs": [
+          "59368c8cb91a44d54c1624049a92785ed05bc2e36550e71532b5f1b7b4626b2c",
+          "eda151a1f7eda7ad59dd87eb68ce1c4860496b7225767b98625a9b58ddbbd4ba",
+          "7b1e01cd83a2e77f1e65fea01fe85d40ce9504979da78877216d065fc10eea31",
+          "0adcb6328785e091e7cab92841824c45340f14a2d63d39b69e989ece669d025b",
+          "5ae2eb0db84f007ab33b35d9af8c631e8a0e7da601c614ca8042ad427a5fb895",
+          "5911b6ead6951293c910cf5e39d3f95eedd7ad5b9d9430930f89af3fccd66ef6",
+          "8c914207ff6c2320797169d9e71b4818b4779bd7b0e4e94de00034c9a821147b",
+          "bd1d7e6958c2f0a2d4d851798448867319d4e4d63d5390264f8f6b4393602791"
+        ],
+        "rows": 375
+      }
+    },
+    "effects": {
+      "r347": {
+        "contrasts": [
+          {
+            "left": "legacy",
+            "right": "r347",
+            "new": 9,
+            "old": -6,
+            "total": 3,
+            "nll": -0.09003770351409912,
+            "brier": 0.00578935444355011,
+            "paired": {
+              "distinct_texts": 320,
+              "net": 3,
+              "gained": 21,
+              "lost": 18,
+              "bootstrap_seed": 374205,
+              "draws": 20000,
+              "interval_pp": [
+                -2.4324324324324325,
+                4.143646408839778
+              ]
+            }
+          },
+          {
+            "left": "r360",
+            "right": "both",
+            "new": 14,
+            "old": -5,
+            "total": 9,
+            "nll": -0.12725627422332764,
+            "brier": -0.004318177700042725,
+            "paired": {
+              "distinct_texts": 320,
+              "net": 9,
+              "gained": 32,
+              "lost": 23,
+              "bootstrap_seed": 374205,
+              "draws": 20000,
+              "interval_pp": [
+                -1.5789473684210527,
+                6.442802927622641
+              ]
+            }
+          }
+        ],
+        "average": {
+          "new": 11.5,
+          "old": -5.5,
+          "total": 6.0,
+          "nll": -0.10864698886871338,
+          "brier": 0.0007355883717536926
+        },
+        "eligible": true
+      },
+      "r360": {
+        "contrasts": [
+          {
+            "left": "legacy",
+            "right": "r360",
+            "new": -12,
+            "old": -4,
+            "total": -16,
+            "nll": 0.0033282041549682617,
+            "brier": -0.0012016743421554565,
+            "paired": {
+              "distinct_texts": 320,
+              "net": -16,
+              "gained": 15,
+              "lost": 31,
+              "bootstrap_seed": 374205,
+              "draws": 20000,
+              "interval_pp": [
+                -7.901907356948229,
+                -0.7936507936507936
+              ]
+            }
+          },
+          {
+            "left": "r347",
+            "right": "both",
+            "new": -7,
+            "old": -3,
+            "total": -10,
+            "nll": -0.033890366554260254,
+            "brier": -0.011309206485748291,
+            "paired": {
+              "distinct_texts": 320,
+              "net": -10,
+              "gained": 15,
+              "lost": 25,
+              "bootstrap_seed": 374205,
+              "draws": 20000,
+              "interval_pp": [
+                -6.052631578947368,
+                0.79155672823219
+              ]
+            }
+          }
+        ],
+        "average": {
+          "new": -9.5,
+          "old": -3.5,
+          "total": -13.0,
+          "nll": -0.015281081199645996,
+          "brier": -0.006255440413951874
+        },
+        "eligible": false
+      }
+    },
+    "training_slots": 3419,
+    "evaluation_rows": 375,
+    "plan": "e200ffa5de53d9edd818944870283da630cb8647e12d6865ea5cd9870828f026",
+    "api_calls": 0
+  },
+  "historical": {
+    "audit": {
+      "before": 1029,
+      "after": 543,
+      "max_lexical": 0.5953731536865234,
+      "max_masked": 0.600396990776062,
+      "rejected": {
+        "shared internal template": 423,
+        "lexical neighbour": 48,
+        "internal neighbour": 15
+      },
+      "bank": 27864,
+      "shape_bank": 16385,
+      "collisions": 0,
+      "train": "6a9a4f2701c091adfa9a7b0817c151196cba89f8f9aa894569194da0544ffa6a",
+      "held_index": "dedd772da60f3fc6641c5cc9047dc17e813371cc10c6597fa70731454faa4d9d",
+      "shape_index": "44f5e39c10d45f05016bfab6a782eb29a61f88e3c237d0e46004d3c9deed7879",
+      "status": {
+        "supported": 31,
+        "overflow": 3,
+        "pending": 286,
+        "empty": 223
+      },
+      "languages": {
+        "unknown": 15,
+        "tr": 24,
+        "es": 18,
+        "de": 25,
+        "id": 30,
+        "ar": 35,
+        "fr": 30,
+        "sw": 14,
+        "vi": 21,
+        "ur": 27,
+        "ru": 15,
+        "it": 22,
+        "ko": 38,
+        "hi": 24,
+        "pt": 18,
+        "nl": 36,
+        "zh": 23,
+        "ja": 31,
+        "pl": 23,
+        "en": 31,
+        "bn": 43
+      },
+      "sources": {
+        "request": 15,
+        "candidate-scenarios-v292-train.jsonl": 16,
+        "candidate-short-evidence-v295-train.jsonl": 2,
+        "balanced": 510
+      }
+    },
+    "study": {
+      "plan": "6faf3269ccc4e0c684e04863bd1e75cbd14bc32707c4b05d33f621885c138adc",
+      "test": "archive",
+      "training": 3642,
+      "extension": 543,
+      "dev": 375,
+      "replay": {
+        "score": {
+          "old": {
+            "n": 215,
+            "exact": 169,
+            "groups": {
+              "supported": [
+                76,
+                111
+              ],
+              "none": [
+                24,
+                29
+              ],
+              "pending": [
+                69,
+                75
+              ]
+            },
+            "macro": 0.8107569638604121,
+            "nll": 0.6238281726837158,
+            "brier": 0.1180526539683342
+          },
+          "new": {
+            "n": 160,
+            "exact": 74,
+            "groups": {
+              "supported": [
+                14,
+                80
+              ],
+              "none": [
+                30,
+                40
+              ],
+              "pending": [
+                30,
+                40
+              ]
+            },
+            "macro": 0.5583333333333333,
+            "nll": 2.462038040161133,
+            "brier": 0.2749570310115814
+          },
+          "exact": 243,
+          "nll": 1.4081310033798218,
+          "score": 0.6752337686122369,
+          "brier": 0.1849985122680664
+        },
+        "decisions": "06e83cc6095be90f3d57d15f980ff5e70f6bd541e22b8fedf599b4a0bbcc0653",
+        "epochs": [
+          "b206881726d7fc145fa55d2c6fd55268e4f37c68f854d00cb783db65fc47caeb",
+          "62d395584d470eb54e3e42e1e55aac1eed256f97ab49f9449b3ce8b524280ade",
+          "01ee5e3e8b1f6aa4b3c2cdccee42b9b0643f4276ce8f7a80876b2af0e0493c9d",
+          "98c0ad958581661d573958b96582a9e4874b371ea45225b8349706e9a64b7826",
+          "987935e1d9e689b183f688580ac6abce4bb8ae02ba4644b1d1f6441c9d23031d",
+          "825172aefcf0d8ae91e72eea1a17b91285c5b12cba880fadb66a52b911140d49",
+          "361b18d373922b5eac1f31706a4c02b9f87b8fb6c59a73c8572e7656f6c4a3a3",
+          "bc4bc1482c38e1154fff1c416dec5b11ff71fe5456d536ac510ff208d9329bb3"
+        ],
+        "rows": 375
+      },
+      "train": {
+        "score": {
+          "old": {
+            "n": 215,
+            "exact": 159,
+            "groups": {
+              "supported": [
+                68,
+                111
+              ],
+              "none": [
+                25,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.784893859376618,
+            "nll": 0.81317538022995,
+            "brier": 0.1537076085805893
+          },
+          "new": {
+            "n": 160,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                13,
+                80
+              ],
+              "none": [
+                28,
+                40
+              ],
+              "pending": [
+                32,
+                40
+              ]
+            },
+            "macro": 0.5541666666666667,
+            "nll": 2.5415210723876953,
+            "brier": 0.25304028391838074
+          },
+          "exact": 232,
+          "nll": 1.550602674484253,
+          "score": 0.6494546484535859,
+          "brier": 0.19608956575393677
+        },
+        "decisions": "3b0957e7732391a69692a1d69a1c218c1aef15defb3d206f4b466f461231f8b1",
+        "epochs": [
+          "76ea2b4eeac0c2ce874a47cdd7651dd1df10411dc0d41f51b21e90794c3249da",
+          "a9384e65f28b2e4be604193cefd9f94b983d5d6f3afd2ad291235dc66812832e",
+          "21a02e6028d3879943c6280ea0376197583c7a99a86cb4cc55f5b44f016d236f",
+          "6f3e944f39ff031193611e28405cde4ae8e7b43d1a1697960eb28b56affb2054",
+          "c955eaaf56fe71a611fef57945f691a711b1404bf2c8f4a02782a60f4c7feed3",
+          "63904ed8dad270ccb251f910ffa2ee7b7d199e0d0f700c7505cd1499710ca93b",
+          "131c83ab16c67db74d330fd687eaf0f27094c1a315b40417ba75e46ba66b8283",
+          "6d903acc4a0fd34a680ca95e96c98da2efad105fa57a40b6608a278001f489d0"
+        ],
+        "rows": 375
+      },
+      "change": {
+        "old": -10,
+        "new": -1,
+        "total": -11,
+        "nll": 0.14247167110443115,
+        "brier": 0.011091053485870361
+      },
+      "paired": {
+        "distinct_texts": 320,
+        "net": -11,
+        "gained": 23,
+        "lost": 34,
+        "bootstrap_seed": 374205,
+        "draws": 20000,
+        "interval_pp": [
+          -6.756756756756757,
+          0.8
+        ]
+      },
+      "adopt": false
+    }
+  }
+}
