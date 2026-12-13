@@ -12,6 +12,20 @@ def read(stem):
 
 
 class Results(unittest.TestCase):
+    def test_public_download_and_cap_audit(self):
+        rec = read("v339-download")
+        self.assertEqual(rec["sha256"], read("v339-verification")["sha256"])
+        self.assertEqual(rec["version"], "v339")
+        self.assertEqual(rec["cpu_offline"]["named-menu"], ["needs_clarification"])
+        audit = read("r339-cap-errors")["results"]["multiple"]["errors"]
+        self.assertEqual(sum(audit["all"].values()), 438)
+        self.assertEqual(audit["all"]["exact"], 43)
+        self.assertEqual(sum(audit["protected"].values()), 279)
+        for kind, count in audit["all"].items():
+            self.assertEqual(
+                count, audit["named"].get(kind, 0) + audit["other"].get(kind, 0)
+            )
+
     def test_gates_and_eligibility(self):
         report = read("r337-gates")
         for tag, arms in report["criteria"].items():

@@ -1,0 +1,17 @@
+{
+  "version": "v339",
+  "commit": "b2554f740b6af76028d428c574a5ab51501cfb84",
+  "url": "https://github.com/Eta06/valeya-desicion/releases/tag/v339",
+  "sha256": "833a58954f878e8553a2ec5ad55db56a9e68155512f4a6799d12e8635d01ad71",
+  "bytes": 81013861,
+  "prerelease": true,
+  "cpu_offline": {
+    "named-menu": [
+      "needs_clarification"
+    ],
+    "clarification-fallback": [
+      "selected",
+      "none_of_the_above"
+    ]
+  }
+}
