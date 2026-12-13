@@ -6,6 +6,8 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 
 For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optional because it makes more mistakes when the correct answer is missing. For questions that share an answer, try `--no-pair-contrast`. [Earlier fine-tuning results](docs/r314-r315.md)
 
+**Answer removal check.** On 384 paired reading questions, v316 default abstained on both menus 382 times. With single evidence it solved both versions of 19 pairs. [R317 and R318](docs/r317-r318.md) tested two tuned backbones and a lightweight calibration step. The improvements did not hold across tasks, so v316 remains the latest release.
+
 **[R309 tool specialist](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309)** ranks supplied English replies for requests already known to require a tool. It scored 2,379/3,423 on the local When2Call panel. It can reject simple factual questions even when the correct answer is supplied. [Usage and limits](docs/releases/tool-r309.md)
 
 ## Capabilities

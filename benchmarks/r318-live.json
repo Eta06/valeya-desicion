@@ -1,0 +1,712 @@
+{
+  "fixture": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "device": "Apple M4 Max, MPS",
+  "timed_passes": 2,
+  "api_calls": 0,
+  "scores": {
+    "bilge": {
+      "product": {
+        "exact": [
+          204,
+          353
+        ],
+        "requests_exact": [
+          162,
+          305
+        ],
+        "multi_question": [
+          11,
+          48
+        ],
+        "p50_ms": 5.078,
+        "p95_ms": 9.56,
+        "timed_requests": 610,
+        "paired": {
+          "gained": 1,
+          "lost": 0,
+          "net": 1,
+          "ci95_pp": [
+            0.0,
+            0.86
+          ]
+        },
+        "status": {
+          "selected": [
+            111,
+            201
+          ],
+          "none_of_the_above": [
+            61,
+            67
+          ],
+          "needs_clarification": [
+            11,
+            26
+          ],
+          "constraint_conflict": [
+            21,
+            59
+          ]
+        },
+        "mode": {
+          "single": [
+            41,
+            48
+          ],
+          "multiple": [
+            163,
+            305
+          ]
+        },
+        "locale": {
+          "ar": [
+            28,
+            65
+          ],
+          "bn": [
+            10,
+            16
+          ],
+          "en": [
+            32,
+            63
+          ],
+          "es": [
+            11,
+            30
+          ],
+          "fi": [
+            15,
+            16
+          ],
+          "fr": [
+            13,
+            24
+          ],
+          "id": [
+            22,
+            34
+          ],
+          "ja": [
+            13,
+            24
+          ],
+          "ko": [
+            10,
+            10
+          ],
+          "ru": [
+            12,
+            16
+          ],
+          "sw": [
+            11,
+            15
+          ],
+          "te": [
+            15,
+            16
+          ],
+          "tr": [
+            12,
+            24
+          ]
+        },
+        "predicted_none": 169,
+        "batch_disagreements": 0,
+        "outcomes_changed": 0
+      },
+      "turkish": {
+        "exact": [
+          265,
+          608
+        ],
+        "requests_exact": [
+          265,
+          608
+        ],
+        "multi_question": [
+          0,
+          0
+        ],
+        "p50_ms": 5.272,
+        "p95_ms": 36.332,
+        "timed_requests": 1216,
+        "paired": {
+          "gained": 14,
+          "lost": 22,
+          "net": -8,
+          "ci95_pp": [
+            -3.29,
+            0.66
+          ]
+        },
+        "status": {
+          "selected": [
+            101,
+            286
+          ],
+          "none_of_the_above": [
+            90,
+            125
+          ],
+          "needs_clarification": [
+            71,
+            152
+          ],
+          "constraint_conflict": [
+            3,
+            45
+          ]
+        },
+        "mode": {
+          "single": [
+            110,
+            183
+          ],
+          "multiple": [
+            155,
+            425
+          ]
+        },
+        "locale": {
+          "tr": [
+            265,
+            608
+          ]
+        },
+        "predicted_none": 253,
+        "batch_disagreements": 0,
+        "outcomes_changed": 0
+      }
+    },
+    "valeya": {
+      "product": {
+        "exact": [
+          207,
+          353
+        ],
+        "requests_exact": [
+          162,
+          305
+        ],
+        "multi_question": [
+          11,
+          48
+        ],
+        "p50_ms": 5.037,
+        "p95_ms": 9.397,
+        "timed_requests": 610,
+        "paired": {
+          "gained": 4,
+          "lost": 0,
+          "net": 4,
+          "ci95_pp": [
+            0.28,
+            2.29
+          ]
+        },
+        "status": {
+          "selected": [
+            114,
+            201
+          ],
+          "none_of_the_above": [
+            61,
+            67
+          ],
+          "needs_clarification": [
+            11,
+            26
+          ],
+          "constraint_conflict": [
+            21,
+            59
+          ]
+        },
+        "mode": {
+          "single": [
+            44,
+            48
+          ],
+          "multiple": [
+            163,
+            305
+          ]
+        },
+        "locale": {
+          "ar": [
+            31,
+            65
+          ],
+          "bn": [
+            10,
+            16
+          ],
+          "en": [
+            32,
+            63
+          ],
+          "es": [
+            11,
+            30
+          ],
+          "fi": [
+            15,
+            16
+          ],
+          "fr": [
+            13,
+            24
+          ],
+          "id": [
+            22,
+            34
+          ],
+          "ja": [
+            13,
+            24
+          ],
+          "ko": [
+            10,
+            10
+          ],
+          "ru": [
+            12,
+            16
+          ],
+          "sw": [
+            11,
+            15
+          ],
+          "te": [
+            15,
+            16
+          ],
+          "tr": [
+            12,
+            24
+          ]
+        },
+        "predicted_none": 165,
+        "batch_disagreements": 0,
+        "outcomes_changed": 0
+      },
+      "turkish": {
+        "exact": [
+          271,
+          608
+        ],
+        "requests_exact": [
+          271,
+          608
+        ],
+        "multi_question": [
+          0,
+          0
+        ],
+        "p50_ms": 5.171,
+        "p95_ms": 9.815,
+        "timed_requests": 1216,
+        "paired": {
+          "gained": 9,
+          "lost": 11,
+          "net": -2,
+          "ci95_pp": [
+            -1.81,
+            0.99
+          ]
+        },
+        "status": {
+          "selected": [
+            100,
+            286
+          ],
+          "none_of_the_above": [
+            85,
+            125
+          ],
+          "needs_clarification": [
+            83,
+            152
+          ],
+          "constraint_conflict": [
+            3,
+            45
+          ]
+        },
+        "mode": {
+          "single": [
+            116,
+            183
+          ],
+          "multiple": [
+            155,
+            425
+          ]
+        },
+        "locale": {
+          "tr": [
+            271,
+            608
+          ]
+        },
+        "predicted_none": 234,
+        "batch_disagreements": 0,
+        "outcomes_changed": 0
+      }
+    },
+    "replace": {
+      "product": {
+        "exact": [
+          202,
+          353
+        ],
+        "requests_exact": [
+          162,
+          305
+        ],
+        "multi_question": [
+          11,
+          48
+        ],
+        "p50_ms": 5.309,
+        "p95_ms": 9.935,
+        "timed_requests": 610,
+        "paired": {
+          "gained": 1,
+          "lost": 2,
+          "net": -1,
+          "ci95_pp": [
+            -1.37,
+            0.57
+          ]
+        },
+        "status": {
+          "selected": [
+            110,
+            201
+          ],
+          "none_of_the_above": [
+            60,
+            67
+          ],
+          "needs_clarification": [
+            11,
+            26
+          ],
+          "constraint_conflict": [
+            21,
+            59
+          ]
+        },
+        "mode": {
+          "single": [
+            39,
+            48
+          ],
+          "multiple": [
+            163,
+            305
+          ]
+        },
+        "locale": {
+          "ar": [
+            27,
+            65
+          ],
+          "bn": [
+            10,
+            16
+          ],
+          "en": [
+            32,
+            63
+          ],
+          "es": [
+            11,
+            30
+          ],
+          "fi": [
+            15,
+            16
+          ],
+          "fr": [
+            12,
+            24
+          ],
+          "id": [
+            22,
+            34
+          ],
+          "ja": [
+            13,
+            24
+          ],
+          "ko": [
+            10,
+            10
+          ],
+          "ru": [
+            12,
+            16
+          ],
+          "sw": [
+            11,
+            15
+          ],
+          "te": [
+            15,
+            16
+          ],
+          "tr": [
+            12,
+            24
+          ]
+        },
+        "predicted_none": 166,
+        "batch_disagreements": 0,
+        "outcomes_changed": 0
+      },
+      "turkish": {
+        "exact": [
+          273,
+          608
+        ],
+        "requests_exact": [
+          273,
+          608
+        ],
+        "multi_question": [
+          0,
+          0
+        ],
+        "p50_ms": 5.274,
+        "p95_ms": 9.423,
+        "timed_requests": 1216,
+        "paired": {
+          "gained": 7,
+          "lost": 7,
+          "net": 0,
+          "ci95_pp": [
+            -1.15,
+            1.15
+          ]
+        },
+        "status": {
+          "selected": [
+            99,
+            286
+          ],
+          "none_of_the_above": [
+            84,
+            125
+          ],
+          "needs_clarification": [
+            87,
+            152
+          ],
+          "constraint_conflict": [
+            3,
+            45
+          ]
+        },
+        "mode": {
+          "single": [
+            118,
+            183
+          ],
+          "multiple": [
+            155,
+            425
+          ]
+        },
+        "locale": {
+          "tr": [
+            273,
+            608
+          ]
+        },
+        "predicted_none": 236,
+        "batch_disagreements": 0,
+        "outcomes_changed": 0
+      }
+    },
+    "conservative": {
+      "product": {
+        "exact": [
+          204,
+          353
+        ],
+        "requests_exact": [
+          162,
+          305
+        ],
+        "multi_question": [
+          11,
+          48
+        ],
+        "p50_ms": 5.292,
+        "p95_ms": 10.245,
+        "timed_requests": 610,
+        "paired": {
+          "gained": 1,
+          "lost": 0,
+          "net": 1,
+          "ci95_pp": [
+            0.0,
+            0.86
+          ]
+        },
+        "status": {
+          "selected": [
+            112,
+            201
+          ],
+          "none_of_the_above": [
+            60,
+            67
+          ],
+          "needs_clarification": [
+            11,
+            26
+          ],
+          "constraint_conflict": [
+            21,
+            59
+          ]
+        },
+        "mode": {
+          "single": [
+            41,
+            48
+          ],
+          "multiple": [
+            163,
+            305
+          ]
+        },
+        "locale": {
+          "ar": [
+            29,
+            65
+          ],
+          "bn": [
+            10,
+            16
+          ],
+          "en": [
+            32,
+            63
+          ],
+          "es": [
+            11,
+            30
+          ],
+          "fi": [
+            15,
+            16
+          ],
+          "fr": [
+            12,
+            24
+          ],
+          "id": [
+            22,
+            34
+          ],
+          "ja": [
+            13,
+            24
+          ],
+          "ko": [
+            10,
+            10
+          ],
+          "ru": [
+            12,
+            16
+          ],
+          "sw": [
+            11,
+            15
+          ],
+          "te": [
+            15,
+            16
+          ],
+          "tr": [
+            12,
+            24
+          ]
+        },
+        "predicted_none": 164,
+        "batch_disagreements": 0,
+        "outcomes_changed": 0
+      },
+      "turkish": {
+        "exact": [
+          273,
+          608
+        ],
+        "requests_exact": [
+          273,
+          608
+        ],
+        "multi_question": [
+          0,
+          0
+        ],
+        "p50_ms": 5.292,
+        "p95_ms": 9.411,
+        "timed_requests": 1216,
+        "paired": {
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "status": {
+          "selected": [
+            98,
+            286
+          ],
+          "none_of_the_above": [
+            87,
+            125
+          ],
+          "needs_clarification": [
+            85,
+            152
+          ],
+          "constraint_conflict": [
+            3,
+            45
+          ]
+        },
+        "mode": {
+          "single": [
+            118,
+            183
+          ],
+          "multiple": [
+            155,
+            425
+          ]
+        },
+        "locale": {
+          "tr": [
+            273,
+            608
+          ]
+        },
+        "predicted_none": 238,
+        "batch_disagreements": 0,
+        "outcomes_changed": 0
+      }
+    }
+  }
+}

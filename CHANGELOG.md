@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| R317 and R318 | R317 Valeya reached 207/353 with span extraction first but dropped to 185/384 on answer removal. A new control checks both versions of each question. v316 remains the release. [Study](docs/r317-r318.md) |
 | v316 | Paired answer matching gained 36/353 with both single-choice settings. [Report](docs/releases/v316.md) |
 | R314 and R315 | Tested matched Valeya and Bilge tuning, plus an emotion classifier. Both studies showed regressions. [Details](docs/r314-r315.md) |
 | policy-r313 | Added optional single-answer extraction to v312. Single-choice accuracy rose from 2/48 to 40/48. Correct abstentions on the answer-removal check fell from 382/384 to 337/384. [Report](docs/releases/policy-r313.md) |

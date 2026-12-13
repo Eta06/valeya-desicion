@@ -1,5 +1,7 @@
 # Benchmark protocol
 
+[R317 and R318](r317-r318.md) compare two tuned single-choice readers and a calibration change. The [matched removal check](../benchmarks/r317-matched-removal.json) holds the three-option menu size and abstention permissions fixed across both versions of each reading question. It reuses existing questions and is excluded from the unique question count.
+
 [v316](releases/v316.md) updates the v312 question and answer pair scorer. Use the independent scoring option when several questions share one answer. [Measurements](../benchmarks/r316-benchmark.json)
 
 The [v316 release check](releases/v316.md#release-download-check) ran two timed passes with randomized model order on every request. [Latency and errors by expected outcome](../benchmarks/r316-interleaved.json) · [Download verification](../benchmarks/r316-release.json)
