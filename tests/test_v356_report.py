@@ -48,6 +48,14 @@ class ReportTests(unittest.TestCase):
         self.assertEqual(verify["settings"]["turkish"]["no_pair"]["changes"], 0)
         parse(DIR / "r356.svg")
 
+    def test_downloaded_release(self):
+        downloaded = read("v356-downloaded-cpu")
+        original = read("v356-local-cpu")
+        self.assertEqual(downloaded["mode"], "downloaded")
+        self.assertEqual(downloaded["archive_sha256"], original["archive_sha256"])
+        self.assertEqual(downloaded["panels"], original["panels"])
+        self.assertEqual(sum(v["reversed"] for v in downloaded["panels"].values()), 671)
+
     def test_timing_identity(self):
         release = read("v356-model-manifest")
         doc = read("r356-comparison")

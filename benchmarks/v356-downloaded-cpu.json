@@ -1,0 +1,89 @@
+{
+  "archive_sha256": "66091cc193b529a9883fa70704d15f111151949684d521daa330b490a9d8a1bd",
+  "mode": "downloaded",
+  "device": "cpu",
+  "panels": {
+    "documents": {
+      "matched": 127,
+      "requests": 127,
+      "reversed": 127,
+      "max_probability_error": 0.0,
+      "fixture": "d3a6a45d93035817d6fe21a73ea85088f12351dc1122d44d1d281765481cdf54",
+      "predictions": "8812c176585343a0a133ae5827de8d148247590ae289db93378eba65ccbce568"
+    },
+    "shared": {
+      "matched": 135,
+      "requests": 135,
+      "reversed": 135,
+      "max_probability_error": 0.0,
+      "fixture": "f3be5f4de2f7506c41d4f27361eb40cb9e5f470e39ae9a4f4ec1bb153c2fbe83",
+      "predictions": "a9525940034c8573c4e96ccce9d6d6f2236189816fa9de8c5a1f55265de2f514"
+    },
+    "visible": {
+      "matched": 135,
+      "requests": 135,
+      "reversed": 135,
+      "max_probability_error": 0.0,
+      "fixture": "44d74acae986865653a87c7cdddc3674d78c0fe7f21cf21a26b8959a04817003",
+      "predictions": "3d8737071014e4457628828d23555e643e91fa699943d7aa040bea7c1217613f"
+    },
+    "archive": {
+      "matched": 281,
+      "requests": 257,
+      "reversed": 137,
+      "max_probability_error": 2.5033950805664062e-06,
+      "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+      "predictions": "c7fa43e755b7c2dece56436931619ca936a3c085404f32b19666236fcfbebb52"
+    },
+    "diagnostic": {
+      "matched": 160,
+      "requests": 160,
+      "reversed": 0,
+      "max_probability_error": 2.5033950805664062e-06,
+      "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+      "predictions": "f106e245cf0dd04b998dade9a4fb7dbfe941ba2661929f54c56346f174eedea4"
+    },
+    "product": {
+      "matched": 353,
+      "requests": 305,
+      "reversed": 137,
+      "max_probability_error": 4.082918167114258e-06,
+      "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+      "predictions": "8a7be11553b4e70a3d0ca844a0670095a1e10852cba4f6d6f76e9afd69bedf67"
+    },
+    "turkish": {
+      "matched": 608,
+      "requests": 608,
+      "reversed": 0,
+      "max_probability_error": 4.4405460357666016e-06,
+      "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+      "predictions": "297e0ebb3f5ef9f7a3c70a414c54919b5cdec0c5559ae28a5615c0da7aa0e619"
+    },
+    "labels": {
+      "matched": 384,
+      "requests": 384,
+      "reversed": 0,
+      "max_probability_error": 3.0100345611572266e-06,
+      "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+      "predictions": "3956ec15d2703d2b9d6ab7ed39fa4b755d1e3ee08297b167c969f8beed52fb9d"
+    },
+    "contrast": {
+      "matched": 120,
+      "requests": 120,
+      "reversed": 0,
+      "max_probability_error": 2.473592758178711e-06,
+      "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+      "predictions": "4743aa65b033407cfc1cdc90471404d3180e4dabd21da8e8667dbe467bb4edb4"
+    },
+    "multiple": {
+      "matched": 4412,
+      "requests": 3490,
+      "reversed": 0,
+      "max_probability_error": 1.0669231414794922e-05,
+      "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+      "predictions": "6aa91e106554b0ee9b0f6b7acdbb884436e629054b9f59ee292168c8c51d185b"
+    }
+  },
+  "settings": {},
+  "api_calls": 0
+}
