@@ -22,27 +22,33 @@ def main():
         "--pair-contrast",
         action=argparse.BooleanOptionalAction,
         default=None,
-        help="Compare explicit question → answer options. Enabled by default on v316, v321, v327, v339 and v356.",
+        help="Compare explicit question → answer options. Enabled by default from v316 onward.",
     )
     parser.add_argument(
         "--single-evidence",
         action="store_true",
-        help="Try the R313 extractive single-choice policy on v312, v316, v321, v327, v339 or v356.",
+        help="Try the R313 extractive single-choice policy on v312 and later direct releases.",
     )
     parser.add_argument(
         "--clarification-fallback",
         action="store_true",
-        help="On v321, v327, v339 or v356, enable single evidence and resolve uncertain single choices when both clarification and abstention are allowed.",
+        help="From v321 onward, enable single evidence and resolve uncertain single choices when both clarification and abstention are allowed.",
     )
     parser.add_argument("--decoder", default="context", choices=("scalar", "context"))
     args = parser.parse_args()
     version = json.loads((args.bundle / "manifest.json").read_bytes())["version"]
-    if args.clarification_fallback and version not in CLARIFICATION_VERSIONS:
-        parser.error("--clarification-fallback requires v321, v327, v339 or v356")
-    if args.device == "mlx" and version not in DIRECT_VERSIONS:
+    extended = version == "v378"
+    if args.clarification_fallback and not extended and version not in CLARIFICATION_VERSIONS:
+        parser.error("--clarification-fallback requires v321, v327, v339, v356 or v378")
+    if args.device == "mlx" and not extended and version not in DIRECT_VERSIONS:
         parser.error("--device mlx requires a direct text bundle")
-    if version in DIRECT_VERSIONS:
-        model = DirectModel(args.bundle, base_dir=args.base_dir, device=args.device)
+    if extended or version in DIRECT_VERSIONS:
+        if extended:
+            from .extended import EnhancedModel
+            runner = EnhancedModel
+        else:
+            runner = DirectModel
+        model = runner(args.bundle, base_dir=args.base_dir, device=args.device)
         settings = {
             "single_evidence": args.single_evidence,
             "pair_contrast": args.pair_contrast,

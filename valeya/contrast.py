@@ -70,7 +70,10 @@ def _assign(pairs, table, calibration, assignment):
     if _shared(cross, prior):
         keep = dict(zip(cross, prior, strict=True))
         return [keep[pair] for pair in pairs]
+    return _matrix(pairs, table, assignment)
 
+
+def _matrix(pairs, table, assignment, *, accumulate=sum):
     weights, bias = assignment
     bounded = {k: max(-14.0, min(0.0, s)) for k, s in table.items()}
     questions = sorted({q for q, _ in table})
@@ -97,7 +100,7 @@ def _assign(pairs, table, calibration, assignment):
         features.extend(raw)
         features.extend(math.tanh(v / 2) for v in raw)
         features.extend([min(lead, gap), max(lead, gap), math.exp(s / 4)])
-        out.append(bias + sum(x * y for x, y in zip(features, weights, strict=True)))
+        out.append(bias + accumulate(x * y for x, y in zip(features, weights, strict=True)))
     return out
 
 

@@ -1,0 +1,22 @@
+{
+  "input": {
+    "text": "I can't believe we finished it! I'm so happy and proud of this team.",
+    "locale": "en"
+  },
+  "questions": [
+    {
+      "id": "mood",
+      "question": "Which emotions are expressed here?",
+      "config": {
+        "selection_mode": "multiple",
+        "none_of_the_above": true
+      },
+      "options": [
+        {"id": "joy", "label": "Joy"},
+        {"id": "anger", "label": "anger"},
+        {"id": "fear", "label": "fear"},
+        {"id": "sadness", "label": "sadness"}
+      ]
+    }
+  ]
+}

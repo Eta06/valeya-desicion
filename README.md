@@ -2,7 +2,9 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
 
-**[Download v356](https://github.com/Eta06/valeya-desicion/releases/tag/v356)** · Valeya now matches 113 of 127 document menus, up from 103. The common archive improved from 167 to 171/281. Jev 1.14 scored 197 and d1.3 Ultra scored 199. [Paired results and latency](docs/releases/v356.md) · [Weights manifest](benchmarks/v356-model-manifest.json)
+**[Download v378](https://github.com/Eta06/valeya-desicion/releases/tag/v378)** · The optional higher-accuracy model scored **201/281** on the common archive, **241/353** on product and **122/127** on document menus. It gained 30 common decisions over v356. Its two-decision lead over d1.3 Ultra is within sampling uncertainty. The model still trails Ultra and Jev on the 160-question diagnostic. [Release and installation](docs/releases/v378.md) · [Weights manifest](benchmarks/v378-model-manifest.json) · [Results](benchmarks/v378-comparison.json)
+
+**[Download v356](https://github.com/Eta06/valeya-desicion/releases/tag/v356)** · The smaller model matches 113 of 127 document menus, up from 103. The common archive improved from 167 to 171/281. Jev 1.14 scored 197 and d1.3 Ultra scored 199. [Paired results and latency](docs/releases/v356.md) · [Weights manifest](benchmarks/v356-model-manifest.json)
 
 **[R374 research comparison](docs/r373-r374.md)** · Two optional readers reached **206/281** on the common archive, compared with d1.3 Ultra at 199 and Jev 1.14 at 197. The lead is concentrated in the natural text panel. Local p95 rose from 5.04 to 12.52 ms. [Scores and timing](benchmarks/r373-r374.svg)
 
@@ -61,7 +63,8 @@ For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optio
 | Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
 | Single choice | 2/48 by default on v312, v316, v321, v327, v339 and v356. The product score rises to 40/48 with single evidence and 44/48 with v321 clarification fallback. |
-| Passage-based QA pairs | v356 checks how swapping two answers affects both questions. It accepts explicit `Question? → answer` labels against the passage. |
+| Passage-based QA pairs | v356 checks how swapping two answers affects both questions. v378 checks ambiguous assignments with a second reader. It accepts explicit `Question? → answer` labels against the passage. |
+| Emotion subsets | v378 recognizes explicit emotion menus in English, Spanish and Arabic with an empty option. [Vocabulary](valeya/extended_readers.py) |
 | Generating a new option, phrasing a clarification, double verification | Planned |
 | Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
 | Images, audio and video | Research track. The downloadable runner accepts text inputs. [Open model comparison and Mac media probe](docs/multimodal.md) |
@@ -74,6 +77,7 @@ Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` f
 
 ```bash
 python -m pip install .
+valeya-desicion --bundle /path/to/unzipped-v378 --request examples/emotion-menu.json --clarification-fallback
 valeya-desicion --bundle /path/to/unzipped-v356 --request examples/clarification-fallback.json --clarification-fallback
 ```
 
@@ -82,6 +86,10 @@ The runner fetches the pinned upstream model on first use. Use `--base-dir /path
 The direct runner returns selected IDs, the active reader and model scores for the complete decision, abstention and clarification. Older versions report independent candidate support. Read [the model card](docs/model-card.md) before using these scores.
 
 ## Benchmarks
+
+![Valeya v378 compared with the archived APIs and the smaller v356 checkpoint](benchmarks/v378.svg)
+
+On the same 281 decisions, [v378](docs/releases/v378.md) improved the natural text subset from 133 to 163 of 209. Scores on the two other subsets stayed at 16 and 22 out of 36. Local p50 / p95 on an M4 Max with MLX rose from 2.91 / 4.85 ms to 3.44 / 11.23 ms. The paired tests used the clarification fallback. Retain v356 when minimal latency or download size matters.
 
 ![Shared archive and document scores for Valeya, Jev, d1.3 Ultra and other readers](benchmarks/r356.svg)
 

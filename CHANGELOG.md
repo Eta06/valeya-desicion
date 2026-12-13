@@ -4,6 +4,14 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v378 | Added two optional readers. The packaged model recovered 30 more common decisions and nine more document menus. [Results and trade-offs](docs/releases/v378.md) |
+| R375–R377 | Tested 160 new training cases in five folds and trained a separate emotion reader using the Cardiff NLP topic checkpoint. [Ablations](benchmarks/v378-comparison.json) |
+| R373–R374 | Reached 206/281 in research with a document reader and a separate social encoder. [Report](docs/r373-r374.md) |
+| R368–R372 | Improved explicit emotion sets and calibrated the empty outcome. [Quality](docs/r368-r372.md) · [Batch throughput](docs/r369-throughput.md) |
+| R362–R367 | Compared fast readers and measured precision on unmodified inputs. [Report](docs/r362-r367.md) |
+| R357–R361 | Tested named and indirect membership, including larger option sets. [Report](docs/r357-r361.md) |
+| v356 | Learned document assignment scores, recovering ten additional document menus. [Release](docs/releases/v356.md) |
+| R351–R352 | Compared frozen and tuned causal readers. [Report](docs/r351-r352.md) |
 | R349–R350 | Tested a separate size predictor and trained four encoder blocks to recognize indirect descriptions. Product rejections declined. [Report](docs/r347-r350.md) |
 | R348 runtime | Added an optional MLX encoder for direct text bundles. Median latency improved by 2.01–2.34× with v339. [Setup and results](docs/r348-mlx.md) |
 | R347 | Added 640 training decisions across 20 languages. Exact development answers rose from 203 to 206. [Report](docs/r347-r350.md) |

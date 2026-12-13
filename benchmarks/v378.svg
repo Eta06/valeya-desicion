@@ -1,0 +1,101 @@
+<svg role="img" aria-labelledby="title description" width="1100" height="714" viewBox="0 0 1100 714" xmlns="http://www.w3.org/2000/svg">
+<title id="title">Valeya v378 compared with v356 and the archived APIs</title>
+<desc id="description">Thirty additional correct decisions all came from the 209 natural questions. The interval versus Ultra crosses zero. Valeya v356 still has lower latency.</desc>
+<rect width="1100" height="714" fill="#fafcfd"/>
+<g font-family="-apple-system, BlinkMacSystemFont, Arial, sans-serif" fill="#142635">
+<text x="38" y="40" font-size="14" fill="#006f62" font-weight="700" text-anchor="start">VALEYA    /    TEXT DECISIONS                                      v378</text>
+<text x="38" y="91" font-size="38" fill="#142635" font-weight="700" text-anchor="start">201 of 281 correct, up from 171</text>
+<text x="38" y="122" font-size="19" fill="#556775" font-weight="400" text-anchor="start">The gains came from natural text. Ultra still leads on both 36-question subsets.</text>
+<path d="M38 147l1024 0" stroke="#d8e1e6"/>
+<text x="38" y="185" font-size="21" fill="#142635" font-weight="650" text-anchor="start">Complete decisions</text>
+<text x="532" y="185" font-size="15" fill="#556775" font-weight="400" text-anchor="end">of 281</text>
+<text x="600" y="185" font-size="21" fill="#142635" font-weight="650" text-anchor="start">Where the model improved</text>
+<text x="38" y="224" font-size="16" fill="#006f62" font-weight="650" text-anchor="start">Valeya v378</text>
+<rect x="179" y="210" width="298.00" height="15" rx="3" fill="#e6edf2"/>
+<rect x="179" y="210" width="213.16" height="15" rx="3" fill="#006f62"/>
+<text x="531" y="224" font-size="17" fill="#006f62" font-weight="650" text-anchor="end">201</text>
+<text x="38" y="258" font-size="16" fill="#142635" font-weight="450" text-anchor="start">d1.3 Ultra</text>
+<rect x="179" y="244" width="298.00" height="15" rx="3" fill="#e6edf2"/>
+<rect x="179" y="244" width="211.04" height="15" rx="3" fill="#2659a2"/>
+<text x="531" y="258" font-size="17" fill="#2659a2" font-weight="650" text-anchor="end">199</text>
+<text x="38" y="292" font-size="16" fill="#142635" font-weight="450" text-anchor="start">Jev 1.14</text>
+<rect x="179" y="278" width="298.00" height="15" rx="3" fill="#e6edf2"/>
+<rect x="179" y="278" width="208.92" height="15" rx="3" fill="#2659a2"/>
+<text x="531" y="292" font-size="17" fill="#2659a2" font-weight="650" text-anchor="end">197</text>
+<text x="38" y="326" font-size="16" fill="#142635" font-weight="450" text-anchor="start">GPT-6 Luna</text>
+<rect x="179" y="312" width="298.00" height="15" rx="3" fill="#e6edf2"/>
+<rect x="179" y="312" width="196.19" height="15" rx="3" fill="#2659a2"/>
+<text x="531" y="326" font-size="17" fill="#2659a2" font-weight="650" text-anchor="end">185</text>
+<text x="38" y="360" font-size="16" fill="#142635" font-weight="450" text-anchor="start">Valeya v356</text>
+<rect x="179" y="346" width="298.00" height="15" rx="3" fill="#e6edf2"/>
+<rect x="179" y="346" width="181.35" height="15" rx="3" fill="#556775"/>
+<text x="531" y="360" font-size="17" fill="#556775" font-weight="650" text-anchor="end">171</text>
+<text x="38" y="394" font-size="16" fill="#142635" font-weight="450" text-anchor="start">d1-Omni 2B</text>
+<rect x="179" y="380" width="298.00" height="15" rx="3" fill="#e6edf2"/>
+<rect x="179" y="380" width="130.44" height="15" rx="3" fill="#2659a2"/>
+<text x="531" y="394" font-size="17" fill="#2659a2" font-weight="650" text-anchor="end">123</text>
+<text x="38" y="428" font-size="16" fill="#142635" font-weight="450" text-anchor="start">Laya</text>
+<rect x="179" y="414" width="298.00" height="15" rx="3" fill="#e6edf2"/>
+<rect x="179" y="414" width="61.51" height="15" rx="3" fill="#2659a2"/>
+<text x="531" y="428" font-size="17" fill="#2659a2" font-weight="650" text-anchor="end">58</text>
+<path d="M566 169l0 282" stroke="#d8e1e6"/>
+<text x="600" y="225" font-size="16" fill="#556775" font-weight="600" text-anchor="start">Panel</text>
+<text x="800" y="225" font-size="16" fill="#556775" font-weight="600" text-anchor="end">v356</text>
+<text x="886" y="225" font-size="16" fill="#006f62" font-weight="600" text-anchor="end">v378</text>
+<text x="974" y="225" font-size="16" fill="#556775" font-weight="600" text-anchor="end">Ultra</text>
+<text x="1061" y="225" font-size="16" fill="#556775" font-weight="600" text-anchor="end">Jev</text>
+<path d="M600 241l460 0" stroke="#d8e1e6"/>
+<text x="600" y="269" font-size="16" fill="#142635" font-weight="500" text-anchor="start">Natural / 209</text>
+<text x="800" y="269" font-size="18" fill="#142635" font-weight="500" text-anchor="end">133</text>
+<text x="886" y="269" font-size="18" fill="#006f62" font-weight="650" text-anchor="end">163</text>
+<text x="974" y="269" font-size="18" fill="#142635" font-weight="500" text-anchor="end">144</text>
+<text x="1061" y="269" font-size="18" fill="#142635" font-weight="500" text-anchor="end">143</text>
+<path d="M600 284l460 0" stroke="#d8e1e6"/>
+<text x="600" y="312" font-size="16" fill="#142635" font-weight="500" text-anchor="start">Synthetic / 36</text>
+<text x="800" y="312" font-size="18" fill="#142635" font-weight="500" text-anchor="end">22</text>
+<text x="886" y="312" font-size="18" fill="#006f62" font-weight="650" text-anchor="end">22</text>
+<text x="974" y="312" font-size="18" fill="#142635" font-weight="500" text-anchor="end">26</text>
+<text x="1061" y="312" font-size="18" fill="#142635" font-weight="500" text-anchor="end">26</text>
+<path d="M600 327l460 0" stroke="#d8e1e6"/>
+<text x="600" y="355" font-size="16" fill="#142635" font-weight="500" text-anchor="start">Verbatim / 36</text>
+<text x="800" y="355" font-size="18" fill="#142635" font-weight="500" text-anchor="end">16</text>
+<text x="886" y="355" font-size="18" fill="#006f62" font-weight="650" text-anchor="end">16</text>
+<text x="974" y="355" font-size="18" fill="#142635" font-weight="500" text-anchor="end">29</text>
+<text x="1061" y="355" font-size="18" fill="#142635" font-weight="500" text-anchor="end">28</text>
+<text x="600" y="403" font-size="17" fill="#142635" font-weight="600" text-anchor="start">Versus Ultra, 39 wins and 37 losses</text>
+<text x="600" y="432" font-size="16" fill="#556775" font-weight="400" text-anchor="start">95% interval    -5.73 to +7.02 percentage points</text>
+<path d="M38 465l1024 0" stroke="#d8e1e6"/>
+<text x="38" y="501" font-size="21" fill="#142635" font-weight="650" text-anchor="start">Local latency on the common archive</text>
+<text x="1060" y="501" font-size="16" fill="#556775" font-weight="400" text-anchor="end">M4 Max  ·  MLX  ·  257 warm requests × 3 passes</text>
+<text x="220" y="531" font-size="13" fill="#556775" font-weight="500" text-anchor="middle">0</text>
+<path d="M220 541l0 87" stroke="#d8e1e6"/>
+<text x="318" y="531" font-size="13" fill="#556775" font-weight="500" text-anchor="middle">2</text>
+<path d="M318 541l0 87" stroke="#d8e1e6"/>
+<text x="416" y="531" font-size="13" fill="#556775" font-weight="500" text-anchor="middle">4</text>
+<path d="M416 541l0 87" stroke="#d8e1e6"/>
+<text x="514" y="531" font-size="13" fill="#556775" font-weight="500" text-anchor="middle">6</text>
+<path d="M514 541l0 87" stroke="#d8e1e6"/>
+<text x="612" y="531" font-size="13" fill="#556775" font-weight="500" text-anchor="middle">8</text>
+<path d="M612 541l0 87" stroke="#d8e1e6"/>
+<text x="710" y="531" font-size="13" fill="#556775" font-weight="500" text-anchor="middle">10</text>
+<path d="M710 541l0 87" stroke="#d8e1e6"/>
+<text x="808" y="531" font-size="13" fill="#556775" font-weight="500" text-anchor="middle">12</text>
+<path d="M808 541l0 87" stroke="#d8e1e6"/>
+<text x="905" y="531" font-size="14" fill="#556775" font-weight="600" text-anchor="middle">Median</text>
+<text x="1020" y="531" font-size="14" fill="#556775" font-weight="600" text-anchor="middle">P95</text>
+<text x="38" y="570" font-size="17" fill="#556775" font-weight="650" text-anchor="start">Valeya v356</text>
+<rect x="362.74312499999996" y="562" width="94.87" height="6" rx="3" fill="#556775"/>
+<circle cx="362.74" cy="565" r="7" fill="#556775"/>
+<rect x="454.61018749999994" y="556" width="6.00" height="18" rx="3" fill="#556775"/>
+<text x="905" y="570" font-size="16" fill="#556775" font-weight="600" text-anchor="middle">2.91 ms</text>
+<text x="1020" y="570" font-size="16" fill="#556775" font-weight="600" text-anchor="middle">4.85 ms</text>
+<text x="38" y="613" font-size="17" fill="#006f62" font-weight="650" text-anchor="start">Valeya v378</text>
+<rect x="388.4865" y="605" width="381.76" height="6" rx="3" fill="#006f62"/>
+<circle cx="388.49" cy="608" r="7" fill="#006f62"/>
+<rect x="767.2454999999999" y="599" width="6.00" height="18" rx="3" fill="#006f62"/>
+<text x="905" y="613" font-size="16" fill="#006f62" font-weight="600" text-anchor="middle">3.44 ms</text>
+<text x="1020" y="613" font-size="16" fill="#006f62" font-weight="600" text-anchor="middle">11.23 ms</text>
+<path d="M38 647l1024 0" stroke="#d8e1e6"/>
+<text x="38" y="683" font-size="16" fill="#556775" font-weight="400" text-anchor="start">Reused questions, grouped by 178 source texts. Local times exclude startup. Hosted calls include network travel.</text>
+</g>
+</svg>

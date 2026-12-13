@@ -1,0 +1,114 @@
+{
+  "version": "v378",
+  "architecture": "valeya-selective",
+  "core": "v356",
+  "sources": {
+    "document": {
+      "model": "deepset/xlm-roberta-base-squad2-distilled",
+      "revision": "c1bbfe57bc3335c37960a48c5628ba26d7e9e3b7",
+      "license": "mit"
+    },
+    "topic": {
+      "model": "cardiffnlp/tweet-topic-base-multilingual",
+      "revision": "1f4038b45d9f4e378c7064088b12788edf08d3c5",
+      "license": "mit"
+    }
+  },
+  "document": {
+    "coef": [
+      -0.043546484881335064,
+      0.24363101281882912,
+      0.022861925053076698,
+      0.002569079554620069,
+      -0.16595183267990818,
+      -0.037680494586054394,
+      0.018204840181012007,
+      0.0544909656258654,
+      0.0544909656258654,
+      0.0544909656258654,
+      0.03563747879649898,
+      0.04091935370137626,
+      0.471482873485187,
+      0.471482873485187,
+      0.471482873485187,
+      -0.019828343578893164,
+      0.02590812927604567,
+      0.028099267417934736,
+      -0.26953031220282603
+    ],
+    "intercept": 0.046707564547584624
+  },
+  "affect": {
+    "temperature": 1.25,
+    "offset": 0.2,
+    "scale": 0.916227154932777,
+    "bias": 0.8831724967936166
+  },
+  "files": {
+    "NOTICES.txt": {
+      "sha256": "2052b130164be2f86d91b18665443d476c5bd6b286ed4a5d382b7a6c6bbd6bb3",
+      "bytes": 2782
+    },
+    "affect/encoder.safetensors": {
+      "sha256": "4b11c42beb6092c45ef2916b3f3a60621c979e907fc22560932f95006278d5b5",
+      "bytes": 365000624
+    },
+    "affect/tokenizer.json": {
+      "sha256": "f59925fcb90c92b894cb93e51bb9b4a6105c5c249fe54ce1c704420ac39b81af",
+      "bytes": 17082756
+    },
+    "core/assignment.safetensors": {
+      "sha256": "3cf0cb29ac6078a5baef9928ad5f86b6e454799c07a25799a7f059fc598e8d2f",
+      "bytes": 304
+    },
+    "core/clarification.safetensors": {
+      "sha256": "c34de5e50a1545e6358c51e4f6faea6d9750e0328a39a1fbf96ce17062e97edf",
+      "bytes": 14683332
+    },
+    "core/manifest.json": {
+      "sha256": "551c2ade29ea9fae07caa0abc850cf215aba168a5f4eeb15e3666998e1140ab5",
+      "bytes": 1205
+    },
+    "core/pair.safetensors": {
+      "sha256": "a81b48b7081fd9db4bd2ec659cea2687ca08fe230164c6ce30150a883b9d65cc",
+      "bytes": 248
+    },
+    "core/revision.safetensors": {
+      "sha256": "caa2d3725e475b50f9fca346ac1779b2922408357d121cb39de7029200ea9df6",
+      "bytes": 621132
+    },
+    "core/valeya.safetensors": {
+      "sha256": "77d56d0e9acae15c5ce262269461fec4aa510f7a1dd46c56d6aabccb8de7fb2f",
+      "bytes": 71884200
+    },
+    "doc/config.json": {
+      "sha256": "757c1cbde49074d71e2039c8ecbf87fb6fbbe48aec2f8e6b9f2b5838c8d0529c",
+      "bytes": 767
+    },
+    "doc/encoder.safetensors": {
+      "sha256": "c6372dac9939c7fbed0fe3dfa141398dd55864d9c6882f13ced9d649edaa18fc",
+      "bytes": 364966296
+    },
+    "doc/sentencepiece.bpe.model": {
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "bytes": 5069051
+    },
+    "doc/special_tokens_map.json": {
+      "sha256": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+      "bytes": 239
+    },
+    "doc/tokenizer.json": {
+      "sha256": "2a0d7366dd7780ea36cc42431dd74cd79289b783ab01acd33013fcc96865a8e9",
+      "bytes": 9081351
+    },
+    "doc/tokenizer_config.json": {
+      "sha256": "4707c7bf531aa1c48c47d10961806d20abf7f6b5718dc6921321f05d3c09dd58",
+      "bytes": 363
+    }
+  },
+  "archive_sha256": "ff8afdc585c24c5dd0158a9646c60b481e29f897ca7ab77008c2c91fb53209e4",
+  "manifest_sha256": "e44abf6fa933a92ffd0b86bea0d291326ad372698bb673bbb79c7ed04125a4c4",
+  "bytes": 769431919,
+  "extracted_bytes": 848398000,
+  "external_base_bytes": 450150708
+}
