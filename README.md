@@ -10,7 +10,7 @@ Pro recovered **693 additional complete decisions** over v378 on 4,412 multi-sel
 
 In a direct comparison on 4,412 decisions, **d1.3 Ultra scored 78.40%, Jev 1.14 scored 72.39% and Pro scored 49.43%**. Pro correctly requested missing information more often. Both services recovered far more complete positive sets. Median response time was 8.33 ms for Pro and 7.74 ms for Flash locally on MLX. The hosted figures include network time. [Full comparison and limits](docs/releases/v400.md#matched-providers)
 
-[**How much depth helps?**](docs/layer-studies.md) · Removing Qwen layers, repeating Valeya blocks and training a feedback connection. [Matched chart](benchmarks/r427-r429.svg)
+[**How much depth helps?**](docs/layer-studies.md) · A [corrected 24-layer Qwen reader](docs/layer-studies.md#can-we-repair-the-shortcut) cut median time by **25.9%** on 192 training questions. Independent exact sets dropped from 80 to 77. We also tested repeating Valeya blocks and learning a feedback connection. [Matched chart](benchmarks/r427-r429.svg)
 
 [**Small open models and compression**](docs/small-models.md) · We tested nine checkpoints on the same training questions, compared BF16 and 4-bit WePocket 4B and measured a local Flash correction on 4,412 decisions. The correction recovered five answers at a higher median. v400 remains the release.
 

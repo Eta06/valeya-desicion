@@ -1,0 +1,113 @@
+{
+  "scope": "Qwen3.5 9B 4-bit MLX. Matched local component timings and training diagnostics.",
+  "input_sha256": {
+    "r432-results.json": "007a65c57bbbf27e4b2639c726338abffdad886bb651f6477fd1cd5ff76f1132",
+    "r432-gaps.json": "6567aad5a68ecef345573ebefaa1de3f4375ef5b76840b3de747032b3fb25e27",
+    "r432-fit.json": "f4afe45e7aea167b590f2ac94f20fae1f64e325461c0fd3df933fab33c3f7869",
+    "r432-states.json": "1f4d89dcdf64d15c65144a8813a93300847fc1a84d7b660c8476b641649fcee2"
+  },
+  "model": "mlx-community/Qwen3.5-9B-4bit",
+  "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53",
+  "power": "Battery Power",
+  "fit": 128,
+  "validation": 24,
+  "selection": 16,
+  "calibration_tokens": 14438,
+  "ridge_check_tokens": 2702,
+  "chosen_gaps": {
+    "28": "24-28",
+    "24": "20-28"
+  },
+  "reconstruction_mse": {
+    "12-16": 1.0851236581802368,
+    "24-28": 0.0362413190305233,
+    "04-12": 2.0934789180755615,
+    "20-28": 0.12939453125
+  },
+  "bootstrap_draws": 10000,
+  "seed": 432065,
+  "samples": {
+    "full": {
+      "pair": 0.826171875,
+      "known_count": 132,
+      "native": 80,
+      "n": 192,
+      "p50_ms": 419.76800000000003,
+      "p95_ms": 554.54103125,
+      "paired_median_delta_ms": 0.0,
+      "block_bytes": 3893774848
+    },
+    "28": {
+      "pair": 0.828342013888889,
+      "known_count": 134,
+      "native": 78,
+      "n": 192,
+      "p50_ms": 366.56512499999997,
+      "p95_ms": 483.36817485,
+      "paired_median_delta_ms": -51.01260399999998,
+      "span": "24-28",
+      "correction_bytes": 33570816,
+      "omitted_bytes": 486721856,
+      "block_bytes": 3440623808,
+      "native_answer_changes": 9,
+      "median_reduction": 0.1267435226124909,
+      "pair_delta_pp_interval": [
+        -0.43402777777777773,
+        0.846354166666667
+      ],
+      "influence_gap_same_as_before": false,
+      "known_changes": {
+        "gained": 3,
+        "lost": 1,
+        "interval_pp": [
+          -1.0416666666666665,
+          3.125
+        ]
+      },
+      "native_changes": {
+        "gained": 1,
+        "lost": 3,
+        "interval_pp": [
+          -3.125,
+          1.0416666666666665
+        ]
+      }
+    },
+    "24": {
+      "pair": 0.8250868055555557,
+      "known_count": 132,
+      "native": 77,
+      "n": 192,
+      "p50_ms": 311.0689165,
+      "p95_ms": 408.70849565,
+      "paired_median_delta_ms": -104.41270850000001,
+      "span": "20-28",
+      "correction_bytes": 33570816,
+      "omitted_bytes": 973443712,
+      "block_bytes": 2953901952,
+      "native_answer_changes": 25,
+      "median_reduction": 0.25895038092470135,
+      "pair_delta_pp_interval": [
+        -1.0416666666666665,
+        0.802951388888889
+      ],
+      "influence_gap_same_as_before": false,
+      "known_changes": {
+        "gained": 2,
+        "lost": 2,
+        "interval_pp": [
+          -2.083333333333333,
+          2.083333333333333
+        ]
+      },
+      "native_changes": {
+        "gained": 4,
+        "lost": 7,
+        "interval_pp": [
+          -5.208333333333334,
+          1.5625
+        ]
+      }
+    }
+  }
+}

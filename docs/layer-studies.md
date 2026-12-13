@@ -1,6 +1,6 @@
 # Which layers are worth the time?
 
-The three tests here cover different questions. Removing a few layers from Qwen3.5 9B broke most of its advantage. In Valeya Pro, repeating three blocks on uncertain decisions fixed five answers and broke three. Learning what to send back improved individual answers in one group but reduced the number of passages where the model got both questions right. **v400 remains the release.** These training and development results have no effect on the [4,412-decision leaderboard](releases/v400.md#matched-providers).
+The first Qwen3.5 9B cut broke most of its advantage. A [later cut with a learned correction](#can-we-repair-the-shortcut) preserved much more of it. In Valeya Pro, repeating three blocks on uncertain decisions fixed five answers and broke three. Learning what to send back improved individual answers in one group but reduced the number of passages where the model got both questions right. **v400 remains the default.** These training and development results have no effect on the [4,412-decision leaderboard](releases/v400.md#matched-providers).
 
 ![Matched Qwen pruning, repeated Valeya layers and learned feedback](../benchmarks/r427-r429.svg)
 
@@ -19,6 +19,22 @@ We tested [Qwen3.5 9B in 4-bit MLX](https://huggingface.co/mlx-community/Qwen3.5
 The byte column excludes the embeddings, output projection, cache and other weights. Times include the classification prompts for four choices in randomized order on a Mac with an M4 Max on battery. The models share only the fixed system prefix across requests. A correct set needs every supported option. In the independent Yes column we took the Yes score only if it beat both No and Unknown for that option. In the first column we instead ranked options by Yes minus No and used the true answer count. These questions all had a nonempty answer. The ranking score measures a supported choice beating an unsupported one, with ties worth half.
 
 The earlier [screen](small-models.md) ran the full model under other conditions. This study compares the three interleaved configurations under the same power source. The strongest depth reduction saved a quarter of the prompt time and lost 92 count-assisted sets. This experiment did not train a correction after removing layers.
+
+## Can we repair the shortcut?
+
+**The corrected 24-layer reader cut the median time by 25.9% and preserved 132 exact sets when given the true count.** In ordinary use it would need to find that count itself. On this harder check the shorter model changed 25 of 192 answers, fixing four and losing seven. Its pair ranking stayed close to the original. [R432 measurements and paired intervals](../benchmarks/r432-repair.json)
+
+| Qwen3.5 9B, 4-bit | Block storage¹ | Correct pair order | Exact with count | Exact, independent Yes | Median | p95 |
+|---|---:|---:|---:|---:|---:|---:|
+| 32 layers | 3.894 GB | 82.62% | 132 | 80 | 420 ms | 555 ms |
+| 28, replace 24–27 | 3.441 GB | 82.83% | 134 | 78 | 367 ms | 483 ms |
+| 24, replace 20–27 | 2.954 GB | 82.51% | 132 | 77 | 311 ms | 409 ms |
+
+¹ Zero-based layer indices. Block totals include one 33,570,816-byte correction per shortened reader. We omitted the original blocks from execution in memory. We retained their weights for comparison. The byte counts exclude all weights outside the blocks, so they describe neither the whole download nor measured peak memory.
+
+Each correction adds a linear projection of the incoming state and a bias scaled by that state's root mean square. We fitted it on 14,438 token states from 128 other training prompts and chose the regularization strength on 24 more. The next 16 chose between two gaps at each depth by agreement with the intact model's centered class logits. We used no decision labels in these steps. Normalized source text was disjoint from the 192 evaluation prompts. [SHIFT-LLM](https://arxiv.org/abs/2608.25068) and [repair-aware pruning](https://arxiv.org/abs/2610.30552) motivated the design.
+
+For each of the same 192 training questions we shuffled the three readers. All ran on battery. The intact control reproduced its earlier class scores exactly. Timing comparisons use only this run. The 95% paired bootstrap interval for the 24-layer change in independent exact sets was −5.21 to +1.56 percentage points. We changed the location of the cut as well as the correction, so the table alone cannot identify how much each contributed. This experiment measures a Qwen reader for four choices. It makes no claim about Valeya's end-to-end latency or leaderboard score.
 
 ## Can we reuse the same blocks?
 
