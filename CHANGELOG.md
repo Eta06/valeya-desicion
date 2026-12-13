@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| R328–R329 | Compared two tuned encoders and checked which types of decisions changed. Correct rejections fell even as overall accuracy rose. [Results](docs/r328-r329.md) |
 | v327 | Lowered chosen-answer Brier error on named Turkish and multilingual menus. Exact answers stayed the same. [Confidence, timing and trade-offs](docs/releases/v327.md) |
 | R323–R326 | Compared passage matching and three methods for distinguishing missing information from missing options. [Results and release decision](docs/r323-r326.md) |
 | R322 | Trained both readers on matched contrast families. Valeya changed by +1 archive, −1 Turkish and −2 TyDi pairs. [Data, timings and limitations](docs/r322.md) |

@@ -1,0 +1,91 @@
+{
+  "samples": 5000,
+  "seed": 329,
+  "results": {
+    "product": {
+      "n": 3,
+      "groups": 3,
+      "reduction": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "by_status": {
+        "needs_clarification": {
+          "kept": 2
+        },
+        "constraint_conflict": {
+          "missed": 1
+        }
+      }
+    },
+    "turkish": {
+      "n": 338,
+      "groups": 337,
+      "reduction": -0.007493714353086757,
+      "ci95": [
+        -0.027437350521008458,
+        0.012060981748010777
+      ],
+      "by_status": {
+        "constraint_conflict": {
+          "missed": 36,
+          "kept": 3,
+          "gained": 1
+        },
+        "selected": {
+          "missed": 126,
+          "kept": 20,
+          "gained": 10,
+          "lost": 1
+        },
+        "none_of_the_above": {
+          "kept": 39,
+          "missed": 14,
+          "lost": 7
+        },
+        "needs_clarification": {
+          "kept": 52,
+          "missed": 22,
+          "gained": 6,
+          "lost": 1
+        }
+      }
+    },
+    "multiple": {
+      "n": 3680,
+      "groups": 2789,
+      "reduction": 0.04617824934902551,
+      "ci95": [
+        0.03976388786144264,
+        0.05271518963004933
+      ],
+      "by_status": {
+        "selected": {
+          "missed": 1483,
+          "kept": 237,
+          "lost": 73,
+          "gained": 127
+        },
+        "constraint_conflict": {
+          "gained": 67,
+          "missed": 310,
+          "kept": 24,
+          "lost": 6
+        },
+        "needs_clarification": {
+          "kept": 460,
+          "gained": 86,
+          "lost": 30,
+          "missed": 292
+        },
+        "none_of_the_above": {
+          "missed": 154,
+          "kept": 201,
+          "lost": 123,
+          "gained": 7
+        }
+      }
+    }
+  }
+}
