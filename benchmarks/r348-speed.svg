@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="460" viewBox="0 0 990 460" role="img" aria-labelledby="title desc">
+<title id="title">Median and 95th percentile latency of complete Valeya v339 requests</title>
+<desc id="desc">Across four panels, switching from PyTorch MPS to 32-bit MLX roughly halves latency. Every matched answer stayed the same.</desc>
+<rect width="990" height="460" fill="#fcfbf8"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#1b2839">
+<text x="32" y="40" font-size="25" font-weight="700" fill="#1b2839" text-anchor="start">Valeya v339   /   Request latency on M4 Max</text>
+<text x="32" y="70" font-size="16" font-weight="400" fill="#4c5a68" text-anchor="start">Same weights and answers across four panels. Lower is faster.</text>
+<rect x="707" y="31" width="14" height="14" fill="#6a7e96" rx="3"/>
+<text x="728" y="44" font-size="15" font-weight="600" fill="#1b2839" text-anchor="start">Torch MPS</text>
+<rect x="837" y="31" width="14" height="14" fill="#087960" rx="3"/>
+<text x="858" y="44" font-size="15" font-weight="600" fill="#1b2839" text-anchor="start">MLX FP32</text>
+<text x="235" y="108" font-size="16" font-weight="700" fill="#1b2839" text-anchor="start">Median  (ms)</text>
+<rect x="235" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="235" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">0</text>
+<rect x="307" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="307" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">3</text>
+<rect x="379" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="379" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">6</text>
+<rect x="451" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="451" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">9</text>
+<rect x="523" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="523" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">12</text>
+<text x="32" y="164" font-size="17" font-weight="600" fill="#1b2839" text-anchor="start">Common archive</text>
+<text x="32" y="185" font-size="14" font-weight="400" fill="#546171" text-anchor="start">167 / 281 exact</text>
+<rect x="235" y="150" width="131.736" height="14" fill="#6a7e96" rx="3"/>
+<text x="374.736" y="162" font-size="14" font-weight="600" fill="#6a7e96" text-anchor="start">5.49</text>
+<rect x="235" y="171" width="65.544" height="14" fill="#087960" rx="3"/>
+<text x="308.544" y="183" font-size="14" font-weight="600" fill="#087960" text-anchor="start">2.73</text>
+<text x="32" y="231" font-size="17" font-weight="600" fill="#1b2839" text-anchor="start">Large sets</text>
+<text x="32" y="252" font-size="14" font-weight="400" fill="#546171" text-anchor="start">46 / 160 exact</text>
+<rect x="235" y="217" width="139.848" height="14" fill="#6a7e96" rx="3"/>
+<text x="382.848" y="229" font-size="14" font-weight="600" fill="#6a7e96" text-anchor="start">5.83</text>
+<rect x="235" y="238" width="60.264" height="14" fill="#087960" rx="3"/>
+<text x="303.264" y="250" font-size="14" font-weight="600" fill="#087960" text-anchor="start">2.51</text>
+<text x="32" y="298" font-size="17" font-weight="600" fill="#1b2839" text-anchor="start">Product</text>
+<text x="32" y="319" font-size="14" font-weight="400" fill="#546171" text-anchor="start">207 / 353 exact</text>
+<rect x="235" y="284" width="132.816" height="14" fill="#6a7e96" rx="3"/>
+<text x="375.81600000000003" y="296" font-size="14" font-weight="600" fill="#6a7e96" text-anchor="start">5.53</text>
+<rect x="235" y="305" width="62.64" height="14" fill="#087960" rx="3"/>
+<text x="305.64" y="317" font-size="14" font-weight="600" fill="#087960" text-anchor="start">2.61</text>
+<text x="32" y="365" font-size="17" font-weight="600" fill="#1b2839" text-anchor="start">Turkish</text>
+<text x="32" y="386" font-size="14" font-weight="400" fill="#546171" text-anchor="start">272 / 608 exact</text>
+<rect x="235" y="351" width="139.776" height="14" fill="#6a7e96" rx="3"/>
+<text x="382.776" y="363" font-size="14" font-weight="600" fill="#6a7e96" text-anchor="start">5.82</text>
+<rect x="235" y="372" width="59.664" height="14" fill="#087960" rx="3"/>
+<text x="302.664" y="384" font-size="14" font-weight="600" fill="#087960" text-anchor="start">2.49</text>
+<text x="600" y="108" font-size="16" font-weight="700" fill="#1b2839" text-anchor="start">95th percentile  (ms)</text>
+<rect x="600" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="600" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">0</text>
+<rect x="672" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="672" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">3</text>
+<rect x="744" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="744" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">6</text>
+<rect x="816" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="816" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">9</text>
+<rect x="888" y="140" width="1" height="267" fill="#d9dee1" rx="3"/>
+<text x="888" y="132" font-size="13" font-weight="400" fill="#536271" text-anchor="middle">12</text>
+<rect x="600" y="150" width="238.944" height="14" fill="#6a7e96" rx="3"/>
+<text x="846.944" y="162" font-size="14" font-weight="600" fill="#6a7e96" text-anchor="start">9.96</text>
+<rect x="600" y="171" width="118.536" height="14" fill="#087960" rx="3"/>
+<text x="726.5360000000001" y="183" font-size="14" font-weight="600" fill="#087960" text-anchor="start">4.94</text>
+<rect x="600" y="217" width="163.776" height="14" fill="#6a7e96" rx="3"/>
+<text x="771.7760000000001" y="229" font-size="14" font-weight="600" fill="#6a7e96" text-anchor="start">6.82</text>
+<rect x="600" y="238" width="71.232" height="14" fill="#087960" rx="3"/>
+<text x="679.232" y="250" font-size="14" font-weight="600" fill="#087960" text-anchor="start">2.97</text>
+<rect x="600" y="284" width="246.048" height="14" fill="#6a7e96" rx="3"/>
+<text x="854.048" y="296" font-size="14" font-weight="600" fill="#6a7e96" text-anchor="start">10.25</text>
+<rect x="600" y="305" width="119.232" height="14" fill="#087960" rx="3"/>
+<text x="727.232" y="317" font-size="14" font-weight="600" fill="#087960" text-anchor="start">4.97</text>
+<rect x="600" y="351" width="254.688" height="14" fill="#6a7e96" rx="3"/>
+<text x="862.688" y="363" font-size="14" font-weight="600" fill="#6a7e96" text-anchor="start">10.61</text>
+<rect x="600" y="372" width="108.26400000000001" height="14" fill="#087960" rx="3"/>
+<text x="716.264" y="384" font-size="14" font-weight="600" fill="#087960" text-anchor="start">4.51</text>
+<text x="32" y="437" font-size="14" font-weight="400" fill="#546171" text-anchor="start">Three interleaved passes per panel   ·   Models already loaded   ·   No network calls</text>
+</g>
+</svg>

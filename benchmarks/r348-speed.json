@@ -1,0 +1,138 @@
+{
+  "torch": "2.14.0",
+  "mlx": "0.32.5",
+  "device": "M4 Max",
+  "models": [
+    "v339 MPS",
+    "v339 MLX fp32"
+  ],
+  "sha256": "b88e3a1cedcd01fac25b3226cbdab89dfffe9cf4e75ea8ca20c2e30f20230d0b",
+  "api_calls": 0,
+  "passes": 3,
+  "panels": {
+    "archive": {
+      "exact": [
+        167,
+        167
+      ],
+      "total": 281,
+      "with_probability": 263,
+      "disagreement": 0,
+      "brier": [
+        0.14146329481941472,
+        0.14146327231469139
+      ],
+      "max_probability_gap": 3.933906555175781e-06,
+      "ms": [
+        {
+          "n": 771,
+          "p50": 5.489,
+          "p95": 9.956,
+          "total": 4684.344
+        },
+        {
+          "n": 771,
+          "p50": 2.731,
+          "p95": 4.939,
+          "total": 2264.802
+        }
+      ],
+      "p50_speedup": 2.0098864884657637,
+      "p95_speedup": 2.015792670581089,
+      "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e"
+    },
+    "diagnostic": {
+      "exact": [
+        46,
+        46
+      ],
+      "total": 160,
+      "with_probability": 160,
+      "disagreement": 0,
+      "brier": [
+        0.19642626621903814,
+        0.19642624349585844
+      ],
+      "max_probability_gap": 1.1920928955078125e-06,
+      "ms": [
+        {
+          "n": 480,
+          "p50": 5.827,
+          "p95": 6.824,
+          "total": 2817.593
+        },
+        {
+          "n": 480,
+          "p50": 2.511,
+          "p95": 2.968,
+          "total": 1219.259
+        }
+      ],
+      "p50_speedup": 2.320589406610912,
+      "p95_speedup": 2.2991913746630726,
+      "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d"
+    },
+    "product": {
+      "exact": [
+        207,
+        207
+      ],
+      "total": 353,
+      "with_probability": 314,
+      "disagreement": 0,
+      "brier": [
+        0.15114798846986804,
+        0.15114798006065194
+      ],
+      "max_probability_gap": 3.933906555175781e-06,
+      "ms": [
+        {
+          "n": 915,
+          "p50": 5.534,
+          "p95": 10.252,
+          "total": 5745.962
+        },
+        {
+          "n": 915,
+          "p50": 2.61,
+          "p95": 4.968,
+          "total": 2702.622
+        }
+      ],
+      "p50_speedup": 2.120306513409962,
+      "p95_speedup": 2.063607085346216,
+      "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa"
+    },
+    "turkish": {
+      "exact": [
+        272,
+        272
+      ],
+      "total": 608,
+      "with_probability": 516,
+      "disagreement": 0,
+      "brier": [
+        0.24317832376645945,
+        0.24317832667302344
+      ],
+      "max_probability_gap": 4.738569259643555e-06,
+      "ms": [
+        {
+          "n": 1824,
+          "p50": 5.824,
+          "p95": 10.612,
+          "total": 11583.994
+        },
+        {
+          "n": 1824,
+          "p50": 2.486,
+          "p95": 4.511,
+          "total": 5008.407
+        }
+      ],
+      "p50_speedup": 2.3427192276749795,
+      "p95_speedup": 2.3524717357570384,
+      "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9"
+    }
+  }
+}

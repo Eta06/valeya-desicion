@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| R348 runtime | Added an optional MLX encoder for direct text bundles. Median latency improved by 2.01–2.34× with v339. [Setup and results](docs/r348-mlx.md) |
 | R341–R346 | Fine-tuned the encoder on larger sets. R346 scored 68/160, behind Jev at 80 and Ultra at 94. Retained v339. [Study](docs/r341-r346.md) |
 | R340 | Updated both backbones on the same 1,905 examples. Old-source rejections declined in both families. [Measurements](docs/r337-r340.md#r340-training) |
 | v339 | Reused one encoder for two decision heads. Gained 39 exact multi-select matches and kept all correct abstentions. [Release](docs/releases/v339.md) |

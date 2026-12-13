@@ -589,6 +589,15 @@ class DirectModel:
                 or digest(extra) != CLARIFICATION_WEIGHTS
             ):
                 raise ValueError(f"{meta['version']} clarification weights mismatch")
+        use_mlx = device == "mlx"
+        if use_mlx:
+            try:
+                from .mlx_encoder import install
+            except ImportError as exc:
+                raise ImportError(
+                    "The optional MLX backend requires Apple silicon and pip install '.[mlx]'"
+                ) from exc
+            device = "cpu"
         if base_dir is None:
             from huggingface_hub import snapshot_download
 
@@ -663,6 +672,8 @@ class DirectModel:
         self.enc = enc
         restore(self.enc.encoder.layer[-2:], "menu.body.")
         self.menu = restore(MenuHead(384), "menu.head.")
+        if use_mlx:
+            install(self)
 
     def packed(self, rows, mentioned):
         if mentioned:

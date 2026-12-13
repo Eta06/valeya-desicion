@@ -13,7 +13,11 @@ def main():
     parser.add_argument("--bundle", required=True, type=Path)
     parser.add_argument("--request", required=True, type=Path)
     parser.add_argument("--base-dir", type=Path)
-    parser.add_argument("--device", default="auto")
+    parser.add_argument(
+        "--device",
+        default="auto",
+        help="auto, a Torch device or mlx for direct text bundles on Apple silicon",
+    )
     parser.add_argument(
         "--pair-contrast",
         action=argparse.BooleanOptionalAction,
@@ -35,6 +39,8 @@ def main():
     version = json.loads((args.bundle / "manifest.json").read_bytes())["version"]
     if args.clarification_fallback and version not in CLARIFICATION_VERSIONS:
         parser.error("--clarification-fallback requires v321, v327 or v339")
+    if args.device == "mlx" and version not in DIRECT_VERSIONS:
+        parser.error("--device mlx requires a direct text bundle")
     if version in DIRECT_VERSIONS:
         model = DirectModel(args.bundle, base_dir=args.base_dir, device=args.device)
         settings = {
