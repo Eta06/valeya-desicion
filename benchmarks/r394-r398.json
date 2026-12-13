@@ -1,0 +1,1395 @@
+{
+  "reference": "v378",
+  "device": "Apple M4 Max",
+  "milliseconds": "paired median and p95 in request order, reference then study",
+  "brier": "chosen-answer squared error on shared probability coverage",
+  "studies": {
+    "r392": {
+      "tests": {
+        "archive": {
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "requests": 257,
+          "repeats": 3,
+          "exact": {
+            "total": 281,
+            "reference": 201,
+            "candidate": 203,
+            "gained": 2,
+            "lost": 0
+          },
+          "brier": [
+            0.12647802459751287,
+            0.12526016781525082
+          ],
+          "confidence_n": 263,
+          "p50_p95_ms": [
+            [
+              3.6350409999999997,
+              11.8536665
+            ],
+            [
+              3.642,
+              12.6352295
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            1.8117588932806301
+          ]
+        },
+        "diagnostic": {
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "requests": 160,
+          "repeats": 3,
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 83,
+            "gained": 49,
+            "lost": 12
+          },
+          "brier": [
+            0.1964262434958583,
+            0.18798000484272073
+          ],
+          "confidence_n": 160,
+          "p50_p95_ms": [
+            [
+              2.7119584999999997,
+              3.5139497
+            ],
+            [
+              10.560020999999999,
+              14.304859799999997
+            ]
+          ],
+          "ci95_pp": [
+            14.374999999999998,
+            31.874999999999996
+          ]
+        },
+        "product": {
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "requests": 305,
+          "repeats": 3,
+          "exact": {
+            "total": 353,
+            "reference": 241,
+            "candidate": 241,
+            "gained": 0,
+            "lost": 0
+          },
+          "brier": [
+            0.13859664200454327,
+            0.13479384102240785
+          ],
+          "confidence_n": 314,
+          "p50_p95_ms": [
+            [
+              3.48175,
+              10.4576126
+            ],
+            [
+              3.4834169999999998,
+              11.455507899999994
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "turkish": {
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "requests": 608,
+          "repeats": 3,
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 339,
+            "gained": 91,
+            "lost": 24
+          },
+          "brier": [
+            0.24317832667302303,
+            0.2551501550776687
+          ],
+          "confidence_n": 516,
+          "p50_p95_ms": [
+            [
+              2.5214999999999996,
+              4.4972910499999985
+            ],
+            [
+              8.682520499999999,
+              12.175723299999998
+            ]
+          ],
+          "ci95_pp": [
+            7.742998352553541,
+            14.449917898193759
+          ]
+        },
+        "labels": {
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "requests": 384,
+          "repeats": 1,
+          "exact": {
+            "total": 384,
+            "reference": 217,
+            "candidate": 217,
+            "gained": 0,
+            "lost": 0
+          },
+          "brier": [
+            0.21515552833518145,
+            0.21515552833518145
+          ],
+          "confidence_n": 384,
+          "p50_p95_ms": [
+            [
+              3.616104,
+              4.405699899999999
+            ],
+            [
+              3.6490625,
+              4.289125049999999
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "contrast": {
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "requests": 120,
+          "repeats": 1,
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 72,
+            "gained": 36,
+            "lost": 11
+          },
+          "brier": [
+            0.259557716251602,
+            0.2045229614347847
+          ],
+          "confidence_n": 120,
+          "p50_p95_ms": [
+            [
+              3.0825625,
+              4.002883649999999
+            ],
+            [
+              12.687875499999999,
+              15.695302049999997
+            ]
+          ],
+          "ci95_pp": [
+            10.0,
+            31.666666666666664
+          ]
+        },
+        "multiple": {
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "requests": 3490,
+          "repeats": 1,
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 2158,
+            "gained": 923,
+            "lost": 253
+          },
+          "brier": [
+            0.22165807284106462,
+            0.24512839866974595
+          ],
+          "confidence_n": 4412,
+          "p50_p95_ms": [
+            [
+              2.8182704999999997,
+              5.413710599999998
+            ],
+            [
+              10.486041499999999,
+              21.841302199999987
+            ]
+          ],
+          "ci95_pp": [
+            13.735078803053705,
+            16.618030485052614
+          ]
+        }
+      },
+      "actions": {
+        "selected": 11,
+        "constraint_conflict": 11,
+        "needs_clarification": 35,
+        "none_of_the_above": 26
+      },
+      "source": "4da16e53ab2e495e346701873e833522d6e4287b6142034d7bf15d1f1206040f"
+    },
+    "r393": {
+      "tests": {
+        "archive": {
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "requests": 257,
+          "repeats": 3,
+          "exact": {
+            "total": 281,
+            "reference": 201,
+            "candidate": 203,
+            "gained": 2,
+            "lost": 0
+          },
+          "brier": [
+            0.12647802459751287,
+            0.12577941654104705
+          ],
+          "confidence_n": 263,
+          "p50_p95_ms": [
+            [
+              3.413083,
+              11.360958499999999
+            ],
+            [
+              3.476584,
+              13.241375
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            1.8117588932806301
+          ]
+        },
+        "diagnostic": {
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "requests": 160,
+          "repeats": 3,
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 86,
+            "gained": 41,
+            "lost": 1
+          },
+          "brier": [
+            0.1964262434958583,
+            0.19845619484711097
+          ],
+          "confidence_n": 160,
+          "p50_p95_ms": [
+            [
+              2.6420005,
+              3.1019743499999994
+            ],
+            [
+              12.725166999999999,
+              13.7341917
+            ]
+          ],
+          "ci95_pp": [
+            18.125,
+            31.874999999999996
+          ]
+        },
+        "product": {
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "requests": 305,
+          "repeats": 3,
+          "exact": {
+            "total": 353,
+            "reference": 241,
+            "candidate": 240,
+            "gained": 0,
+            "lost": 1
+          },
+          "brier": [
+            0.13859664200454327,
+            0.13441215750486596
+          ],
+          "confidence_n": 314,
+          "p50_p95_ms": [
+            [
+              3.5745,
+              11.0069875
+            ],
+            [
+              3.606,
+              11.6787169
+            ]
+          ],
+          "ci95_pp": [
+            -0.8645533141210375,
+            0.0
+          ]
+        },
+        "turkish": {
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "requests": 608,
+          "repeats": 3,
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 334,
+            "gained": 81,
+            "lost": 19
+          },
+          "brier": [
+            0.24317832667302303,
+            0.252587104312566
+          ],
+          "confidence_n": 516,
+          "p50_p95_ms": [
+            [
+              2.5488334999999998,
+              4.4800767
+            ],
+            [
+              10.7675625,
+              14.179998199999998
+            ]
+          ],
+          "ci95_pp": [
+            7.236842105263158,
+            13.464696223316913
+          ]
+        },
+        "labels": {
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "requests": 384,
+          "repeats": 1,
+          "exact": {
+            "total": 384,
+            "reference": 217,
+            "candidate": 217,
+            "gained": 0,
+            "lost": 0
+          },
+          "brier": [
+            0.21515552833518145,
+            0.21515552833518145
+          ],
+          "confidence_n": 384,
+          "p50_p95_ms": [
+            [
+              4.05225,
+              4.988576699999997
+            ],
+            [
+              4.103458,
+              4.99411875
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "contrast": {
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "requests": 120,
+          "repeats": 1,
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 74,
+            "gained": 34,
+            "lost": 7
+          },
+          "brier": [
+            0.259557716251602,
+            0.1927275410394214
+          ],
+          "confidence_n": 120,
+          "p50_p95_ms": [
+            [
+              2.9288545,
+              3.48172355
+            ],
+            [
+              13.746208499999998,
+              16.759781899999997
+            ]
+          ],
+          "ci95_pp": [
+            12.5,
+            32.5
+          ]
+        },
+        "multiple": {
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "requests": 3490,
+          "repeats": 1,
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 2181,
+            "gained": 885,
+            "lost": 192
+          },
+          "brier": [
+            0.22165807284106462,
+            0.21140871185346793
+          ],
+          "confidence_n": 4412,
+          "p50_p95_ms": [
+            [
+              2.823042,
+              5.397758149999995
+            ],
+            [
+              12.817667,
+              26.079583149999966
+            ]
+          ],
+          "ci95_pp": [
+            14.350296340931246,
+            17.08905146050131
+          ]
+        }
+      },
+      "actions": {
+        "selected": 7,
+        "constraint_conflict": 5,
+        "needs_clarification": 36,
+        "none_of_the_above": 38
+      },
+      "source": "6bb1445c71deacbb452e1067d6e0f727a5d85558905b8048a49d5d7534caa217"
+    },
+    "r396": {
+      "tests": {
+        "archive": {
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "requests": 257,
+          "repeats": 3,
+          "exact": {
+            "total": 281,
+            "reference": 201,
+            "candidate": 203,
+            "gained": 2,
+            "lost": 0
+          },
+          "brier": [
+            0.12647802459751287,
+            0.1255397607501749
+          ],
+          "confidence_n": 263,
+          "p50_p95_ms": [
+            [
+              3.4521249999999997,
+              11.230604
+            ],
+            [
+              3.5354579999999998,
+              13.7326255
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            1.8117588932806301
+          ]
+        },
+        "diagnostic": {
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "requests": 160,
+          "repeats": 3,
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 84,
+            "gained": 39,
+            "lost": 1
+          },
+          "brier": [
+            0.1964262434958583,
+            0.18195594394632406
+          ],
+          "confidence_n": 160,
+          "p50_p95_ms": [
+            [
+              2.9907294999999996,
+              3.580172599999999
+            ],
+            [
+              28.595041499999997,
+              33.062729499999996
+            ]
+          ],
+          "ci95_pp": [
+            16.875,
+            30.625000000000004
+          ]
+        },
+        "product": {
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "requests": 305,
+          "repeats": 3,
+          "exact": {
+            "total": 353,
+            "reference": 241,
+            "candidate": 240,
+            "gained": 0,
+            "lost": 1
+          },
+          "brier": [
+            0.13859664200454327,
+            0.1343787012063643
+          ],
+          "confidence_n": 314,
+          "p50_p95_ms": [
+            [
+              3.8747499999999997,
+              12.399545699999997
+            ],
+            [
+              3.905958,
+              12.679095699999994
+            ]
+          ],
+          "ci95_pp": [
+            -0.8645533141210375,
+            0.0
+          ]
+        },
+        "turkish": {
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "requests": 608,
+          "repeats": 3,
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 331,
+            "gained": 76,
+            "lost": 17
+          },
+          "brier": [
+            0.24317832667302303,
+            0.2533839508205734
+          ],
+          "confidence_n": 516,
+          "p50_p95_ms": [
+            [
+              2.9505209999999997,
+              5.315906199999997
+            ],
+            [
+              12.86525,
+              31.292664299999995
+            ]
+          ],
+          "ci95_pp": [
+            6.743421052631579,
+            12.807881773399016
+          ]
+        },
+        "labels": {
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "requests": 384,
+          "repeats": 1,
+          "exact": {
+            "total": 384,
+            "reference": 217,
+            "candidate": 217,
+            "gained": 0,
+            "lost": 0
+          },
+          "brier": [
+            0.21515552833518145,
+            0.21515552833518145
+          ],
+          "confidence_n": 384,
+          "p50_p95_ms": [
+            [
+              4.119104,
+              4.9248331
+            ],
+            [
+              4.091896,
+              4.957776749999999
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "contrast": {
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "requests": 120,
+          "repeats": 1,
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 73,
+            "gained": 33,
+            "lost": 7
+          },
+          "brier": [
+            0.259557716251602,
+            0.19072392449747183
+          ],
+          "confidence_n": 120,
+          "p50_p95_ms": [
+            [
+              3.2916665,
+              3.88714345
+            ],
+            [
+              17.413708,
+              39.68974615
+            ]
+          ],
+          "ci95_pp": [
+            12.5,
+            31.666666666666664
+          ]
+        },
+        "multiple": {
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "requests": 3490,
+          "repeats": 1,
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 2147,
+            "gained": 852,
+            "lost": 193
+          },
+          "brier": [
+            0.22165807284106462,
+            0.22159607149320756
+          ],
+          "confidence_n": 4412,
+          "p50_p95_ms": [
+            [
+              3.902583,
+              7.8907310999999964
+            ],
+            [
+              25.5763545,
+              51.694329199999984
+            ]
+          ],
+          "ci95_pp": [
+            13.574958591478707,
+            16.27274068419098
+          ]
+        }
+      },
+      "actions": {
+        "selected": 3,
+        "constraint_conflict": 7,
+        "needs_clarification": 38,
+        "none_of_the_above": 36
+      },
+      "source": "d05d361d5b61312b50e3a38c66134bb308e748b7f901c9bd847b5f354f17aa63"
+    },
+    "r397d": {
+      "tests": {
+        "archive": {
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "requests": 257,
+          "repeats": 3,
+          "exact": {
+            "total": 281,
+            "reference": 201,
+            "candidate": 203,
+            "gained": 2,
+            "lost": 0
+          },
+          "brier": [
+            0.12647802459751287,
+            0.12525980707317802
+          ],
+          "confidence_n": 263,
+          "p50_p95_ms": [
+            [
+              3.457,
+              11.491854499999999
+            ],
+            [
+              3.4899999999999998,
+              11.746813
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            1.8117588932806301
+          ]
+        },
+        "diagnostic": {
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "requests": 160,
+          "repeats": 3,
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 83,
+            "gained": 49,
+            "lost": 12
+          },
+          "brier": [
+            0.1964262434958583,
+            0.18796730861380784
+          ],
+          "confidence_n": 160,
+          "p50_p95_ms": [
+            [
+              2.765479,
+              3.3073291499999997
+            ],
+            [
+              7.958270499999999,
+              9.237127099999997
+            ]
+          ],
+          "ci95_pp": [
+            14.374999999999998,
+            31.874999999999996
+          ]
+        },
+        "product": {
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "requests": 305,
+          "repeats": 3,
+          "exact": {
+            "total": 353,
+            "reference": 241,
+            "candidate": 241,
+            "gained": 0,
+            "lost": 0
+          },
+          "brier": [
+            0.13859664200454327,
+            0.13479792503327112
+          ],
+          "confidence_n": 314,
+          "p50_p95_ms": [
+            [
+              3.4656659999999997,
+              10.0739124
+            ],
+            [
+              3.4041669999999997,
+              10.283125099999996
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "turkish": {
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "requests": 608,
+          "repeats": 3,
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 339,
+            "gained": 91,
+            "lost": 24
+          },
+          "brier": [
+            0.24317832667302303,
+            0.25499995574893
+          ],
+          "confidence_n": 516,
+          "p50_p95_ms": [
+            [
+              2.666041,
+              4.677539249999998
+            ],
+            [
+              6.780708499999999,
+              9.688476699999999
+            ]
+          ],
+          "ci95_pp": [
+            7.742998352553541,
+            14.449917898193759
+          ]
+        },
+        "labels": {
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "requests": 384,
+          "repeats": 1,
+          "exact": {
+            "total": 384,
+            "reference": 217,
+            "candidate": 217,
+            "gained": 0,
+            "lost": 0
+          },
+          "brier": [
+            0.21515552833518145,
+            0.21515552833518145
+          ],
+          "confidence_n": 384,
+          "p50_p95_ms": [
+            [
+              4.3363955,
+              5.080716049999999
+            ],
+            [
+              4.373061999999999,
+              5.08367505
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "contrast": {
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "requests": 120,
+          "repeats": 1,
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 72,
+            "gained": 36,
+            "lost": 11
+          },
+          "brier": [
+            0.259557716251602,
+            0.20471506200950992
+          ],
+          "confidence_n": 120,
+          "p50_p95_ms": [
+            [
+              2.9827705,
+              3.54023715
+            ],
+            [
+              8.508021,
+              11.088304499999989
+            ]
+          ],
+          "ci95_pp": [
+            10.0,
+            31.666666666666664
+          ]
+        },
+        "multiple": {
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "requests": 3490,
+          "repeats": 1,
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 2160,
+            "gained": 923,
+            "lost": 251
+          },
+          "brier": [
+            0.22165807284106462,
+            0.24542905058927766
+          ],
+          "confidence_n": 4412,
+          "p50_p95_ms": [
+            [
+              2.8648545,
+              5.3121935999999925
+            ],
+            [
+              7.759563,
+              20.729952299999983
+            ]
+          ],
+          "ci95_pp": [
+            13.783801258338785,
+            16.681656708990854
+          ]
+        }
+      },
+      "actions": {
+        "selected": 11,
+        "constraint_conflict": 11,
+        "needs_clarification": 35,
+        "none_of_the_above": 26
+      },
+      "source": "efc9f27c9b107e311c88cb2f809c9af913bab1510b3317473a7dce4f25ca85d0"
+    },
+    "r398": {
+      "tests": {
+        "archive": {
+          "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+          "requests": 257,
+          "repeats": 3,
+          "exact": {
+            "total": 281,
+            "reference": 201,
+            "candidate": 203,
+            "gained": 2,
+            "lost": 0
+          },
+          "brier": [
+            0.12647802459751287,
+            0.12640777652019358
+          ],
+          "confidence_n": 263,
+          "p50_p95_ms": [
+            [
+              3.440417,
+              11.404020499999998
+            ],
+            [
+              3.511875,
+              13.477270999999998
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            1.8117588932806301
+          ]
+        },
+        "diagnostic": {
+          "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+          "requests": 160,
+          "repeats": 3,
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 80,
+            "gained": 41,
+            "lost": 7
+          },
+          "brier": [
+            0.1964262434958583,
+            0.18351622243867555
+          ],
+          "confidence_n": 160,
+          "p50_p95_ms": [
+            [
+              2.7612704999999997,
+              3.3166354
+            ],
+            [
+              13.187375,
+              14.9879372
+            ]
+          ],
+          "ci95_pp": [
+            13.125,
+            29.375
+          ]
+        },
+        "product": {
+          "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+          "requests": 305,
+          "repeats": 3,
+          "exact": {
+            "total": 353,
+            "reference": 241,
+            "candidate": 241,
+            "gained": 0,
+            "lost": 0
+          },
+          "brier": [
+            0.13859664200454327,
+            0.13465292127258494
+          ],
+          "confidence_n": 314,
+          "p50_p95_ms": [
+            [
+              3.404209,
+              10.097037599999997
+            ],
+            [
+              3.3976659999999996,
+              11.017187599999998
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "turkish": {
+          "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+          "requests": 608,
+          "repeats": 3,
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 331,
+            "gained": 81,
+            "lost": 22
+          },
+          "brier": [
+            0.24317832667302303,
+            0.25034247179553565
+          ],
+          "confidence_n": 516,
+          "p50_p95_ms": [
+            [
+              2.650604,
+              4.6844642499999996
+            ],
+            [
+              11.208416499999998,
+              15.213798249999996
+            ]
+          ],
+          "ci95_pp": [
+            6.578947368421052,
+            12.97208538587849
+          ]
+        },
+        "labels": {
+          "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+          "requests": 384,
+          "repeats": 1,
+          "exact": {
+            "total": 384,
+            "reference": 217,
+            "candidate": 217,
+            "gained": 0,
+            "lost": 0
+          },
+          "brier": [
+            0.21515552833518145,
+            0.21515552833518145
+          ],
+          "confidence_n": 384,
+          "p50_p95_ms": [
+            [
+              3.8862505,
+              4.429920549999999
+            ],
+            [
+              3.8821665,
+              4.434420649999999
+            ]
+          ],
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "contrast": {
+          "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+          "requests": 120,
+          "repeats": 1,
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 70,
+            "gained": 32,
+            "lost": 9
+          },
+          "brier": [
+            0.259557716251602,
+            0.1837246681887856
+          ],
+          "confidence_n": 120,
+          "p50_p95_ms": [
+            [
+              3.061229,
+              3.7046077
+            ],
+            [
+              14.8807295,
+              17.3231458
+            ]
+          ],
+          "ci95_pp": [
+            9.166666666666666,
+            29.166666666666668
+          ]
+        },
+        "multiple": {
+          "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+          "requests": 3490,
+          "repeats": 1,
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 2137,
+            "gained": 878,
+            "lost": 229
+          },
+          "brier": [
+            0.22165807284106462,
+            0.23712597825740142
+          ],
+          "confidence_n": 4412,
+          "p50_p95_ms": [
+            [
+              3.1159584999999996,
+              5.853506549999996
+            ],
+            [
+              14.121520999999998,
+              29.384502149999975
+            ]
+          ],
+          "ci95_pp": [
+            13.288135593220337,
+            16.101349875055767
+          ]
+        }
+      },
+      "actions": {
+        "selected": 7,
+        "constraint_conflict": 7,
+        "needs_clarification": 36,
+        "none_of_the_above": 30
+      },
+      "source": "4aebcd54173eaf25eaa572c0e4a38f0f41f39b3900e68f1d404376bbba5aacac"
+    }
+  },
+  "archive_service_comparisons": {
+    "n": 160,
+    "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+    "local_exact": 83,
+    "status": {
+      "selected": 11,
+      "constraint_conflict": 11,
+      "needs_clarification": 35,
+      "none_of_the_above": 26
+    },
+    "local_brier": 0.1879673086138079,
+    "p50_p95_ms": [
+      7.958270499999999,
+      9.237127099999997
+    ],
+    "providers": {
+      "jev": {
+        "exact": 80,
+        "actions": {
+          "selected": 27,
+          "constraint_conflict": 29,
+          "needs_clarification": 2,
+          "none_of_the_above": 22
+        },
+        "local_minus_rival": {
+          "distinct_texts": 160,
+          "net": 3,
+          "gained": 46,
+          "lost": 43,
+          "bootstrap_seed": 374205,
+          "draws": 20000,
+          "interval_pp": [
+            -9.375,
+            13.125
+          ]
+        },
+        "p50_p95_ms": [
+          449.1843335,
+          678.63779855
+        ],
+        "usd": 0.00469749,
+        "model": "typesafe/jev-1.14-20261014"
+      },
+      "ultra": {
+        "exact": 94,
+        "actions": {
+          "selected": 28,
+          "constraint_conflict": 23,
+          "needs_clarification": 8,
+          "none_of_the_above": 35
+        },
+        "local_minus_rival": {
+          "distinct_texts": 160,
+          "net": -11,
+          "gained": 33,
+          "lost": 44,
+          "bootstrap_seed": 374205,
+          "draws": 20000,
+          "interval_pp": [
+            -17.5,
+            3.75
+          ]
+        },
+        "p50_p95_ms": [
+          522.8736455000001,
+          555.1690937499998
+        ],
+        "usd": 0.002665446,
+        "model": "liquid/d1.3-ultra-20261130"
+      },
+      "laya": {
+        "exact": 41,
+        "actions": {
+          "selected": 7,
+          "constraint_conflict": 5,
+          "needs_clarification": 2,
+          "none_of_the_above": 27
+        },
+        "local_minus_rival": {
+          "distinct_texts": 160,
+          "net": 42,
+          "gained": 61,
+          "lost": 19,
+          "bootstrap_seed": 374205,
+          "draws": 20000,
+          "interval_pp": [
+            16.25,
+            36.25
+          ]
+        }
+      }
+    },
+    "calls": 0
+  },
+  "new_api_calls": 0,
+  "indirect": {
+    "training_reserve": {
+      "plain": {
+        "n": 865,
+        "exact": 432,
+        "nll": 1.2725499868392944,
+        "brier": 0.19392037391662598
+      },
+      "guided": {
+        "n": 865,
+        "exact": 457,
+        "nll": 1.2147178649902344,
+        "brier": 0.1817236691713333
+      }
+    },
+    "development": {
+      "groups": {
+        "supported": [
+          25,
+          96
+        ],
+        "pending": [
+          36,
+          36
+        ],
+        "none": [
+          36,
+          36
+        ]
+      },
+      "exact": 97,
+      "n": 168,
+      "brier": 0.14222344756126404,
+      "macro": 0.7534722222222222,
+      "nll": 1.0036097764968872,
+      "score": 0.6390128986703025
+    }
+  },
+  "interpolation": [
+    false,
+    274,
+    15,
+    -0.13660040497779846,
+    -1.0146652460098267
+  ],
+  "training_controls": {
+    "new": {
+      "replay": {
+        "ranking": false,
+        "complete": false
+      },
+      "matched": {
+        "ranking": false,
+        "complete": false
+      }
+    },
+    "span": {
+      "replay": {
+        "ranking": false,
+        "complete": true
+      },
+      "matched": {
+        "ranking": false,
+        "complete": false
+      }
+    }
+  },
+  "portable": {
+    "bytes": 228141040,
+    "validation": {
+      "quality": {
+        "exact": 278,
+        "recent": 89,
+        "legacy": 189,
+        "sets": 19,
+        "brier": 0.12272300571203232,
+        "nll": 0.9819157123565674
+      },
+      "vs_reference": {
+        "changed": 0,
+        "max_abs": 0.01676476001739502,
+        "mean_tv": 0.0015901479637250304
+      },
+      "gates": {
+        "exact": true,
+        "sets": true,
+        "cohorts": true,
+        "brier": true
+      },
+      "ok": true
+    },
+    "latency": {
+      "raw": [
+        10.375416,
+        12.1223836
+      ],
+      "integrated": [
+        8.009625,
+        9.658491399999999
+      ],
+      "stream": [
+        7.783875,
+        9.3142494
+      ]
+    },
+    "batch8": {
+      "raw": 179.33037315671467,
+      "integrated": 247.5290617655641,
+      "stream": 138.45319933518815,
+      "all": 142.4361197562987,
+      "one": 173.64935151256748,
+      "two": 160.7063651393421
+    },
+    "drift": {
+      "all": {
+        "changed": 0,
+        "max_abs": 0.0,
+        "mean_tv": 0.0
+      },
+      "stream": {
+        "changed": 0,
+        "max_abs": 0.0,
+        "mean_tv": 0.0
+      },
+      "one": {
+        "changed": 0,
+        "max_abs": 0.0,
+        "mean_tv": 0.0
+      },
+      "two": {
+        "changed": 0,
+        "max_abs": 0.0,
+        "mean_tv": 0.0
+      },
+      "integrated": {
+        "changed": 0,
+        "max_abs": 0.007832765579223633,
+        "mean_tv": 0.0008090345654636621
+      },
+      "raw": {
+        "changed": 0,
+        "max_abs": 0.016763150691986084,
+        "mean_tv": 0.0015901857987046242
+      }
+    },
+    "dispatch": {
+      "cases": 375,
+      "joint": 46,
+      "worst": 0.0
+    },
+    "chosen": "one"
+  }
+}

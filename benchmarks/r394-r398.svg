@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1112" height="717" viewBox="0 0 1112 717" role="img" aria-labelledby="t d">
+<title id="t">Multilingual decisions on the same 160 hard questions</title>
+<desc id="d">R397d and R392 both got 83 decisions right. Median time changed from 10.56 to 7.96 milliseconds. d1.3 Ultra led with 94 correct. API response times include the network.</desc>
+<rect width="1112" height="717" fill="#ffffff"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="36" y="38" text-anchor="start" font-size="14" font-weight="700" fill="#007b6a">VALEYA    /    EXPERIMENTS 394–398</text>
+<text x="36" y="82" text-anchor="start" font-size="32" font-weight="700" fill="#152a40">R397d kept 83 correct decisions and cut response time</text>
+<text x="36" y="115" text-anchor="start" font-size="17" font-weight="400" fill="#496277">The same 160 multilingual questions. A correct decision requires the action and every selected option to match.</text>
+<text x="36" y="161" text-anchor="start" font-size="16" font-weight="600" fill="#152a40">Model</text>
+<text x="212" y="161" text-anchor="start" font-size="16" font-weight="600" fill="#152a40">Correct decisions    /    160</text>
+<text x="674" y="161" text-anchor="start" font-size="16" font-weight="600" fill="#152a40">Latency in ms    ·    log scale</text>
+<text x="984" y="161" text-anchor="end" font-size="16" font-weight="600" fill="#152a40">p50</text>
+<text x="1076" y="161" text-anchor="end" font-size="16" font-weight="600" fill="#152a40">p95</text>
+<text x="212.0" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#496277">0</text>
+<path d="M212.0 200L212.0 612" stroke="#dce6ed"/>
+<text x="300.8" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#496277">40</text>
+<path d="M300.8 200L300.8 612" stroke="#dce6ed"/>
+<text x="389.6" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#496277">80</text>
+<path d="M389.6 200L389.6 612" stroke="#dce6ed"/>
+<text x="478.40000000000003" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#496277">120</text>
+<path d="M478.40000000000003 200L478.40000000000003 612" stroke="#dce6ed"/>
+<text x="567.2" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#496277">160</text>
+<path d="M567.2 200L567.2 612" stroke="#dce6ed"/>
+<text x="676.0" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#496277">1</text>
+<path d="M676.0 200L676.0 612" stroke="#dce6ed"/>
+<text x="750.6666666666666" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#496277">10</text>
+<path d="M750.6666666666666 200L750.6666666666666 612" stroke="#dce6ed"/>
+<text x="825.3333333333334" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#496277">100</text>
+<path d="M825.3333333333334 200L825.3333333333334 612" stroke="#dce6ed"/>
+<text x="900.0" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#496277">1,000</text>
+<path d="M900.0 200L900.0 612" stroke="#dce6ed"/>
+<text x="36" y="231" text-anchor="start" font-size="18" font-weight="500" fill="#152a40">d1.3 Ultra</text>
+<text x="168" y="230" text-anchor="middle" font-size="12" font-weight="700" fill="#aa520e">API</text>
+<rect x="212" y="217" width="208.68" height="16" rx="3" fill="#aa520e"/>
+<text x="432.68" y="231" text-anchor="start" font-size="17" font-weight="600" fill="#152a40">94</text>
+<rect x="878.9736241906807" y="223" width="1.94" height="4" rx="1" fill="#aa520e"/>
+<circle cx="878.97" cy="225" r="5" fill="#aa520e"/>
+<circle cx="880.92" cy="225" r="4.25" fill="white" stroke="#aa520e" stroke-width="2"/>
+<text x="984" y="231" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">522.87</text>
+<text x="1076" y="231" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">555.17</text>
+<text x="36" y="276" text-anchor="start" font-size="18" font-weight="500" fill="#152a40">R393</text>
+<rect x="212" y="262" width="190.92" height="16" rx="3" fill="#395b99"/>
+<text x="414.92" y="276" text-anchor="start" font-size="17" font-weight="600" fill="#152a40">86</text>
+<rect x="758.4815406279724" y="268" width="2.47" height="4" rx="1" fill="#395b99"/>
+<circle cx="758.48" cy="270" r="5" fill="#395b99"/>
+<circle cx="760.96" cy="270" r="4.25" fill="white" stroke="#395b99" stroke-width="2"/>
+<text x="984" y="276" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">12.73</text>
+<text x="1076" y="276" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">13.73</text>
+<text x="36" y="321" text-anchor="start" font-size="18" font-weight="500" fill="#152a40">R396</text>
+<rect x="212" y="307" width="186.48" height="16" rx="3" fill="#8093a7"/>
+<text x="410.48" y="321" text-anchor="start" font-size="17" font-weight="600" fill="#152a40">84</text>
+<rect x="784.7363745943983" y="313" width="4.71" height="4" rx="1" fill="#8093a7"/>
+<circle cx="784.74" cy="315" r="5" fill="#8093a7"/>
+<circle cx="789.44" cy="315" r="4.25" fill="white" stroke="#8093a7" stroke-width="2"/>
+<text x="984" y="321" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">28.60</text>
+<text x="1076" y="321" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">33.06</text>
+<text x="36" y="366" text-anchor="start" font-size="18" font-weight="700" fill="#007b6a">R397d</text>
+<rect x="212" y="352" width="184.26" height="16" rx="3" fill="#007b6a"/>
+<text x="408.26" y="366" text-anchor="start" font-size="17" font-weight="600" fill="#152a40">83</text>
+<rect x="743.2611293493136" y="358" width="4.83" height="4" rx="1" fill="#007b6a"/>
+<circle cx="743.26" cy="360" r="5" fill="#007b6a"/>
+<circle cx="748.09" cy="360" r="4.25" fill="white" stroke="#007b6a" stroke-width="2"/>
+<text x="984" y="366" text-anchor="end" font-size="16" font-weight="600" fill="#152a40">7.96</text>
+<text x="1076" y="366" text-anchor="end" font-size="16" font-weight="600" fill="#152a40">9.24</text>
+<text x="36" y="411" text-anchor="start" font-size="18" font-weight="500" fill="#152a40">R392</text>
+<rect x="212" y="397" width="184.26" height="16" rx="3" fill="#395b99"/>
+<text x="408.26" y="411" text-anchor="start" font-size="17" font-weight="600" fill="#152a40">83</text>
+<rect x="752.4336370448548" y="403" width="9.84" height="4" rx="1" fill="#395b99"/>
+<circle cx="752.43" cy="405" r="5" fill="#395b99"/>
+<circle cx="762.28" cy="405" r="4.25" fill="white" stroke="#395b99" stroke-width="2"/>
+<text x="984" y="411" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">10.56</text>
+<text x="1076" y="411" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">14.30</text>
+<text x="36" y="456" text-anchor="start" font-size="18" font-weight="500" fill="#152a40">Jev 1.14</text>
+<text x="168" y="455" text-anchor="middle" font-size="12" font-weight="700" fill="#aa520e">API</text>
+<rect x="212" y="442" width="177.60" height="16" rx="3" fill="#aa520e"/>
+<text x="401.6" y="456" text-anchor="start" font-size="17" font-weight="600" fill="#152a40">80</text>
+<rect x="874.0477035172007" y="448" width="13.38" height="4" rx="1" fill="#aa520e"/>
+<circle cx="874.05" cy="450" r="5" fill="#aa520e"/>
+<circle cx="887.43" cy="450" r="4.25" fill="white" stroke="#aa520e" stroke-width="2"/>
+<text x="984" y="456" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">449.18</text>
+<text x="1076" y="456" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">678.64</text>
+<text x="36" y="501" text-anchor="start" font-size="18" font-weight="500" fill="#152a40">R398</text>
+<rect x="212" y="487" width="177.60" height="16" rx="3" fill="#8093a7"/>
+<text x="401.6" y="501" text-anchor="start" font-size="17" font-weight="600" fill="#152a40">80</text>
+<rect x="759.6384905878207" y="493" width="4.15" height="4" rx="1" fill="#8093a7"/>
+<circle cx="759.64" cy="495" r="5" fill="#8093a7"/>
+<circle cx="763.79" cy="495" r="4.25" fill="white" stroke="#8093a7" stroke-width="2"/>
+<text x="984" y="501" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">13.19</text>
+<text x="1076" y="501" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">14.99</text>
+<text x="36" y="546" text-anchor="start" font-size="18" font-weight="500" fill="#152a40">v378</text>
+<rect x="212" y="532" width="102.12" height="16" rx="3" fill="#8093a7"/>
+<text x="326.12" y="546" text-anchor="start" font-size="17" font-weight="600" fill="#152a40">46</text>
+<rect x="708.9855205829269" y="538" width="5.80" height="4" rx="1" fill="#8093a7"/>
+<circle cx="708.99" cy="540" r="5" fill="#8093a7"/>
+<circle cx="714.79" cy="540" r="4.25" fill="white" stroke="#8093a7" stroke-width="2"/>
+<text x="984" y="546" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">2.77</text>
+<text x="1076" y="546" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">3.31</text>
+<text x="36" y="591" text-anchor="start" font-size="18" font-weight="500" fill="#152a40">Laya</text>
+<rect x="212" y="577" width="91.02" height="16" rx="3" fill="#8093a7"/>
+<text x="315.02" y="591" text-anchor="start" font-size="17" font-weight="600" fill="#152a40">41</text>
+<text x="984" y="591" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">—</text>
+<text x="1076" y="591" text-anchor="end" font-size="16" font-weight="400" fill="#152a40">—</text>
+<path d="M36 616L1076 616" stroke="#dce6ed"/>
+<text x="36" y="651" text-anchor="start" font-size="16" font-weight="400" fill="#496277">Filled dots show medians. Rings mark p95. Local runs used an M4 Max. Hosted API timings include the network.</text>
+<text x="36" y="681" text-anchor="start" font-size="16" font-weight="400" fill="#496277">The archived Laya comparison has no paired timing here. The R397d lead over Jev is within sampling uncertainty.</text>
+</g></svg>

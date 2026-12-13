@@ -4,6 +4,8 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 
 **[Download v378](https://github.com/Eta06/valeya-desicion/releases/tag/v378)** · The optional higher-accuracy model scored **201/281** on the common archive, **241/353** on product and **122/127** on document menus. It gained 30 common decisions over v356. Its two-decision lead over d1.3 Ultra is within sampling uncertainty. The model still trails Ultra and Jev on the 160-question diagnostic. [Release and installation](docs/releases/v378.md) · [Weights manifest](benchmarks/v378-model-manifest.json) · [Results](benchmarks/v378-comparison.json)
 
+**[Accuracy and speed R394–R398](docs/r394-r398.md)** · The compact reader preserved 83/160 difficult decisions at 7.96 ms median latency. R393 leads our multi-select comparison with 2,181/4,412. The report includes the mistakes each model makes when a request needs more information.
+
 **[R393 confidence study](docs/r390-r393.md)** · We retained all 2,181 correct multi-select answers. Chosen-answer Brier error fell from 0.2460 to 0.2114 across 4,412 decisions. The report includes the harder panel where error increased.
 
 **[Multi-select study R379–R387](docs/r379-r387.md)** · R387 returned 2,181 of 4,412 complete decisions, up from 1,488. On 160 difficult cases it scored 86, compared with Jev at 80 and Ultra at 94. Confidence, latency and a product regression keep it experimental.
