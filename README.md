@@ -1,8 +1,10 @@
 # Valeya Desicion
 
-Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The portable checkpoints build on a pinned 107M-parameter multilingual MiniLMv2 encoder.
+Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
 
-**Start with [v283](https://github.com/Eta06/valeya-desicion/releases/tag/v283)** for the downloadable count and resolution experiment. See the **[R302–R304 backbone study](docs/paired-backbones.md)** for the latest research results. [Open-weight model input catalog](docs/open-model-inputs.md).
+**Start with [v283](https://github.com/Eta06/valeya-desicion/releases/tag/v283)** for the downloadable count and resolution experiment. The [R306–R308 study](docs/option-studies.md) compares Valeya and Bilge. V292 remains the general workflow reference. [Open-weight model input catalog](docs/open-model-inputs.md).
+
+**[R309 tool specialist](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309)** ranks supplied English replies for requests already known to require a tool. It scored 2,379/3,423 on the local When2Call panel. It can reject simple factual questions even when the correct answer is supplied. [Usage and limits](docs/releases/tool-r309.md)
 
 ## Capabilities
 
@@ -14,7 +16,7 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
 | Single-choice workflow | Evaluated in the internal workflow. Standalone single-choice inference is planned. |
 | Generating a new option, phrasing a clarification, double verification | Planned |
-| Tool selection and arguments | Tool names can be input options. Typed arguments and execution are planned. |
+| Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
 | Images, audio and video | Research track. The downloadable runner accepts text inputs. [Open model comparison and Mac media probe](docs/multimodal.md) |
 
 Recent workflow panels used English, Turkish, Spanish, French, German, Indonesian, Portuguese, Dutch, Japanese, Simplified Chinese and Arabic. The v282 natural evaluation also covers Bengali, Finnish, Korean, Russian, Swahili and Telugu. These are tested language slices with variable accuracy. [Benchmark coverage](docs/benchmarks.md)
@@ -48,6 +50,7 @@ The chart compares identical inputs on Apple M4 Max. These are research workflow
 
 | Version | Change | Artifacts |
 | --- | --- | --- |
+| tool-r309 | Standalone English tool reply ranker, Python standard library | [Weights and runner](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309) · [Report](docs/releases/tool-r309.md) |
 | v279 | Added direct candidate supervision and menu-intervention tests | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v279) · [Report](docs/releases/v279.md) |
 | v282 | Added natural multilingual multi-selection training | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v282) · [Report](docs/releases/v282.md) |
 | v283 | Added separate resolution and selection-count heads on v282 | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v283) · [Report](docs/releases/v283.md) |

@@ -1,0 +1,40 @@
+{
+  "data": "7bd97af9cafe551e28916434dd89d9971ac356287420b73f6c197f3854926ad7",
+  "view_hash": "db92b13ccd3d0c7cc1aa9137201516cd732df80b8d1cfc83cab95b664b5366e5",
+  "diagnostic_only": true,
+  "measurements": {
+    "V292": {
+      "views": 3016,
+      "before_correct": 1003,
+      "after_correct": 961,
+      "both_correct": 641,
+      "consistent": 1971,
+      "removed_supported": 998,
+      "eligible_originals": 693,
+      "all_variants_correct": 76,
+      "dev_exact": 280
+    },
+    "R304": {
+      "views": 3016,
+      "before_correct": 984,
+      "after_correct": 944,
+      "both_correct": 601,
+      "consistent": 1882,
+      "removed_supported": 998,
+      "eligible_originals": 693,
+      "all_variants_correct": 66,
+      "dev_exact": 276
+    },
+    "R308": {
+      "views": 3016,
+      "before_correct": 993,
+      "after_correct": 953,
+      "both_correct": 615,
+      "consistent": 1929,
+      "removed_supported": 998,
+      "eligible_originals": 693,
+      "all_variants_correct": 73,
+      "dev_exact": 278
+    }
+  }
+}

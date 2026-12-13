@@ -4,6 +4,8 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| tool-r309 | Separate English tool ranker. 2,379/3,423 on a local When2Call reconstruction. The portable model reproduced all winning indices. [Report](docs/releases/tool-r309.md) |
+| R306–R308 | R308 scored 156/353 on product but slipped on positive sets in the archive. V292 stays the reference. [Study](docs/option-studies.md) |
 | R302–R304 | Fine-tuned Valeya and Bilge on a shared 10,005-example split. R304 improved clarification from 13 to 18 out of 26. Exact selected sets fell from 66 to 64 out of 201. The release stays unchanged. [Study](docs/paired-backbones.md) |
 | v298 | Six-language triads expose 1/6 clarification on fresh multi-selection. Additional resolution loss ties the matched control on that fixture and reaches 70/209 on the natural replay. [Report](docs/releases/v298.md) |
 | v297 | On the same hard labels, adding Elephant option probabilities ties the control on both product panels and moves natural exactness from 66/209 to 65/209. [Report](docs/releases/v297.md) |

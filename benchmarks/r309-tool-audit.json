@@ -1,0 +1,156 @@
+{
+  "training": {
+    "source": {
+      "original": 9000,
+      "excluded": {
+        "reserved_tool": 94,
+        "duplicate_query": 693,
+        "reserved_request": 2
+      },
+      "partitions": {
+        "train": 7166,
+        "dev": 1045
+      },
+      "data": "1ebcd261816af3b123a9a2ac701710e8afacfa92db0b16bb137ba5e421601392",
+      "test_sha256": "8c3694e583eeeb8dbc297e6cd90da70efc68efa4b6adb7227523e828c6b7b14c",
+      "preference_sha256": "d90637f108fabf1b097493c5818c3692e1d73140259d2f8e490536255e765bc4"
+    },
+    "validation": {
+      "context": {
+        "correct": 991,
+        "ties": 1,
+        "model_sha256": "d06f4165bdbd547f7e420ceaf7281791f14d2cc0d2ca5aa4c4c68a77f2732062",
+        "bytes": 195200
+      },
+      "blind": {
+        "correct": 787,
+        "ties": 1,
+        "model_sha256": "5d46bb5793b75c258ed24e00404fb6267343c40db124908d3b0d3460cf2622e5",
+        "bytes": 184464
+      }
+    }
+  },
+  "when2call_sha256": "c5d05453fbe59222cf6f311e2778a98744ee10ded7ac4f51d6951decd845d533",
+  "measurements": {
+    "context": {
+      "exact": [
+        2379,
+        3423
+      ],
+      "group": {
+        "when2call-cannot_answer": [
+          995,
+          1295
+        ],
+        "when2call-request_for_info": [
+          591,
+          833
+        ],
+        "when2call-tool_call": [
+          793,
+          1295
+        ]
+      },
+      "paired": {
+        "gained": 1697,
+        "lost": 314,
+        "net": 1383,
+        "ci95_pp": [
+          38.5,
+          42.37
+        ]
+      },
+      "chosen_brier": 0.181875,
+      "accuracy_less_brier": 51.313,
+      "source_families_exact": [
+        498,
+        1295
+      ],
+      "role_confusion": {
+        "tool_call": {
+          "request_for_info": 346,
+          "cannot_answer": 151,
+          "tool_call": 793,
+          "direct": 5
+        },
+        "request_for_info": {
+          "request_for_info": 591,
+          "cannot_answer": 99,
+          "tool_call": 139,
+          "direct": 4
+        },
+        "cannot_answer": {
+          "cannot_answer": 995,
+          "request_for_info": 248,
+          "tool_call": 48,
+          "direct": 4
+        }
+      },
+      "latency_ms": {
+        "requests": 3423,
+        "p50": 0.4705419996753335,
+        "p95": 0.6513707834528755
+      }
+    },
+    "blind": {
+      "exact": [
+        1110,
+        3423
+      ],
+      "group": {
+        "when2call-cannot_answer": [
+          383,
+          1295
+        ],
+        "when2call-request_for_info": [
+          395,
+          833
+        ],
+        "when2call-tool_call": [
+          332,
+          1295
+        ]
+      },
+      "paired": {
+        "gained": 698,
+        "lost": 584,
+        "net": 114,
+        "ci95_pp": [
+          1.59,
+          5.01
+        ]
+      },
+      "chosen_brier": 0.256205,
+      "accuracy_less_brier": 6.807,
+      "source_families_exact": [
+        22,
+        1295
+      ],
+      "role_confusion": {
+        "tool_call": {
+          "request_for_info": 571,
+          "cannot_answer": 386,
+          "tool_call": 332,
+          "direct": 6
+        },
+        "request_for_info": {
+          "request_for_info": 395,
+          "cannot_answer": 220,
+          "tool_call": 214,
+          "direct": 4
+        },
+        "cannot_answer": {
+          "cannot_answer": 383,
+          "request_for_info": 570,
+          "tool_call": 338,
+          "direct": 4
+        }
+      },
+      "latency_ms": {
+        "requests": 3423,
+        "p50": 0.36283297231420875,
+        "p95": 0.3966996970120817
+      }
+    }
+  }
+}

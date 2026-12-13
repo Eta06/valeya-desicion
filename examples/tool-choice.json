@@ -1,0 +1,19 @@
+{
+  "query": "Please find the delivery date for parcel P439.",
+  "tools": [
+    {
+      "name": "find_parcel",
+      "description": "Find delivery date for a parcel",
+      "parameters": {
+        "properties": {"parcel_id": {"type": "string"}},
+        "required": ["parcel_id"]
+      }
+    }
+  ],
+  "options": [
+    "{\"name\":\"find_parcel\",\"arguments\":{\"parcel_id\":\"P439\"}}",
+    "Can you give me the parcel ID?",
+    "I cannot look up parcels.",
+    "It arrives on Wednesday."
+  ]
+}

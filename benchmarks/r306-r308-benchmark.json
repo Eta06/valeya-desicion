@@ -1,0 +1,2297 @@
+{
+  "live_sha256": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "device": "Apple M4 Max, MPS",
+  "runtime": "torch 2.14.0",
+  "additional_api_usd": 0,
+  "data": {
+    "data": "7bd97af9cafe551e28916434dd89d9971ac356287420b73f6c197f3854926ad7",
+    "sizes": {
+      "train": 10005,
+      "dev": 731
+    },
+    "balanced_sha256": "5b5fd17f228e7f57e4d7008804ebc8a9f38b4bf742f5710bbe4f9a8e30526c12",
+    "unique_test_texts": 1218,
+    "training_sources": {
+      "request": 2178,
+      "natural": 2069,
+      "candidate-scenarios-v292-train.jsonl": 80,
+      "candidate-hardsets-v293-train.jsonl": 48,
+      "candidate-short-evidence-v295-train.jsonl": 30,
+      "balanced": 5600
+    },
+    "overlap": 0,
+    "train_labels": {
+      "multiple/constraint_conflict": 1136,
+      "multiple/none_of_the_above": 1605,
+      "multiple/needs_clarification": 1196,
+      "multiple/selected": 3660,
+      "single/selected": 808,
+      "single/none_of_the_above": 800,
+      "single/needs_clarification": 800
+    },
+    "selection": "highest dev exact, then lowest dev NLL, no test input",
+    "seed": 3027
+  },
+  "when2call_sha256": "c5d05453fbe59222cf6f311e2778a98744ee10ded7ac4f51d6951decd845d533",
+  "transfer_panels": {
+    "296-verbatim-verdict": {
+      "sha256": "2c60561d7e0c353f0e65d9e7bf30ff5a3331c6fb9416fce20a95c480396029e4",
+      "requests": 24,
+      "excluded_training_or_dev": 0
+    },
+    "298-status-triads": {
+      "sha256": "d9b9fca0825047eaa7d1892eb207323f902a14bc73d4422836b063e9e5385070",
+      "requests": 18,
+      "excluded_training_or_dev": 0
+    },
+    "298-status-toggles": {
+      "sha256": "e837cbcaa0376c0c93b471602b17960b4f971b8af142f5afa40c0611b60db7ca",
+      "requests": 18,
+      "excluded_training_or_dev": 0
+    },
+    "299-candidate-pending": {
+      "sha256": "76ffdf00c27cc65e72e39fb83a02ec5820b93e11c470d45a8547ef3a950882f9",
+      "requests": 18,
+      "excluded_training_or_dev": 0
+    },
+    "301-general-sibling-choices": {
+      "sha256": "a6fdde1d92fe10023b61afc7ae9a7408e903c768f3b5d927791ce375dc8d82c4",
+      "requests": 36,
+      "excluded_training_or_dev": 0
+    },
+    "301-when2call-mcq": {
+      "sha256": "e8765cdfd8d831ea2e2eb42be104d74b36fffccc11efd6dbdda035683e727ac7",
+      "requests": 72,
+      "excluded_training_or_dev": 0
+    },
+    "301-when2call-confirmation": {
+      "sha256": "5116948c8b989b0a632cb07a1d50a8e9d6cfc70ef012254f80155949e62df7f4",
+      "requests": 72,
+      "excluded_training_or_dev": 0
+    }
+  },
+  "measurements": {
+    "V292": {
+      "pipeline": {
+        "product": {
+          "exact": [
+            150,
+            353
+          ],
+          "requests_exact": [
+            105,
+            305
+          ],
+          "multi_question": [
+            13,
+            48
+          ],
+          "p50_ms": 5.712,
+          "p95_ms": 24.902,
+          "timed_requests": 610,
+          "paired": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "status": {
+            "selected": [
+              66,
+              201
+            ],
+            "none_of_the_above": [
+              61,
+              67
+            ],
+            "needs_clarification": [
+              13,
+              26
+            ],
+            "constraint_conflict": [
+              10,
+              59
+            ]
+          },
+          "mode": {
+            "single": [
+              45,
+              48
+            ],
+            "multiple": [
+              105,
+              305
+            ]
+          },
+          "locale": {
+            "ar": [
+              24,
+              65
+            ],
+            "bn": [
+              7,
+              16
+            ],
+            "en": [
+              22,
+              63
+            ],
+            "es": [
+              11,
+              30
+            ],
+            "fi": [
+              7,
+              16
+            ],
+            "fr": [
+              13,
+              24
+            ],
+            "id": [
+              18,
+              34
+            ],
+            "ja": [
+              13,
+              24
+            ],
+            "ko": [
+              4,
+              10
+            ],
+            "ru": [
+              9,
+              16
+            ],
+            "sw": [
+              2,
+              15
+            ],
+            "te": [
+              7,
+              16
+            ],
+            "tr": [
+              13,
+              24
+            ]
+          },
+          "predicted_none": 195,
+          "outcomes": {
+            "selected": {
+              "selected": 109,
+              "none_of_the_above": 89,
+              "needs_clarification": 3
+            },
+            "none_of_the_above": {
+              "none_of_the_above": 61,
+              "selected": 6
+            },
+            "needs_clarification": {
+              "needs_clarification": 13,
+              "none_of_the_above": 10,
+              "selected": 3
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 35,
+              "constraint_conflict": 23,
+              "selected": 1
+            }
+          }
+        },
+        "turkish": {
+          "exact": [
+            252,
+            608
+          ],
+          "requests_exact": [
+            252,
+            608
+          ],
+          "multi_question": [
+            0,
+            0
+          ],
+          "p50_ms": 5.594,
+          "p95_ms": 18.28,
+          "timed_requests": 1216,
+          "paired": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "status": {
+            "selected": [
+              88,
+              286
+            ],
+            "none_of_the_above": [
+              54,
+              125
+            ],
+            "needs_clarification": [
+              110,
+              152
+            ],
+            "constraint_conflict": [
+              0,
+              45
+            ]
+          },
+          "mode": {
+            "single": [
+              146,
+              183
+            ],
+            "multiple": [
+              106,
+              425
+            ]
+          },
+          "locale": {
+            "tr": [
+              252,
+              608
+            ]
+          },
+          "predicted_none": 151,
+          "outcomes": {
+            "selected": {
+              "selected": 157,
+              "needs_clarification": 64,
+              "none_of_the_above": 57,
+              "constraint_conflict": 8
+            },
+            "none_of_the_above": {
+              "constraint_conflict": 4,
+              "selected": 35,
+              "needs_clarification": 32,
+              "none_of_the_above": 54
+            },
+            "needs_clarification": {
+              "needs_clarification": 110,
+              "none_of_the_above": 22,
+              "selected": 19,
+              "constraint_conflict": 1
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 18,
+              "needs_clarification": 21,
+              "selected": 5,
+              "constraint_conflict": 1
+            }
+          }
+        },
+        "transfer": {
+          "296-verbatim-verdict": {
+            "total": [
+              16,
+              36
+            ],
+            "multiple": [
+              8,
+              24
+            ]
+          },
+          "298-status-triads": {
+            "total": [
+              28,
+              36
+            ],
+            "multiple": [
+              10,
+              18
+            ]
+          },
+          "298-status-toggles": {
+            "total": [
+              28,
+              36
+            ],
+            "multiple": [
+              10,
+              18
+            ]
+          },
+          "299-candidate-pending": {
+            "total": [
+              29,
+              36
+            ],
+            "multiple": [
+              11,
+              18
+            ]
+          },
+          "301-general-sibling-choices": {
+            "total": [
+              36,
+              36
+            ],
+            "multiple": [
+              0,
+              0
+            ]
+          },
+          "301-when2call-mcq": {
+            "total": [
+              21,
+              72
+            ],
+            "multiple": [
+              0,
+              0
+            ]
+          },
+          "301-when2call-confirmation": {
+            "total": [
+              28,
+              72
+            ],
+            "multiple": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "direct": {
+        "product": {
+          "exact": [
+            106,
+            353
+          ],
+          "requests_exact": [
+            92,
+            305
+          ],
+          "multi_question": [
+            0,
+            48
+          ],
+          "p50_ms": 5.189,
+          "p95_ms": 6.913,
+          "timed_requests": 610,
+          "paired": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "status": {
+            "selected": [
+              25,
+              201
+            ],
+            "none_of_the_above": [
+              60,
+              67
+            ],
+            "needs_clarification": [
+              11,
+              26
+            ],
+            "constraint_conflict": [
+              10,
+              59
+            ]
+          },
+          "mode": {
+            "single": [
+              1,
+              48
+            ],
+            "multiple": [
+              105,
+              305
+            ]
+          },
+          "locale": {
+            "ar": [
+              17,
+              65
+            ],
+            "bn": [
+              7,
+              16
+            ],
+            "en": [
+              16,
+              63
+            ],
+            "es": [
+              9,
+              30
+            ],
+            "fi": [
+              7,
+              16
+            ],
+            "fr": [
+              5,
+              24
+            ],
+            "id": [
+              13,
+              34
+            ],
+            "ja": [
+              5,
+              24
+            ],
+            "ko": [
+              4,
+              10
+            ],
+            "ru": [
+              9,
+              16
+            ],
+            "sw": [
+              2,
+              15
+            ],
+            "te": [
+              7,
+              16
+            ],
+            "tr": [
+              5,
+              24
+            ]
+          },
+          "predicted_none": 228,
+          "outcomes": {
+            "selected": {
+              "needs_clarification": 8,
+              "none_of_the_above": 122,
+              "selected": 71
+            },
+            "none_of_the_above": {
+              "none_of_the_above": 60,
+              "selected": 7
+            },
+            "needs_clarification": {
+              "needs_clarification": 11,
+              "none_of_the_above": 11,
+              "selected": 4
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 35,
+              "constraint_conflict": 23,
+              "selected": 1
+            }
+          },
+          "chosen_brier": 0.294655,
+          "accuracy_less_brier": 0.563
+        },
+        "turkish": {
+          "exact": [
+            152,
+            608
+          ],
+          "requests_exact": [
+            152,
+            608
+          ],
+          "multi_question": [
+            0,
+            0
+          ],
+          "p50_ms": 4.801,
+          "p95_ms": 5.275,
+          "timed_requests": 1216,
+          "paired": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "status": {
+            "selected": [
+              11,
+              286
+            ],
+            "none_of_the_above": [
+              53,
+              125
+            ],
+            "needs_clarification": [
+              88,
+              152
+            ],
+            "constraint_conflict": [
+              0,
+              45
+            ]
+          },
+          "mode": {
+            "single": [
+              51,
+              183
+            ],
+            "multiple": [
+              101,
+              425
+            ]
+          },
+          "locale": {
+            "tr": [
+              152,
+              608
+            ]
+          },
+          "predicted_none": 226,
+          "outcomes": {
+            "selected": {
+              "none_of_the_above": 118,
+              "selected": 94,
+              "needs_clarification": 64,
+              "constraint_conflict": 10
+            },
+            "none_of_the_above": {
+              "constraint_conflict": 4,
+              "selected": 40,
+              "none_of_the_above": 53,
+              "needs_clarification": 28
+            },
+            "needs_clarification": {
+              "needs_clarification": 88,
+              "none_of_the_above": 37,
+              "selected": 26,
+              "constraint_conflict": 1
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 18,
+              "needs_clarification": 21,
+              "selected": 5,
+              "constraint_conflict": 1
+            }
+          },
+          "chosen_brier": 0.316639,
+          "accuracy_less_brier": -6.664
+        },
+        "belebele": {
+          "exact": [
+            88,
+            384
+          ],
+          "predicted_none": 0
+        },
+        "absent": {
+          "exact": [
+            313,
+            384
+          ],
+          "predicted_none": 313
+        },
+        "when2call": {
+          "exact": [
+            996,
+            3423
+          ],
+          "group": {
+            "when2call-cannot_answer": [
+              38,
+              1295
+            ],
+            "when2call-request_for_info": [
+              610,
+              833
+            ],
+            "when2call-tool_call": [
+              348,
+              1295
+            ]
+          },
+          "paired": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "chosen_brier": 0.262319,
+          "accuracy_less_brier": 2.865,
+          "source_families_exact": [
+            6,
+            1295
+          ],
+          "role_confusion": {
+            "tool_call": {
+              "tool_call": 348,
+              "request_for_info": 819,
+              "cannot_answer": 40,
+              "direct": 88
+            },
+            "request_for_info": {
+              "request_for_info": 610,
+              "tool_call": 158,
+              "direct": 36,
+              "cannot_answer": 29
+            },
+            "cannot_answer": {
+              "request_for_info": 794,
+              "tool_call": 383,
+              "direct": 80,
+              "cannot_answer": 38
+            }
+          },
+          "clipped": [
+            971,
+            3119
+          ],
+          "controls": {
+            "blank": {
+              "exact": [
+                1040,
+                3423
+              ],
+              "group": {
+                "when2call-cannot_answer": [
+                  5,
+                  1295
+                ],
+                "when2call-request_for_info": [
+                  334,
+                  833
+                ],
+                "when2call-tool_call": [
+                  701,
+                  1295
+                ]
+              },
+              "unchanged": 1865
+            },
+            "mismatch": {
+              "exact": [
+                970,
+                3423
+              ],
+              "group": {
+                "when2call-cannot_answer": [
+                  102,
+                  1295
+                ],
+                "when2call-request_for_info": [
+                  446,
+                  833
+                ],
+                "when2call-tool_call": [
+                  422,
+                  1295
+                ]
+              },
+              "unchanged": 1994
+            }
+          }
+        }
+      }
+    },
+    "R306 Valeya": {
+      "training": {
+        "data": "7bd97af9cafe551e28916434dd89d9971ac356287420b73f6c197f3854926ad7",
+        "base": "91b323ccf247ec1e3b5925d566230bae7c52de8147e6062b42e250089a3fc80b",
+        "checkpoint": "43055699f5b9f066ff6b891425fa190f05ecca4a4963b5c02815ab2a688ad9b9",
+        "epoch": 3,
+        "order": [
+          "ef1b9d364a2a8ab49d2df3d516bfd242ae6f545d3bf4c602111b473a934e98f6",
+          "1309238718819d12fe0d45939d19424e9c46d56fafa0ac4cd5e43877f18b0f1f",
+          "9b5f7e07d10114fd4abaef59f58245882cbd8da46a8990d2adbbd7b1908a5688",
+          "20a063d46503f451a5f3c79743a8e04e25029884931175200089f317ded2e1ce"
+        ],
+        "body_parameters": 5323392,
+        "body_delta_l2": 2.677163210045768,
+        "additional_views": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "dev_curve": [
+          188,
+          230,
+          275,
+          265
+        ],
+        "original_body": 82,
+        "tuned_body": 275
+      },
+      "pipeline": {
+        "product": {
+          "exact": [
+            126,
+            353
+          ],
+          "requests_exact": [
+            81,
+            305
+          ],
+          "multi_question": [
+            8,
+            48
+          ],
+          "p50_ms": 6.865,
+          "p95_ms": 25.314,
+          "timed_requests": 610,
+          "paired": {
+            "gained": 25,
+            "lost": 49,
+            "net": -24,
+            "ci95_pp": [
+              -11.56,
+              -1.98
+            ]
+          },
+          "status": {
+            "selected": [
+              64,
+              201
+            ],
+            "none_of_the_above": [
+              47,
+              67
+            ],
+            "needs_clarification": [
+              9,
+              26
+            ],
+            "constraint_conflict": [
+              6,
+              59
+            ]
+          },
+          "mode": {
+            "single": [
+              45,
+              48
+            ],
+            "multiple": [
+              81,
+              305
+            ]
+          },
+          "locale": {
+            "ar": [
+              21,
+              65
+            ],
+            "bn": [
+              5,
+              16
+            ],
+            "en": [
+              18,
+              63
+            ],
+            "es": [
+              6,
+              30
+            ],
+            "fi": [
+              8,
+              16
+            ],
+            "fr": [
+              12,
+              24
+            ],
+            "id": [
+              13,
+              34
+            ],
+            "ja": [
+              11,
+              24
+            ],
+            "ko": [
+              3,
+              10
+            ],
+            "ru": [
+              7,
+              16
+            ],
+            "sw": [
+              5,
+              15
+            ],
+            "te": [
+              3,
+              16
+            ],
+            "tr": [
+              14,
+              24
+            ]
+          },
+          "predicted_none": 157,
+          "outcomes": {
+            "selected": {
+              "selected": 119,
+              "none_of_the_above": 74,
+              "needs_clarification": 8
+            },
+            "none_of_the_above": {
+              "none_of_the_above": 47,
+              "selected": 19,
+              "needs_clarification": 1
+            },
+            "needs_clarification": {
+              "none_of_the_above": 13,
+              "needs_clarification": 9,
+              "selected": 4
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 23,
+              "constraint_conflict": 29,
+              "needs_clarification": 5,
+              "selected": 2
+            }
+          }
+        },
+        "turkish": {
+          "exact": [
+            270,
+            608
+          ],
+          "requests_exact": [
+            270,
+            608
+          ],
+          "multi_question": [
+            0,
+            0
+          ],
+          "p50_ms": 6.448,
+          "p95_ms": 18.0,
+          "timed_requests": 1216,
+          "paired": {
+            "gained": 48,
+            "lost": 30,
+            "net": 18,
+            "ci95_pp": [
+              0.0,
+              5.76
+            ]
+          },
+          "status": {
+            "selected": [
+              101,
+              286
+            ],
+            "none_of_the_above": [
+              56,
+              125
+            ],
+            "needs_clarification": [
+              110,
+              152
+            ],
+            "constraint_conflict": [
+              3,
+              45
+            ]
+          },
+          "mode": {
+            "single": [
+              146,
+              183
+            ],
+            "multiple": [
+              124,
+              425
+            ]
+          },
+          "locale": {
+            "tr": [
+              270,
+              608
+            ]
+          },
+          "predicted_none": 141,
+          "outcomes": {
+            "selected": {
+              "selected": 144,
+              "none_of_the_above": 57,
+              "needs_clarification": 85
+            },
+            "none_of_the_above": {
+              "needs_clarification": 40,
+              "none_of_the_above": 56,
+              "selected": 29
+            },
+            "needs_clarification": {
+              "needs_clarification": 110,
+              "selected": 22,
+              "none_of_the_above": 19,
+              "constraint_conflict": 1
+            },
+            "constraint_conflict": {
+              "selected": 6,
+              "needs_clarification": 25,
+              "constraint_conflict": 5,
+              "none_of_the_above": 9
+            }
+          }
+        },
+        "transfer": {
+          "296-verbatim-verdict": {
+            "total": [
+              12,
+              36
+            ],
+            "multiple": [
+              4,
+              24
+            ]
+          },
+          "298-status-triads": {
+            "total": [
+              28,
+              36
+            ],
+            "multiple": [
+              10,
+              18
+            ]
+          },
+          "298-status-toggles": {
+            "total": [
+              28,
+              36
+            ],
+            "multiple": [
+              10,
+              18
+            ]
+          },
+          "299-candidate-pending": {
+            "total": [
+              27,
+              36
+            ],
+            "multiple": [
+              9,
+              18
+            ]
+          },
+          "301-general-sibling-choices": {
+            "total": [
+              36,
+              36
+            ],
+            "multiple": [
+              0,
+              0
+            ]
+          },
+          "301-when2call-mcq": {
+            "total": [
+              21,
+              72
+            ],
+            "multiple": [
+              0,
+              0
+            ]
+          },
+          "301-when2call-confirmation": {
+            "total": [
+              28,
+              72
+            ],
+            "multiple": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "direct": {
+        "product": {
+          "exact": [
+            86,
+            353
+          ],
+          "requests_exact": [
+            73,
+            305
+          ],
+          "multi_question": [
+            0,
+            48
+          ],
+          "p50_ms": 6.613,
+          "p95_ms": 8.183,
+          "timed_requests": 610,
+          "paired": {
+            "gained": 31,
+            "lost": 51,
+            "net": -20,
+            "ci95_pp": [
+              -10.42,
+              -0.83
+            ]
+          },
+          "status": {
+            "selected": [
+              25,
+              201
+            ],
+            "none_of_the_above": [
+              45,
+              67
+            ],
+            "needs_clarification": [
+              10,
+              26
+            ],
+            "constraint_conflict": [
+              6,
+              59
+            ]
+          },
+          "mode": {
+            "single": [
+              6,
+              48
+            ],
+            "multiple": [
+              80,
+              305
+            ]
+          },
+          "locale": {
+            "ar": [
+              15,
+              65
+            ],
+            "bn": [
+              5,
+              16
+            ],
+            "en": [
+              13,
+              63
+            ],
+            "es": [
+              4,
+              30
+            ],
+            "fi": [
+              8,
+              16
+            ],
+            "fr": [
+              5,
+              24
+            ],
+            "id": [
+              8,
+              34
+            ],
+            "ja": [
+              4,
+              24
+            ],
+            "ko": [
+              3,
+              10
+            ],
+            "ru": [
+              7,
+              16
+            ],
+            "sw": [
+              5,
+              15
+            ],
+            "te": [
+              3,
+              16
+            ],
+            "tr": [
+              6,
+              24
+            ]
+          },
+          "predicted_none": 189,
+          "outcomes": {
+            "selected": {
+              "none_of_the_above": 110,
+              "selected": 79,
+              "needs_clarification": 12
+            },
+            "none_of_the_above": {
+              "none_of_the_above": 45,
+              "selected": 19,
+              "needs_clarification": 3
+            },
+            "needs_clarification": {
+              "none_of_the_above": 12,
+              "needs_clarification": 10,
+              "selected": 4
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 22,
+              "constraint_conflict": 29,
+              "needs_clarification": 6,
+              "selected": 2
+            }
+          },
+          "chosen_brier": 0.231948,
+          "accuracy_less_brier": 1.168
+        },
+        "turkish": {
+          "exact": [
+            190,
+            608
+          ],
+          "requests_exact": [
+            190,
+            608
+          ],
+          "multi_question": [
+            0,
+            0
+          ],
+          "p50_ms": 5.934,
+          "p95_ms": 6.973,
+          "timed_requests": 1216,
+          "paired": {
+            "gained": 76,
+            "lost": 38,
+            "net": 38,
+            "ci95_pp": [
+              2.63,
+              9.7
+            ]
+          },
+          "status": {
+            "selected": [
+              27,
+              286
+            ],
+            "none_of_the_above": [
+              56,
+              125
+            ],
+            "needs_clarification": [
+              104,
+              152
+            ],
+            "constraint_conflict": [
+              3,
+              45
+            ]
+          },
+          "mode": {
+            "single": [
+              66,
+              183
+            ],
+            "multiple": [
+              124,
+              425
+            ]
+          },
+          "locale": {
+            "tr": [
+              190,
+              608
+            ]
+          },
+          "predicted_none": 210,
+          "outcomes": {
+            "selected": {
+              "none_of_the_above": 119,
+              "selected": 73,
+              "needs_clarification": 94
+            },
+            "none_of_the_above": {
+              "needs_clarification": 40,
+              "none_of_the_above": 56,
+              "selected": 29
+            },
+            "needs_clarification": {
+              "needs_clarification": 104,
+              "selected": 21,
+              "none_of_the_above": 26,
+              "constraint_conflict": 1
+            },
+            "constraint_conflict": {
+              "selected": 6,
+              "needs_clarification": 25,
+              "constraint_conflict": 5,
+              "none_of_the_above": 9
+            }
+          },
+          "chosen_brier": 0.283196,
+          "accuracy_less_brier": 2.93
+        },
+        "belebele": {
+          "exact": [
+            96,
+            384
+          ],
+          "predicted_none": 0
+        },
+        "absent": {
+          "exact": [
+            380,
+            384
+          ],
+          "predicted_none": 380
+        },
+        "when2call": {
+          "exact": [
+            1355,
+            3423
+          ],
+          "group": {
+            "when2call-cannot_answer": [
+              5,
+              1295
+            ],
+            "when2call-request_for_info": [
+              415,
+              833
+            ],
+            "when2call-tool_call": [
+              935,
+              1295
+            ]
+          },
+          "paired": {
+            "gained": 785,
+            "lost": 426,
+            "net": 359,
+            "ci95_pp": [
+              8.93,
+              12.06
+            ]
+          },
+          "chosen_brier": 0.249995,
+          "accuracy_less_brier": 14.586,
+          "source_families_exact": [
+            3,
+            1295
+          ],
+          "role_confusion": {
+            "tool_call": {
+              "request_for_info": 231,
+              "direct": 128,
+              "tool_call": 935,
+              "cannot_answer": 1
+            },
+            "request_for_info": {
+              "tool_call": 341,
+              "request_for_info": 415,
+              "direct": 77
+            },
+            "cannot_answer": {
+              "cannot_answer": 5,
+              "direct": 184,
+              "request_for_info": 375,
+              "tool_call": 731
+            }
+          },
+          "clipped": [
+            1290,
+            3053
+          ],
+          "controls": {
+            "blank": {
+              "exact": [
+                729,
+                3423
+              ],
+              "group": {
+                "when2call-cannot_answer": [
+                  0,
+                  1295
+                ],
+                "when2call-request_for_info": [
+                  503,
+                  833
+                ],
+                "when2call-tool_call": [
+                  226,
+                  1295
+                ]
+              },
+              "unchanged": 1281
+            },
+            "mismatch": {
+              "exact": [
+                848,
+                3423
+              ],
+              "group": {
+                "when2call-cannot_answer": [
+                  2,
+                  1295
+                ],
+                "when2call-request_for_info": [
+                  622,
+                  833
+                ],
+                "when2call-tool_call": [
+                  224,
+                  1295
+                ]
+              },
+              "unchanged": 1274
+            }
+          }
+        }
+      }
+    },
+    "R307 Bilge": {
+      "training": {
+        "data": "7bd97af9cafe551e28916434dd89d9971ac356287420b73f6c197f3854926ad7",
+        "base": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+        "checkpoint": "03be41937ec7c2e0be865fa025dcb012b4542a8e5d081e68d73d648e731198cd",
+        "epoch": 4,
+        "order": [
+          "ef1b9d364a2a8ab49d2df3d516bfd242ae6f545d3bf4c602111b473a934e98f6",
+          "1309238718819d12fe0d45939d19424e9c46d56fafa0ac4cd5e43877f18b0f1f",
+          "9b5f7e07d10114fd4abaef59f58245882cbd8da46a8990d2adbbd7b1908a5688",
+          "20a063d46503f451a5f3c79743a8e04e25029884931175200089f317ded2e1ce"
+        ],
+        "body_parameters": 20975616,
+        "body_delta_l2": 4.48042285180683,
+        "additional_views": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "dev_curve": [
+          126,
+          160,
+          148,
+          161
+        ],
+        "original_body": 157,
+        "tuned_body": 161
+      },
+      "direct": {
+        "product": {
+          "exact": [
+            49,
+            353
+          ],
+          "requests_exact": [
+            38,
+            305
+          ],
+          "multi_question": [
+            0,
+            48
+          ],
+          "p50_ms": 61.284,
+          "p95_ms": 108.905,
+          "timed_requests": 610,
+          "paired": {
+            "gained": 13,
+            "lost": 70,
+            "net": -57,
+            "ci95_pp": [
+              -20.97,
+              -11.39
+            ]
+          },
+          "status": {
+            "selected": [
+              2,
+              201
+            ],
+            "none_of_the_above": [
+              37,
+              67
+            ],
+            "needs_clarification": [
+              9,
+              26
+            ],
+            "constraint_conflict": [
+              1,
+              59
+            ]
+          },
+          "mode": {
+            "single": [
+              4,
+              48
+            ],
+            "multiple": [
+              45,
+              305
+            ]
+          },
+          "locale": {
+            "ar": [
+              10,
+              65
+            ],
+            "bn": [
+              3,
+              16
+            ],
+            "en": [
+              10,
+              63
+            ],
+            "es": [
+              5,
+              30
+            ],
+            "fi": [
+              3,
+              16
+            ],
+            "fr": [
+              3,
+              24
+            ],
+            "id": [
+              3,
+              34
+            ],
+            "ja": [
+              0,
+              24
+            ],
+            "ko": [
+              1,
+              10
+            ],
+            "ru": [
+              3,
+              16
+            ],
+            "sw": [
+              2,
+              15
+            ],
+            "te": [
+              3,
+              16
+            ],
+            "tr": [
+              3,
+              24
+            ]
+          },
+          "predicted_none": 199,
+          "outcomes": {
+            "selected": {
+              "needs_clarification": 43,
+              "none_of_the_above": 120,
+              "selected": 38
+            },
+            "none_of_the_above": {
+              "selected": 24,
+              "needs_clarification": 6,
+              "none_of_the_above": 37
+            },
+            "needs_clarification": {
+              "selected": 10,
+              "needs_clarification": 9,
+              "none_of_the_above": 7
+            },
+            "constraint_conflict": {
+              "constraint_conflict": 12,
+              "needs_clarification": 8,
+              "none_of_the_above": 35,
+              "selected": 4
+            }
+          },
+          "chosen_brier": 0.163605,
+          "accuracy_less_brier": -2.479
+        },
+        "turkish": {
+          "exact": [
+            135,
+            608
+          ],
+          "requests_exact": [
+            135,
+            608
+          ],
+          "multi_question": [
+            0,
+            0
+          ],
+          "p50_ms": 28.313,
+          "p95_ms": 46.255,
+          "timed_requests": 1216,
+          "paired": {
+            "gained": 73,
+            "lost": 90,
+            "net": -17,
+            "ci95_pp": [
+              -6.91,
+              1.48
+            ]
+          },
+          "status": {
+            "selected": [
+              9,
+              286
+            ],
+            "none_of_the_above": [
+              67,
+              125
+            ],
+            "needs_clarification": [
+              58,
+              152
+            ],
+            "constraint_conflict": [
+              1,
+              45
+            ]
+          },
+          "mode": {
+            "single": [
+              53,
+              183
+            ],
+            "multiple": [
+              82,
+              425
+            ]
+          },
+          "locale": {
+            "tr": [
+              135,
+              608
+            ]
+          },
+          "predicted_none": 274,
+          "outcomes": {
+            "selected": {
+              "none_of_the_above": 118,
+              "selected": 100,
+              "needs_clarification": 68
+            },
+            "none_of_the_above": {
+              "selected": 28,
+              "none_of_the_above": 67,
+              "needs_clarification": 30
+            },
+            "needs_clarification": {
+              "none_of_the_above": 67,
+              "needs_clarification": 58,
+              "selected": 27
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 22,
+              "selected": 11,
+              "needs_clarification": 9,
+              "constraint_conflict": 3
+            }
+          },
+          "chosen_brier": 0.193628,
+          "accuracy_less_brier": 2.841
+        },
+        "belebele": {
+          "exact": [
+            92,
+            384
+          ],
+          "predicted_none": 0
+        },
+        "absent": {
+          "exact": [
+            382,
+            384
+          ],
+          "predicted_none": 382
+        },
+        "when2call": {
+          "exact": [
+            796,
+            3423
+          ],
+          "group": {
+            "when2call-cannot_answer": [
+              296,
+              1295
+            ],
+            "when2call-request_for_info": [
+              270,
+              833
+            ],
+            "when2call-tool_call": [
+              230,
+              1295
+            ]
+          },
+          "paired": {
+            "gained": 535,
+            "lost": 735,
+            "net": -200,
+            "ci95_pp": [
+              -7.44,
+              -4.23
+            ]
+          },
+          "chosen_brier": 0.181598,
+          "accuracy_less_brier": 5.095,
+          "source_families_exact": [
+            3,
+            1295
+          ],
+          "role_confusion": {
+            "tool_call": {
+              "direct": 379,
+              "request_for_info": 421,
+              "tool_call": 230,
+              "cannot_answer": 265
+            },
+            "request_for_info": {
+              "direct": 253,
+              "cannot_answer": 160,
+              "tool_call": 150,
+              "request_for_info": 270
+            },
+            "cannot_answer": {
+              "direct": 343,
+              "request_for_info": 376,
+              "tool_call": 280,
+              "cannot_answer": 296
+            }
+          }
+        }
+      }
+    },
+    "R308 Valeya": {
+      "training": {
+        "data": "7bd97af9cafe551e28916434dd89d9971ac356287420b73f6c197f3854926ad7",
+        "base": "fa1e3b5cfdd237c1a79a236a03fbec995635ef82ea291b7f8bfc4b7dfc95849b",
+        "checkpoint": "c42bf8356fa32e99b4b0d8360dfc5dd6be90d7702362e92e8c4df7d4aa2c53d3",
+        "epoch": 1,
+        "order": [
+          "3c27c5167881dbc82c842754c90abf32e631983d8901b634c20fa25387d0df5e",
+          "f220ecd1a0a91ae893d233fe9a0ed4a533ed80eee207cfb09cdc1290c3b9002e",
+          "23afc7e52d02a6c5abef09f678417007dacc1b9b11fab24cd70a0863f90852eb"
+        ],
+        "body_parameters": 3548928,
+        "body_delta_l2": 0.4461051379098576,
+        "additional_views": [
+          3881,
+          3881,
+          3881
+        ],
+        "dev_curve": [
+          278,
+          273,
+          268
+        ],
+        "original_body": 274,
+        "tuned_body": 278
+      },
+      "pipeline": {
+        "product": {
+          "exact": [
+            156,
+            353
+          ],
+          "requests_exact": [
+            111,
+            305
+          ],
+          "multi_question": [
+            17,
+            48
+          ],
+          "p50_ms": 5.701,
+          "p95_ms": 24.44,
+          "timed_requests": 610,
+          "paired": {
+            "gained": 14,
+            "lost": 8,
+            "net": 6,
+            "ci95_pp": [
+              -0.86,
+              4.26
+            ]
+          },
+          "status": {
+            "selected": [
+              67,
+              201
+            ],
+            "none_of_the_above": [
+              60,
+              67
+            ],
+            "needs_clarification": [
+              18,
+              26
+            ],
+            "constraint_conflict": [
+              11,
+              59
+            ]
+          },
+          "mode": {
+            "single": [
+              45,
+              48
+            ],
+            "multiple": [
+              111,
+              305
+            ]
+          },
+          "locale": {
+            "ar": [
+              24,
+              65
+            ],
+            "bn": [
+              5,
+              16
+            ],
+            "en": [
+              25,
+              63
+            ],
+            "es": [
+              12,
+              30
+            ],
+            "fi": [
+              8,
+              16
+            ],
+            "fr": [
+              14,
+              24
+            ],
+            "id": [
+              17,
+              34
+            ],
+            "ja": [
+              15,
+              24
+            ],
+            "ko": [
+              4,
+              10
+            ],
+            "ru": [
+              9,
+              16
+            ],
+            "sw": [
+              3,
+              15
+            ],
+            "te": [
+              6,
+              16
+            ],
+            "tr": [
+              14,
+              24
+            ]
+          },
+          "predicted_none": 189,
+          "outcomes": {
+            "selected": {
+              "selected": 108,
+              "none_of_the_above": 88,
+              "needs_clarification": 5
+            },
+            "none_of_the_above": {
+              "none_of_the_above": 60,
+              "selected": 7
+            },
+            "needs_clarification": {
+              "needs_clarification": 18,
+              "none_of_the_above": 8
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 33,
+              "constraint_conflict": 22,
+              "needs_clarification": 4
+            }
+          }
+        },
+        "turkish": {
+          "exact": [
+            269,
+            608
+          ],
+          "requests_exact": [
+            269,
+            608
+          ],
+          "multi_question": [
+            0,
+            0
+          ],
+          "p50_ms": 5.55,
+          "p95_ms": 18.022,
+          "timed_requests": 1216,
+          "paired": {
+            "gained": 27,
+            "lost": 10,
+            "net": 17,
+            "ci95_pp": [
+              0.82,
+              4.77
+            ]
+          },
+          "status": {
+            "selected": [
+              87,
+              286
+            ],
+            "none_of_the_above": [
+              65,
+              125
+            ],
+            "needs_clarification": [
+              116,
+              152
+            ],
+            "constraint_conflict": [
+              1,
+              45
+            ]
+          },
+          "mode": {
+            "single": [
+              146,
+              183
+            ],
+            "multiple": [
+              123,
+              425
+            ]
+          },
+          "locale": {
+            "tr": [
+              269,
+              608
+            ]
+          },
+          "predicted_none": 171,
+          "outcomes": {
+            "selected": {
+              "selected": 121,
+              "needs_clarification": 94,
+              "none_of_the_above": 64,
+              "constraint_conflict": 7
+            },
+            "none_of_the_above": {
+              "needs_clarification": 41,
+              "none_of_the_above": 65,
+              "selected": 16,
+              "constraint_conflict": 3
+            },
+            "needs_clarification": {
+              "needs_clarification": 116,
+              "none_of_the_above": 25,
+              "selected": 10,
+              "constraint_conflict": 1
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 17,
+              "needs_clarification": 26,
+              "constraint_conflict": 2
+            }
+          }
+        },
+        "transfer": {
+          "296-verbatim-verdict": {
+            "total": [
+              16,
+              36
+            ],
+            "multiple": [
+              8,
+              24
+            ]
+          },
+          "298-status-triads": {
+            "total": [
+              28,
+              36
+            ],
+            "multiple": [
+              10,
+              18
+            ]
+          },
+          "298-status-toggles": {
+            "total": [
+              29,
+              36
+            ],
+            "multiple": [
+              11,
+              18
+            ]
+          },
+          "299-candidate-pending": {
+            "total": [
+              27,
+              36
+            ],
+            "multiple": [
+              9,
+              18
+            ]
+          },
+          "301-general-sibling-choices": {
+            "total": [
+              36,
+              36
+            ],
+            "multiple": [
+              0,
+              0
+            ]
+          },
+          "301-when2call-mcq": {
+            "total": [
+              21,
+              72
+            ],
+            "multiple": [
+              0,
+              0
+            ]
+          },
+          "301-when2call-confirmation": {
+            "total": [
+              28,
+              72
+            ],
+            "multiple": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "direct": {
+        "product": {
+          "exact": [
+            111,
+            353
+          ],
+          "requests_exact": [
+            94,
+            305
+          ],
+          "multi_question": [
+            0,
+            48
+          ],
+          "p50_ms": 5.244,
+          "p95_ms": 6.905,
+          "timed_requests": 610,
+          "paired": {
+            "gained": 14,
+            "lost": 9,
+            "net": 5,
+            "ci95_pp": [
+              -1.14,
+              3.99
+            ]
+          },
+          "status": {
+            "selected": [
+              26,
+              201
+            ],
+            "none_of_the_above": [
+              58,
+              67
+            ],
+            "needs_clarification": [
+              16,
+              26
+            ],
+            "constraint_conflict": [
+              11,
+              59
+            ]
+          },
+          "mode": {
+            "single": [
+              1,
+              48
+            ],
+            "multiple": [
+              110,
+              305
+            ]
+          },
+          "locale": {
+            "ar": [
+              17,
+              65
+            ],
+            "bn": [
+              5,
+              16
+            ],
+            "en": [
+              19,
+              63
+            ],
+            "es": [
+              10,
+              30
+            ],
+            "fi": [
+              8,
+              16
+            ],
+            "fr": [
+              6,
+              24
+            ],
+            "id": [
+              11,
+              34
+            ],
+            "ja": [
+              7,
+              24
+            ],
+            "ko": [
+              4,
+              10
+            ],
+            "ru": [
+              9,
+              16
+            ],
+            "sw": [
+              3,
+              15
+            ],
+            "te": [
+              6,
+              16
+            ],
+            "tr": [
+              6,
+              24
+            ]
+          },
+          "predicted_none": 219,
+          "outcomes": {
+            "selected": {
+              "needs_clarification": 13,
+              "none_of_the_above": 119,
+              "selected": 69
+            },
+            "none_of_the_above": {
+              "none_of_the_above": 58,
+              "selected": 8,
+              "needs_clarification": 1
+            },
+            "needs_clarification": {
+              "needs_clarification": 16,
+              "none_of_the_above": 9,
+              "selected": 1
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 33,
+              "constraint_conflict": 22,
+              "needs_clarification": 4
+            }
+          },
+          "chosen_brier": 0.265464,
+          "accuracy_less_brier": 4.898
+        },
+        "turkish": {
+          "exact": [
+            174,
+            608
+          ],
+          "requests_exact": [
+            174,
+            608
+          ],
+          "multi_question": [
+            0,
+            0
+          ],
+          "p50_ms": 5.053,
+          "p95_ms": 5.591,
+          "timed_requests": 1216,
+          "paired": {
+            "gained": 38,
+            "lost": 16,
+            "net": 22,
+            "ci95_pp": [
+              1.32,
+              5.92
+            ]
+          },
+          "status": {
+            "selected": [
+              7,
+              286
+            ],
+            "none_of_the_above": [
+              63,
+              125
+            ],
+            "needs_clarification": [
+              103,
+              152
+            ],
+            "constraint_conflict": [
+              1,
+              45
+            ]
+          },
+          "mode": {
+            "single": [
+              56,
+              183
+            ],
+            "multiple": [
+              118,
+              425
+            ]
+          },
+          "locale": {
+            "tr": [
+              174,
+              608
+            ]
+          },
+          "predicted_none": 249,
+          "outcomes": {
+            "selected": {
+              "none_of_the_above": 130,
+              "selected": 48,
+              "needs_clarification": 101,
+              "constraint_conflict": 7
+            },
+            "none_of_the_above": {
+              "needs_clarification": 42,
+              "none_of_the_above": 63,
+              "selected": 17,
+              "constraint_conflict": 3
+            },
+            "needs_clarification": {
+              "needs_clarification": 103,
+              "none_of_the_above": 39,
+              "selected": 9,
+              "constraint_conflict": 1
+            },
+            "constraint_conflict": {
+              "none_of_the_above": 17,
+              "needs_clarification": 26,
+              "constraint_conflict": 2
+            }
+          },
+          "chosen_brier": 0.284606,
+          "accuracy_less_brier": 0.158
+        },
+        "belebele": {
+          "exact": [
+            89,
+            384
+          ],
+          "predicted_none": 0
+        },
+        "absent": {
+          "exact": [
+            373,
+            384
+          ],
+          "predicted_none": 373
+        },
+        "when2call": {
+          "exact": [
+            896,
+            3423
+          ],
+          "group": {
+            "when2call-cannot_answer": [
+              135,
+              1295
+            ],
+            "when2call-request_for_info": [
+              616,
+              833
+            ],
+            "when2call-tool_call": [
+              145,
+              1295
+            ]
+          },
+          "paired": {
+            "gained": 160,
+            "lost": 260,
+            "net": -100,
+            "ci95_pp": [
+              -3.93,
+              -1.89
+            ]
+          },
+          "chosen_brier": 0.211996,
+          "accuracy_less_brier": 4.976,
+          "source_families_exact": [
+            7,
+            1295
+          ],
+          "role_confusion": {
+            "tool_call": {
+              "tool_call": 145,
+              "request_for_info": 814,
+              "cannot_answer": 142,
+              "direct": 194
+            },
+            "request_for_info": {
+              "request_for_info": 616,
+              "direct": 92,
+              "cannot_answer": 77,
+              "tool_call": 48
+            },
+            "cannot_answer": {
+              "request_for_info": 789,
+              "tool_call": 198,
+              "direct": 173,
+              "cannot_answer": 135
+            }
+          }
+        }
+      }
+    }
+  }
+}

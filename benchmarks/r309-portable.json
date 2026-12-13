@@ -1,0 +1,13 @@
+{
+  "weights": "fbcc95cc7f03a9b1b8f7e39d9d47f45b9bca02d3914f7307502fb41478d44b45",
+  "script": "cb8eba05bda839449ba30a3619f9beaa56b00bb911ba46219c13f097c34fd0a6",
+  "n": 3423,
+  "portable_correct": 2379,
+  "ties": 0,
+  "reverse_score_parity": 3423,
+  "max_top_weight_difference": 2.220446049250313e-16,
+  "without_context": 1273,
+  "other_context": 1299,
+  "p50_ms": 0.233,
+  "p95_ms": 0.3921
+}
