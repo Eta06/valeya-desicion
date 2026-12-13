@@ -1,0 +1,416 @@
+{
+  "scores": {
+    "short_weights_short_input": {
+      "n": 120,
+      "correct": 41,
+      "families": 40,
+      "complete": 0,
+      "distinct_codes": {
+        "2": 10,
+        "1": 30
+      },
+      "distinct_statuses": {
+        "2": 10,
+        "1": 30
+      },
+      "correct_by": {
+        "role": {
+          "selected": 0,
+          "none": 29,
+          "pending": 12
+        },
+        "lang": {
+          "tr": 2,
+          "en": 2,
+          "es": 1,
+          "fr": 2,
+          "de": 2,
+          "ja": 3,
+          "ar": 2,
+          "id": 4,
+          "pt": 2,
+          "nl": 1,
+          "it": 2,
+          "ru": 2,
+          "ko": 2,
+          "hi": 2,
+          "bn": 2,
+          "ur": 2,
+          "vi": 3,
+          "sw": 1,
+          "pl": 2,
+          "zh": 2
+        },
+        "category": {
+          "computer-use": 4,
+          "documents": 4,
+          "math": 5,
+          "classification": 5,
+          "general-knowledge": 5,
+          "software": 4,
+          "model-routing": 3,
+          "tools": 4,
+          "logic": 3,
+          "constraints": 4
+        }
+      },
+      "confusion": {
+        "selected": {
+          "pending": 11,
+          "none": 29
+        },
+        "none": {
+          "none": 29,
+          "pending": 11
+        },
+        "pending": {
+          "none": 28,
+          "pending": 12
+        }
+      },
+      "brier": 0.2381367553190693,
+      "batch_disagreement": 0,
+      "ms_p50_p95": [
+        50.316896,
+        76.13696665
+      ],
+      "checkpoint": "bc73a45ebd57feb91e706da86f5a204cf96caf1877337563bd4d464c9f8ebc01",
+      "restored": {
+        "n": 21,
+        "correct": 8,
+        "ms_p50_p95": [
+          75.774,
+          76.225166
+        ]
+      },
+      "short": {
+        "n": 99,
+        "correct": 33,
+        "ms_p50_p95": [
+          49.588499999999996,
+          75.4030494
+        ]
+      },
+      "limit": 320
+    },
+    "short_weights_long_input": {
+      "n": 120,
+      "correct": 41,
+      "families": 40,
+      "complete": 0,
+      "distinct_codes": {
+        "2": 10,
+        "1": 30
+      },
+      "distinct_statuses": {
+        "2": 10,
+        "1": 30
+      },
+      "correct_by": {
+        "role": {
+          "selected": 0,
+          "none": 28,
+          "pending": 13
+        },
+        "lang": {
+          "tr": 2,
+          "en": 2,
+          "es": 1,
+          "fr": 2,
+          "de": 2,
+          "ja": 3,
+          "ar": 2,
+          "id": 4,
+          "pt": 2,
+          "nl": 1,
+          "it": 2,
+          "ru": 2,
+          "ko": 2,
+          "hi": 2,
+          "bn": 2,
+          "ur": 2,
+          "vi": 3,
+          "sw": 1,
+          "pl": 2,
+          "zh": 2
+        },
+        "category": {
+          "computer-use": 4,
+          "documents": 4,
+          "math": 5,
+          "classification": 5,
+          "general-knowledge": 5,
+          "software": 4,
+          "model-routing": 3,
+          "tools": 4,
+          "logic": 3,
+          "constraints": 4
+        }
+      },
+      "confusion": {
+        "selected": {
+          "pending": 12,
+          "none": 28
+        },
+        "none": {
+          "none": 28,
+          "pending": 12
+        },
+        "pending": {
+          "none": 27,
+          "pending": 13
+        }
+      },
+      "brier": 0.23622931670662026,
+      "batch_disagreement": 0,
+      "ms_p50_p95": [
+        51.2026665,
+        101.81713989999989
+      ],
+      "checkpoint": "bc73a45ebd57feb91e706da86f5a204cf96caf1877337563bd4d464c9f8ebc01",
+      "restored": {
+        "n": 21,
+        "correct": 8,
+        "ms_p50_p95": [
+          98.82891599999999,
+          145.21879199999998
+        ]
+      },
+      "short": {
+        "n": 99,
+        "correct": 33,
+        "ms_p50_p95": [
+          49.892917,
+          75.7144833
+        ]
+      },
+      "limit": 768
+    },
+    "long_weights_long_input": {
+      "n": 120,
+      "correct": 38,
+      "families": 40,
+      "complete": 0,
+      "distinct_codes": {
+        "2": 8,
+        "1": 32
+      },
+      "distinct_statuses": {
+        "2": 8,
+        "1": 32
+      },
+      "correct_by": {
+        "role": {
+          "selected": 0,
+          "none": 27,
+          "pending": 11
+        },
+        "lang": {
+          "tr": 3,
+          "en": 2,
+          "es": 0,
+          "fr": 2,
+          "de": 2,
+          "ja": 2,
+          "ar": 2,
+          "id": 3,
+          "pt": 2,
+          "nl": 1,
+          "it": 2,
+          "ru": 2,
+          "ko": 2,
+          "hi": 2,
+          "bn": 2,
+          "ur": 2,
+          "vi": 2,
+          "sw": 1,
+          "pl": 2,
+          "zh": 2
+        },
+        "category": {
+          "computer-use": 5,
+          "documents": 4,
+          "math": 4,
+          "classification": 4,
+          "general-knowledge": 3,
+          "software": 4,
+          "model-routing": 3,
+          "tools": 4,
+          "logic": 3,
+          "constraints": 4
+        }
+      },
+      "confusion": {
+        "selected": {
+          "none": 30,
+          "pending": 10
+        },
+        "none": {
+          "none": 27,
+          "pending": 13
+        },
+        "pending": {
+          "pending": 11,
+          "none": 29
+        }
+      },
+      "brier": 0.22244302244076095,
+      "batch_disagreement": 0,
+      "ms_p50_p95": [
+        51.3420835,
+        101.11172144999988
+      ],
+      "checkpoint": "aa18897fc46ab2683d999393a4046b300451e27ba3335a3660355cd9430a6c1e",
+      "restored": {
+        "n": 21,
+        "correct": 8,
+        "ms_p50_p95": [
+          98.543375,
+          146.109583
+        ]
+      },
+      "short": {
+        "n": 99,
+        "correct": 30,
+        "ms_p50_p95": [
+          49.980584,
+          75.93055389999999
+        ]
+      },
+      "limit": 768
+    },
+    "long_weights_short_input": {
+      "n": 120,
+      "correct": 38,
+      "families": 40,
+      "complete": 0,
+      "distinct_codes": {
+        "2": 8,
+        "1": 32
+      },
+      "distinct_statuses": {
+        "2": 8,
+        "1": 32
+      },
+      "correct_by": {
+        "role": {
+          "selected": 0,
+          "none": 28,
+          "pending": 10
+        },
+        "lang": {
+          "tr": 3,
+          "en": 2,
+          "es": 0,
+          "fr": 2,
+          "de": 2,
+          "ja": 2,
+          "ar": 2,
+          "id": 3,
+          "pt": 2,
+          "nl": 1,
+          "it": 2,
+          "ru": 2,
+          "ko": 2,
+          "hi": 2,
+          "bn": 2,
+          "ur": 2,
+          "vi": 2,
+          "sw": 1,
+          "pl": 2,
+          "zh": 2
+        },
+        "category": {
+          "computer-use": 5,
+          "documents": 4,
+          "math": 4,
+          "classification": 4,
+          "general-knowledge": 3,
+          "software": 4,
+          "model-routing": 3,
+          "tools": 4,
+          "logic": 3,
+          "constraints": 4
+        }
+      },
+      "confusion": {
+        "selected": {
+          "none": 31,
+          "pending": 9
+        },
+        "none": {
+          "none": 28,
+          "pending": 12
+        },
+        "pending": {
+          "pending": 10,
+          "none": 30
+        }
+      },
+      "brier": 0.22305330202171592,
+      "batch_disagreement": 0,
+      "ms_p50_p95": [
+        50.480875,
+        76.2537607
+      ],
+      "checkpoint": "aa18897fc46ab2683d999393a4046b300451e27ba3335a3660355cd9430a6c1e",
+      "restored": {
+        "n": 21,
+        "correct": 8,
+        "ms_p50_p95": [
+          75.91945799999999,
+          78.112416
+        ]
+      },
+      "short": {
+        "n": 99,
+        "correct": 30,
+        "ms_p50_p95": [
+          49.876374999999996,
+          75.6687003
+        ]
+      },
+      "limit": 320
+    }
+  },
+  "fixture": "2e234a1bd41f09082e5b42c21678b71752e0dd7e99ee5636794704c143e4ce74",
+  "paired": {
+    "inference_only": {
+      "gained": 1,
+      "lost": 1,
+      "net": 0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "retraining": {
+      "gained": 2,
+      "lost": 5,
+      "net": -3,
+      "ci95_pp": [
+        -5.833333333333333,
+        0.8333333333333334
+      ]
+    },
+    "combined": {
+      "gained": 3,
+      "lost": 6,
+      "net": -3,
+      "ci95_pp": [
+        -5.833333333333333,
+        0.8333333333333334
+      ]
+    },
+    "inference_retrained": {
+      "gained": 1,
+      "lost": 1,
+      "net": 0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "api_calls": 0
+}

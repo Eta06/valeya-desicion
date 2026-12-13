@@ -1,0 +1,49 @@
+{
+  "packing": {
+    "inputs": "2b311109ec3ecdd5027d729a2c64d3a5f351df7339ed702e04320aaf90bd2352",
+    "old_features": "eca2640bafe496a4e0c586e9765a7006a63c3164b0c6b6d9de224a71b37a1558",
+    "features": "2ce568c1e06cb9a7d7651d1795be2aaa96ab5ae5749a0439b62158cbb448b675",
+    "changed": 243,
+    "split": {
+      "train": 224,
+      "dev": 19
+    },
+    "languages": {
+      "hi": 87,
+      "bn": 88,
+      "ko": 48,
+      "ur": 19,
+      "ja": 1
+    },
+    "old_limit": 320,
+    "limit": 768,
+    "max_length": 704
+  },
+  "visibility": {
+    "train": {
+      "n": 480,
+      "length_p50_p95_max": [
+        197.0,
+        500.0,
+        704.0
+      ],
+      "truncated": 0,
+      "invisible_options": 0,
+      "collapsed_families": 0
+    },
+    "holdout": {
+      "n": 120,
+      "length_p50_p95_max": [
+        181.0,
+        450.9999999999995,
+        658.0
+      ],
+      "truncated": 0,
+      "invisible_options": 0,
+      "collapsed_families": 0
+    }
+  },
+  "epochs": 8,
+  "reference": "r334",
+  "minibatches": "r334"
+}

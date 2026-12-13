@@ -6,6 +6,38 @@ from test_r331_report import read, check_guard, DIR
 
 
 class EvidenceReport(unittest.TestCase):
+    def test_full_context(self):
+        changed = read("r335-inputs")
+        self.assertEqual(changed["packing"]["inputs"], read("r334-inputs")["combined"])
+        self.assertEqual(sum(changed["packing"]["languages"].values()), 243)
+        for s in changed["visibility"].values():
+            self.assertEqual(
+                s["truncated"] + s["collapsed_families"] + s["invisible_options"], 0
+            )
+        new = read("r335-dev")
+        previous = read("r334-dev")["models"]["bilge"]["fit"]
+        for k in [
+            "parent",
+            "data",
+            "order",
+            "epochs",
+            "parameters",
+            "encoder_lr",
+            "head_lr",
+        ]:
+            self.assertEqual(new["fit"][k], previous[k])
+        self.assertFalse(new["advance"])
+        self.assertFalse(check_guard(new["fit"]["baseline"], new["fit"]["after"]))
+        trial = read("r335-interventions")
+        self.assertEqual(trial["fixture"], read("r334-interventions")["fixture"])
+        self.assertEqual(len(trial["scores"]), 4)
+        for s in trial["scores"].values():
+            self.assertEqual(
+                s["short"]["correct"] + s["restored"]["correct"], s["correct"]
+            )
+            self.assertEqual([s["restored"][k] for k in ("correct", "n")], [8, 21])
+        self.assertEqual(trial["paired"]["combined"]["net"], -3)
+
     def test_balance(self):
         m = read("r334-manifest")
         self.assertEqual(m["distribution"], {"train": 480, "dev": 120})
