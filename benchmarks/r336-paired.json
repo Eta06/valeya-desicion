@@ -1,0 +1,192 @@
+{
+  "product": {
+    "valeya": {
+      "prior": 0.4447987734348855,
+      "current": 0.19095105710220808,
+      "n": 3,
+      "groups": 3,
+      "reduction": 0.2538477163326774,
+      "ci95": [
+        0.006049388085354046,
+        0.6617223761698154
+      ],
+      "by_status": {
+        "needs_clarification": {
+          "kept": 1,
+          "lost": 1
+        },
+        "constraint_conflict": {
+          "missed": 1
+        }
+      }
+    },
+    "bilge": {
+      "prior": 0.4447987734348855,
+      "current": 0.5842372729940529,
+      "n": 3,
+      "groups": 3,
+      "reduction": -0.13943849955916734,
+      "ci95": [
+        -0.3492337908520053,
+        0.08429990478031613
+      ],
+      "by_status": {
+        "needs_clarification": {
+          "kept": 2
+        },
+        "constraint_conflict": {
+          "missed": 1
+        }
+      }
+    }
+  },
+  "turkish": {
+    "valeya": {
+      "prior": 0.24891234013727975,
+      "current": 0.24179454957471344,
+      "n": 338,
+      "groups": 337,
+      "reduction": 0.0071177905625663465,
+      "ci95": [
+        -0.012668696154112416,
+        0.027012130810023804
+      ],
+      "by_status": {
+        "constraint_conflict": {
+          "missed": 35,
+          "kept": 3,
+          "gained": 2
+        },
+        "selected": {
+          "missed": 117,
+          "kept": 17,
+          "lost": 4,
+          "gained": 19
+        },
+        "none_of_the_above": {
+          "lost": 9,
+          "missed": 14,
+          "kept": 37
+        },
+        "needs_clarification": {
+          "kept": 52,
+          "missed": 24,
+          "gained": 4,
+          "lost": 1
+        }
+      }
+    },
+    "bilge": {
+      "prior": 0.24891234013727975,
+      "current": 0.19087255642743772,
+      "n": 338,
+      "groups": 337,
+      "reduction": 0.05803978370984207,
+      "ci95": [
+        0.02271054619596655,
+        0.09430941374909473
+      ],
+      "by_status": {
+        "constraint_conflict": {
+          "missed": 35,
+          "lost": 3,
+          "gained": 2
+        },
+        "selected": {
+          "missed": 130,
+          "lost": 18,
+          "gained": 6,
+          "kept": 3
+        },
+        "none_of_the_above": {
+          "lost": 10,
+          "missed": 7,
+          "gained": 7,
+          "kept": 36
+        },
+        "needs_clarification": {
+          "lost": 29,
+          "kept": 24,
+          "missed": 23,
+          "gained": 5
+        }
+      }
+    }
+  },
+  "multiple": {
+    "valeya": {
+      "prior": 0.2590412710586411,
+      "current": 0.21410425582716897,
+      "n": 3680,
+      "groups": 2789,
+      "reduction": 0.04493701523147216,
+      "ci95": [
+        0.03816777093271022,
+        0.05189125114389146
+      ],
+      "by_status": {
+        "selected": {
+          "missed": 1425,
+          "kept": 247,
+          "gained": 185,
+          "lost": 63
+        },
+        "constraint_conflict": {
+          "gained": 63,
+          "missed": 314,
+          "kept": 25,
+          "lost": 5
+        },
+        "needs_clarification": {
+          "kept": 459,
+          "missed": 300,
+          "gained": 78,
+          "lost": 31
+        },
+        "none_of_the_above": {
+          "missed": 154,
+          "kept": 205,
+          "lost": 119,
+          "gained": 7
+        }
+      }
+    },
+    "bilge": {
+      "prior": 0.2590412710586411,
+      "current": 0.1515195071883843,
+      "n": 3680,
+      "groups": 2789,
+      "reduction": 0.10752176387025685,
+      "ci95": [
+        0.09760416968544618,
+        0.11763043209391429
+      ],
+      "by_status": {
+        "selected": {
+          "missed": 1546,
+          "lost": 269,
+          "gained": 64,
+          "kept": 41
+        },
+        "constraint_conflict": {
+          "missed": 370,
+          "gained": 7,
+          "lost": 28,
+          "kept": 2
+        },
+        "needs_clarification": {
+          "lost": 264,
+          "kept": 226,
+          "gained": 95,
+          "missed": 283
+        },
+        "none_of_the_above": {
+          "missed": 91,
+          "lost": 147,
+          "kept": 177,
+          "gained": 70
+        }
+      }
+    }
+  }
+}

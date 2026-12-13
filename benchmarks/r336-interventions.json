@@ -1,0 +1,191 @@
+{
+  "valeya": {
+    "scores": {
+      "n": 120,
+      "correct": 52,
+      "families": 40,
+      "complete": 2,
+      "distinct_codes": {
+        "3": 5,
+        "2": 22,
+        "1": 13
+      },
+      "distinct_statuses": {
+        "3": 5,
+        "2": 22,
+        "1": 13
+      },
+      "correct_by": {
+        "role": {
+          "selected": 8,
+          "none": 19,
+          "pending": 25
+        },
+        "lang": {
+          "tr": 2,
+          "en": 3,
+          "es": 2,
+          "fr": 2,
+          "de": 3,
+          "ja": 4,
+          "ar": 3,
+          "id": 3,
+          "pt": 3,
+          "nl": 2,
+          "it": 2,
+          "ru": 3,
+          "ko": 4,
+          "hi": 1,
+          "bn": 2,
+          "ur": 3,
+          "vi": 1,
+          "sw": 2,
+          "pl": 3,
+          "zh": 4
+        },
+        "category": {
+          "computer-use": 5,
+          "documents": 8,
+          "math": 5,
+          "classification": 5,
+          "general-knowledge": 4,
+          "software": 7,
+          "model-routing": 4,
+          "tools": 4,
+          "logic": 5,
+          "constraints": 5
+        }
+      },
+      "confusion": {
+        "selected": {
+          "none": 20,
+          "multiple": 5,
+          "pending": 7,
+          "selected": 8
+        },
+        "none": {
+          "selected": 7,
+          "none": 19,
+          "pending": 10,
+          "multiple": 4
+        },
+        "pending": {
+          "pending": 25,
+          "selected": 6,
+          "none": 9
+        }
+      },
+      "brier": 0.24241202202034556,
+      "batch_disagreement": 0,
+      "ms_p50_p95": [
+        5.545458,
+        6.33831635
+      ],
+      "checkpoint": "286b1cb58b58382097495846f4be26d7a15ff64b43025a274a50b5b6b4c6a8cb"
+    },
+    "paired": {
+      "gained": 15,
+      "lost": 6,
+      "net": 9,
+      "ci95_pp": [
+        1.6666666666666667,
+        13.333333333333334
+      ]
+    },
+    "fixture": "2e234a1bd41f09082e5b42c21678b71752e0dd7e99ee5636794704c143e4ce74"
+  },
+  "bilge": {
+    "scores": {
+      "n": 120,
+      "correct": 37,
+      "families": 40,
+      "complete": 0,
+      "distinct_codes": {
+        "2": 8,
+        "1": 31,
+        "3": 1
+      },
+      "distinct_statuses": {
+        "2": 8,
+        "1": 31,
+        "3": 1
+      },
+      "correct_by": {
+        "role": {
+          "selected": 1,
+          "none": 26,
+          "pending": 10
+        },
+        "lang": {
+          "tr": 3,
+          "en": 2,
+          "es": 2,
+          "fr": 2,
+          "de": 2,
+          "ja": 2,
+          "ar": 1,
+          "id": 2,
+          "pt": 2,
+          "nl": 1,
+          "it": 2,
+          "ru": 2,
+          "ko": 2,
+          "hi": 2,
+          "bn": 2,
+          "ur": 2,
+          "vi": 1,
+          "sw": 1,
+          "pl": 2,
+          "zh": 2
+        },
+        "category": {
+          "computer-use": 4,
+          "documents": 4,
+          "math": 4,
+          "classification": 3,
+          "general-knowledge": 4,
+          "software": 4,
+          "model-routing": 3,
+          "tools": 4,
+          "logic": 3,
+          "constraints": 4
+        }
+      },
+      "confusion": {
+        "selected": {
+          "selected": 3,
+          "none": 24,
+          "pending": 13
+        },
+        "none": {
+          "pending": 13,
+          "none": 26,
+          "selected": 1
+        },
+        "pending": {
+          "pending": 10,
+          "none": 28,
+          "multiple": 1,
+          "selected": 1
+        }
+      },
+      "brier": 0.23271161092621315,
+      "batch_disagreement": 0,
+      "ms_p50_p95": [
+        50.395042,
+        76.32114999999999
+      ],
+      "checkpoint": "5c838eab2b69f9c833001541149efd69c0edc05adb326cd72f1b02048da91cbb"
+    },
+    "paired": {
+      "gained": 19,
+      "lost": 25,
+      "net": -6,
+      "ci95_pp": [
+        -12.5,
+        2.5
+      ]
+    },
+    "fixture": "2e234a1bd41f09082e5b42c21678b71752e0dd7e99ee5636794704c143e4ce74"
+  }
+}

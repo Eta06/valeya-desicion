@@ -1,0 +1,58 @@
+{
+  "order": [
+    "v327",
+    "r334",
+    "r336"
+  ],
+  "results": {
+    "product": {
+      "n": 67,
+      "by_correctness": {
+        "111": 61,
+        "000": 6
+      },
+      "previous": 61,
+      "r334": 61,
+      "r336": 61,
+      "r334_lost": 0,
+      "recovered": 0,
+      "still_lost": 0,
+      "new_losses": 0
+    },
+    "turkish": {
+      "n": 125,
+      "by_correctness": {
+        "111": 73,
+        "000": 40,
+        "100": 9,
+        "101": 3
+      },
+      "previous": 85,
+      "r334": 73,
+      "r336": 76,
+      "r334_lost": 12,
+      "recovered": 3,
+      "still_lost": 9,
+      "new_losses": 0
+    },
+    "multiple": {
+      "n": 735,
+      "by_correctness": {
+        "000": 222,
+        "111": 345,
+        "010": 2,
+        "101": 40,
+        "100": 117,
+        "011": 7,
+        "110": 2
+      },
+      "previous": 504,
+      "r334": 356,
+      "r336": 392,
+      "r334_lost": 157,
+      "recovered": 40,
+      "still_lost": 117,
+      "new_losses": 2
+    }
+  }
+}

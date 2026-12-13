@@ -1,0 +1,53 @@
+{
+  "split": "turkish",
+  "model": "bilge",
+  "changed": 1,
+  "repeat": 2,
+  "tests": {
+    "one": {
+      "size": 1,
+      "padded_tokens": 80,
+      "top_gap": 0.0032171905040740967,
+      "p": 0.19308719038963318,
+      "status": "selected",
+      "agrees_with_live": true,
+      "agrees_with_batch": false
+    },
+    "two_identical": {
+      "size": 2,
+      "padded_tokens": 80,
+      "top_gap": 0.003216773271560669,
+      "p": 0.1930871456861496,
+      "status": "selected",
+      "agrees_with_live": true,
+      "agrees_with_batch": false
+    },
+    "two_padded": {
+      "size": 2,
+      "padded_tokens": 80,
+      "top_gap": 0.003216773271560669,
+      "p": 0.1930871456861496,
+      "status": "selected",
+      "agrees_with_live": true,
+      "agrees_with_batch": false
+    },
+    "twenty_identical": {
+      "size": 20,
+      "padded_tokens": 80,
+      "top_gap": 0.0014250874519348145,
+      "p": 0.19306710362434387,
+      "status": "none_of_the_above",
+      "agrees_with_live": false,
+      "agrees_with_batch": true
+    },
+    "original": {
+      "size": 20,
+      "padded_tokens": 80,
+      "top_gap": 0.0014250874519348145,
+      "p": 0.19306710362434387,
+      "status": "none_of_the_above",
+      "agrees_with_live": false,
+      "agrees_with_batch": true
+    }
+  }
+}
