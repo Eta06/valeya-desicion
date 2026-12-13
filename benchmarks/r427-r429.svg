@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="814" viewBox="0 0 1152 814" role="img" aria-labelledby="title desc">
+<title id="title">What did extra depth buy?</title>
+<desc id="desc">On training probes Qwen lost most correct sets after pruning. In Valeya, fixed repeats lost accuracy. A learned third pass improved individual answers at a cost to joint decisions.</desc>
+<rect width="1152" height="814" fill="white"/>
+<text x="44" y="42" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="31" font-weight="700">Which layers are worth the time?</text>
+<text x="45" y="72" fill="#475f78" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">Three local studies · unchanged text diagnostics · M4 Max on battery</text>
+<path d="M45 92H1107" fill="none" stroke="#cedae3"/>
+<text x="45" y="127" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="20" font-weight="700">Qwen3.5 9B · layer removal</text>
+<text x="555" y="127" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">Sets / 192¹</text>
+<text x="744" y="127" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">Pair order</text>
+<text x="915" y="127" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">p50 ms</text>
+<text x="1102" y="127" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">p95 ms</text>
+<text x="45" y="163" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">32 layers</text>
+<rect x="225" y="152" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="152" width="156.75" height="11" rx="3" fill="#007663"/>
+<text x="555" y="163" fill="#007663" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">132</text>
+<text x="744" y="163" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">82.6%</text>
+<text x="915" y="163" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">484</text>
+<text x="1102" y="163" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">642</text>
+<text x="45" y="197" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">28 layers</text>
+<rect x="225" y="186" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="186" width="77.19" height="11" rx="3" fill="#9f4927"/>
+<text x="555" y="197" fill="#9f4927" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">65</text>
+<text x="744" y="197" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">57.9%</text>
+<text x="915" y="197" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">423</text>
+<text x="1102" y="197" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">576</text>
+<text x="45" y="231" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">24 layers</text>
+<rect x="225" y="220" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="220" width="47.50" height="11" rx="3" fill="#9f4927"/>
+<text x="555" y="231" fill="#9f4927" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">40</text>
+<text x="744" y="231" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">47.9%</text>
+<text x="915" y="231" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">359</text>
+<text x="1102" y="231" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">488</text>
+<path d="M45 253H1107" fill="none" stroke="#cedae3"/>
+<text x="45" y="289" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="20" font-weight="700">Valeya · fixed repeats</text>
+<text x="555" y="289" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">Exact / 310</text>
+<text x="744" y="289" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">Brier ↓</text>
+<text x="915" y="289" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">p50 ms</text>
+<text x="1102" y="289" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">p95 ms</text>
+<text x="45" y="325" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">One pass</text>
+<rect x="225" y="314" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="314" width="75.02" height="11" rx="3" fill="#007663"/>
+<text x="555" y="325" fill="#007663" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">102</text>
+<text x="744" y="325" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">0.2163</text>
+<text x="915" y="325" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">10.80</text>
+<text x="1102" y="325" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">15.04</text>
+<text x="45" y="359" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">Two passes</text>
+<rect x="225" y="348" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="348" width="70.61" height="11" rx="3" fill="#335f88"/>
+<text x="555" y="359" fill="#335f88" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">96</text>
+<text x="744" y="359" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">0.2185</text>
+<text x="915" y="359" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">11.38</text>
+<text x="1102" y="359" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">15.49</text>
+<text x="45" y="393" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">Three passes</text>
+<rect x="225" y="382" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="382" width="63.99" height="11" rx="3" fill="#335f88"/>
+<text x="555" y="393" fill="#335f88" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">87</text>
+<text x="744" y="393" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">0.2490</text>
+<text x="915" y="393" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">12.09</text>
+<text x="1102" y="393" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">16.17</text>
+<text x="45" y="427" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">Confidence gate</text>
+<rect x="225" y="416" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="416" width="76.49" height="11" rx="3" fill="#335f88"/>
+<text x="555" y="427" fill="#335f88" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">104</text>
+<text x="744" y="427" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">0.2236</text>
+<text x="915" y="427" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">11.02</text>
+<text x="1102" y="427" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">21.33</text>
+<path d="M45 451H1107" fill="none" stroke="#cedae3"/>
+<text x="45" y="487" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="20" font-weight="700">Valeya · learned feedback</text>
+<text x="555" y="487" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">Exact / 310</text>
+<text x="744" y="487" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">Brier ↓</text>
+<text x="915" y="487" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">Both / 31</text>
+<text x="1102" y="487" fill="#475f78" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="600">Dev / 375</text>
+<text x="45" y="523" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">One pass</text>
+<rect x="225" y="512" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="512" width="74.28" height="11" rx="3" fill="#007663"/>
+<text x="555" y="523" fill="#007663" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">101</text>
+<text x="744" y="523" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">0.2139</text>
+<text x="915" y="523" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">7</text>
+<text x="1102" y="523" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">272</text>
+<text x="45" y="557" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">Adapter only</text>
+<rect x="225" y="546" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="546" width="79.43" height="11" rx="3" fill="#335f88"/>
+<text x="555" y="557" fill="#335f88" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">108</text>
+<text x="744" y="557" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">0.2033</text>
+<text x="915" y="557" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">6</text>
+<text x="1102" y="557" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">272</text>
+<text x="45" y="591" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">Two passes</text>
+<rect x="225" y="580" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="580" width="77.96" height="11" rx="3" fill="#335f88"/>
+<text x="555" y="591" fill="#335f88" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">106</text>
+<text x="744" y="591" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">0.2092</text>
+<text x="915" y="591" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">5</text>
+<text x="1102" y="591" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">260</text>
+<text x="45" y="625" fill="#102a43" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="500">Three passes</text>
+<rect x="225" y="614" width="228.00" height="11" rx="3" fill="#e6eef3"/>
+<rect x="225" y="614" width="81.64" height="11" rx="3" fill="#335f88"/>
+<text x="555" y="625" fill="#335f88" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="18" font-weight="700">111</text>
+<text x="744" y="625" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">0.2126</text>
+<text x="915" y="625" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">3</text>
+<text x="1102" y="625" fill="#102a43" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-size="17" font-weight="400">267</text>
+<path d="M45 649H1107" fill="none" stroke="#cedae3"/>
+<text x="45" y="682" fill="#475f78" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="400">¹ Qwen received the correct set size for the first metric only. Pair order measures ranking without that hint.</text>
+<text x="45" y="711" fill="#475f78" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="400">Qwen time covers the classification prompt. Valeya time covers full requests on 375 development cases, three runs each.</text>
+<text x="45" y="740" fill="#475f78" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="400">MLX and PyTorch MPS use their own one-pass controls. The 31 pairs each require two correct answers to the same passage.</text>
+<text x="45" y="769" fill="#475f78" text-anchor="start" font-family="Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="400">The adaptive repeat fixed five answers and broke three. Three learned passes reduced fully correct pairs from seven to three.</text>
+</svg>

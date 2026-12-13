@@ -1,0 +1,466 @@
+{
+  "scope": "Existing training and development diagnostics. No model release and no new benchmark items.",
+  "sources": {
+    "r427-depth": "69fc7fc9b29761dea808832e46f51761fd962be2a99b56112e709b553f444e29",
+    "r427-q9": "6e59f1991c8a408cbcb891214878b8a1e583fea1456333599429af3383fe0d5f",
+    "r428-quality": "0acdc39e0ed1556e2c9ac7ce5df5c3cdbaee1cd326b206a7099ae09935137df2",
+    "r428-time": "2a2f71b875d714ac856b527a942e07e27c46bcb6a01a7cfc6513ac5bb5324f10",
+    "r429-result": "c85f168e92163d468ccd771b7070dbed009d8678bb31fbe354ba91549280a5ad"
+  },
+  "pruning": {
+    "model": "mlx-community/Qwen3.5-9B-4bit",
+    "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53",
+    "calibration": 48,
+    "questions": 192,
+    "power": "Battery Power",
+    "conditions": "Randomized warm prompt-scoring time. Shared system prefix. The true count is given only to the known-size metric.",
+    "records": [
+      {
+        "layers": 32,
+        "removed_zero_based": [],
+        "block_bytes": 3893774848,
+        "pair_accuracy": 0.826171875,
+        "correct_known_size": 132,
+        "native_yes_set": 80,
+        "first_supported": 157,
+        "time": {
+          "p50_p95_ms": [
+            483.628521,
+            641.8694309499999
+          ],
+          "paired": 12,
+          "warm_cold_ms": [
+            526.892521,
+            608.225292
+          ]
+        }
+      },
+      {
+        "layers": 28,
+        "removed_zero_based": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "block_bytes": 3407052992,
+        "pair_accuracy": 0.5787760416666666,
+        "correct_known_size": 65,
+        "native_yes_set": 5,
+        "first_supported": 114,
+        "time": {
+          "p50_p95_ms": [
+            423.495271,
+            575.59045
+          ],
+          "paired": 12,
+          "warm_cold_ms": [
+            437.3040625,
+            549.800938
+          ]
+        }
+      },
+      {
+        "layers": 24,
+        "removed_zero_based": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "block_bytes": 2920331136,
+        "pair_accuracy": 0.4793836805555555,
+        "correct_known_size": 40,
+        "native_yes_set": 7,
+        "first_supported": 85,
+        "time": {
+          "p50_p95_ms": [
+            359.125729,
+            487.9282770499999
+          ],
+          "paired": 12,
+          "warm_cold_ms": [
+            373.04875,
+            445.1195
+          ]
+        }
+      }
+    ]
+  },
+  "fixed_recurrence": {
+    "shared_blocks_one_based": [
+      7,
+      8,
+      9
+    ],
+    "backend": "MLX",
+    "power": "Battery Power",
+    "pooled_timing": {
+      "n": 1125,
+      "unique": 375,
+      "p50_p95_ms": {
+        "1": [
+          10.798875,
+          15.043849999999997
+        ],
+        "2": [
+          11.375292,
+          15.491708599999999
+        ],
+        "3": [
+          12.086291,
+          16.172799999999995
+        ],
+        "adaptive": [
+          11.021084,
+          21.3256502
+        ]
+      },
+      "difference_median_ms": {
+        "1": 0.0,
+        "2": 0.6658760000000008,
+        "3": 1.418000000000001,
+        "adaptive": 0.07762500000000117
+      }
+    },
+    "development": {
+      "1": {
+        "n": 375,
+        "exact": 272,
+        "brier": 0.1269892454147339,
+        "nll": 0.9862741827964783,
+        "positive": 103,
+        "missed_empty": 52,
+        "missed_ask": 18,
+        "empty": 64,
+        "ask": 105,
+        "gain": 0,
+        "loss": 0,
+        "changes": 0,
+        "chosen": {
+          "1": 375
+        }
+      },
+      "2": {
+        "n": 375,
+        "exact": 232,
+        "brier": 0.1845165640115738,
+        "nll": 1.2633745670318604,
+        "positive": 79,
+        "missed_empty": 88,
+        "missed_ask": 16,
+        "empty": 67,
+        "ask": 86,
+        "gain": 13,
+        "loss": 53,
+        "changes": 87,
+        "chosen": {
+          "2": 375
+        }
+      },
+      "3": {
+        "n": 375,
+        "exact": 209,
+        "brier": 0.2067623734474182,
+        "nll": 1.4807833433151245,
+        "positive": 57,
+        "missed_empty": 108,
+        "missed_ask": 16,
+        "empty": 67,
+        "ask": 85,
+        "gain": 7,
+        "loss": 70,
+        "changes": 104,
+        "chosen": {
+          "3": 375
+        }
+      },
+      "adaptive": {
+        "n": 375,
+        "exact": 273,
+        "brier": 0.13181111216545105,
+        "nll": 1.0039793252944946,
+        "positive": 103,
+        "missed_empty": 56,
+        "missed_ask": 18,
+        "empty": 65,
+        "ask": 105,
+        "gain": 1,
+        "loss": 0,
+        "changes": 6,
+        "chosen": {
+          "1": 351,
+          "3": 12,
+          "2": 12
+        }
+      }
+    },
+    "reserved": {
+      "1": {
+        "n": 310,
+        "exact": 102,
+        "brier": 0.2163400501012802,
+        "nll": 2.697634220123291,
+        "positive": 32,
+        "missed_empty": 116,
+        "missed_ask": 19,
+        "empty": 42,
+        "ask": 28,
+        "gain": 0,
+        "loss": 0,
+        "changes": 0,
+        "chosen": {
+          "1": 310
+        }
+      },
+      "2": {
+        "n": 310,
+        "exact": 96,
+        "brier": 0.21846212446689606,
+        "nll": 2.574446678161621,
+        "positive": 17,
+        "missed_empty": 172,
+        "missed_ask": 6,
+        "empty": 55,
+        "ask": 24,
+        "gain": 13,
+        "loss": 19,
+        "changes": 84,
+        "chosen": {
+          "2": 310
+        }
+      },
+      "3": {
+        "n": 310,
+        "exact": 87,
+        "brier": 0.2489509880542755,
+        "nll": 2.7970054149627686,
+        "positive": 10,
+        "missed_empty": 196,
+        "missed_ask": 6,
+        "empty": 56,
+        "ask": 21,
+        "gain": 15,
+        "loss": 30,
+        "changes": 109,
+        "chosen": {
+          "3": 310
+        }
+      },
+      "adaptive": {
+        "n": 310,
+        "exact": 104,
+        "brier": 0.2235942780971527,
+        "nll": 2.6836721897125244,
+        "positive": 29,
+        "missed_empty": 132,
+        "missed_ask": 19,
+        "empty": 47,
+        "ask": 28,
+        "gain": 5,
+        "loss": 3,
+        "changes": 23,
+        "chosen": {
+          "1": 256,
+          "2": 27,
+          "3": 27
+        }
+      }
+    }
+  },
+  "learned_feedback": {
+    "body_backend": "PyTorch MPS",
+    "additional_parameters": 115297,
+    "train_only": 1548,
+    "epochs": 5,
+    "selected_control": "adapter",
+    "development": {
+      "one": {
+        "n": 375,
+        "exact": 272,
+        "brier": 0.12702424824237823,
+        "nll": 0.9862872958183289,
+        "positive": 103,
+        "missed_empty": 52,
+        "missed_ask": 18,
+        "empty": 64,
+        "ask": 105
+      },
+      "adapter": {
+        "n": 375,
+        "exact": 272,
+        "brier": 0.14343544840812683,
+        "nll": 1.0210686922073364,
+        "positive": 100,
+        "missed_empty": 62,
+        "missed_ask": 15,
+        "empty": 67,
+        "ask": 105
+      },
+      "two": {
+        "n": 375,
+        "exact": 260,
+        "brier": 0.13688981533050537,
+        "nll": 1.0271989107131958,
+        "positive": 94,
+        "missed_empty": 59,
+        "missed_ask": 21,
+        "empty": 63,
+        "ask": 103
+      },
+      "three": {
+        "n": 375,
+        "exact": 267,
+        "brier": 0.14116737246513367,
+        "nll": 1.022786021232605,
+        "positive": 98,
+        "missed_empty": 63,
+        "missed_ask": 17,
+        "empty": 65,
+        "ask": 104
+      }
+    },
+    "reserved": {
+      "one": {
+        "excluded": {
+          "n": 310,
+          "exact": 101,
+          "brier": 0.2138645499944687,
+          "nll": 2.697877883911133,
+          "positive": 31,
+          "missed_empty": 117,
+          "missed_ask": 19,
+          "empty": 42,
+          "ask": 28,
+          "gain": 0,
+          "loss": 0,
+          "changes": 0
+        },
+        "pairs": {
+          "n": 62,
+          "exact": 35,
+          "brier": 0.26750215888023376,
+          "nll": 2.2155044078826904,
+          "positive": 11,
+          "missed_empty": 6,
+          "missed_ask": 5,
+          "empty": 11,
+          "ask": 13,
+          "joint": 7,
+          "repeated": 19,
+          "gain": 0,
+          "loss": 0,
+          "changes": 0,
+          "joint_gain": 0,
+          "joint_loss": 0
+        }
+      },
+      "adapter": {
+        "excluded": {
+          "n": 310,
+          "exact": 108,
+          "brier": 0.20326489210128784,
+          "nll": 2.405400514602661,
+          "positive": 29,
+          "missed_empty": 134,
+          "missed_ask": 9,
+          "empty": 51,
+          "ask": 28,
+          "gain": 15,
+          "loss": 8,
+          "changes": 64
+        },
+        "pairs": {
+          "n": 62,
+          "exact": 32,
+          "brier": 0.2597837448120117,
+          "nll": 2.506659746170044,
+          "positive": 8,
+          "missed_empty": 7,
+          "missed_ask": 4,
+          "empty": 11,
+          "ask": 13,
+          "joint": 6,
+          "repeated": 20,
+          "gain": 1,
+          "loss": 4,
+          "changes": 9,
+          "joint_gain": 1,
+          "joint_loss": 2
+        }
+      },
+      "two": {
+        "excluded": {
+          "n": 310,
+          "exact": 106,
+          "brier": 0.20920725166797638,
+          "nll": 2.423520565032959,
+          "positive": 26,
+          "missed_empty": 138,
+          "missed_ask": 12,
+          "empty": 51,
+          "ask": 29,
+          "gain": 14,
+          "loss": 9,
+          "changes": 57
+        },
+        "pairs": {
+          "n": 62,
+          "exact": 31,
+          "brier": 0.2502589225769043,
+          "nll": 2.4753003120422363,
+          "positive": 8,
+          "missed_empty": 10,
+          "missed_ask": 4,
+          "empty": 11,
+          "ask": 12,
+          "joint": 5,
+          "repeated": 22,
+          "gain": 1,
+          "loss": 5,
+          "changes": 11,
+          "joint_gain": 1,
+          "joint_loss": 3
+        }
+      },
+      "three": {
+        "excluded": {
+          "n": 310,
+          "exact": 111,
+          "brier": 0.212550088763237,
+          "nll": 2.422945976257324,
+          "positive": 32,
+          "missed_empty": 135,
+          "missed_ask": 11,
+          "empty": 50,
+          "ask": 29,
+          "gain": 15,
+          "loss": 5,
+          "changes": 54
+        },
+        "pairs": {
+          "n": 62,
+          "exact": 29,
+          "brier": 0.24964439868927002,
+          "nll": 2.543764591217041,
+          "positive": 8,
+          "missed_empty": 9,
+          "missed_ask": 3,
+          "empty": 11,
+          "ask": 10,
+          "joint": 3,
+          "repeated": 24,
+          "gain": 1,
+          "loss": 7,
+          "changes": 13,
+          "joint_gain": 1,
+          "joint_loss": 5
+        }
+      }
+    }
+  }
+}
