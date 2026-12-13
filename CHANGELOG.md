@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v400 | Released Pro and Flash for dynamic text menus. Pro recovered 885 and lost 192 decisions compared with v378, for a net 693 on 4,412. Both answers matched on 203 of 922 double-question requests, up from 35. Pro lost one product decision and costs more time than v378. [Report](docs/releases/v400.md) · [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v400) |
 | v378 | Added two optional readers. The packaged model recovered 30 more common decisions and nine more document menus. [Results and trade-offs](docs/releases/v378.md) |
 | R375–R377 | Tested 160 new training cases in five folds and trained a separate emotion reader using the Cardiff NLP topic checkpoint. [Ablations](benchmarks/v378-comparison.json) |
 | R373–R374 | Reached 206/281 in research with a document reader and a separate social encoder. [Report](docs/r373-r374.md) |

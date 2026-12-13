@@ -1,5 +1,9 @@
 # Model card
 
+[v400](releases/v400.md) adds Pro and Flash to one downloadable text bundle. For multi-select questions with at least two named options in the passage, they use a joint distribution over legal option sets, the empty response and clarification. A cap conflict returns the full supported set for the caller to handle. Questions share their text and each gets its own answer. Both profiles can fall back to earlier paths. Neither produces new text.
+
+Pro got 2,181 of 4,412 multi-select questions completely right and 203 of 922 double-question requests fully right. Flash got 2,160 and 185. The first panel spans 23 language tags with sample sizes from 1 to 906. On a separate Turkish panel Pro got 334/608 and Flash 339. Both produced worse calibrated confidence there than v378. A particularly difficult case is a multi-select question with only one supported option. Pro recovered 61/497 of these in the broad panel. Require review before any consequential action and test on representative data. [Matched comparisons](../benchmarks/v400-multiple-rivals.json) · [Local timings](../benchmarks/v400-latency.json)
+
 [v378](releases/v378.md) adds two conditional encoders to the v356 core. A span reader checks uncertain assignments among explicit question and answer pairs. A separate reader estimates the joint probability of 11 emotions and marginalizes labels outside the user's menu. Its supported vocabulary covers English, Spanish and Arabic. The 13-language common archive reached 201/281. All gains came from natural text. The broader multi-select panel stayed at 1,488/4,412 and the diagnostic stayed at 46/160. Avoid automatic high-impact actions based on model confidence. See the [weights and attribution](../benchmarks/v378-model-manifest.json), [measured limits](releases/v378.md) and [complete results](../benchmarks/v378-comparison.json).
 
 [v356](releases/v356.md) uses a 19-feature scorer for explicit question and answer pairs. It estimates whether the answer fits this question better than an alternative pairing. When the old scorer supports one answer under several questions, the new reader preserves its full distribution. An Arabic rejection regressed on the common archive. The model still returned all answers correctly on just 11 of 48 multi-question product requests. Use the model for research and validate it before taking actions.
@@ -13,6 +17,8 @@
 [v316](releases/v316.md) updates the v312 question and answer pair scorer. Use the independent scoring option when several questions share one answer. [Measurements](../benchmarks/r316-benchmark.json)
 
 ## Base and weights
+
+v400 nests the verified v378 files, adds the upper layers of two fine-tuned extractive readers and shares one [MiniLMv2 L12](https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L12-mnli-xnli/tree/0d55db361c5f291640208c51ff8c181146aa8eff) between profiles. It reuses the existing extractive encoder's word lookup and first six layers. The [release report](releases/v400.md) lists the upstream sources, measured CPU and MLX differences, evaluation limits and disk requirements. The public runner checks the pinned manifest and model files before inference.
 
 The runner loads [MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli](https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli) at revision `0a71e92a985b6e1ad1828cf67ce9c459639c1dca`. The upstream model card lists MIT. Each model ZIP contains a manifest with the base revision and checksums and the Valeya delta in Safetensors format. The runner verifies the delta hash and checks the base hash when you supply a local base. Upstream model weights and source datasets are obtained separately under their respective terms.
 

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="819" viewBox="0 0 1180 819" role="img" aria-labelledby="title desc">
+<title id="title">Valeya v400 on fixed multi-select requests</title>
+<desc id="desc">Compare complete decisions, two-question successes and warm response times. Remote services include network time. Smaller tests have different question mixes.</desc>
+<g font-family="Helvetica Neue, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="1180.00" height="819" fill="#ffffff"/>
+<rect x="0" y="0" width="1180.00" height="7" fill="#123664"/>
+<text x="38" y="52" fill="#123664" font-weight="700" font-size="18" text-anchor="start">VALEYA    /    v400</text>
+<text x="1142" y="52" fill="#52657a" font-weight="500" font-size="18" text-anchor="end">3,490 requests     •     4,412 decisions     •     922 double questions</text>
+<text x="38" y="108" fill="#122238" font-weight="700" font-size="39" text-anchor="start">How often does the whole answer match?</text>
+<text x="38" y="146" fill="#52657a" font-weight="400" font-size="21" text-anchor="start">A hit requires the correct outcome and the full set of options, including any set over the limit.</text>
+<rect x="38" y="174" width="1104.00" height="1" fill="#cdd6df"/>
+<text x="38" y="208" fill="#122238" font-weight="600" font-size="20" text-anchor="start">Model</text>
+<text x="233" y="208" fill="#122238" font-weight="600" font-size="20" text-anchor="start">Exact decisions</text>
+<text x="527" y="208" fill="#52657a" font-weight="400" font-size="18" text-anchor="end">/ 4,412</text>
+<text x="571" y="208" fill="#122238" font-weight="600" font-size="20" text-anchor="start">Both correct</text>
+<text x="818" y="208" fill="#52657a" font-weight="400" font-size="18" text-anchor="end">/ 922</text>
+<text x="1000" y="208" fill="#122238" font-weight="600" font-size="19" text-anchor="end">p50 (ms)</text>
+<text x="1140" y="208" fill="#122238" font-weight="600" font-size="19" text-anchor="end">p95 (ms)</text>
+<rect x="38" y="224" width="1104.00" height="1" fill="#cdd6df"/>
+<text x="38" y="259" fill="#122238" font-weight="600" font-size="21" text-anchor="start">Valeya Pro</text>
+<rect x="233" y="244" width="210.00" height="14" fill="#e6eaf0"/>
+<rect x="233" y="244" width="103.81" height="14" fill="#123664"/>
+<text x="527" y="259" fill="#122238" font-weight="600" font-size="21" text-anchor="end">2,181</text>
+<rect x="571" y="244" width="179.00" height="14" fill="#e6eaf0"/>
+<rect x="571" y="244" width="39.41" height="14" fill="#123664"/>
+<text x="818" y="259" fill="#122238" font-weight="600" font-size="21" text-anchor="end">203</text>
+<text x="1000" y="259" fill="#122238" font-weight="400" font-size="20" text-anchor="end">8.33</text>
+<text x="1140" y="259" fill="#122238" font-weight="400" font-size="20" text-anchor="end">19.60</text>
+<text x="38" y="310" fill="#122238" font-weight="600" font-size="21" text-anchor="start">Valeya Flash</text>
+<rect x="233" y="295" width="210.00" height="14" fill="#e6eaf0"/>
+<rect x="233" y="295" width="102.81" height="14" fill="#0d7466"/>
+<text x="527" y="310" fill="#122238" font-weight="600" font-size="21" text-anchor="end">2,160</text>
+<rect x="571" y="295" width="179.00" height="14" fill="#e6eaf0"/>
+<rect x="571" y="295" width="35.92" height="14" fill="#0d7466"/>
+<text x="818" y="310" fill="#122238" font-weight="600" font-size="21" text-anchor="end">185</text>
+<text x="1000" y="310" fill="#122238" font-weight="400" font-size="20" text-anchor="end">7.74</text>
+<text x="1140" y="310" fill="#122238" font-weight="400" font-size="20" text-anchor="end">18.59</text>
+<text x="38" y="361" fill="#122238" font-weight="600" font-size="21" text-anchor="start">Valeya v378</text>
+<rect x="233" y="346" width="210.00" height="14" fill="#e6eaf0"/>
+<rect x="233" y="346" width="70.83" height="14" fill="#758197"/>
+<text x="527" y="361" fill="#122238" font-weight="600" font-size="21" text-anchor="end">1,488</text>
+<rect x="571" y="346" width="179.00" height="14" fill="#e6eaf0"/>
+<rect x="571" y="346" width="6.80" height="14" fill="#758197"/>
+<text x="818" y="361" fill="#122238" font-weight="600" font-size="21" text-anchor="end">35</text>
+<text x="1000" y="361" fill="#122238" font-weight="400" font-size="20" text-anchor="end">2.80</text>
+<text x="1140" y="361" fill="#122238" font-weight="400" font-size="20" text-anchor="end">5.59</text>
+<text x="38" y="412" fill="#122238" font-weight="600" font-size="21" text-anchor="start">d1.3 Ultra</text>
+<rect x="233" y="397" width="210.00" height="14" fill="#e6eaf0"/>
+<rect x="233" y="397" width="164.64" height="14" fill="#b85424"/>
+<text x="527" y="412" fill="#122238" font-weight="600" font-size="21" text-anchor="end">3,459</text>
+<rect x="571" y="397" width="179.00" height="14" fill="#e6eaf0"/>
+<rect x="571" y="397" width="126.39" height="14" fill="#b85424"/>
+<text x="818" y="412" fill="#122238" font-weight="600" font-size="21" text-anchor="end">651</text>
+<text x="1000" y="412" fill="#122238" font-weight="400" font-size="20" text-anchor="end">446.23</text>
+<text x="1140" y="412" fill="#122238" font-weight="400" font-size="20" text-anchor="end">587.22</text>
+<text x="38" y="463" fill="#122238" font-weight="600" font-size="21" text-anchor="start">Jev 1.14</text>
+<rect x="233" y="448" width="210.00" height="14" fill="#e6eaf0"/>
+<rect x="233" y="448" width="152.03" height="14" fill="#874396"/>
+<text x="527" y="463" fill="#122238" font-weight="600" font-size="21" text-anchor="end">3,194</text>
+<rect x="571" y="448" width="179.00" height="14" fill="#e6eaf0"/>
+<rect x="571" y="448" width="97.85" height="14" fill="#874396"/>
+<text x="818" y="463" fill="#122238" font-weight="600" font-size="21" text-anchor="end">504</text>
+<text x="1000" y="463" fill="#122238" font-weight="400" font-size="20" text-anchor="end">405.92</text>
+<text x="1140" y="463" fill="#122238" font-weight="400" font-size="20" text-anchor="end">540.71</text>
+<rect x="38" y="482" width="1104.00" height="1" fill="#cdd6df"/>
+<text x="38" y="517" fill="#52657a" font-weight="400" font-size="18" text-anchor="start">Valeya runs locally on an M4 Max using MLX. Hosted timings include the network, adapter and provider.</text>
+<rect x="0" y="549" width="1180.00" height="270" fill="#f4f7fa"/>
+<text x="38" y="591" fill="#122238" font-weight="700" font-size="24" text-anchor="start">From v378 to Pro</text>
+<text x="38" y="629" fill="#122238" font-weight="400" font-size="19" text-anchor="start">New correct decisions</text>
+<text x="480" y="629" fill="#0d7466" font-weight="700" font-size="21" text-anchor="end">+885</text>
+<text x="38" y="665" fill="#122238" font-weight="400" font-size="19" text-anchor="start">Lost correct decisions</text>
+<text x="480" y="665" fill="#b85424" font-weight="700" font-size="21" text-anchor="end">−192</text>
+<rect x="38" y="681" width="442.00" height="1" fill="#cdd6df"/>
+<text x="38" y="717" fill="#122238" font-weight="600" font-size="20" text-anchor="start">Net change</text>
+<text x="480" y="717" fill="#123664" font-weight="700" font-size="21" text-anchor="end">+693   /   +15.7 pp</text>
+<text x="38" y="773" fill="#52657a" font-weight="400" font-size="17" text-anchor="start">95% interval   +14.3 to +17.1 percentage points</text>
+<rect x="525" y="579" width="1.00" height="192" fill="#cdd6df"/>
+<text x="568" y="591" fill="#122238" font-weight="700" font-size="24" text-anchor="start">Two smaller panels</text>
+<text x="985" y="590" fill="#52657a" font-weight="400" font-size="18" text-anchor="end">/ 281</text>
+<text x="1140" y="590" fill="#52657a" font-weight="400" font-size="18" text-anchor="end">/ 160</text>
+<text x="568" y="630" fill="#122238" font-weight="500" font-size="19" text-anchor="start">Valeya Pro</text>
+<text x="985" y="630" fill="#123664" font-weight="700" font-size="19" text-anchor="end">203</text>
+<text x="1140" y="630" fill="#123664" font-weight="700" font-size="19" text-anchor="end">86</text>
+<text x="568" y="664" fill="#122238" font-weight="500" font-size="19" text-anchor="start">Valeya Flash</text>
+<text x="985" y="664" fill="#0d7466" font-weight="700" font-size="19" text-anchor="end">203</text>
+<text x="1140" y="664" fill="#0d7466" font-weight="700" font-size="19" text-anchor="end">83</text>
+<text x="568" y="698" fill="#122238" font-weight="500" font-size="19" text-anchor="start">d1.3 Ultra</text>
+<text x="985" y="698" fill="#b85424" font-weight="700" font-size="19" text-anchor="end">199</text>
+<text x="1140" y="698" fill="#b85424" font-weight="700" font-size="19" text-anchor="end">94</text>
+<text x="568" y="732" fill="#122238" font-weight="500" font-size="19" text-anchor="start">Jev 1.14</text>
+<text x="985" y="732" fill="#874396" font-weight="700" font-size="19" text-anchor="end">197</text>
+<text x="1140" y="732" fill="#874396" font-weight="700" font-size="19" text-anchor="end">80</text>
+<text x="568" y="773" fill="#52657a" font-weight="400" font-size="17" text-anchor="start">Common archive (281) and balanced diagnostic (160).</text>
+</g>
+</svg>

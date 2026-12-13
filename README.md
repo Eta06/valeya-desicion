@@ -1,6 +1,17 @@
 # Valeya Desicion
 
-Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
+Valeya chooses among 2–8 options supplied with each question. It reads multilingual text and returns structured decisions without generating tokens. Multiple questions can share a passage. A caller can enable empty answers and clarification, limit selections and inspect every supported option when the limit is exceeded.
+
+**[Download v400](https://github.com/Eta06/valeya-desicion/releases/tag/v400)** · [Installation and measurements](docs/releases/v400.md) · [Weight checksums](benchmarks/v400-model-manifest.json) · [Model card](docs/model-card.md)
+
+Pro recovered **693 additional complete decisions** over v378 on 4,412 multi-select questions. On 922 requests with two questions, Pro got both right 203 times, up from 35. Flash got both right 185 times. Pro is the default. Flash uses fewer computations for eligible menus. The smaller [v378](docs/releases/v378.md) remains faster.
+
+![Exact decisions, two-question results and latency for Valeya Pro, Flash, v378, d1.3 Ultra and Jev](benchmarks/v400.svg)
+
+In a direct comparison on 4,412 decisions, **d1.3 Ultra scored 78.40%, Jev 1.14 scored 72.39% and Pro scored 49.43%**. Pro correctly requested missing information more often. Both services recovered far more complete positive sets. Median response time was 8.33 ms for Pro and 7.74 ms for Flash locally on MLX. The hosted figures include network time. [Full comparison and limits](docs/releases/v400.md#matched-providers)
+
+<details>
+<summary>Previous releases and experiments</summary>
 
 **[Download v378](https://github.com/Eta06/valeya-desicion/releases/tag/v378)** · The optional higher-accuracy model scored **201/281** on the common archive, **241/353** on product and **122/127** on document menus. It gained 30 common decisions over v356. Its two-decision lead over d1.3 Ultra is within sampling uncertainty. The model still trails Ultra and Jev on the 160-question diagnostic. [Release and installation](docs/releases/v378.md) · [Weights manifest](benchmarks/v378-model-manifest.json) · [Results](benchmarks/v378-comparison.json)
 
@@ -60,11 +71,14 @@ For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optio
 
 **[R309 tool specialist](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309)** ranks supplied English replies for requests already known to require a tool. It scored 2,379/3,423 on the local When2Call panel. It can reject simple factual questions even when the correct answer is supplied. [Usage and limits](docs/releases/tool-r309.md)
 
+</details>
+
 ## Capabilities
 
 | Capability | Published status |
 | --- | --- |
 | Dynamic options and descriptions | Available, 2–8 options per question |
+| v400 profiles | Pro adds a calibrated prior. Flash uses two readers and marks option names in the passage. Both run locally with the same bundle. |
 | Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
 | Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
@@ -75,7 +89,7 @@ For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optio
 | Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
 | Images, audio and video | Research track. The downloadable runner accepts text inputs. [Open model comparison and Mac media probe](docs/multimodal.md) |
 
-Recent workflow panels used English, Turkish, Spanish, French, German, Indonesian, Portuguese, Dutch, Japanese, Simplified Chinese and Arabic. The v282 natural evaluation also covers Bengali, Finnish, Korean, Russian, Swahili and Telugu. These are tested language slices with variable accuracy. [Benchmark coverage](docs/benchmarks.md)
+The v400 multi-select panel covers 23 language tags with sample sizes from 1 to 906. The separate [Turkish comparison](docs/releases/v400.md) covers 608 decisions. Recent workflow panels used English, Turkish, Spanish, French, German, Indonesian, Portuguese, Dutch, Japanese, Simplified Chinese and Arabic. The v282 natural evaluation also covers Bengali, Finnish, Korean, Russian, Swahili and Telugu. These are tested language slices with variable accuracy. [Benchmark coverage](docs/benchmarks.md)
 
 ## Run locally
 
@@ -83,7 +97,8 @@ Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` f
 
 ```bash
 python -m pip install .
-valeya-desicion --bundle /path/to/unzipped-v378 --request examples/emotion-menu.json --clarification-fallback
+valeya-desicion --bundle /path/to/unzipped-v400 --request examples/named-menu.json --profile pro --clarification-fallback
+valeya-desicion --bundle /path/to/unzipped-v400 --request examples/named-menu.json --profile flash --clarification-fallback
 valeya-desicion --bundle /path/to/unzipped-v356 --request examples/clarification-fallback.json --clarification-fallback
 ```
 
@@ -92,6 +107,13 @@ The runner fetches the pinned upstream model on first use. Use `--base-dir /path
 The direct runner returns selected IDs, the active reader and model scores for the complete decision, abstention and clarification. Older versions report independent candidate support. Read [the model card](docs/model-card.md) before using these scores.
 
 ## Benchmarks
+
+On the common archive Pro and Flash scored **203/281**. The four-decision lead over d1.3 Ultra lies within sampling uncertainty. On the balanced 160-question diagnostic Ultra led with **94**, followed by Pro **86**, Flash **83**, Jev **80** and Laya **41**. The panels overlap. Each has its own task mix and denominator.
+
+[Paired quality and confidence](benchmarks/v400-comparison.json) · [Hosted comparisons](benchmarks/v400-multiple-rivals.json) · [Latency by task](benchmarks/v400-latency.json) · [Throughput](benchmarks/v400-speed.json)
+
+<details>
+<summary>Historical charts and results</summary>
 
 ![Valeya v378 compared with the archived APIs and the smaller v356 checkpoint](benchmarks/v378.svg)
 
@@ -123,10 +145,13 @@ On the 305 multiple-selection decisions, exact matches rose from 127 to 163. The
 
 The chart compares identical inputs on Apple M4 Max. These are research workflow measurements, including the workflow router and single-question reviewer. The release runner packages the portable multiple-selection component. [Benchmark protocol and other models](docs/benchmarks.md) · [Valeya and Laya on matched Mac inputs](docs/laya-comparison-v292.md) · [Machine-readable measurements](benchmarks/mac-matched.json)
 
+</details>
+
 ## Versions
 
 | Version | Change | Artifacts |
 | --- | --- | --- |
+| v400 | Pro and Flash for text with multiple supported options | [Download](https://github.com/Eta06/valeya-desicion/releases/tag/v400) · [Report](docs/releases/v400.md) |
 | v316 | Learned comparison of question and answer pairs | [Download](https://github.com/Eta06/valeya-desicion/releases/tag/v316) · [Report](docs/releases/v316.md) |
 | R314 and R315 | Experimental backbone tuning and emotion classification | [Results](docs/r314-r315.md) |
 | policy-r313 | Optional answer extraction for single choices | [Runner and measurements](docs/releases/policy-r313.md) |

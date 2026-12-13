@@ -1,0 +1,158 @@
+{
+  "version": "v400",
+  "architecture": "valeya-dynamic",
+  "base": "v378",
+  "base_manifest_sha256": "e44abf6fa933a92ffd0b86bea0d291326ad372698bb673bbb79c7ed04125a4c4",
+  "sources": {
+    "mini12": {
+      "model": "MoritzLaurer/multilingual-MiniLMv2-L12-mnli-xnli",
+      "revision": "0d55db361c5f291640208c51ff8c181146aa8eff",
+      "license": "mit"
+    }
+  },
+  "profiles": {
+    "flash": {
+      "parameters": [
+        [
+          0.3511820413897689,
+          0.3842928547822271,
+          0.13155724226669527,
+          -0.20746743635324394
+        ],
+        [
+          0.426935043426796,
+          0.2622055713112672,
+          -0.5233468195096735,
+          -1.950375002552984
+        ],
+        [
+          0.27827087690061536,
+          0.17651559877749026
+        ]
+      ]
+    },
+    "pro": {
+      "parameters": [
+        [
+          0.363377011425602,
+          0.3826196135431546,
+          0.31955899996713827,
+          0.6332971570079577,
+          0.4566482729048955
+        ],
+        [
+          0.48134427227808946,
+          0.2204253121369644,
+          0.3166610831946337,
+          -1.2223605096255488,
+          -1.0040937900043465
+        ],
+        [
+          0.310643942341268,
+          0.1971510217702951,
+          0.09628876883847406
+        ]
+      ],
+      "reliability": [
+        -0.0070988146168597804,
+        -0.2294220335462955,
+        0.012809011750773295,
+        0.03750962751275247,
+        0.03923764895863677,
+        -0.008203928575365846,
+        -0.031070913995386997,
+        0.0031157232937041235,
+        0.2392446593813705,
+        0.2611502873098121,
+        -0.10271430526466406
+      ]
+    }
+  },
+  "files": {
+    "NOTICES.txt": {
+      "sha256": "bcdfb3e5887818c397a2bc49bd65eac00e0a4cc995d1f28396b7ecf405d148b9",
+      "bytes": 3558
+    },
+    "base/NOTICES.txt": {
+      "sha256": "2052b130164be2f86d91b18665443d476c5bd6b286ed4a5d382b7a6c6bbd6bb3",
+      "bytes": 2782
+    },
+    "base/affect/encoder.safetensors": {
+      "sha256": "4b11c42beb6092c45ef2916b3f3a60621c979e907fc22560932f95006278d5b5",
+      "bytes": 365000624
+    },
+    "base/affect/tokenizer.json": {
+      "sha256": "f59925fcb90c92b894cb93e51bb9b4a6105c5c249fe54ce1c704420ac39b81af",
+      "bytes": 17082756
+    },
+    "base/core/assignment.safetensors": {
+      "sha256": "3cf0cb29ac6078a5baef9928ad5f86b6e454799c07a25799a7f059fc598e8d2f",
+      "bytes": 304
+    },
+    "base/core/clarification.safetensors": {
+      "sha256": "c34de5e50a1545e6358c51e4f6faea6d9750e0328a39a1fbf96ce17062e97edf",
+      "bytes": 14683332
+    },
+    "base/core/manifest.json": {
+      "sha256": "551c2ade29ea9fae07caa0abc850cf215aba168a5f4eeb15e3666998e1140ab5",
+      "bytes": 1205
+    },
+    "base/core/pair.safetensors": {
+      "sha256": "a81b48b7081fd9db4bd2ec659cea2687ca08fe230164c6ce30150a883b9d65cc",
+      "bytes": 248
+    },
+    "base/core/revision.safetensors": {
+      "sha256": "caa2d3725e475b50f9fca346ac1779b2922408357d121cb39de7029200ea9df6",
+      "bytes": 621132
+    },
+    "base/core/valeya.safetensors": {
+      "sha256": "77d56d0e9acae15c5ce262269461fec4aa510f7a1dd46c56d6aabccb8de7fb2f",
+      "bytes": 71884200
+    },
+    "base/doc/config.json": {
+      "sha256": "757c1cbde49074d71e2039c8ecbf87fb6fbbe48aec2f8e6b9f2b5838c8d0529c",
+      "bytes": 767
+    },
+    "base/doc/encoder.safetensors": {
+      "sha256": "c6372dac9939c7fbed0fe3dfa141398dd55864d9c6882f13ced9d649edaa18fc",
+      "bytes": 364966296
+    },
+    "base/doc/sentencepiece.bpe.model": {
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "bytes": 5069051
+    },
+    "base/doc/special_tokens_map.json": {
+      "sha256": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+      "bytes": 239
+    },
+    "base/doc/tokenizer.json": {
+      "sha256": "2a0d7366dd7780ea36cc42431dd74cd79289b783ab01acd33013fcc96865a8e9",
+      "bytes": 9081351
+    },
+    "base/doc/tokenizer_config.json": {
+      "sha256": "4707c7bf531aa1c48c47d10961806d20abf7f6b5718dc6921321f05d3c09dd58",
+      "bytes": 363
+    },
+    "base/manifest.json": {
+      "sha256": "e44abf6fa933a92ffd0b86bea0d291326ad372698bb673bbb79c7ed04125a4c4",
+      "bytes": 3350
+    },
+    "sets/flash.safetensors": {
+      "sha256": "dbba673d84aa9eba0eaba577d02edde012d64e7d0a34a0ec6d87959e97739d4a",
+      "bytes": 86502580
+    },
+    "sets/mini12.safetensors": {
+      "sha256": "f58901ce108bfe6d98f3377a6dd2fb86ae4a2029b2067cc7c94d164ced87525c",
+      "bytes": 141638460
+    },
+    "sets/pro.safetensors": {
+      "sha256": "67b6db0daf863c62d2e2b8be923db538ee6aba5348e3c8544f5035e6c7fa865c",
+      "bytes": 86502580
+    }
+  },
+  "archive_sha256": "6d14dc01797f127cec60b538d4125a19543ed5b175d19d0bc8148520ba9c703a",
+  "manifest_sha256": "9bceec1d3cc6a3023b2a0a8402d4af04b547ed0e6eb8760c5091e8791be6e6e4",
+  "bytes": 1060842191,
+  "extracted_bytes": 1163049822,
+  "external_base_bytes": 450150708
+}
