@@ -1,0 +1,81 @@
+<svg width="1200" height="832" viewBox="0 0 1200 832" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Valeya R437 recovered 408 decisions over v400 Pro</title>
+<desc id="desc">Local R437 solved 2,589 of 4,412 decisions. Jev solved 3,194 and Ultra solved 3,459. Most of the remaining shortfall is on nonempty sets. The comparison uses 3,490 identical requests.</desc>
+<rect width="1200" height="832" fill="#FAFCFE"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="40" y="40" text-anchor="start" font-size="16" font-weight="650" fill="#455B70">VALEYA    /    DECISION RESEARCH                                         FIXED MULTI-SELECT PANEL</text>
+<text x="40" y="92" text-anchor="start" font-size="39" font-weight="720" fill="#14263A">408 more exact decisions than v400 Pro</text>
+<text x="40" y="126" text-anchor="start" font-size="20" font-weight="400" fill="#455B70">R437 corrected 497 answers and lost 89. Both answers were correct on 347 of 922 two-question requests.</text>
+<rect x="38" y="151" width="1124.00" height="1" rx="0" fill="#D1DCE6"/>
+<text x="40" y="185" text-anchor="start" font-size="18" font-weight="600" fill="#455B70">Model</text>
+<text x="252" y="185" text-anchor="start" font-size="18" font-weight="600" fill="#455B70">Exact decisions</text>
+<text x="732" y="185" text-anchor="end" font-size="18" font-weight="600" fill="#455B70">of 4,412</text>
+<text x="916" y="185" text-anchor="end" font-size="18" font-weight="600" fill="#455B70">Both of two</text>
+<text x="1154" y="185" text-anchor="end" font-size="18" font-weight="600" fill="#455B70">Extra reads¹</text>
+<text x="40" y="226" text-anchor="start" font-size="22" font-weight="500" fill="#14263A">d1.3 Ultra</text>
+<rect x="252" y="208" width="292.00" height="17" rx="3" fill="#DCE5EC"/>
+<rect x="252" y="208" width="228.93" height="17" rx="3" fill="#455B70"/>
+<text x="644" y="226" text-anchor="end" font-size="21" font-weight="700" fill="#455B70">78.40%</text>
+<text x="732" y="226" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">3,459</text>
+<text x="916" y="226" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">651</text>
+<text x="1154" y="226" text-anchor="end" font-size="20" font-weight="500" fill="#455B70">Hosted</text>
+<text x="40" y="275" text-anchor="start" font-size="22" font-weight="500" fill="#14263A">Jev 1.14</text>
+<rect x="252" y="257" width="292.00" height="17" rx="3" fill="#DCE5EC"/>
+<rect x="252" y="257" width="211.39" height="17" rx="3" fill="#455B70"/>
+<text x="644" y="275" text-anchor="end" font-size="21" font-weight="700" fill="#455B70">72.39%</text>
+<text x="732" y="275" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">3,194</text>
+<text x="916" y="275" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">504</text>
+<text x="1154" y="275" text-anchor="end" font-size="20" font-weight="500" fill="#455B70">Hosted</text>
+<rect x="24" y="291" width="1152.00" height="48" rx="6" fill="#E3F5F0"/>
+<text x="40" y="324" text-anchor="start" font-size="22" font-weight="650" fill="#007865">Valeya R437</text>
+<rect x="252" y="306" width="292.00" height="17" rx="3" fill="#DCE5EC"/>
+<rect x="252" y="306" width="171.35" height="17" rx="3" fill="#007865"/>
+<text x="644" y="324" text-anchor="end" font-size="21" font-weight="700" fill="#007865">58.68%</text>
+<text x="732" y="324" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">2,589</text>
+<text x="916" y="324" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">347</text>
+<text x="1154" y="324" text-anchor="end" font-size="20" font-weight="500" fill="#455B70">3,544</text>
+<text x="40" y="373" text-anchor="start" font-size="22" font-weight="500" fill="#14263A">Valeya R431</text>
+<rect x="252" y="355" width="292.00" height="17" rx="3" fill="#DCE5EC"/>
+<rect x="252" y="355" width="168.70" height="17" rx="3" fill="#41688C"/>
+<text x="644" y="373" text-anchor="end" font-size="21" font-weight="700" fill="#41688C">57.77%</text>
+<text x="732" y="373" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">2,549</text>
+<text x="916" y="373" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">333</text>
+<text x="1154" y="373" text-anchor="end" font-size="20" font-weight="500" fill="#455B70">3,544</text>
+<text x="40" y="422" text-anchor="start" font-size="22" font-weight="500" fill="#14263A">Valeya R435</text>
+<rect x="252" y="404" width="292.00" height="17" rx="3" fill="#DCE5EC"/>
+<rect x="252" y="404" width="158.18" height="17" rx="3" fill="#41688C"/>
+<text x="644" y="422" text-anchor="end" font-size="21" font-weight="700" fill="#41688C">54.17%</text>
+<text x="732" y="422" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">2,390</text>
+<text x="916" y="422" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">287</text>
+<text x="1154" y="422" text-anchor="end" font-size="20" font-weight="500" fill="#455B70">923</text>
+<text x="40" y="471" text-anchor="start" font-size="22" font-weight="500" fill="#14263A">v400 Pro</text>
+<rect x="252" y="453" width="292.00" height="17" rx="3" fill="#DCE5EC"/>
+<rect x="252" y="453" width="144.35" height="17" rx="3" fill="#41688C"/>
+<text x="644" y="471" text-anchor="end" font-size="21" font-weight="700" fill="#41688C">49.43%</text>
+<text x="732" y="471" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">2,181</text>
+<text x="916" y="471" text-anchor="end" font-size="21" font-weight="500" fill="#14263A">203</text>
+<text x="1154" y="471" text-anchor="end" font-size="20" font-weight="500" fill="#455B70">0</text>
+<rect x="38" y="497" width="1124.00" height="1" rx="0" fill="#D1DCE6"/>
+<text x="40" y="535" text-anchor="start" font-size="24" font-weight="650" fill="#14263A">Where R437 gained and lost correct outcomes</text>
+<text x="1154" y="535" text-anchor="end" font-size="17" font-weight="500" fill="#455B70">Change from v400 Pro</text>
+<text x="40" y="577" text-anchor="start" font-size="20" font-weight="400" fill="#14263A">Select the complete set</text>
+<text x="475" y="577" text-anchor="end" font-size="20" font-weight="500" fill="#14263A">1,039 / 2,190</text>
+<rect x="552" y="561" width="466.55" height="15" rx="2" fill="#007865"/>
+<text x="1154" y="577" text-anchor="end" font-size="21" font-weight="680" fill="#007865">+301</text>
+<text x="40" y="617" text-anchor="start" font-size="20" font-weight="400" fill="#14263A">Recognize a limit conflict</text>
+<text x="475" y="617" text-anchor="end" font-size="20" font-weight="500" fill="#14263A">284 / 438</text>
+<rect x="552" y="601" width="94.55" height="15" rx="2" fill="#007865"/>
+<text x="1154" y="617" text-anchor="end" font-size="21" font-weight="680" fill="#007865">+61</text>
+<text x="40" y="657" text-anchor="start" font-size="20" font-weight="400" fill="#14263A">Return none</text>
+<text x="475" y="657" text-anchor="end" font-size="20" font-weight="500" fill="#14263A">593 / 735</text>
+<rect x="552" y="641" width="91.45" height="15" rx="2" fill="#007865"/>
+<text x="1154" y="657" text-anchor="end" font-size="21" font-weight="680" fill="#007865">+59</text>
+<text x="40" y="697" text-anchor="start" font-size="20" font-weight="400" fill="#14263A">Ask for clarification</text>
+<text x="475" y="697" text-anchor="end" font-size="20" font-weight="500" fill="#14263A">673 / 1,049</text>
+<rect x="531.85" y="681" width="20.15" height="15" rx="2" fill="#A64D27"/>
+<text x="1154" y="697" text-anchor="end" font-size="21" font-weight="680" fill="#A64D27">−13</text>
+<rect x="551" y="549" width="1.00" height="159" rx="0" fill="#718598"/>
+<rect x="38" y="728" width="1124.00" height="1" rx="0" fill="#D1DCE6"/>
+<text x="40" y="764" text-anchor="start" font-size="17" font-weight="400" fill="#455B70">¹ Extra reads count decisions that used Gemma 4 E4B. Each read scores all options. A single request can contain two decisions.</text>
+<text x="40" y="797" text-anchor="start" font-size="17" font-weight="400" fill="#455B70">Reusable local activations and archived provider outputs. The bar scale runs from 0 to 100%. All models saw the same inputs.</text>
+</g></svg>
