@@ -4,6 +4,8 @@ Valeya chooses among 2–8 options supplied with each question. It reads multili
 
 **[v443 Expert](docs/releases/v443.md)** solves **2,717/4,412 (61.58%)** multi-select questions, up 168 from v431. It now reads descriptions for choices whose labels are absent from the text. On 256 warmed requests its median was 216.94 ms on an M4 Max with AC power. It uses the v400 parent and a separate Gemma checkpoint. [Download the extension](https://github.com/Eta06/valeya-desicion/releases/tag/v443) · [Chart](benchmarks/v443.svg) · [Weights and hashes](benchmarks/v443-model-manifest.json) · [Matched comparison](benchmarks/v443-comparison.json)
 
+[**Local latency and accuracy**](docs/local-latency.md) · In a second run on the same 256 warmed requests, v443 took 180.5 ms at the median. R448 selective took 199.1 ms and gained 194 correct decisions on the full panel. Its p95 rose from the v443 baseline of 477.8 ms to 1,458.6 ms. [Chart](benchmarks/r461.svg) · [Paired timing samples](benchmarks/r461-timing.json)
+
 [**Adding a local Inkling reader**](docs/inkling.md) · R448 reached **2,968/4,412 (67.27%)**. It gained 251 over v443 but lost four on contrast and stays experimental. See the [chart](benchmarks/r448.svg) and [results by task and language](benchmarks/r448-comparison.json).
 
 [**Why multi-select loses points**](docs/decision-errors.md) · v443 abstained on 860 questions with a supported answer. R456 recovered 105 decisions and lost 34 for a net gain of 71. It remains experimental after losing six on the contrast panel. [Chart](benchmarks/r456.svg) · [Data](benchmarks/r456-comparison.json)

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="830" viewBox="0 0 1200 830" role="img" aria-labelledby="t d">
+<title id="t">What does the extra reader cost in time?</title><desc id="d">Accuracy on 4,412 decisions and warmed latency on 256 matching requests per profile, using an M4 Max.</desc>
+<rect width="1200" height="830" fill="white"/><g font-family="Helvetica Neue,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="44.0" y="48.0" font-size="17" fill="#00695e" font-weight="700" text-anchor="start">VALEYA    /    R461</text>
+<text x="1156.0" y="48.0" font-size="16" fill="#455f70" font-weight="600" text-anchor="end">LOCAL TESTS    /    AC POWER</text>
+<text x="44.0" y="108.0" font-size="42" fill="#102e46" font-weight="700" text-anchor="start">What does the extra reader cost in time?</text>
+<text x="44.0" y="148.0" font-size="21" fill="#455f70" font-weight="400" text-anchor="start">Accuracy on 4,412 decisions and warmed latency on 256 matching requests per profile, using an M4 Max.</text>
+<text x="44.0" y="212.0" font-size="22" fill="#102e46" font-weight="600" text-anchor="start">Request latency (ms)</text>
+<circle cx="600.00" cy="206.00" r="7" fill="#00695e" stroke="#fff" stroke-width="1.6"/>
+<text x="616.0" y="212.0" font-size="18" fill="#00695e" font-weight="600" text-anchor="start">Median</text>
+<circle cx="797.00" cy="206.00" r="7" fill="#a33a03" stroke="#fff" stroke-width="1.6"/>
+<text x="813.0" y="212.0" font-size="18" fill="#a33a03" font-weight="600" text-anchor="start">p95</text>
+<text x="1156.0" y="212.0" font-size="18" fill="#102e46" font-weight="600" text-anchor="end">Exact</text>
+<path d="M272.0 246.0 L272.0 494.0" fill="none" stroke="#d9e4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="272.0" y="522.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="middle">0</text>
+<path d="M392.2 246.0 L392.2 494.0" fill="none" stroke="#d9e4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="392.2" y="522.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="middle">500</text>
+<path d="M512.3 246.0 L512.3 494.0" fill="none" stroke="#d9e4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="512.3" y="522.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="middle">1000</text>
+<path d="M632.5 246.0 L632.5 494.0" fill="none" stroke="#d9e4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="632.5" y="522.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="middle">1500</text>
+<path d="M752.7 246.0 L752.7 494.0" fill="none" stroke="#d9e4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="752.7" y="522.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="middle">2000</text>
+<path d="M872.8 246.0 L872.8 494.0" fill="none" stroke="#d9e4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="872.8" y="522.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="middle">2500</text>
+<path d="M993.0 246.0 L993.0 494.0" fill="none" stroke="#d9e4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="993.0" y="522.0" font-size="16" fill="#455f70" font-weight="400" text-anchor="middle">3000</text>
+<text x="44.0" y="275.0" font-size="21" fill="#102e46" font-weight="600" text-anchor="start">Valeya v443</text>
+<path d="M272.0 268.0 L315.4 268.0" fill="none" stroke="#00695e" stroke-width="5" stroke-linecap="round"/>
+<path d="M315.4 268.0 L386.8 268.0" fill="none" stroke="#c3d2d7" stroke-width="5" stroke-linecap="round"/>
+<circle cx="315.37" cy="268.00" r="7" fill="#00695e" stroke="#fff" stroke-width="1.6"/>
+<circle cx="386.84" cy="268.00" r="7" fill="#a33a03" stroke="#fff" stroke-width="1.6"/>
+<text x="315.4" y="254.0" font-size="17" fill="#00695e" font-weight="600" text-anchor="middle">180</text>
+<text x="386.8" y="293.0" font-size="17" fill="#a33a03" font-weight="600" text-anchor="middle">478</text>
+<text x="1156.0" y="275.0" font-size="22" fill="#102e46" font-weight="600" text-anchor="end">61.58%</text>
+<text x="44.0" y="343.0" font-size="21" fill="#102e46" font-weight="600" text-anchor="start">R456</text>
+<path d="M272.0 336.0 L316.3 336.0" fill="none" stroke="#00695e" stroke-width="5" stroke-linecap="round"/>
+<path d="M316.3 336.0 L375.4 336.0" fill="none" stroke="#c3d2d7" stroke-width="5" stroke-linecap="round"/>
+<circle cx="316.29" cy="336.00" r="7" fill="#00695e" stroke="#fff" stroke-width="1.6"/>
+<circle cx="375.39" cy="336.00" r="7" fill="#a33a03" stroke="#fff" stroke-width="1.6"/>
+<text x="316.3" y="322.0" font-size="17" fill="#00695e" font-weight="600" text-anchor="middle">184</text>
+<text x="375.4" y="361.0" font-size="17" fill="#a33a03" font-weight="600" text-anchor="middle">430</text>
+<text x="1156.0" y="343.0" font-size="22" fill="#102e46" font-weight="600" text-anchor="end">63.19%</text>
+<text x="44.0" y="411.0" font-size="21" fill="#102e46" font-weight="600" text-anchor="start">R448 selective</text>
+<path d="M272.0 404.0 L319.9 404.0" fill="none" stroke="#00695e" stroke-width="5" stroke-linecap="round"/>
+<path d="M319.9 404.0 L622.6 404.0" fill="none" stroke="#c3d2d7" stroke-width="5" stroke-linecap="round"/>
+<circle cx="319.85" cy="404.00" r="7" fill="#00695e" stroke="#fff" stroke-width="1.6"/>
+<circle cx="622.56" cy="404.00" r="7" fill="#a33a03" stroke="#fff" stroke-width="1.6"/>
+<text x="319.9" y="390.0" font-size="17" fill="#00695e" font-weight="600" text-anchor="middle">199</text>
+<text x="622.6" y="429.0" font-size="17" fill="#a33a03" font-weight="600" text-anchor="middle">1459</text>
+<text x="1156.0" y="411.0" font-size="22" fill="#102e46" font-weight="600" text-anchor="end">65.98%</text>
+<text x="44.0" y="479.0" font-size="21" fill="#102e46" font-weight="600" text-anchor="start">R448 full</text>
+<path d="M272.0 472.0 L521.4 472.0" fill="none" stroke="#00695e" stroke-width="5" stroke-linecap="round"/>
+<path d="M521.4 472.0 L957.2 472.0" fill="none" stroke="#c3d2d7" stroke-width="5" stroke-linecap="round"/>
+<circle cx="521.41" cy="472.00" r="7" fill="#00695e" stroke="#fff" stroke-width="1.6"/>
+<circle cx="957.19" cy="472.00" r="7" fill="#a33a03" stroke="#fff" stroke-width="1.6"/>
+<text x="521.4" y="458.0" font-size="17" fill="#00695e" font-weight="600" text-anchor="middle">1038</text>
+<text x="957.2" y="497.0" font-size="17" fill="#a33a03" font-weight="600" text-anchor="middle">2851</text>
+<text x="1156.0" y="479.0" font-size="22" fill="#102e46" font-weight="600" text-anchor="end">67.27%</text>
+<path d="M44.0 548.0 L1156.0 548.0" fill="none" stroke="#d9e4e8" stroke-width="1" stroke-linecap="round"/>
+<text x="44.0" y="592.0" font-size="24" fill="#102e46" font-weight="600" text-anchor="start">How often did the model call Inkling?</text>
+<text x="44.0" y="643.0" font-size="19" fill="#102e46" font-weight="600" text-anchor="start">R448 selective</text>
+<path d="M272.0 637.0 L990.0 637.0" fill="none" stroke="#e8f0f3" stroke-width="13" stroke-linecap="round"/>
+<path d="M272.0 637.0 L440.3 637.0" fill="none" stroke="#00695e" stroke-width="13" stroke-linecap="round"/>
+<text x="1156.0" y="643.0" font-size="20" fill="#00695e" font-weight="600" text-anchor="end">60 / 256</text>
+<text x="44.0" y="691.0" font-size="19" fill="#102e46" font-weight="600" text-anchor="start">R448 full</text>
+<path d="M272.0 685.0 L990.0 685.0" fill="none" stroke="#e8f0f3" stroke-width="13" stroke-linecap="round"/>
+<path d="M272.0 685.0 L852.6 685.0" fill="none" stroke="#00695e" stroke-width="13" stroke-linecap="round"/>
+<text x="1156.0" y="691.0" font-size="20" fill="#00695e" font-weight="600" text-anchor="end">207 / 256</text>
+<text x="44.0" y="747.0" font-size="18" fill="#102e46" font-weight="500" text-anchor="start">v443 and R456 used no Inkling calls. The selective policy skips many calls but has a much higher p95 than v443.</text>
+<text x="44.0" y="786.0" font-size="17" fill="#455f70" font-weight="400" text-anchor="start">Higher accuracy is better. Lower latency is better. R456 and R448 lost ground on contrast and remain experiments.</text>
+</g></svg>
