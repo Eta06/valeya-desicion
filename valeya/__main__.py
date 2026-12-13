@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 from .model import DecisionModel
+from .direct import CLARIFICATION_VERSIONS, DIRECT_VERSIONS, DirectModel
 
 
 def main():
@@ -17,26 +18,24 @@ def main():
         "--pair-contrast",
         action=argparse.BooleanOptionalAction,
         default=None,
-        help="Compare explicit question → answer options. Enabled by default on v316, v321 and v327.",
+        help="Compare explicit question → answer options. Enabled by default on v316, v321, v327 and v339.",
     )
     parser.add_argument(
         "--single-evidence",
         action="store_true",
-        help="Try the R313 extractive single-choice policy on v312, v316, v321 or v327.",
+        help="Try the R313 extractive single-choice policy on v312, v316, v321, v327 or v339.",
     )
     parser.add_argument(
         "--clarification-fallback",
         action="store_true",
-        help="On v321 or v327, enable single evidence and resolve uncertain single choices when both clarification and abstention are allowed.",
+        help="On v321, v327 or v339, enable single evidence and resolve uncertain single choices when both clarification and abstention are allowed.",
     )
     parser.add_argument("--decoder", default="context", choices=("scalar", "context"))
     args = parser.parse_args()
     version = json.loads((args.bundle / "manifest.json").read_bytes())["version"]
-    if args.clarification_fallback and version not in {"v321", "v327"}:
-        parser.error("--clarification-fallback requires v321 or v327")
-    if version in {"v312", "v316", "v321", "v327"}:
-        from .direct import DirectModel
-
+    if args.clarification_fallback and version not in CLARIFICATION_VERSIONS:
+        parser.error("--clarification-fallback requires v321, v327 or v339")
+    if version in DIRECT_VERSIONS:
         model = DirectModel(args.bundle, base_dir=args.base_dir, device=args.device)
         settings = {
             "single_evidence": args.single_evidence,
@@ -45,9 +44,9 @@ def main():
         }
     else:
         if args.pair_contrast is not None:
-            parser.error("--pair-contrast requires v312, v316, v321 or v327")
+            parser.error("--pair-contrast requires v312, v316, v321, v327 or v339")
         if args.single_evidence:
-            parser.error("--single-evidence requires v312, v316, v321 or v327")
+            parser.error("--single-evidence requires v312, v316, v321, v327 or v339")
         model = DecisionModel(
             args.bundle,
             base_dir=args.base_dir,

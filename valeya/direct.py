@@ -14,7 +14,7 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification
 from .contrast import CALIBRATION, margins
 from .model import BASE, BASE_HASH, REVISION, digest, resolve, validated
 
-DIRECT_VERSIONS = ("v312", "v316", "v321", "v327")
+DIRECT_VERSIONS = ("v312", "v316", "v321", "v327", "v339")
 PAIR_VERSIONS = DIRECT_VERSIONS[1:]
 CLARIFICATION_VERSIONS = DIRECT_VERSIONS[2:]
 MAX_TOKENS = 320
@@ -499,9 +499,39 @@ def inputs(case):
 V327_WEIGHTS = WEIGHTS
 V327_READER = "r310"
 V327_TEMPERATURE = 2.2
+V339_TEMPERATURE = 3.35
+REVISION_WEIGHTS = "caa2d3725e475b50f9fca346ac1779b2922408357d121cb39de7029200ea9df6"
+
+
+def revisable(rows, scores):
+    """A second head may revise concrete sets, including sets exceeding a cap."""
+    if scores.shape != (len(rows), PENDING + 1):
+        raise ValueError("Expected one distribution per named menu")
+    output = []
+    for row, values in zip(rows, scores, strict=True):
+        cfg = row["config"]
+        if cfg["selection_mode"] != "multiple":
+            raise ValueError("Revision requires a multiple-choice menu")
+        best = values[1 : 1 << len(row["choices"])].max().item()
+        # Break ties in the order of the complete set codes, as in decode().
+        output.append(
+            (not cfg.get("none_of_the_above") or best > values[0].item())
+            and (not cfg.get("ask_clarification") or best >= values[PENDING].item())
+        )
+    return output
 
 
 def mentions_settings(meta):
+    if meta["version"] == "v339":
+        if (
+            meta.get("mentions_checkpoint") != "r310+r336-head"
+            or meta.get("mentions_temperature") != V339_TEMPERATURE
+            or meta.get("revision_policy") != "protect_both"
+            or meta.get("revision_sha256") != REVISION_WEIGHTS
+            or meta.get("revision_tensors") != 19
+        ):
+            raise ValueError("v339 revision settings mismatch")
+        return WEIGHTS, V339_TEMPERATURE
     if meta["version"] != "v327":
         return WEIGHTS, 1.0
     if (
@@ -514,7 +544,7 @@ def mentions_settings(meta):
 
 
 class DirectModel:
-    """Scores are ranking signals. v327 scales confidence on named multi-choice menus."""
+    """Score supplied options with the readers and calibration pinned to the bundle."""
 
     def __init__(self, bundle, *, base_dir=None, device="auto"):
         bundle = Path(bundle)
@@ -617,6 +647,12 @@ class DirectModel:
         self.mentions = branch(4)
         restore(self.mentions.encoder.layer[-2:], "mentions.body.")
         self.support = restore(Support(384), "mentions.head.")
+        self.revision = None
+        if self.version == "v339":
+            second = bundle / "revision.safetensors"
+            if digest(second) != REVISION_WEIGHTS:
+                raise ValueError("v339 revision weights mismatch")
+            self.revision = restore(Support(384), "", load_file(str(second)))
         if self.version in CLARIFICATION_VERSIONS:
             from .clarification import OutcomeHead
 
@@ -652,11 +688,18 @@ class DirectModel:
             encoder = self.enc
         h = encoder(input_ids=ids, attention_mask=mask).last_hidden_state
         v = h.gather(1, idx[:, :, None].expand(-1, -1, h.shape[-1]))
-        return (
-            (self.support(v, attr, valid)[0] if mentioned else self.menu(v, valid))
-            .float()
-            .cpu()
-        )
+        if not mentioned:
+            return self.menu(v, valid).float().cpu()
+        scores = self.support(v, attr, valid)[0].float().cpu()
+        if self.revision is not None:
+            revise = revisable(rows, scores)
+            if any(revise):
+                # Reuse encoded features. A mixed batch keeps its original shape.
+                updated = self.revision(v, attr, valid)[0].float().cpu()
+                if all(revise):
+                    return updated
+                return torch.where(torch.tensor(revise)[:, None], updated, scores)
+        return scores
 
     @torch.inference_mode()
     def predict(
@@ -674,7 +717,7 @@ class DirectModel:
         results = {}
         if clarification_fallback:
             if self.version not in CLARIFICATION_VERSIONS:
-                raise ValueError("Clarification fallback needs a v321 or v327 bundle")
+                raise ValueError("Clarification fallback requires v321, v327 or v339")
             from .clarification import answer
 
             single_evidence = True
