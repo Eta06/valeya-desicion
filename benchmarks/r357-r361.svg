@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="616" viewBox="0 0 1120 616" role="img" aria-labelledby="title desc">
+<title id="title">Trade-offs on fixed decision panels</title>
+<desc id="desc">Valeya experiments on the common archive and separate emotion and multilingual panels. Timing compares candidates against the released version measured in each run.</desc>
+<rect width="1120" height="616" rx="14" fill="#fbfaf5"/>
+<g font-family="Helvetica Neue, Arial, sans-serif">
+<text x="42" y="42" font-size="14" fill="#087660" font-weight="700" text-anchor="start">VALEYA     /     EXPERIMENTS R357–R361</text>
+<text x="42" y="86" font-size="34" fill="#142d3e" font-weight="700" text-anchor="start">Accuracy gains and their latency cost</text>
+<text x="43" y="118" font-size="18" fill="#435f6f" font-weight="400" text-anchor="start">Exact answers on the same questions. Timing includes tokenization and decision logic.</text>
+<path d="M43 143L1078 143" stroke="#d8dfdf"/>
+<text x="43" y="184" font-size="21" fill="#142d3e" font-weight="700" text-anchor="start">Common archive</text>
+<text x="43" y="210" font-size="15" fill="#435f6f" font-weight="400" text-anchor="start">Correct decisions out of 281</text>
+<text x="43" y="247" font-size="16" fill="#142d3e" font-weight="450" text-anchor="start">d1.3 Ultra</text>
+<rect x="178" y="234" width="247.00" height="14" rx="5" fill="#d8dfdf"/>
+<rect x="178" y="234" width="174.92" height="14" rx="5" fill="#456a9c"/>
+<text x="466" y="247" font-size="16" fill="#456a9c" font-weight="650" text-anchor="end">199</text>
+<text x="43" y="281" font-size="16" fill="#142d3e" font-weight="450" text-anchor="start">Jev 1.14</text>
+<rect x="178" y="268" width="247.00" height="14" rx="5" fill="#d8dfdf"/>
+<rect x="178" y="268" width="173.16" height="14" rx="5" fill="#456a9c"/>
+<text x="466" y="281" font-size="16" fill="#456a9c" font-weight="650" text-anchor="end">197</text>
+<text x="43" y="315" font-size="16" fill="#142d3e" font-weight="450" text-anchor="start">Luna Decisions</text>
+<rect x="178" y="302" width="247.00" height="14" rx="5" fill="#d8dfdf"/>
+<rect x="178" y="302" width="162.62" height="14" rx="5" fill="#456a9c"/>
+<text x="466" y="315" font-size="16" fill="#456a9c" font-weight="650" text-anchor="end">185</text>
+<text x="43" y="349" font-size="16" fill="#142d3e" font-weight="450" text-anchor="start">R357</text>
+<rect x="178" y="336" width="247.00" height="14" rx="5" fill="#d8dfdf"/>
+<rect x="178" y="336" width="159.10" height="14" rx="5" fill="#087660"/>
+<text x="466" y="349" font-size="16" fill="#087660" font-weight="650" text-anchor="end">181</text>
+<text x="43" y="383" font-size="16" fill="#142d3e" font-weight="450" text-anchor="start">R358</text>
+<rect x="178" y="370" width="247.00" height="14" rx="5" fill="#d8dfdf"/>
+<rect x="178" y="370" width="154.70" height="14" rx="5" fill="#087660"/>
+<text x="466" y="383" font-size="16" fill="#087660" font-weight="650" text-anchor="end">176</text>
+<text x="43" y="417" font-size="16" fill="#142d3e" font-weight="450" text-anchor="start">R359</text>
+<rect x="178" y="404" width="247.00" height="14" rx="5" fill="#d8dfdf"/>
+<rect x="178" y="404" width="150.31" height="14" rx="5" fill="#087660"/>
+<text x="466" y="417" font-size="16" fill="#087660" font-weight="650" text-anchor="end">171</text>
+<text x="43" y="451" font-size="16" fill="#142d3e" font-weight="450" text-anchor="start">R361</text>
+<rect x="178" y="438" width="247.00" height="14" rx="5" fill="#d8dfdf"/>
+<rect x="178" y="438" width="150.31" height="14" rx="5" fill="#087660"/>
+<text x="466" y="451" font-size="16" fill="#087660" font-weight="650" text-anchor="end">171</text>
+<text x="43" y="485" font-size="16" fill="#142d3e" font-weight="600" text-anchor="start">v356</text>
+<rect x="178" y="472" width="247.00" height="14" rx="5" fill="#d8dfdf"/>
+<rect x="178" y="472" width="150.31" height="14" rx="5" fill="#142d3e"/>
+<text x="466" y="485" font-size="16" fill="#142d3e" font-weight="650" text-anchor="end">171</text>
+<text x="43" y="519" font-size="16" fill="#142d3e" font-weight="450" text-anchor="start">Laya</text>
+<rect x="178" y="506" width="247.00" height="14" rx="5" fill="#d8dfdf"/>
+<rect x="178" y="506" width="50.98" height="14" rx="5" fill="#456a9c"/>
+<text x="466" y="519" font-size="16" fill="#456a9c" font-weight="650" text-anchor="end">58</text>
+<path d="M501 174L501 528" stroke="#d8dfdf"/>
+<text x="535" y="184" font-size="21" fill="#142d3e" font-weight="700" text-anchor="start">Where the reader runs</text>
+<text x="535" y="211" font-size="15" fill="#435f6f" font-weight="400" text-anchor="start">Paired with v356 on each panel</text>
+<text x="816" y="249" font-size="14" fill="#435f6f" font-weight="550" text-anchor="end">Exact</text>
+<text x="1074" y="249" font-size="14" fill="#435f6f" font-weight="550" text-anchor="end">Median time vs v356</text>
+<text x="535" y="283" font-size="16" fill="#142d3e" font-weight="600" text-anchor="start">R357 · Horizon</text>
+<text x="535" y="304" font-size="14" fill="#435f6f" font-weight="400" text-anchor="start">Emotion labels</text>
+<text x="816" y="283" font-size="16" fill="#087660" font-weight="600" text-anchor="end">125 → 205</text>
+<text x="816" y="304" font-size="14" fill="#435f6f" font-weight="400" text-anchor="end">of 384</text>
+<rect x="847" y="272" width="150.00" height="13" rx="5" fill="#d8dfdf"/>
+<rect x="847" y="272" width="119.65" height="13" rx="5" fill="#ad452d"/>
+<path d="M877 266L877 290" stroke="#142d3e"/>
+<text x="1074" y="284" font-size="16" fill="#ad452d" font-weight="650" text-anchor="end">3.99×</text>
+<text x="1074" y="304" font-size="14" fill="#435f6f" font-weight="400" text-anchor="end">2.33 → 9.27 ms</text>
+<text x="535" y="348" font-size="16" fill="#142d3e" font-weight="600" text-anchor="start">R358 · Shared MiniLM</text>
+<text x="535" y="369" font-size="14" fill="#435f6f" font-weight="400" text-anchor="start">Emotion labels</text>
+<text x="816" y="348" font-size="16" fill="#087660" font-weight="600" text-anchor="end">125 → 189</text>
+<text x="816" y="369" font-size="14" fill="#435f6f" font-weight="400" text-anchor="end">of 384</text>
+<rect x="847" y="337" width="150.00" height="13" rx="5" fill="#d8dfdf"/>
+<rect x="847" y="337" width="25.37" height="13" rx="5" fill="#087660"/>
+<path d="M877 331L877 355" stroke="#142d3e"/>
+<text x="1074" y="349" font-size="16" fill="#087660" font-weight="650" text-anchor="end">0.85×</text>
+<text x="1074" y="369" font-size="14" fill="#435f6f" font-weight="400" text-anchor="end">1.95 → 1.65 ms</text>
+<text x="535" y="413" font-size="16" fill="#142d3e" font-weight="600" text-anchor="start">R359 · Marked options</text>
+<text x="535" y="434" font-size="14" fill="#435f6f" font-weight="400" text-anchor="start">Multilingual diagnostic</text>
+<text x="816" y="413" font-size="16" fill="#087660" font-weight="600" text-anchor="end">46 → 63</text>
+<text x="816" y="434" font-size="14" fill="#435f6f" font-weight="400" text-anchor="end">of 160</text>
+<rect x="847" y="402" width="150.00" height="13" rx="5" fill="#d8dfdf"/>
+<rect x="847" y="402" width="81.10" height="13" rx="5" fill="#ad452d"/>
+<path d="M877 396L877 420" stroke="#142d3e"/>
+<text x="1074" y="414" font-size="16" fill="#ad452d" font-weight="650" text-anchor="end">2.70×</text>
+<text x="1074" y="434" font-size="14" fill="#435f6f" font-weight="400" text-anchor="end">2.52 → 6.81 ms</text>
+<text x="535" y="478" font-size="16" fill="#142d3e" font-weight="600" text-anchor="start">R361 · Paired training</text>
+<text x="535" y="499" font-size="14" fill="#435f6f" font-weight="400" text-anchor="start">Multilingual diagnostic</text>
+<text x="816" y="478" font-size="16" fill="#087660" font-weight="600" text-anchor="end">46 → 61</text>
+<text x="816" y="499" font-size="14" fill="#435f6f" font-weight="400" text-anchor="end">of 160</text>
+<rect x="847" y="467" width="150.00" height="13" rx="5" fill="#d8dfdf"/>
+<rect x="847" y="467" width="80.51" height="13" rx="5" fill="#ad452d"/>
+<path d="M877 461L877 485" stroke="#142d3e"/>
+<text x="1074" y="479" font-size="16" fill="#ad452d" font-weight="650" text-anchor="end">2.68×</text>
+<text x="1074" y="499" font-size="14" fill="#435f6f" font-weight="400" text-anchor="end">2.53 → 6.80 ms</text>
+<path d="M42 540L1078 540" stroke="#d8dfdf"/>
+<text x="43" y="570" font-size="15" fill="#435f6f" font-weight="400" text-anchor="start">Apple M4 Max, warm requests. The vertical marks indicate equal latency. Lower ratios are faster.</text>
+<text x="43" y="593" font-size="15" fill="#435f6f" font-weight="400" text-anchor="start">Research variants are separate. Panels overlap. The archive uses local criteria and does not report the AA Decision Index.</text>
+</g></svg>
