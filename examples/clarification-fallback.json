@@ -1,0 +1,54 @@
+{
+  "input": {
+    "text": "The summer festival moved to Porto in 1987. The first winter edition was held in Lisbon in 2004.",
+    "locale": "en"
+  },
+  "questions": [
+    {
+      "id": "winter",
+      "question": "Where was the first winter edition held?",
+      "config": {
+        "selection_mode": "single",
+        "none_of_the_above": true,
+        "ask_clarification": true
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "Porto"
+        },
+        {
+          "id": "b",
+          "label": "Lisbon"
+        },
+        {
+          "id": "c",
+          "label": "Braga"
+        }
+      ]
+    },
+    {
+      "id": "alternative",
+      "question": "Where was the first winter edition held?",
+      "config": {
+        "selection_mode": "single",
+        "none_of_the_above": true,
+        "ask_clarification": true
+      },
+      "options": [
+        {
+          "id": "a",
+          "label": "Porto"
+        },
+        {
+          "id": "d",
+          "label": "Coimbra"
+        },
+        {
+          "id": "c",
+          "label": "Braga"
+        }
+      ]
+    }
+  ]
+}

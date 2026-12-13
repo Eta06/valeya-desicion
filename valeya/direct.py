@@ -1,4 +1,4 @@
-"""Text-only v312 and v316 scorers. The three readers share the base embedding table."""
+"""Text-only v312, v316 and v321 scorers sharing the base embedding table."""
 
 import copy
 import json
@@ -19,6 +19,9 @@ MAX_OPTIONS = 8
 PENDING = 256
 SLOTS = 7
 LENGTH = 352
+CLARIFICATION_WEIGHTS = (
+    "c34de5e50a1545e6358c51e4f6faea6d9750e0328a39a1fbf96ce17062e97edf"
+)
 PAIR_WEIGHTS = "a81b48b7081fd9db4bd2ec659cea2687ca08fe230164c6ce30150a883b9d65cc"
 WEIGHTS = "77d56d0e9acae15c5ce262269461fec4aa510f7a1dd46c56d6aabccb8de7fb2f"
 
@@ -497,7 +500,7 @@ class DirectModel:
         meta = json.loads((bundle / "manifest.json").read_bytes())
         fp = bundle / "valeya.safetensors"
         if (
-            meta["version"] not in ("v312", "v316")
+            meta["version"] not in ("v312", "v316", "v321")
             or (
                 meta["base_model"],
                 meta["base_revision"],
@@ -510,7 +513,7 @@ class DirectModel:
         ):
             raise ValueError("Direct manifest or weight mismatch")
         self.calibration = CALIBRATION
-        if meta["version"] == "v316":
+        if meta["version"] in ("v316", "v321"):
             pair_file = bundle / "pair.safetensors"
             if (
                 meta.get("pair_weights_sha256") != PAIR_WEIGHTS
@@ -525,6 +528,15 @@ class DirectModel:
                 delta["bias"].item(),
                 delta["threshold"].item(),
             )
+        if meta["version"] == "v321":
+            extra = bundle / "clarification.safetensors"
+            if (
+                meta.get("clarification_sha256") != CLARIFICATION_WEIGHTS
+                or meta.get("default_clarification_fallback") is not False
+                or meta.get("clarification_tensors") != 49
+                or digest(extra) != CLARIFICATION_WEIGHTS
+            ):
+                raise ValueError("v321 clarification weights mismatch")
         if base_dir is None:
             from huggingface_hub import snapshot_download
 
@@ -558,9 +570,13 @@ class DirectModel:
         )
         delta = load_file(str(fp))
 
-        def restore(module, prefix):
+        def restore(module, prefix, weights=delta):
             module.load_state_dict(
-                {k[len(prefix) :]: v for k, v in delta.items() if k.startswith(prefix)},
+                {
+                    k[len(prefix) :]: v
+                    for k, v in weights.items()
+                    if k.startswith(prefix)
+                },
                 strict=True,
             )
             return module.eval().to(device)
@@ -579,6 +595,13 @@ class DirectModel:
         self.mentions = branch(4)
         restore(self.mentions.encoder.layer[-2:], "mentions.body.")
         self.support = restore(Support(384), "mentions.head.")
+        if self.version == "v321":
+            from .clarification import OutcomeHead
+
+            weights = load_file(str(extra))
+            self.clarification_encoder = branch(4)
+            restore(self.clarification_encoder.encoder.layer[-2:], "body.", weights)
+            self.clarification_head = restore(OutcomeHead(), "head.", weights)
         self.enc = enc
         restore(self.enc.encoder.layer[-2:], "menu.body.")
         self.menu = restore(MenuHead(384), "menu.head.")
@@ -614,13 +637,29 @@ class DirectModel:
         )
 
     @torch.inference_mode()
-    def predict(self, case, *, single_evidence=False, pair_contrast=None):
+    def predict(
+        self,
+        case,
+        *,
+        single_evidence=False,
+        pair_contrast=None,
+        clarification_fallback=False,
+    ):
         if pair_contrast is None:
-            pair_contrast = self.version == "v316"
+            pair_contrast = self.version in ("v316", "v321")
         rows = inputs(case)
         groups = {"menu": [], "mentions": [], "span": []}
         results = {}
+        if clarification_fallback:
+            if self.version != "v321":
+                raise ValueError("Clarification fallback needs a v321 bundle")
+            from .clarification import answer
+
+            single_evidence = True
+            results = answer(self, rows)
         for r in rows:
+            if r["qid"] in results:
+                continue
             if pair_contrast and (pairs := parse(r)):
                 margin = margins(self.span, clean(r["text"]), pairs, self.calibration)
                 if margin is not None:
@@ -656,6 +695,8 @@ class DirectModel:
         result = dict(version=self.version, answers=results)
         if single_evidence:
             result["policy"] = "r313-single-evidence"
+        if clarification_fallback:
+            result["policy"] = "r321-clarification-fallback"
         if pair_contrast:
             result["pair_policy"] = "r316-contrast"
         return result
