@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="668" viewBox="0 0 1100 668" role="img" aria-labelledby="title desc">
+<title id="title">Valeya · Confidence on 4,412 multi-select decisions</title>
+<desc id="desc">R393 keeps all 2,181 correct decisions from R387. Brier error drops from .2460 to .2114. The ten-bin calibration error drops to 12.6 points but is higher than v378.</desc>
+<rect width="1100" height="668" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="38" text-anchor="start" fill="#006657" font-size="14" font-weight="700">VALEYA    /    MULTI-SELECT    /    4,412 DECISIONS</text>
+<text x="40" y="83" text-anchor="start" fill="#132e3b" font-size="33" font-weight="700">The same choices, with less overconfidence</text>
+<text x="40" y="117" text-anchor="start" fill="#476372" font-size="18" font-weight="400">R393 adjusts the probabilities from R387. Every selected set, limit conflict and abstention stayed the same.</text>
+<line x1="40" y1="143" x2="1060" y2="143" stroke="#d6e3e7" stroke-width="1"/>
+<text x="40" y="181" text-anchor="start" fill="#132e3b" font-size="21" font-weight="700">How often was the choice right?</text>
+<text x="40" y="208" text-anchor="start" fill="#476372" font-size="16" font-weight="400">Observed accuracy by predicted confidence</text>
+<line x1="93" y1="535.0" x2="478" y2="535.0" stroke="#d6e3e7" stroke-width="1"/>
+<line x1="93.0" y1="535" x2="93.0" y2="238" stroke="#e9eff1" stroke-width="1"/>
+<text x="81" y="540.0" text-anchor="end" fill="#476372" font-size="14" font-weight="400">0%</text>
+<text x="93.0" y="558" text-anchor="middle" fill="#476372" font-size="14" font-weight="400">0%</text>
+<line x1="93" y1="475.6" x2="478" y2="475.6" stroke="#d6e3e7" stroke-width="1"/>
+<line x1="170.0" y1="535" x2="170.0" y2="238" stroke="#e9eff1" stroke-width="1"/>
+<text x="81" y="480.6" text-anchor="end" fill="#476372" font-size="14" font-weight="400">20%</text>
+<text x="170.0" y="558" text-anchor="middle" fill="#476372" font-size="14" font-weight="400">20%</text>
+<line x1="93" y1="416.2" x2="478" y2="416.2" stroke="#d6e3e7" stroke-width="1"/>
+<line x1="247.0" y1="535" x2="247.0" y2="238" stroke="#e9eff1" stroke-width="1"/>
+<text x="81" y="421.2" text-anchor="end" fill="#476372" font-size="14" font-weight="400">40%</text>
+<text x="247.0" y="558" text-anchor="middle" fill="#476372" font-size="14" font-weight="400">40%</text>
+<line x1="93" y1="356.8" x2="478" y2="356.8" stroke="#d6e3e7" stroke-width="1"/>
+<line x1="324.0" y1="535" x2="324.0" y2="238" stroke="#e9eff1" stroke-width="1"/>
+<text x="81" y="361.8" text-anchor="end" fill="#476372" font-size="14" font-weight="400">60%</text>
+<text x="324.0" y="558" text-anchor="middle" fill="#476372" font-size="14" font-weight="400">60%</text>
+<line x1="93" y1="297.4" x2="478" y2="297.4" stroke="#d6e3e7" stroke-width="1"/>
+<line x1="401.0" y1="535" x2="401.0" y2="238" stroke="#e9eff1" stroke-width="1"/>
+<text x="81" y="302.4" text-anchor="end" fill="#476372" font-size="14" font-weight="400">80%</text>
+<text x="401.0" y="558" text-anchor="middle" fill="#476372" font-size="14" font-weight="400">80%</text>
+<line x1="93" y1="238.0" x2="478" y2="238.0" stroke="#d6e3e7" stroke-width="1"/>
+<line x1="478.0" y1="535" x2="478.0" y2="238" stroke="#e9eff1" stroke-width="1"/>
+<text x="81" y="243.0" text-anchor="end" fill="#476372" font-size="14" font-weight="400">100%</text>
+<text x="478.0" y="558" text-anchor="middle" fill="#476372" font-size="14" font-weight="400">100%</text>
+<line x1="93" y1="535" x2="478" y2="238" stroke="#82969e" stroke-width="1.7" stroke-dasharray="5 5"/>
+<text x="285.5" y="588" text-anchor="middle" fill="#476372" font-size="16" font-weight="400">Mean confidence within each bin</text>
+<polyline points="124.7,493.6 155.4,470.6 189.7,457.8 225.9,437.2 266.3,412.9 303.2,415.8 339.6,395.7 380.5,373.5 420.8,373.4 464.7,333.2" stroke="#55708a" fill="none" stroke-linejoin="round" stroke-width="2.7"/>
+<circle cx="124.7" cy="493.6" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<circle cx="155.4" cy="470.6" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<circle cx="189.7" cy="457.8" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<circle cx="225.9" cy="437.2" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<circle cx="266.3" cy="412.9" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<circle cx="303.2" cy="415.8" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<circle cx="339.6" cy="395.7" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<circle cx="380.5" cy="373.5" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<circle cx="420.8" cy="373.4" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<circle cx="464.7" cy="333.2" r="4.6" fill="#55708a" stroke="white" stroke-width="1.3"/>
+<polyline points="125.1,535.0 154.3,498.2 191.2,477.1 228.2,446.2 267.2,419.3 304.2,415.1 344.0,409.6 382.2,394.9 420.7,353.7 458.3,295.5" stroke="#ae570f" fill="none" stroke-linejoin="round" stroke-width="2.7"/>
+<circle cx="125.1" cy="535.0" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<circle cx="154.3" cy="498.2" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<circle cx="191.2" cy="477.1" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<circle cx="228.2" cy="446.2" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<circle cx="267.2" cy="419.3" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<circle cx="304.2" cy="415.1" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<circle cx="344.0" cy="409.6" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<circle cx="382.2" cy="394.9" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<circle cx="420.7" cy="353.7" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<circle cx="458.3" cy="295.5" r="4.6" fill="#ae570f" stroke="white" stroke-width="1.3"/>
+<polyline points="124.9,535.0 154.6,496.5 190.9,469.2 228.8,459.7 267.0,446.0 304.9,424.9 342.4,387.2 381.4,354.3 421.0,316.9 461.7,292.4" stroke="#006657" fill="none" stroke-linejoin="round" stroke-width="2.7"/>
+<circle cx="124.9" cy="535.0" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<circle cx="154.6" cy="496.5" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<circle cx="190.9" cy="469.2" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<circle cx="228.8" cy="459.7" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<circle cx="267.0" cy="446.0" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<circle cx="304.9" cy="424.9" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<circle cx="342.4" cy="387.2" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<circle cx="381.4" cy="354.3" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<circle cx="421.0" cy="316.9" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<circle cx="461.7" cy="292.4" r="4.6" fill="#006657" stroke="white" stroke-width="1.3"/>
+<text x="545" y="181" text-anchor="start" fill="#132e3b" font-size="21" font-weight="700">Calibration and exact matches</text>
+<text x="545" y="209" text-anchor="start" fill="#476372" font-size="16" font-weight="400">Lower Brier and ECE are better.</text>
+<text x="545" y="256" text-anchor="start" fill="#476372" font-size="16" font-weight="700">Model</text>
+<text x="774" y="256" text-anchor="end" fill="#476372" font-size="16" font-weight="700">Exact</text>
+<text x="900" y="256" text-anchor="end" fill="#476372" font-size="16" font-weight="700">Brier</text>
+<text x="1055" y="256" text-anchor="end" fill="#476372" font-size="16" font-weight="700">ECE</text>
+<line x1="545" y1="268" x2="1058" y2="268" stroke="#d6e3e7" stroke-width="1"/>
+<line x1="547" y1="290" x2="572" y2="290" stroke="#55708a" stroke-width="4"/>
+<text x="585" y="296" text-anchor="start" fill="#55708a" font-size="19" font-weight="700">v378</text>
+<text x="774" y="296" text-anchor="end" fill="#132e3b" font-size="19" font-weight="400">1,488</text>
+<text x="900" y="296" text-anchor="end" fill="#132e3b" font-size="19" font-weight="400">0.2217</text>
+<text x="1055" y="296" text-anchor="end" fill="#132e3b" font-size="19" font-weight="400">6.3 pp</text>
+<line x1="545" y1="318" x2="1058" y2="318" stroke="#d6e3e7" stroke-width="1"/>
+<line x1="547" y1="340" x2="572" y2="340" stroke="#ae570f" stroke-width="4"/>
+<text x="585" y="346" text-anchor="start" fill="#ae570f" font-size="19" font-weight="700">R387</text>
+<text x="774" y="346" text-anchor="end" fill="#132e3b" font-size="19" font-weight="400">2,181</text>
+<text x="900" y="346" text-anchor="end" fill="#132e3b" font-size="19" font-weight="400">0.2460</text>
+<text x="1055" y="346" text-anchor="end" fill="#132e3b" font-size="19" font-weight="400">16.5 pp</text>
+<line x1="545" y1="368" x2="1058" y2="368" stroke="#d6e3e7" stroke-width="1"/>
+<line x1="547" y1="390" x2="572" y2="390" stroke="#006657" stroke-width="4"/>
+<text x="585" y="396" text-anchor="start" fill="#006657" font-size="19" font-weight="700">R393</text>
+<text x="774" y="396" text-anchor="end" fill="#132e3b" font-size="19" font-weight="700">2,181</text>
+<text x="900" y="396" text-anchor="end" fill="#132e3b" font-size="19" font-weight="700">0.2114</text>
+<text x="1055" y="396" text-anchor="end" fill="#132e3b" font-size="19" font-weight="700">12.6 pp</text>
+<line x1="545" y1="419" x2="1058" y2="419" stroke="#d6e3e7" stroke-width="1"/>
+<text x="545" y="461" text-anchor="start" fill="#132e3b" font-size="18" font-weight="700">R393 still assigns too much confidence</text>
+<text x="545" y="493" text-anchor="start" fill="#476372" font-size="17" font-weight="400">Its average confidence was 62.0% for 49.4% accuracy.</text>
+<text x="545" y="523" text-anchor="start" fill="#476372" font-size="17" font-weight="400">The dashed line shows perfect calibration. Each point</text>
+<text x="545" y="547" text-anchor="start" fill="#476372" font-size="17" font-weight="400">represents one of ten equal-width confidence bins.</text>
+<text x="545" y="577" text-anchor="start" fill="#476372" font-size="17" font-weight="400">ECE weights the absolute gap by the size of each bin.</text>
+<line x1="40" y1="611" x2="1060" y2="611" stroke="#d6e3e7" stroke-width="1"/>
+<text x="40" y="644" text-anchor="start" fill="#476372" font-size="16" font-weight="400">R393 minus R387 Brier   -0.0346     ·     95% interval   -0.0385 to -0.0310     ·     10,000 paired draws grouped by passage</text>
+</g></svg>
