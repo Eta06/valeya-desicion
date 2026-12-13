@@ -1,0 +1,416 @@
+{
+  "valeya": {
+    "data": "62cfe54a8f58bb5131ada5076db70a023d0c94dc1d8fce4527925ac7d8d7b345",
+    "parent": "28d72d9c46661115a376f6e74e2b42f039ac6692636e765181ee088bd3c5ac66",
+    "checkpoint": "7042a63363c6082187db27bb54aa5264539fab8c5d94da7fe9b045b3f13c8ea2",
+    "selected": 2,
+    "baseline": {
+      "old": {
+        "n": 215,
+        "exact": 130,
+        "groups": {
+          "supported": [
+            39,
+            111
+          ],
+          "none": [
+            25,
+            29
+          ],
+          "pending": [
+            66,
+            75
+          ]
+        },
+        "macro": 0.6978067722895309,
+        "nll": 1.7966524362564087,
+        "brier": 0.2546713054180145
+      },
+      "new": {
+        "n": 160,
+        "exact": 48,
+        "groups": {
+          "supported": [
+            3,
+            80
+          ],
+          "none": [
+            22,
+            40
+          ],
+          "pending": [
+            23,
+            40
+          ]
+        },
+        "macro": 0.3875,
+        "nll": 6.253807067871094,
+        "brier": 0.4673090875148773
+      },
+      "exact": 178,
+      "nll": 3.698371648788452,
+      "score": 0.5146033756691736
+    },
+    "before": {
+      "old": {
+        "n": 215,
+        "exact": 133,
+        "groups": {
+          "supported": [
+            45,
+            111
+          ],
+          "none": [
+            26,
+            29
+          ],
+          "pending": [
+            62,
+            75
+          ]
+        },
+        "macro": 0.7095412654033343,
+        "nll": 1.2663604021072388,
+        "brier": 0.21089258790016174
+      },
+      "new": {
+        "n": 160,
+        "exact": 61,
+        "groups": {
+          "supported": [
+            4,
+            80
+          ],
+          "none": [
+            36,
+            40
+          ],
+          "pending": [
+            21,
+            40
+          ]
+        },
+        "macro": 0.4916666666666667,
+        "nll": 2.5682334899902344,
+        "brier": 0.26699161529541016
+      },
+      "exact": 194,
+      "nll": 1.8218262195587158,
+      "score": 0.5582178130215218
+    },
+    "after": {
+      "old": {
+        "n": 215,
+        "exact": 134,
+        "groups": {
+          "supported": [
+            49,
+            111
+          ],
+          "none": [
+            24,
+            29
+          ],
+          "pending": [
+            61,
+            75
+          ]
+        },
+        "macro": 0.6941203272237755,
+        "nll": 1.1772130727767944,
+        "brier": 0.1966404914855957
+      },
+      "new": {
+        "n": 160,
+        "exact": 69,
+        "groups": {
+          "supported": [
+            8,
+            80
+          ],
+          "none": [
+            33,
+            40
+          ],
+          "pending": [
+            28,
+            40
+          ]
+        },
+        "macro": 0.5416666666666666,
+        "nll": 2.227570056915283,
+        "brier": 0.23445281386375427
+      },
+      "exact": 203,
+      "nll": 1.6253652572631836,
+      "score": 0.5767933694921867
+    },
+    "replay_error": 0.0,
+    "encoder_lr": 1.6e-05,
+    "head_lr": 0.00038,
+    "epochs": 8,
+    "parameters": 3548928,
+    "l2": 0.43057820141176084,
+    "tensors_changed": 32,
+    "order": "447673ee1789f367d7918d794de962ddba00a8b43d912835cca21fa52569015e",
+    "training_seconds": 39.68214225003612,
+    "eligible": [],
+    "advance": false,
+    "checks": {
+      "net_positive": true,
+      "old_retained": true,
+      "new_retained": true,
+      "supported": true,
+      "pending": true,
+      "none": true,
+      "old_none": false,
+      "old_supported": true,
+      "old_pending": false,
+      "new_none": true,
+      "new_supported": true,
+      "new_pending": true
+    },
+    "calibration": {
+      "raw": {
+        "n": 375,
+        "correct": 203,
+        "brier": 0.21277377009391785,
+        "ece": 0.10682167857885361,
+        "nll": 1.6253652572631836,
+        "mean": 0.6120830178260803
+      },
+      "crossfit": {
+        "n": 375,
+        "correct": 203,
+        "brier": 0.20893248915672302,
+        "ece": 0.05001202970743179,
+        "nll": 1.5820201635360718,
+        "mean": 0.5124697089195251
+      },
+      "temperatures": [
+        1.4,
+        1.3,
+        1.25,
+        1.35,
+        1.3
+      ],
+      "temperature": 1.35
+    },
+    "limit": 320,
+    "retention": {
+      "sha256": "a971416e77d105be439840b84d5f91a7f79091bcd0e74eb13b15823de009d2c3",
+      "weight": 6.0,
+      "candidates": 1080,
+      "used": 784,
+      "empty": 310,
+      "ask": 474
+    }
+  },
+  "bilge": {
+    "data": "62cfe54a8f58bb5131ada5076db70a023d0c94dc1d8fce4527925ac7d8d7b345",
+    "parent": "8f8061f743b61c623cb8467d11a5d47877e17e90c619d254c61c92af51277699",
+    "checkpoint": "9d0ed2c5cebea7a96cfe6ae055b82eef153c5def9c23d5399778692bd152c4a2",
+    "selected": 1,
+    "baseline": {
+      "old": {
+        "n": 215,
+        "exact": 72,
+        "groups": {
+          "supported": [
+            8,
+            111
+          ],
+          "none": [
+            17,
+            29
+          ],
+          "pending": [
+            47,
+            75
+          ]
+        },
+        "macro": 0.42831521176348764,
+        "nll": 3.4623959064483643,
+        "brier": 0.2537391185760498
+      },
+      "new": {
+        "n": 160,
+        "exact": 29,
+        "groups": {
+          "supported": [
+            0,
+            80
+          ],
+          "none": [
+            12,
+            40
+          ],
+          "pending": [
+            17,
+            40
+          ]
+        },
+        "macro": 0.24166666666666667,
+        "nll": 4.2565202713012695,
+        "brier": 0.23886816203594208
+      },
+      "exact": 101,
+      "nll": 3.801222324371338,
+      "score": 0.3015091789664564
+    },
+    "before": {
+      "old": {
+        "n": 215,
+        "exact": 71,
+        "groups": {
+          "supported": [
+            9,
+            111
+          ],
+          "none": [
+            20,
+            29
+          ],
+          "pending": [
+            42,
+            75
+          ]
+        },
+        "macro": 0.4435787511649581,
+        "nll": 2.5666842460632324,
+        "brier": 0.2268184870481491
+      },
+      "new": {
+        "n": 160,
+        "exact": 42,
+        "groups": {
+          "supported": [
+            0,
+            80
+          ],
+          "none": [
+            34,
+            40
+          ],
+          "pending": [
+            8,
+            40
+          ]
+        },
+        "macro": 0.35000000000000003,
+        "nll": 2.5584211349487305,
+        "brier": 0.20751631259918213
+      },
+      "exact": 113,
+      "nll": 2.5631587505340576,
+      "score": 0.3391922354190598
+    },
+    "after": {
+      "old": {
+        "n": 215,
+        "exact": 71,
+        "groups": {
+          "supported": [
+            9,
+            111
+          ],
+          "none": [
+            20,
+            29
+          ],
+          "pending": [
+            42,
+            75
+          ]
+        },
+        "macro": 0.4435787511649581,
+        "nll": 2.541050434112549,
+        "brier": 0.2231951504945755
+      },
+      "new": {
+        "n": 160,
+        "exact": 42,
+        "groups": {
+          "supported": [
+            0,
+            80
+          ],
+          "none": [
+            34,
+            40
+          ],
+          "pending": [
+            8,
+            40
+          ]
+        },
+        "macro": 0.35000000000000003,
+        "nll": 2.53904128074646,
+        "brier": 0.2029445469379425
+      },
+      "exact": 113,
+      "nll": 2.5401930809020996,
+      "score": 0.3391922354190598
+    },
+    "replay_error": 0.0,
+    "encoder_lr": 1e-05,
+    "head_lr": 0.00038,
+    "epochs": 8,
+    "parameters": 20975616,
+    "l2": 0.4147707869344547,
+    "tensors_changed": 4,
+    "order": "447673ee1789f367d7918d794de962ddba00a8b43d912835cca21fa52569015e",
+    "training_seconds": 66.50739887397503,
+    "eligible": [],
+    "advance": false,
+    "checks": {
+      "net_positive": true,
+      "old_retained": false,
+      "new_retained": true,
+      "supported": true,
+      "pending": false,
+      "none": true,
+      "old_none": true,
+      "old_supported": true,
+      "old_pending": false,
+      "new_none": true,
+      "new_supported": true,
+      "new_pending": false
+    },
+    "calibration": {
+      "raw": {
+        "n": 375,
+        "correct": 113,
+        "brier": 0.21455489099025726,
+        "ece": 0.10619304329156876,
+        "nll": 2.5401930809020996,
+        "mean": 0.4070201814174652
+      },
+      "crossfit": {
+        "n": 375,
+        "correct": 113,
+        "brier": 0.20877628028392792,
+        "ece": 0.06017757207155228,
+        "nll": 2.3953607082366943,
+        "mean": 0.24754711985588074
+      },
+      "temperatures": [
+        1.75,
+        1.65,
+        1.65,
+        1.9,
+        1.6
+      ],
+      "temperature": 1.7
+    },
+    "limit": 768,
+    "retention": {
+      "sha256": "8106c75e894794cc0c16fe8a2bd06f43e0095b7ed1881915c0c5b0968656f8c6",
+      "weight": 6.0,
+      "candidates": 1080,
+      "used": 576,
+      "empty": 248,
+      "ask": 328
+    }
+  }
+}

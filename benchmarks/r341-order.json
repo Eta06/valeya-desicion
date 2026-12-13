@@ -1,0 +1,214 @@
+{
+  "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+  "distribution": {
+    "train": {
+      "excluded": {
+        "original_id": {
+          "B": 81,
+          "A": 56,
+          "C": 19,
+          "D": 4
+        },
+        "visible_position": {
+          "1": 38,
+          "2": 37,
+          "4": 42,
+          "3": 43
+        }
+      },
+      "unresolved": {
+        "original_id": {
+          "A": 79,
+          "C": 11,
+          "B": 70,
+          "D": 2
+        },
+        "visible_position": {
+          "4": 32,
+          "3": 31,
+          "2": 53,
+          "1": 46
+        }
+      }
+    },
+    "dev": {
+      "excluded": {
+        "original_id": {
+          "A": 20,
+          "B": 16,
+          "C": 4
+        },
+        "visible_position": {
+          "4": 9,
+          "1": 11,
+          "2": 9,
+          "3": 11
+        }
+      },
+      "unresolved": {
+        "original_id": {
+          "B": 21,
+          "A": 14,
+          "C": 4,
+          "D": 1
+        },
+        "visible_position": {
+          "2": 9,
+          "3": 10,
+          "1": 15,
+          "4": 6
+        }
+      }
+    }
+  },
+  "models": {
+    "V292": {
+      "total": {
+        "n": 160,
+        "changed": 29,
+        "old_exact": 39,
+        "reversed_exact": 40,
+        "both_exact": 37
+      },
+      "selected": {
+        "n": 40,
+        "changed": 9,
+        "old_exact": 1,
+        "reversed_exact": 2,
+        "both_exact": 1
+      },
+      "constraint_conflict": {
+        "n": 40,
+        "changed": 6,
+        "old_exact": 0,
+        "reversed_exact": 0,
+        "both_exact": 0
+      },
+      "needs_clarification": {
+        "n": 40,
+        "changed": 3,
+        "old_exact": 20,
+        "reversed_exact": 20,
+        "both_exact": 20
+      },
+      "none_of_the_above": {
+        "n": 40,
+        "changed": 11,
+        "old_exact": 18,
+        "reversed_exact": 18,
+        "both_exact": 16
+      }
+    },
+    "v339": {
+      "total": {
+        "n": 160,
+        "changed": 15,
+        "old_exact": 46,
+        "reversed_exact": 45,
+        "both_exact": 43
+      },
+      "selected": {
+        "n": 40,
+        "changed": 3,
+        "old_exact": 0,
+        "reversed_exact": 0,
+        "both_exact": 0
+      },
+      "constraint_conflict": {
+        "n": 40,
+        "changed": 5,
+        "old_exact": 2,
+        "reversed_exact": 2,
+        "both_exact": 2
+      },
+      "needs_clarification": {
+        "n": 40,
+        "changed": 4,
+        "old_exact": 18,
+        "reversed_exact": 16,
+        "both_exact": 16
+      },
+      "none_of_the_above": {
+        "n": 40,
+        "changed": 3,
+        "old_exact": 26,
+        "reversed_exact": 27,
+        "both_exact": 25
+      }
+    },
+    "valeya": {
+      "total": {
+        "n": 160,
+        "changed": 13,
+        "old_exact": 66,
+        "reversed_exact": 71,
+        "both_exact": 64
+      },
+      "selected": {
+        "n": 40,
+        "changed": 6,
+        "old_exact": 6,
+        "reversed_exact": 6,
+        "both_exact": 4
+      },
+      "constraint_conflict": {
+        "n": 40,
+        "changed": 3,
+        "old_exact": 8,
+        "reversed_exact": 9,
+        "both_exact": 8
+      },
+      "needs_clarification": {
+        "n": 40,
+        "changed": 1,
+        "old_exact": 24,
+        "reversed_exact": 25,
+        "both_exact": 24
+      },
+      "none_of_the_above": {
+        "n": 40,
+        "changed": 3,
+        "old_exact": 28,
+        "reversed_exact": 31,
+        "both_exact": 28
+      }
+    },
+    "bilge": {
+      "total": {
+        "n": 160,
+        "changed": 1,
+        "old_exact": 43,
+        "reversed_exact": 44,
+        "both_exact": 43
+      },
+      "selected": {
+        "n": 40,
+        "changed": 0,
+        "old_exact": 1,
+        "reversed_exact": 1,
+        "both_exact": 1
+      },
+      "constraint_conflict": {
+        "n": 40,
+        "changed": 0,
+        "old_exact": 4,
+        "reversed_exact": 4,
+        "both_exact": 4
+      },
+      "needs_clarification": {
+        "n": 40,
+        "changed": 0,
+        "old_exact": 2,
+        "reversed_exact": 2,
+        "both_exact": 2
+      },
+      "none_of_the_above": {
+        "n": 40,
+        "changed": 1,
+        "old_exact": 36,
+        "reversed_exact": 37,
+        "both_exact": 36
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "valeya": {
+    "train": {
+      "active": {
+        "limit": 320,
+        "n": 640,
+        "clipped": {},
+        "invisible": {},
+        "full_lengths_p50_p95_max": [
+          115.0,
+          142.0,
+          171.0
+        ]
+      },
+      "standard": {
+        "limit": 320,
+        "n": 640,
+        "clipped": {},
+        "invisible": {},
+        "full_lengths_p50_p95_max": [
+          115.0,
+          142.0,
+          171.0
+        ]
+      }
+    },
+    "diagnostic": {
+      "active": {
+        "limit": 320,
+        "n": 160,
+        "clipped": {},
+        "invisible": {},
+        "full_lengths_p50_p95_max": [
+          115.5,
+          138.04999999999998,
+          150.0
+        ]
+      },
+      "standard": {
+        "limit": 320,
+        "n": 160,
+        "clipped": {},
+        "invisible": {},
+        "full_lengths_p50_p95_max": [
+          115.5,
+          138.04999999999998,
+          150.0
+        ]
+      }
+    }
+  },
+  "bilge": {
+    "train": {
+      "active": {
+        "limit": 768,
+        "n": 640,
+        "clipped": {},
+        "invisible": {},
+        "full_lengths_p50_p95_max": [
+          161.0,
+          420.0,
+          569.0
+        ]
+      },
+      "standard": {
+        "limit": 320,
+        "n": 640,
+        "clipped": {
+          "ko": 13,
+          "hi": 31,
+          "bn": 32,
+          "ur": 1
+        },
+        "invisible": {
+          "hi": 18,
+          "bn": 26
+        },
+        "full_lengths_p50_p95_max": [
+          161.0,
+          420.0,
+          569.0
+        ]
+      }
+    },
+    "diagnostic": {
+      "active": {
+        "limit": 768,
+        "n": 160,
+        "clipped": {},
+        "invisible": {},
+        "full_lengths_p50_p95_max": [
+          165.5,
+          436.15,
+          534.0
+        ]
+      },
+      "standard": {
+        "limit": 320,
+        "n": 160,
+        "clipped": {
+          "ko": 3,
+          "hi": 8,
+          "bn": 8
+        },
+        "invisible": {
+          "hi": 5,
+          "bn": 3
+        },
+        "full_lengths_p50_p95_max": [
+          165.5,
+          436.15,
+          534.0
+        ]
+      }
+    }
+  }
+}

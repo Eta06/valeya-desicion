@@ -1,0 +1,1780 @@
+{
+  "valeya": {
+    "control": {
+      "old": {
+        "n": 215,
+        "exact": 133,
+        "groups": {
+          "supported": [
+            41,
+            111
+          ],
+          "none": [
+            26,
+            29
+          ],
+          "pending": [
+            66,
+            75
+          ]
+        },
+        "macro": 0.7153070311691002,
+        "nll": 1.6328879594802856,
+        "brier": 0.24304211139678955
+      },
+      "new": {
+        "n": 160,
+        "exact": 54,
+        "groups": {
+          "supported": [
+            5,
+            80
+          ],
+          "none": [
+            25,
+            40
+          ],
+          "pending": [
+            24,
+            40
+          ]
+        },
+        "macro": 0.4291666666666667,
+        "nll": 5.572894096374512,
+        "brier": 0.4242628216743469
+      },
+      "exact": 187,
+      "nll": 3.313957691192627,
+      "score": 0.5393036238323327
+    },
+    "trials": [
+      {
+        "index": 0,
+        "strength": 0.0,
+        "body": "b37a8f4f5151c0dcd0461915a079a8e4e04da9e94560cd3c972100730a4ceb65",
+        "margin": 0.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 135,
+            "groups": {
+              "supported": [
+                45,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                64,
+                75
+              ]
+            },
+            "macro": 0.7184301542922232,
+            "nll": 1.592674732208252,
+            "brier": 0.23667918145656586
+          },
+          "new": {
+            "n": 160,
+            "exact": 54,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                25,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4291666666666667,
+            "nll": 5.416209697723389,
+            "brier": 0.4138152003288269
+          },
+          "exact": 189,
+          "nll": 3.2240495681762695,
+          "score": 0.5435873866649328
+        },
+        "switched": 15,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 1,
+        "strength": 0.0,
+        "body": "b37a8f4f5151c0dcd0461915a079a8e4e04da9e94560cd3c972100730a4ceb65",
+        "margin": 1.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 134,
+            "groups": {
+              "supported": [
+                43,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                65,
+                75
+              ]
+            },
+            "macro": 0.7168685927306617,
+            "nll": 1.587301254272461,
+            "brier": 0.2425200641155243
+          },
+          "new": {
+            "n": 160,
+            "exact": 54,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                25,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4291666666666667,
+            "nll": 5.581552028656006,
+            "brier": 0.4257623553276062
+          },
+          "exact": 188,
+          "nll": 3.2915148735046387,
+          "score": 0.5414455052486328
+        },
+        "switched": 4,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 2,
+        "strength": 0.0,
+        "body": "b37a8f4f5151c0dcd0461915a079a8e4e04da9e94560cd3c972100730a4ceb65",
+        "margin": 2.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 132,
+            "groups": {
+              "supported": [
+                41,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                65,
+                75
+              ]
+            },
+            "macro": 0.7108625867246557,
+            "nll": 1.6292338371276855,
+            "brier": 0.24624016880989075
+          },
+          "new": {
+            "n": 160,
+            "exact": 54,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                25,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4291666666666667,
+            "nll": 5.572894096374512,
+            "brier": 0.4242628216743469
+          },
+          "exact": 186,
+          "nll": 3.3118627071380615,
+          "score": 0.5365563370106273
+        },
+        "switched": 1,
+        "checks": {
+          "net_positive": false,
+          "old_retained": false,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        }
+      },
+      {
+        "index": 3,
+        "strength": 0.25,
+        "body": "41561bb81fda0f3624cf502f52ae1958bcb16e26d93f594b72cb8da5b76eb4ef",
+        "margin": 0.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 135,
+            "groups": {
+              "supported": [
+                45,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                64,
+                75
+              ]
+            },
+            "macro": 0.7184301542922232,
+            "nll": 1.4908535480499268,
+            "brier": 0.2212284952402115
+          },
+          "new": {
+            "n": 160,
+            "exact": 55,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                24,
+                40
+              ],
+              "pending": [
+                26,
+                40
+              ]
+            },
+            "macro": 0.4375,
+            "nll": 4.658694267272949,
+            "brier": 0.3658014237880707
+          },
+          "exact": 190,
+          "nll": 2.842465877532959,
+          "score": 0.5463790533315995
+        },
+        "switched": 18,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 4,
+        "strength": 0.25,
+        "body": "41561bb81fda0f3624cf502f52ae1958bcb16e26d93f594b72cb8da5b76eb4ef",
+        "margin": 1.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 136,
+            "groups": {
+              "supported": [
+                45,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                65,
+                75
+              ]
+            },
+            "macro": 0.7228745987366677,
+            "nll": 1.471590518951416,
+            "brier": 0.22336311638355255
+          },
+          "new": {
+            "n": 160,
+            "exact": 55,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                24,
+                40
+              ],
+              "pending": [
+                26,
+                40
+              ]
+            },
+            "macro": 0.4375,
+            "nll": 4.782299995422363,
+            "brier": 0.37667474150657654
+          },
+          "exact": 191,
+          "nll": 2.884160041809082,
+          "score": 0.5491263401533049
+        },
+        "switched": 7,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 5,
+        "strength": 0.25,
+        "body": "41561bb81fda0f3624cf502f52ae1958bcb16e26d93f594b72cb8da5b76eb4ef",
+        "margin": 2.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 133,
+            "groups": {
+              "supported": [
+                42,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                65,
+                75
+              ]
+            },
+            "macro": 0.7138655897276588,
+            "nll": 1.5095734596252441,
+            "brier": 0.22960710525512695
+          },
+          "new": {
+            "n": 160,
+            "exact": 55,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                24,
+                40
+              ],
+              "pending": [
+                26,
+                40
+              ]
+            },
+            "macro": 0.4375,
+            "nll": 4.778883457183838,
+            "brier": 0.37465786933898926
+          },
+          "exact": 188,
+          "nll": 2.9044792652130127,
+          "score": 0.5417925877962967
+        },
+        "switched": 1,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 6,
+        "strength": 0.5,
+        "body": "3695206c4f6b32f39518217aa123aec987599bfe53c59bee30279c806b1e9187",
+        "margin": 0.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 133,
+            "groups": {
+              "supported": [
+                45,
+                111
+              ],
+              "none": [
+                24,
+                29
+              ],
+              "pending": [
+                64,
+                75
+              ]
+            },
+            "macro": 0.6954416485450968,
+            "nll": 1.4446825981140137,
+            "brier": 0.2162320762872696
+          },
+          "new": {
+            "n": 160,
+            "exact": 57,
+            "groups": {
+              "supported": [
+                8,
+                80
+              ],
+              "none": [
+                21,
+                40
+              ],
+              "pending": [
+                28,
+                40
+              ]
+            },
+            "macro": 0.44166666666666665,
+            "nll": 4.093794345855713,
+            "brier": 0.320872962474823
+          },
+          "exact": 190,
+          "nll": 2.574970006942749,
+          "score": 0.5417568934812921
+        },
+        "switched": 22,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": false,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 7,
+        "strength": 0.5,
+        "body": "3695206c4f6b32f39518217aa123aec987599bfe53c59bee30279c806b1e9187",
+        "margin": 1.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 134,
+            "groups": {
+              "supported": [
+                44,
+                111
+              ],
+              "none": [
+                24,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.7013275344309827,
+            "nll": 1.4188190698623657,
+            "brier": 0.21719445288181305
+          },
+          "new": {
+            "n": 160,
+            "exact": 58,
+            "groups": {
+              "supported": [
+                8,
+                80
+              ],
+              "none": [
+                22,
+                40
+              ],
+              "pending": [
+                28,
+                40
+              ]
+            },
+            "macro": 0.45,
+            "nll": 4.1306023597717285,
+            "brier": 0.32226330041885376
+          },
+          "exact": 192,
+          "nll": 2.5758464336395264,
+          "score": 0.5475985496723669
+        },
+        "switched": 8,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": false,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 8,
+        "strength": 0.5,
+        "body": "3695206c4f6b32f39518217aa123aec987599bfe53c59bee30279c806b1e9187",
+        "margin": 2.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 132,
+            "groups": {
+              "supported": [
+                42,
+                111
+              ],
+              "none": [
+                24,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.6953215284249766,
+            "nll": 1.4520057439804077,
+            "brier": 0.22125740349292755
+          },
+          "new": {
+            "n": 160,
+            "exact": 58,
+            "groups": {
+              "supported": [
+                8,
+                80
+              ],
+              "none": [
+                22,
+                40
+              ],
+              "pending": [
+                28,
+                40
+              ]
+            },
+            "macro": 0.45,
+            "nll": 4.156489849090576,
+            "brier": 0.3242659866809845
+          },
+          "exact": 190,
+          "nll": 2.6059188842773438,
+          "score": 0.5427093814343613
+        },
+        "switched": 2,
+        "checks": {
+          "net_positive": true,
+          "old_retained": false,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": false,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 9,
+        "strength": 1.0,
+        "body": "579f97a7a92fa45cadddeb9e0b8df5254ed398ed54edd869508aef2ed5050500",
+        "margin": 0.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 140,
+            "groups": {
+              "supported": [
+                49,
+                111
+              ],
+              "none": [
+                24,
+                29
+              ],
+              "pending": [
+                67,
+                75
+              ]
+            },
+            "macro": 0.7207869938904422,
+            "nll": 1.35126793384552,
+            "brier": 0.21600155532360077
+          },
+          "new": {
+            "n": 160,
+            "exact": 57,
+            "groups": {
+              "supported": [
+                11,
+                80
+              ],
+              "none": [
+                17,
+                40
+              ],
+              "pending": [
+                29,
+                40
+              ]
+            },
+            "macro": 0.4291666666666667,
+            "nll": 3.1034655570983887,
+            "brier": 0.26916399598121643
+          },
+          "exact": 197,
+          "nll": 2.098872423171997,
+          "score": 0.5580270904224193
+        },
+        "switched": 21,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": false,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 10,
+        "strength": 1.0,
+        "body": "579f97a7a92fa45cadddeb9e0b8df5254ed398ed54edd869508aef2ed5050500",
+        "margin": 1.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 141,
+            "groups": {
+              "supported": [
+                49,
+                111
+              ],
+              "none": [
+                24,
+                29
+              ],
+              "pending": [
+                68,
+                75
+              ]
+            },
+            "macro": 0.7252314383348866,
+            "nll": 1.3317543268203735,
+            "brier": 0.21369202435016632
+          },
+          "new": {
+            "n": 160,
+            "exact": 58,
+            "groups": {
+              "supported": [
+                11,
+                80
+              ],
+              "none": [
+                18,
+                40
+              ],
+              "pending": [
+                29,
+                40
+              ]
+            },
+            "macro": 0.4375,
+            "nll": 3.162769317626953,
+            "brier": 0.273721843957901
+          },
+          "exact": 199,
+          "nll": 2.112987518310547,
+          "score": 0.5635660439107912
+        },
+        "switched": 3,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": false,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 11,
+        "strength": 1.0,
+        "body": "579f97a7a92fa45cadddeb9e0b8df5254ed398ed54edd869508aef2ed5050500",
+        "margin": 2.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 141,
+            "groups": {
+              "supported": [
+                49,
+                111
+              ],
+              "none": [
+                24,
+                29
+              ],
+              "pending": [
+                68,
+                75
+              ]
+            },
+            "macro": 0.7252314383348866,
+            "nll": 1.346095085144043,
+            "brier": 0.21684817969799042
+          },
+          "new": {
+            "n": 160,
+            "exact": 58,
+            "groups": {
+              "supported": [
+                11,
+                80
+              ],
+              "none": [
+                18,
+                40
+              ],
+              "pending": [
+                29,
+                40
+              ]
+            },
+            "macro": 0.4375,
+            "nll": 3.178802251815796,
+            "brier": 0.2744559347629547
+          },
+          "exact": 199,
+          "nll": 2.1280503273010254,
+          "score": 0.5635660439107912
+        },
+        "switched": 1,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": false,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      }
+    ],
+    "chosen": null,
+    "heads": [
+      "ae13f67dc9ba2bb6a9de772ee165c9c7240d0007ef41b25f48223a494b836651",
+      "afeff945245ad6a4af4e5d19978bd987377650afeb4ef7e0aca9fb3c24bdeef5",
+      "e628c95ca9a5a6fef37e595b0e642d61a4bf64bf1322a172a55fc5b513e4b055"
+    ],
+    "order": "447673ee1789f367d7918d794de962ddba00a8b43d912835cca21fa52569015e",
+    "trained": "08acc2e280478e6b8603b93970844bfccef786eb27f44ded9a9ac303dd4312a4",
+    "limit": 320,
+    "calibration": null
+  },
+  "bilge": {
+    "control": {
+      "old": {
+        "n": 215,
+        "exact": 73,
+        "groups": {
+          "supported": [
+            9,
+            111
+          ],
+          "none": [
+            17,
+            29
+          ],
+          "pending": [
+            47,
+            75
+          ]
+        },
+        "macro": 0.4313182147664906,
+        "nll": 3.4489314556121826,
+        "brier": 0.2572709321975708
+      },
+      "new": {
+        "n": 160,
+        "exact": 31,
+        "groups": {
+          "supported": [
+            0,
+            80
+          ],
+          "none": [
+            13,
+            40
+          ],
+          "pending": [
+            18,
+            40
+          ]
+        },
+        "macro": 0.25833333333333336,
+        "nll": 4.110781669616699,
+        "brier": 0.23868441581726074
+      },
+      "exact": 104,
+      "nll": 3.73132061958313,
+      "score": 0.30953709641879246
+    },
+    "trials": [
+      {
+        "index": 0,
+        "strength": 0.0,
+        "body": "bada29e7c337ba9d3b86941725a8927ffffe22ed7e5b037c656fdf309c19043d",
+        "margin": 0.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                10,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                46,
+                75
+              ]
+            },
+            "macro": 0.4298767733250492,
+            "nll": 3.3399884700775146,
+            "brier": 0.2501116991043091
+          },
+          "new": {
+            "n": 160,
+            "exact": 29,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                11,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.2416666666666667,
+            "nll": 4.093045234680176,
+            "brier": 0.2305881530046463
+          },
+          "exact": 102,
+          "nll": 3.661292552947998,
+          "score": 0.30365106038275647
+        },
+        "switched": 25,
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": false,
+          "supported": true,
+          "pending": false,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 1,
+        "strength": 0.0,
+        "body": "bada29e7c337ba9d3b86941725a8927ffffe22ed7e5b037c656fdf309c19043d",
+        "margin": 1.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.447188377380371,
+            "brier": 0.2572847306728363
+          },
+          "new": {
+            "n": 160,
+            "exact": 31,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.25833333333333336,
+            "nll": 4.110781669616699,
+            "brier": 0.23868441581726074
+          },
+          "exact": 104,
+          "nll": 3.7303214073181152,
+          "score": 0.30953709641879246
+        },
+        "switched": 1,
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        }
+      },
+      {
+        "index": 2,
+        "strength": 0.0,
+        "body": "bada29e7c337ba9d3b86941725a8927ffffe22ed7e5b037c656fdf309c19043d",
+        "margin": 2.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.4487836360931396,
+            "brier": 0.25726306438446045
+          },
+          "new": {
+            "n": 160,
+            "exact": 31,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.25833333333333336,
+            "nll": 4.110781669616699,
+            "brier": 0.23868441581726074
+          },
+          "exact": 104,
+          "nll": 3.731235980987549,
+          "score": 0.30953709641879246
+        },
+        "switched": 0,
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        }
+      },
+      {
+        "index": 3,
+        "strength": 0.25,
+        "body": "04cfdd7b668ed426f296849721f5345f62a4a76615b1d997c01bd671d3f8aeb4",
+        "margin": 0.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 74,
+            "groups": {
+              "supported": [
+                10,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4343212177694937,
+            "nll": 3.2946345806121826,
+            "brier": 0.2468932718038559
+          },
+          "new": {
+            "n": 160,
+            "exact": 29,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                11,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.2416666666666667,
+            "nll": 4.008814811706543,
+            "brier": 0.2258467972278595
+          },
+          "exact": 103,
+          "nll": 3.599351167678833,
+          "score": 0.3063983472044619
+        },
+        "switched": 26,
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": false,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 4,
+        "strength": 0.25,
+        "body": "04cfdd7b668ed426f296849721f5345f62a4a76615b1d997c01bd671d3f8aeb4",
+        "margin": 1.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 75,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                49,
+                75
+              ]
+            },
+            "macro": 0.44020710365537946,
+            "nll": 3.3936471939086914,
+            "brier": 0.25544071197509766
+          },
+          "new": {
+            "n": 160,
+            "exact": 31,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.25833333333333336,
+            "nll": 4.023903846740723,
+            "brier": 0.2341311275959015
+          },
+          "exact": 106,
+          "nll": 3.6625566482543945,
+          "score": 0.31503167006220334
+        },
+        "switched": 1,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        }
+      },
+      {
+        "index": 5,
+        "strength": 0.25,
+        "body": "04cfdd7b668ed426f296849721f5345f62a4a76615b1d997c01bd671d3f8aeb4",
+        "margin": 2.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 75,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                49,
+                75
+              ]
+            },
+            "macro": 0.44020710365537946,
+            "nll": 3.3952012062072754,
+            "brier": 0.2553738057613373
+          },
+          "new": {
+            "n": 160,
+            "exact": 31,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.25833333333333336,
+            "nll": 4.023903846740723,
+            "brier": 0.2341311275959015
+          },
+          "exact": 106,
+          "nll": 3.663447618484497,
+          "score": 0.31503167006220334
+        },
+        "switched": 0,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        }
+      },
+      {
+        "index": 6,
+        "strength": 0.5,
+        "body": "601bcba2d5cefd25c4adc2d4b09c0b4477796e2a197ff5f4dcd7fa9025ed9694",
+        "margin": 0.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                10,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                46,
+                75
+              ]
+            },
+            "macro": 0.4298767733250492,
+            "nll": 3.2634594440460205,
+            "brier": 0.24085554480552673
+          },
+          "new": {
+            "n": 160,
+            "exact": 29,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                11,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.2416666666666667,
+            "nll": 3.911856174468994,
+            "brier": 0.22087296843528748
+          },
+          "exact": 102,
+          "nll": 3.540109157562256,
+          "score": 0.30365106038275647
+        },
+        "switched": 27,
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": false,
+          "supported": true,
+          "pending": false,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 7,
+        "strength": 0.5,
+        "body": "601bcba2d5cefd25c4adc2d4b09c0b4477796e2a197ff5f4dcd7fa9025ed9694",
+        "margin": 1.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 74,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                48,
+                75
+              ]
+            },
+            "macro": 0.4357626592109351,
+            "nll": 3.360140562057495,
+            "brier": 0.24999141693115234
+          },
+          "new": {
+            "n": 160,
+            "exact": 31,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.25833333333333336,
+            "nll": 3.92402982711792,
+            "brier": 0.22947891056537628
+          },
+          "exact": 105,
+          "nll": 3.6007332801818848,
+          "score": 0.31228438324049795
+        },
+        "switched": 1,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        }
+      },
+      {
+        "index": 8,
+        "strength": 0.5,
+        "body": "601bcba2d5cefd25c4adc2d4b09c0b4477796e2a197ff5f4dcd7fa9025ed9694",
+        "margin": 2.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 74,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                48,
+                75
+              ]
+            },
+            "macro": 0.4357626592109351,
+            "nll": 3.3616526126861572,
+            "brier": 0.24988026916980743
+          },
+          "new": {
+            "n": 160,
+            "exact": 31,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.25833333333333336,
+            "nll": 3.92402982711792,
+            "brier": 0.22947891056537628
+          },
+          "exact": 105,
+          "nll": 3.601600170135498,
+          "score": 0.31228438324049795
+        },
+        "switched": 0,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        }
+      },
+      {
+        "index": 9,
+        "strength": 1.0,
+        "body": "88c031db03055ad044a2202c973348fb1662ea976efa5acb80dde732663fc4d0",
+        "margin": 0.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                10,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                46,
+                75
+              ]
+            },
+            "macro": 0.4298767733250492,
+            "nll": 3.2047550678253174,
+            "brier": 0.23600783944129944
+          },
+          "new": {
+            "n": 160,
+            "exact": 32,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                11,
+                40
+              ],
+              "pending": [
+                21,
+                40
+              ]
+            },
+            "macro": 0.26666666666666666,
+            "nll": 3.743757724761963,
+            "brier": 0.21913322806358337
+          },
+          "exact": 105,
+          "nll": 3.43472957611084,
+          "score": 0.3120260603827565
+        },
+        "switched": 27,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        }
+      },
+      {
+        "index": 10,
+        "strength": 1.0,
+        "body": "88c031db03055ad044a2202c973348fb1662ea976efa5acb80dde732663fc4d0",
+        "margin": 1.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 75,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                49,
+                75
+              ]
+            },
+            "macro": 0.44020710365537946,
+            "nll": 3.2652692794799805,
+            "brier": 0.24584795534610748
+          },
+          "new": {
+            "n": 160,
+            "exact": 33,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                12,
+                40
+              ],
+              "pending": [
+                21,
+                40
+              ]
+            },
+            "macro": 0.27499999999999997,
+            "nll": 3.752501964569092,
+            "brier": 0.2244233638048172
+          },
+          "exact": 108,
+          "nll": 3.4731550216674805,
+          "score": 0.32061500339553667
+        },
+        "switched": 2,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        }
+      },
+      {
+        "index": 11,
+        "strength": 1.0,
+        "body": "88c031db03055ad044a2202c973348fb1662ea976efa5acb80dde732663fc4d0",
+        "margin": 2.0,
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 75,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                49,
+                75
+              ]
+            },
+            "macro": 0.44020710365537946,
+            "nll": 3.2810192108154297,
+            "brier": 0.2450527399778366
+          },
+          "new": {
+            "n": 160,
+            "exact": 33,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                12,
+                40
+              ],
+              "pending": [
+                21,
+                40
+              ]
+            },
+            "macro": 0.27499999999999997,
+            "nll": 3.752501964569092,
+            "brier": 0.2244233638048172
+          },
+          "exact": 108,
+          "nll": 3.482184886932373,
+          "score": 0.32061500339553667
+        },
+        "switched": 0,
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        }
+      }
+    ],
+    "chosen": null,
+    "heads": [
+      "e35c44ed618464c32ba9301b5b93a5932dfb561b824aa12992ebdd555a05f11a",
+      "7dba0d164dbc0d74b27646deef1d9b1de681750b1787610fe48943831fceb586",
+      "f5289d5e2f52c8894befd3a7c6df224cf22f27a7c8243f3e5ba50415876bbbaa"
+    ],
+    "order": "447673ee1789f367d7918d794de962ddba00a8b43d912835cca21fa52569015e",
+    "trained": "ad72d46dcf6010afbc8f573ddfcef9910ec92ee5ffa83ef46aeb66ee32414142",
+    "limit": 768,
+    "calibration": null
+  }
+}

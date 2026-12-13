@@ -1,0 +1,681 @@
+{
+  "valeya": {
+    "control": {
+      "old": {
+        "n": 215,
+        "exact": 133,
+        "groups": {
+          "supported": [
+            41,
+            111
+          ],
+          "none": [
+            26,
+            29
+          ],
+          "pending": [
+            66,
+            75
+          ]
+        },
+        "macro": 0.7153070311691002,
+        "nll": 1.6328879594802856,
+        "brier": 0.24304211139678955
+      },
+      "new": {
+        "n": 160,
+        "exact": 54,
+        "groups": {
+          "supported": [
+            5,
+            80
+          ],
+          "none": [
+            25,
+            40
+          ],
+          "pending": [
+            24,
+            40
+          ]
+        },
+        "macro": 0.4291666666666667,
+        "nll": 5.572894096374512,
+        "brier": 0.4242628216743469
+      },
+      "exact": 187,
+      "nll": 3.313957691192627,
+      "score": 0.5393036238323327
+    },
+    "order": "447673ee1789f367d7918d794de962ddba00a8b43d912835cca21fa52569015e",
+    "trained": "08acc2e280478e6b8603b93970844bfccef786eb27f44ded9a9ac303dd4312a4",
+    "heads": [
+      "ae13f67dc9ba2bb6a9de772ee165c9c7240d0007ef41b25f48223a494b836651",
+      "afeff945245ad6a4af4e5d19978bd987377650afeb4ef7e0aca9fb3c24bdeef5",
+      "e628c95ca9a5a6fef37e595b0e642d61a4bf64bf1322a172a55fc5b513e4b055"
+    ],
+    "parent": "b37a8f4f5151c0dcd0461915a079a8e4e04da9e94560cd3c972100730a4ceb65",
+    "body": "b37a8f4f5151c0dcd0461915a079a8e4e04da9e94560cd3c972100730a4ceb65",
+    "limit": 320,
+    "trials": [
+      {
+        "rule": "keep_ask",
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        },
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 136,
+            "groups": {
+              "supported": [
+                44,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.7243160401781091,
+            "nll": 1.5817230939865112,
+            "brier": 0.23812706768512726
+          },
+          "new": {
+            "n": 160,
+            "exact": 54,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                25,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4291666666666667,
+            "nll": 5.4198713302612305,
+            "brier": 0.4172433912754059
+          },
+          "exact": 190,
+          "nll": 3.2193334102630615,
+          "score": 0.5466373761893408
+        },
+        "changes": 10
+      },
+      {
+        "rule": "keep_both",
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        },
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 135,
+            "groups": {
+              "supported": [
+                43,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.7213130371751061,
+            "nll": 1.6137546300888062,
+            "brier": 0.2403721660375595
+          },
+          "new": {
+            "n": 160,
+            "exact": 54,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                25,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4291666666666667,
+            "nll": 5.543780326843262,
+            "brier": 0.4239891469478607
+          },
+          "exact": 189,
+          "nll": 3.2905657291412354,
+          "score": 0.5441927920703381
+        },
+        "changes": 7
+      },
+      {
+        "rule": "joint_abstention",
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        },
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 135,
+            "groups": {
+              "supported": [
+                45,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                64,
+                75
+              ]
+            },
+            "macro": 0.7184301542922232,
+            "nll": 1.5974676609039307,
+            "brier": 0.23976387083530426
+          },
+          "new": {
+            "n": 160,
+            "exact": 54,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                25,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4291666666666667,
+            "nll": 5.467154502868652,
+            "brier": 0.4223824441432953
+          },
+          "exact": 189,
+          "nll": 3.2485344409942627,
+          "score": 0.5435873866649328
+        },
+        "changes": 12
+      },
+      {
+        "rule": "keep_ask_joint_empty",
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": true
+        },
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 136,
+            "groups": {
+              "supported": [
+                44,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.7243160401781091,
+            "nll": 1.5817230939865112,
+            "brier": 0.23812706768512726
+          },
+          "new": {
+            "n": 160,
+            "exact": 54,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                25,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4291666666666667,
+            "nll": 5.467154502868652,
+            "brier": 0.4223824441432953
+          },
+          "exact": 190,
+          "nll": 3.2395079135894775,
+          "score": 0.5466373761893408
+        },
+        "changes": 9
+      }
+    ],
+    "chosen": "keep_ask",
+    "calibration": {
+      "raw": {
+        "n": 375,
+        "correct": 190,
+        "brier": 0.3145500421524048,
+        "ece": 0.2509951889514923,
+        "nll": 3.2193334102630615,
+        "mean": 0.7471044063568115
+      },
+      "crossfit": {
+        "n": 375,
+        "correct": 190,
+        "brier": 0.2695278227329254,
+        "ece": 0.18289992213249207,
+        "nll": 1.991118311882019,
+        "mean": 0.36868172883987427
+      },
+      "temperatures": [
+        3.4,
+        3.45,
+        2.9,
+        3.45,
+        3.25
+      ],
+      "temperature": 3.25
+    }
+  },
+  "bilge": {
+    "control": {
+      "old": {
+        "n": 215,
+        "exact": 73,
+        "groups": {
+          "supported": [
+            9,
+            111
+          ],
+          "none": [
+            17,
+            29
+          ],
+          "pending": [
+            47,
+            75
+          ]
+        },
+        "macro": 0.4313182147664906,
+        "nll": 3.4489314556121826,
+        "brier": 0.2572709321975708
+      },
+      "new": {
+        "n": 160,
+        "exact": 31,
+        "groups": {
+          "supported": [
+            0,
+            80
+          ],
+          "none": [
+            13,
+            40
+          ],
+          "pending": [
+            18,
+            40
+          ]
+        },
+        "macro": 0.25833333333333336,
+        "nll": 4.110781669616699,
+        "brier": 0.23868441581726074
+      },
+      "exact": 104,
+      "nll": 3.73132061958313,
+      "score": 0.30953709641879246
+    },
+    "order": "447673ee1789f367d7918d794de962ddba00a8b43d912835cca21fa52569015e",
+    "trained": "ad72d46dcf6010afbc8f573ddfcef9910ec92ee5ffa83ef46aeb66ee32414142",
+    "heads": [
+      "e35c44ed618464c32ba9301b5b93a5932dfb561b824aa12992ebdd555a05f11a",
+      "7dba0d164dbc0d74b27646deef1d9b1de681750b1787610fe48943831fceb586",
+      "f5289d5e2f52c8894befd3a7c6df224cf22f27a7c8243f3e5ba50415876bbbaa"
+    ],
+    "parent": "bada29e7c337ba9d3b86941725a8927ffffe22ed7e5b037c656fdf309c19043d",
+    "body": "bada29e7c337ba9d3b86941725a8927ffffe22ed7e5b037c656fdf309c19043d",
+    "limit": 768,
+    "trials": [
+      {
+        "rule": "keep_ask",
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": false,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        },
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.364123582839966,
+            "brier": 0.2507935166358948
+          },
+          "new": {
+            "n": 160,
+            "exact": 29,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                11,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.2416666666666667,
+            "nll": 4.098812580108643,
+            "brier": 0.23197904229164124
+          },
+          "exact": 102,
+          "nll": 3.677590847015381,
+          "score": 0.3039537630854592
+        },
+        "changes": 16
+      },
+      {
+        "rule": "keep_both",
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        },
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.4431216716766357,
+            "brier": 0.25689950585365295
+          },
+          "new": {
+            "n": 160,
+            "exact": 31,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.25833333333333336,
+            "nll": 4.11216402053833,
+            "brier": 0.23821678757667542
+          },
+          "exact": 104,
+          "nll": 3.7285797595977783,
+          "score": 0.30953709641879246
+        },
+        "changes": 5
+      },
+      {
+        "rule": "joint_abstention",
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        },
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.420940399169922,
+            "brier": 0.2574792206287384
+          },
+          "new": {
+            "n": 160,
+            "exact": 31,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.25833333333333336,
+            "nll": 4.11216402053833,
+            "brier": 0.23821678757667542
+          },
+          "exact": 104,
+          "nll": 3.715862512588501,
+          "score": 0.30953709641879246
+        },
+        "changes": 6
+      },
+      {
+        "rule": "keep_ask_joint_empty",
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true,
+          "set_gain": false
+        },
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.4431216716766357,
+            "brier": 0.25689950585365295
+          },
+          "new": {
+            "n": 160,
+            "exact": 31,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                18,
+                40
+              ]
+            },
+            "macro": 0.25833333333333336,
+            "nll": 4.11216402053833,
+            "brier": 0.23821678757667542
+          },
+          "exact": 104,
+          "nll": 3.7285797595977783,
+          "score": 0.30953709641879246
+        },
+        "changes": 5
+      }
+    ],
+    "chosen": null,
+    "calibration": null
+  }
+}

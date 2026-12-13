@@ -1,0 +1,1320 @@
+{
+  "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+  "fit": "5369c462bbd8c93815b058158270826dce36aad91b9c643d22fa96bddba80e08",
+  "grouping": "language and subject",
+  "device": "M4 Max MPS",
+  "torch": "2.14.0",
+  "api_calls": 0,
+  "models": {
+    "V292": {
+      "n": 160,
+      "correct": 39,
+      "macro_lang": 0.24375,
+      "brier": 0.28637495234237104,
+      "p50_p95_ms": [
+        5.372209,
+        5.9888098
+      ],
+      "timed": 480,
+      "by": {
+        "locale": {
+          "tr": [
+            2,
+            8
+          ],
+          "en": [
+            3,
+            8
+          ],
+          "es": [
+            3,
+            8
+          ],
+          "fr": [
+            2,
+            8
+          ],
+          "de": [
+            3,
+            8
+          ],
+          "ja": [
+            2,
+            8
+          ],
+          "ar": [
+            3,
+            8
+          ],
+          "id": [
+            2,
+            8
+          ],
+          "pt": [
+            3,
+            8
+          ],
+          "nl": [
+            2,
+            8
+          ],
+          "zh": [
+            2,
+            8
+          ],
+          "it": [
+            1,
+            8
+          ],
+          "ru": [
+            2,
+            8
+          ],
+          "ko": [
+            1,
+            8
+          ],
+          "hi": [
+            3,
+            8
+          ],
+          "bn": [
+            1,
+            8
+          ],
+          "ur": [
+            2,
+            8
+          ],
+          "vi": [
+            1,
+            8
+          ],
+          "sw": [
+            1,
+            8
+          ],
+          "pl": [
+            0,
+            8
+          ]
+        },
+        "subject": {
+          "constraints": [
+            4,
+            16
+          ],
+          "computer-use": [
+            4,
+            16
+          ],
+          "documents": [
+            3,
+            16
+          ],
+          "math": [
+            5,
+            16
+          ],
+          "classification": [
+            3,
+            16
+          ],
+          "general-knowledge": [
+            5,
+            16
+          ],
+          "model-routing": [
+            4,
+            16
+          ],
+          "software": [
+            3,
+            16
+          ],
+          "logic": [
+            6,
+            16
+          ],
+          "tools": [
+            2,
+            16
+          ]
+        },
+        "outcome": {
+          "selected": [
+            1,
+            40
+          ],
+          "constraint_conflict": [
+            0,
+            40
+          ],
+          "needs_clarification": [
+            20,
+            40
+          ],
+          "none_of_the_above": [
+            18,
+            40
+          ]
+        },
+        "count": {
+          "4": [
+            0,
+            40
+          ],
+          "3": [
+            1,
+            40
+          ],
+          "pending": [
+            20,
+            40
+          ],
+          "0": [
+            18,
+            40
+          ]
+        }
+      },
+      "confusion": {
+        "selected": {
+          "none_of_the_above": 18,
+          "selected": 12,
+          "needs_clarification": 10
+        },
+        "constraint_conflict": {
+          "needs_clarification": 5,
+          "selected": 6,
+          "constraint_conflict": 4,
+          "none_of_the_above": 25
+        },
+        "needs_clarification": {
+          "needs_clarification": 20,
+          "none_of_the_above": 15,
+          "selected": 5
+        },
+        "none_of_the_above": {
+          "needs_clarification": 9,
+          "none_of_the_above": 18,
+          "selected": 13
+        }
+      },
+      "batch_disagreement": 0,
+      "checkpoint": "fa1e3b5cfdd237c1a79a236a03fbec995635ef82ea291b7f8bfc4b7dfc95849b",
+      "paired": {
+        "v339": {
+          "gained": 10,
+          "lost": 17,
+          "net": -7,
+          "ci95_pp": [
+            -10.625,
+            1.25
+          ]
+        }
+      }
+    },
+    "v339": {
+      "n": 160,
+      "correct": 46,
+      "macro_lang": 0.2875,
+      "brier": 0.19642626847721265,
+      "p50_p95_ms": [
+        5.9512085,
+        7.1042850999999985
+      ],
+      "timed": 480,
+      "by": {
+        "locale": {
+          "tr": [
+            3,
+            8
+          ],
+          "en": [
+            2,
+            8
+          ],
+          "es": [
+            2,
+            8
+          ],
+          "fr": [
+            1,
+            8
+          ],
+          "de": [
+            4,
+            8
+          ],
+          "ja": [
+            1,
+            8
+          ],
+          "ar": [
+            4,
+            8
+          ],
+          "id": [
+            3,
+            8
+          ],
+          "pt": [
+            2,
+            8
+          ],
+          "nl": [
+            3,
+            8
+          ],
+          "zh": [
+            3,
+            8
+          ],
+          "it": [
+            2,
+            8
+          ],
+          "ru": [
+            2,
+            8
+          ],
+          "ko": [
+            2,
+            8
+          ],
+          "hi": [
+            1,
+            8
+          ],
+          "bn": [
+            2,
+            8
+          ],
+          "ur": [
+            3,
+            8
+          ],
+          "vi": [
+            2,
+            8
+          ],
+          "sw": [
+            1,
+            8
+          ],
+          "pl": [
+            3,
+            8
+          ]
+        },
+        "subject": {
+          "constraints": [
+            8,
+            16
+          ],
+          "computer-use": [
+            4,
+            16
+          ],
+          "documents": [
+            4,
+            16
+          ],
+          "math": [
+            4,
+            16
+          ],
+          "classification": [
+            5,
+            16
+          ],
+          "general-knowledge": [
+            4,
+            16
+          ],
+          "model-routing": [
+            2,
+            16
+          ],
+          "software": [
+            4,
+            16
+          ],
+          "logic": [
+            6,
+            16
+          ],
+          "tools": [
+            5,
+            16
+          ]
+        },
+        "outcome": {
+          "selected": [
+            0,
+            40
+          ],
+          "constraint_conflict": [
+            2,
+            40
+          ],
+          "needs_clarification": [
+            18,
+            40
+          ],
+          "none_of_the_above": [
+            26,
+            40
+          ]
+        },
+        "count": {
+          "4": [
+            0,
+            40
+          ],
+          "3": [
+            2,
+            40
+          ],
+          "pending": [
+            18,
+            40
+          ],
+          "0": [
+            26,
+            40
+          ]
+        }
+      },
+      "confusion": {
+        "selected": {
+          "none_of_the_above": 30,
+          "needs_clarification": 5,
+          "selected": 5
+        },
+        "constraint_conflict": {
+          "constraint_conflict": 5,
+          "none_of_the_above": 26,
+          "selected": 3,
+          "needs_clarification": 6
+        },
+        "needs_clarification": {
+          "needs_clarification": 18,
+          "none_of_the_above": 14,
+          "selected": 8
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 26,
+          "selected": 8,
+          "needs_clarification": 6
+        }
+      },
+      "batch_disagreement": 0,
+      "checkpoint": "b88e3a1cedcd01fac25b3226cbdab89dfffe9cf4e75ea8ca20c2e30f20230d0b",
+      "paired": {
+        "V292": {
+          "gained": 17,
+          "lost": 10,
+          "net": 7,
+          "ci95_pp": [
+            -1.25,
+            10.625
+          ]
+        }
+      }
+    },
+    "valeya_parent": {
+      "n": 160,
+      "correct": 42,
+      "macro_lang": 0.2625,
+      "brier": 0.4407702302677987,
+      "p50_p95_ms": [
+        5.750083500000001,
+        6.396479149999999
+      ],
+      "timed": 480,
+      "by": {
+        "locale": {
+          "tr": [
+            3,
+            8
+          ],
+          "en": [
+            2,
+            8
+          ],
+          "es": [
+            2,
+            8
+          ],
+          "fr": [
+            1,
+            8
+          ],
+          "de": [
+            3,
+            8
+          ],
+          "ja": [
+            1,
+            8
+          ],
+          "ar": [
+            4,
+            8
+          ],
+          "id": [
+            3,
+            8
+          ],
+          "pt": [
+            2,
+            8
+          ],
+          "nl": [
+            3,
+            8
+          ],
+          "zh": [
+            2,
+            8
+          ],
+          "it": [
+            1,
+            8
+          ],
+          "ru": [
+            2,
+            8
+          ],
+          "ko": [
+            2,
+            8
+          ],
+          "hi": [
+            1,
+            8
+          ],
+          "bn": [
+            2,
+            8
+          ],
+          "ur": [
+            3,
+            8
+          ],
+          "vi": [
+            2,
+            8
+          ],
+          "sw": [
+            1,
+            8
+          ],
+          "pl": [
+            2,
+            8
+          ]
+        },
+        "subject": {
+          "constraints": [
+            7,
+            16
+          ],
+          "computer-use": [
+            4,
+            16
+          ],
+          "documents": [
+            3,
+            16
+          ],
+          "math": [
+            4,
+            16
+          ],
+          "classification": [
+            5,
+            16
+          ],
+          "general-knowledge": [
+            4,
+            16
+          ],
+          "model-routing": [
+            2,
+            16
+          ],
+          "software": [
+            4,
+            16
+          ],
+          "logic": [
+            6,
+            16
+          ],
+          "tools": [
+            3,
+            16
+          ]
+        },
+        "outcome": {
+          "selected": [
+            1,
+            40
+          ],
+          "constraint_conflict": [
+            0,
+            40
+          ],
+          "needs_clarification": [
+            17,
+            40
+          ],
+          "none_of_the_above": [
+            24,
+            40
+          ]
+        },
+        "count": {
+          "4": [
+            1,
+            40
+          ],
+          "3": [
+            0,
+            40
+          ],
+          "pending": [
+            17,
+            40
+          ],
+          "0": [
+            24,
+            40
+          ]
+        }
+      },
+      "confusion": {
+        "selected": {
+          "none_of_the_above": 28,
+          "needs_clarification": 5,
+          "selected": 7
+        },
+        "constraint_conflict": {
+          "constraint_conflict": 2,
+          "none_of_the_above": 22,
+          "selected": 10,
+          "needs_clarification": 6
+        },
+        "needs_clarification": {
+          "needs_clarification": 17,
+          "none_of_the_above": 12,
+          "selected": 11
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 24,
+          "selected": 10,
+          "needs_clarification": 6
+        }
+      },
+      "batch_disagreement": 0,
+      "checkpoint": "28d72d9c46661115a376f6e74e2b42f039ac6692636e765181ee088bd3c5ac66",
+      "paired": {
+        "V292": {
+          "gained": 13,
+          "lost": 10,
+          "net": 3,
+          "ci95_pp": [
+            -3.125,
+            6.875000000000001
+          ]
+        },
+        "v339": {
+          "gained": 1,
+          "lost": 5,
+          "net": -4,
+          "ci95_pp": [
+            -5.0,
+            -0.625
+          ]
+        }
+      }
+    },
+    "bilge_parent": {
+      "n": 160,
+      "correct": 37,
+      "macro_lang": 0.23125,
+      "brier": 0.26456296215264563,
+      "p50_p95_ms": [
+        49.574791499999996,
+        99.76503989999999
+      ],
+      "timed": 480,
+      "by": {
+        "locale": {
+          "tr": [
+            3,
+            8
+          ],
+          "en": [
+            2,
+            8
+          ],
+          "es": [
+            2,
+            8
+          ],
+          "fr": [
+            4,
+            8
+          ],
+          "de": [
+            2,
+            8
+          ],
+          "ja": [
+            2,
+            8
+          ],
+          "ar": [
+            2,
+            8
+          ],
+          "id": [
+            3,
+            8
+          ],
+          "pt": [
+            2,
+            8
+          ],
+          "nl": [
+            3,
+            8
+          ],
+          "zh": [
+            2,
+            8
+          ],
+          "it": [
+            1,
+            8
+          ],
+          "ru": [
+            2,
+            8
+          ],
+          "ko": [
+            0,
+            8
+          ],
+          "hi": [
+            1,
+            8
+          ],
+          "bn": [
+            1,
+            8
+          ],
+          "ur": [
+            0,
+            8
+          ],
+          "vi": [
+            2,
+            8
+          ],
+          "sw": [
+            1,
+            8
+          ],
+          "pl": [
+            2,
+            8
+          ]
+        },
+        "subject": {
+          "constraints": [
+            3,
+            16
+          ],
+          "computer-use": [
+            3,
+            16
+          ],
+          "documents": [
+            3,
+            16
+          ],
+          "math": [
+            4,
+            16
+          ],
+          "classification": [
+            4,
+            16
+          ],
+          "general-knowledge": [
+            5,
+            16
+          ],
+          "model-routing": [
+            4,
+            16
+          ],
+          "software": [
+            3,
+            16
+          ],
+          "logic": [
+            5,
+            16
+          ],
+          "tools": [
+            3,
+            16
+          ]
+        },
+        "outcome": {
+          "selected": [
+            0,
+            40
+          ],
+          "constraint_conflict": [
+            0,
+            40
+          ],
+          "needs_clarification": [
+            12,
+            40
+          ],
+          "none_of_the_above": [
+            25,
+            40
+          ]
+        },
+        "count": {
+          "4": [
+            0,
+            40
+          ],
+          "3": [
+            0,
+            40
+          ],
+          "pending": [
+            12,
+            40
+          ],
+          "0": [
+            25,
+            40
+          ]
+        }
+      },
+      "confusion": {
+        "selected": {
+          "none_of_the_above": 19,
+          "selected": 5,
+          "needs_clarification": 16
+        },
+        "constraint_conflict": {
+          "needs_clarification": 14,
+          "none_of_the_above": 25,
+          "selected": 1
+        },
+        "needs_clarification": {
+          "needs_clarification": 12,
+          "none_of_the_above": 25,
+          "selected": 3
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 25,
+          "needs_clarification": 11,
+          "selected": 4
+        }
+      },
+      "batch_disagreement": 0,
+      "checkpoint": "8f8061f743b61c623cb8467d11a5d47877e17e90c619d254c61c92af51277699",
+      "paired": {
+        "V292": {
+          "gained": 14,
+          "lost": 16,
+          "net": -2,
+          "ci95_pp": [
+            -7.5,
+            5.0
+          ]
+        },
+        "v339": {
+          "gained": 10,
+          "lost": 19,
+          "net": -9,
+          "ci95_pp": [
+            -11.875,
+            0.625
+          ]
+        }
+      }
+    },
+    "valeya": {
+      "n": 160,
+      "correct": 66,
+      "macro_lang": 0.4125,
+      "brier": 0.21660454854872802,
+      "p50_p95_ms": [
+        5.7628330000000005,
+        6.501139549999998
+      ],
+      "timed": 480,
+      "by": {
+        "locale": {
+          "tr": [
+            5,
+            8
+          ],
+          "en": [
+            4,
+            8
+          ],
+          "es": [
+            4,
+            8
+          ],
+          "fr": [
+            2,
+            8
+          ],
+          "de": [
+            4,
+            8
+          ],
+          "ja": [
+            2,
+            8
+          ],
+          "ar": [
+            4,
+            8
+          ],
+          "id": [
+            5,
+            8
+          ],
+          "pt": [
+            2,
+            8
+          ],
+          "nl": [
+            3,
+            8
+          ],
+          "zh": [
+            3,
+            8
+          ],
+          "it": [
+            5,
+            8
+          ],
+          "ru": [
+            4,
+            8
+          ],
+          "ko": [
+            2,
+            8
+          ],
+          "hi": [
+            4,
+            8
+          ],
+          "bn": [
+            1,
+            8
+          ],
+          "ur": [
+            5,
+            8
+          ],
+          "vi": [
+            2,
+            8
+          ],
+          "sw": [
+            2,
+            8
+          ],
+          "pl": [
+            3,
+            8
+          ]
+        },
+        "subject": {
+          "constraints": [
+            10,
+            16
+          ],
+          "computer-use": [
+            9,
+            16
+          ],
+          "documents": [
+            4,
+            16
+          ],
+          "math": [
+            6,
+            16
+          ],
+          "classification": [
+            8,
+            16
+          ],
+          "general-knowledge": [
+            7,
+            16
+          ],
+          "model-routing": [
+            3,
+            16
+          ],
+          "software": [
+            5,
+            16
+          ],
+          "logic": [
+            9,
+            16
+          ],
+          "tools": [
+            5,
+            16
+          ]
+        },
+        "outcome": {
+          "selected": [
+            6,
+            40
+          ],
+          "constraint_conflict": [
+            8,
+            40
+          ],
+          "needs_clarification": [
+            24,
+            40
+          ],
+          "none_of_the_above": [
+            28,
+            40
+          ]
+        },
+        "count": {
+          "4": [
+            10,
+            40
+          ],
+          "3": [
+            4,
+            40
+          ],
+          "pending": [
+            24,
+            40
+          ],
+          "0": [
+            28,
+            40
+          ]
+        }
+      },
+      "confusion": {
+        "selected": {
+          "selected": 9,
+          "none_of_the_above": 26,
+          "needs_clarification": 3,
+          "constraint_conflict": 2
+        },
+        "constraint_conflict": {
+          "constraint_conflict": 13,
+          "none_of_the_above": 23,
+          "needs_clarification": 3,
+          "selected": 1
+        },
+        "needs_clarification": {
+          "needs_clarification": 24,
+          "selected": 5,
+          "none_of_the_above": 10,
+          "constraint_conflict": 1
+        },
+        "none_of_the_above": {
+          "needs_clarification": 4,
+          "constraint_conflict": 1,
+          "none_of_the_above": 28,
+          "selected": 7
+        }
+      },
+      "batch_disagreement": 0,
+      "checkpoint": "814658776fcb87438aaf40557e4a7f92667bb5537cb528c0f3a67cdf2053e01a",
+      "paired": {
+        "V292": {
+          "gained": 35,
+          "lost": 8,
+          "net": 27,
+          "ci95_pp": [
+            10.625,
+            23.125
+          ]
+        },
+        "v339": {
+          "gained": 27,
+          "lost": 7,
+          "net": 20,
+          "ci95_pp": [
+            6.875000000000001,
+            18.125
+          ]
+        },
+        "valeya_parent": {
+          "gained": 30,
+          "lost": 6,
+          "net": 24,
+          "ci95_pp": [
+            9.375,
+            20.625
+          ]
+        }
+      }
+    },
+    "bilge": {
+      "n": 160,
+      "correct": 44,
+      "macro_lang": 0.275,
+      "brier": 0.20529226965162772,
+      "p50_p95_ms": [
+        49.571333499999994,
+        100.37431394999997
+      ],
+      "timed": 480,
+      "by": {
+        "locale": {
+          "tr": [
+            3,
+            8
+          ],
+          "en": [
+            2,
+            8
+          ],
+          "es": [
+            2,
+            8
+          ],
+          "fr": [
+            2,
+            8
+          ],
+          "de": [
+            3,
+            8
+          ],
+          "ja": [
+            3,
+            8
+          ],
+          "ar": [
+            2,
+            8
+          ],
+          "id": [
+            3,
+            8
+          ],
+          "pt": [
+            2,
+            8
+          ],
+          "nl": [
+            2,
+            8
+          ],
+          "zh": [
+            1,
+            8
+          ],
+          "it": [
+            3,
+            8
+          ],
+          "ru": [
+            2,
+            8
+          ],
+          "ko": [
+            2,
+            8
+          ],
+          "hi": [
+            2,
+            8
+          ],
+          "bn": [
+            2,
+            8
+          ],
+          "ur": [
+            2,
+            8
+          ],
+          "vi": [
+            2,
+            8
+          ],
+          "sw": [
+            2,
+            8
+          ],
+          "pl": [
+            2,
+            8
+          ]
+        },
+        "subject": {
+          "constraints": [
+            5,
+            16
+          ],
+          "computer-use": [
+            5,
+            16
+          ],
+          "documents": [
+            6,
+            16
+          ],
+          "math": [
+            2,
+            16
+          ],
+          "classification": [
+            4,
+            16
+          ],
+          "general-knowledge": [
+            5,
+            16
+          ],
+          "model-routing": [
+            4,
+            16
+          ],
+          "software": [
+            4,
+            16
+          ],
+          "logic": [
+            4,
+            16
+          ],
+          "tools": [
+            5,
+            16
+          ]
+        },
+        "outcome": {
+          "selected": [
+            1,
+            40
+          ],
+          "constraint_conflict": [
+            4,
+            40
+          ],
+          "needs_clarification": [
+            2,
+            40
+          ],
+          "none_of_the_above": [
+            37,
+            40
+          ]
+        },
+        "count": {
+          "4": [
+            4,
+            40
+          ],
+          "3": [
+            1,
+            40
+          ],
+          "pending": [
+            2,
+            40
+          ],
+          "0": [
+            37,
+            40
+          ]
+        }
+      },
+      "confusion": {
+        "selected": {
+          "selected": 4,
+          "none_of_the_above": 33,
+          "needs_clarification": 2,
+          "constraint_conflict": 1
+        },
+        "constraint_conflict": {
+          "none_of_the_above": 35,
+          "constraint_conflict": 4,
+          "needs_clarification": 1
+        },
+        "needs_clarification": {
+          "none_of_the_above": 37,
+          "needs_clarification": 2,
+          "selected": 1
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 37,
+          "needs_clarification": 1,
+          "selected": 2
+        }
+      },
+      "batch_disagreement": 1,
+      "checkpoint": "da4fa6235f214f8961964daabd7404d3a88cade3c3987aceac05ef4b7153e2a0",
+      "paired": {
+        "V292": {
+          "gained": 27,
+          "lost": 22,
+          "net": 5,
+          "ci95_pp": [
+            -3.75,
+            10.0
+          ]
+        },
+        "v339": {
+          "gained": 20,
+          "lost": 22,
+          "net": -2,
+          "ci95_pp": [
+            -6.875000000000001,
+            5.0
+          ]
+        },
+        "bilge_parent": {
+          "gained": 18,
+          "lost": 11,
+          "net": 7,
+          "ci95_pp": [
+            -1.25,
+            10.0
+          ]
+        }
+      }
+    }
+  }
+}

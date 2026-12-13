@@ -1,0 +1,130 @@
+{
+  "raw": 1003,
+  "unusable_batches": 3,
+  "agreed": 917,
+  "disagreement": 31,
+  "invalid": 21,
+  "authored": 969,
+  "reviewed": 969,
+  "usage": {
+    "sol": {
+      "reported": 150,
+      "input": 578651,
+      "output": 227227,
+      "cached": 338230,
+      "hits": 149,
+      "usd": 2.78807
+    },
+    "astra": {
+      "reported": 103,
+      "input": 364538,
+      "output": 77879,
+      "cached": 202674,
+      "hits": 102,
+      "usd": 4.4951156
+    }
+  },
+  "estimate_usd": 7.283186,
+  "accepted": 800,
+  "sha256": "d5ac606464d10e0122e2e8213b9e48eecb449e9070bf188d05841e09dc347540",
+  "inventory": {
+    "benchmark_fixtures": {
+      "file_count": 315,
+      "requests": 10347,
+      "decisions": 15246,
+      "unique_requests": 9990,
+      "unique_decisions": 14518
+    },
+    "synthetic_candidate_training": {
+      "file_count": 13,
+      "requests": 11742,
+      "decisions": 11750,
+      "unique_requests": 11742,
+      "unique_decisions": 11750
+    },
+    "historical_api_staging": {
+      "file_count": 3,
+      "requests": 90,
+      "decisions": 90,
+      "unique_requests": 90,
+      "unique_decisions": 90
+    }
+  },
+  "exact_overlap": 0,
+  "history": 27381,
+  "center": 0.7980302572250366,
+  "maximum": {
+    "lexical_history": 0.5841643810272217,
+    "semantic_history": 0.8542674779891968,
+    "semantic_unrelated": 0.8469676971435547,
+    "centered_history": 0.5399611592292786,
+    "centered_unrelated": 0.5392337441444397,
+    "lexical_unrelated": 0.43510857224464417,
+    "masked_unrelated": 0.5857161283493042,
+    "masked_history": 0.5988896489143372
+  },
+  "rejections": {
+    "semantic": 90,
+    "template": 21,
+    "lexical": 5,
+    "cardinality or proof": 1
+  },
+  "languages": {
+    "tr": 40,
+    "en": 40,
+    "es": 40,
+    "fr": 40,
+    "de": 40,
+    "ja": 40,
+    "ar": 40,
+    "id": 40,
+    "pt": 40,
+    "nl": 40,
+    "zh": 40,
+    "it": 40,
+    "ru": 40,
+    "ko": 40,
+    "hi": 40,
+    "bn": 40,
+    "ur": 40,
+    "vi": 40,
+    "sw": 40,
+    "pl": 40
+  },
+  "categories": {
+    "documents": 80,
+    "constraints": 80,
+    "logic": 80,
+    "classification": 80,
+    "math": 80,
+    "software": 80,
+    "model-routing": 80,
+    "tools": 80,
+    "computer-use": 80,
+    "general-knowledge": 80
+  },
+  "statuses": {
+    "none_of_the_above": 200,
+    "selected": 200,
+    "needs_clarification": 200,
+    "constraint_conflict": 200
+  },
+  "distribution": {
+    "train": 640,
+    "dev": 160
+  },
+  "counts": {
+    "train": {
+      "0": 160,
+      "3": 160,
+      "clarify": 160,
+      "4": 160
+    },
+    "dev": {
+      "4": 40,
+      "3": 40,
+      "clarify": 40,
+      "0": 40
+    }
+  }
+}

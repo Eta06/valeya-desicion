@@ -1,0 +1,98 @@
+{
+  "prior": "2b311109ec3ecdd5027d729a2c64d3a5f351df7339ed702e04320aaf90bd2352",
+  "combined": "62cfe54a8f58bb5131ada5076db70a023d0c94dc1d8fce4527925ac7d8d7b345",
+  "diagnostic": "df24ca3f2eb6ae0f76dee933c76a50657bca79d6d66dd959f980f6e40e7da56c",
+  "training": 2545,
+  "added": 640,
+  "held_out": 160,
+  "development": 375,
+  "epochs": 8,
+  "steps_per_epoch": 80,
+  "live_rounds": 3,
+  "distribution": {
+    "train": {
+      "outcomes": {
+        "none_of_the_above": 160,
+        "selected": 160,
+        "needs_clarification": 160,
+        "constraint_conflict": 160
+      },
+      "languages": {
+        "tr": 32,
+        "en": 32,
+        "es": 32,
+        "fr": 32,
+        "de": 32,
+        "ja": 32,
+        "ar": 32,
+        "id": 32,
+        "pt": 32,
+        "nl": 32,
+        "zh": 32,
+        "it": 32,
+        "ru": 32,
+        "ko": 32,
+        "hi": 32,
+        "bn": 32,
+        "ur": 32,
+        "vi": 32,
+        "sw": 32,
+        "pl": 32
+      },
+      "topics": {
+        "documents": 64,
+        "logic": 64,
+        "classification": 64,
+        "math": 64,
+        "software": 64,
+        "model-routing": 64,
+        "tools": 64,
+        "general-knowledge": 64,
+        "constraints": 64,
+        "computer-use": 64
+      }
+    },
+    "held_out": {
+      "outcomes": {
+        "selected": 40,
+        "constraint_conflict": 40,
+        "needs_clarification": 40,
+        "none_of_the_above": 40
+      },
+      "languages": {
+        "tr": 8,
+        "en": 8,
+        "es": 8,
+        "fr": 8,
+        "de": 8,
+        "ja": 8,
+        "ar": 8,
+        "id": 8,
+        "pt": 8,
+        "nl": 8,
+        "zh": 8,
+        "it": 8,
+        "ru": 8,
+        "ko": 8,
+        "hi": 8,
+        "bn": 8,
+        "ur": 8,
+        "vi": 8,
+        "sw": 8,
+        "pl": 8
+      },
+      "topics": {
+        "constraints": 16,
+        "computer-use": 16,
+        "documents": 16,
+        "math": 16,
+        "classification": 16,
+        "general-knowledge": 16,
+        "model-routing": 16,
+        "software": 16,
+        "logic": 16,
+        "tools": 16
+      }
+    }
+  }
+}

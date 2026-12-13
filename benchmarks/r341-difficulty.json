@@ -1,0 +1,257 @@
+{
+  "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+  "anchors": [
+    "V292",
+    "v339",
+    "bilge_parent"
+  ],
+  "correct_for_band": {
+    "hard": [
+      0
+    ],
+    "partial": [
+      1,
+      2
+    ],
+    "easy": [
+      3
+    ]
+  },
+  "distribution": {
+    "hard": {
+      "selected": 39,
+      "total": 98,
+      "constraint_conflict": 38,
+      "needs_clarification": 13,
+      "none_of_the_above": 8
+    },
+    "easy": {
+      "needs_clarification": 7,
+      "total": 19,
+      "none_of_the_above": 12
+    },
+    "partial": {
+      "none_of_the_above": 20,
+      "total": 43,
+      "needs_clarification": 20,
+      "selected": 1,
+      "constraint_conflict": 2
+    }
+  },
+  "results": {
+    "V292": {
+      "hard": {
+        "correct": 0,
+        "count": 98
+      },
+      "easy": {
+        "correct": 19,
+        "count": 19
+      },
+      "partial": {
+        "correct": 20,
+        "count": 43
+      }
+    },
+    "v339": {
+      "hard": {
+        "correct": 0,
+        "count": 98
+      },
+      "easy": {
+        "correct": 19,
+        "count": 19
+      },
+      "partial": {
+        "correct": 27,
+        "count": 43
+      }
+    },
+    "valeya_parent": {
+      "hard": {
+        "correct": 1,
+        "count": 98
+      },
+      "easy": {
+        "correct": 19,
+        "count": 19
+      },
+      "partial": {
+        "correct": 22,
+        "count": 43
+      }
+    },
+    "bilge_parent": {
+      "hard": {
+        "correct": 0,
+        "count": 98
+      },
+      "easy": {
+        "correct": 19,
+        "count": 19
+      },
+      "partial": {
+        "correct": 18,
+        "count": 43
+      }
+    },
+    "valeya": {
+      "hard": {
+        "correct": 20,
+        "count": 98
+      },
+      "easy": {
+        "correct": 18,
+        "count": 19
+      },
+      "partial": {
+        "correct": 28,
+        "count": 43
+      }
+    },
+    "bilge": {
+      "hard": {
+        "correct": 13,
+        "count": 98
+      },
+      "easy": {
+        "correct": 12,
+        "count": 19
+      },
+      "partial": {
+        "correct": 19,
+        "count": 43
+      }
+    }
+  },
+  "errors": {
+    "V292": {
+      "selected": {
+        "empty": 18,
+        "subset": 9,
+        "ask": 10,
+        "substitution": 2
+      },
+      "constraint_conflict": {
+        "ask": 5,
+        "subset": 7,
+        "empty": 25,
+        "substitution": 3
+      },
+      "none_of_the_above": {
+        "ask": 9,
+        "unjustified_set": 13
+      },
+      "needs_clarification": {
+        "empty": 15,
+        "unjustified_set": 5
+      }
+    },
+    "v339": {
+      "selected": {
+        "empty": 30,
+        "ask": 5,
+        "subset": 4,
+        "substitution": 1
+      },
+      "constraint_conflict": {
+        "subset": 5,
+        "empty": 26,
+        "ask": 6,
+        "substitution": 1
+      },
+      "needs_clarification": {
+        "empty": 14,
+        "unjustified_set": 8
+      },
+      "none_of_the_above": {
+        "unjustified_set": 8,
+        "ask": 6
+      }
+    },
+    "valeya_parent": {
+      "selected": {
+        "empty": 28,
+        "ask": 5,
+        "subset": 6
+      },
+      "constraint_conflict": {
+        "subset": 10,
+        "empty": 22,
+        "ask": 6,
+        "substitution": 2
+      },
+      "needs_clarification": {
+        "empty": 12,
+        "unjustified_set": 11
+      },
+      "none_of_the_above": {
+        "unjustified_set": 10,
+        "ask": 6
+      }
+    },
+    "bilge_parent": {
+      "selected": {
+        "empty": 19,
+        "subset": 5,
+        "ask": 16
+      },
+      "constraint_conflict": {
+        "ask": 14,
+        "empty": 25,
+        "subset": 1
+      },
+      "needs_clarification": {
+        "empty": 25,
+        "unjustified_set": 3
+      },
+      "none_of_the_above": {
+        "ask": 11,
+        "unjustified_set": 4
+      }
+    },
+    "bilge": {
+      "constraint_conflict": {
+        "empty": 35,
+        "ask": 1
+      },
+      "selected": {
+        "empty": 33,
+        "ask": 2,
+        "substitution": 1,
+        "subset": 1,
+        "superset": 2
+      },
+      "needs_clarification": {
+        "empty": 37,
+        "unjustified_set": 1
+      },
+      "none_of_the_above": {
+        "ask": 1,
+        "unjustified_set": 2
+      }
+    },
+    "valeya": {
+      "none_of_the_above": {
+        "ask": 4,
+        "unjustified_set": 8
+      },
+      "selected": {
+        "empty": 26,
+        "ask": 3,
+        "subset": 1,
+        "superset": 4
+      },
+      "constraint_conflict": {
+        "empty": 23,
+        "ask": 3,
+        "superset": 5,
+        "subset": 1
+      },
+      "needs_clarification": {
+        "unjustified_set": 6,
+        "empty": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "eligible": [
+    "valeya"
+  ],
+  "baseline": "v339",
+  "comparisons": {
+    "valeya": {
+      "panels": {
+        "product": {
+          "incumbent": [
+            207,
+            353
+          ],
+          "candidate": [
+            207,
+            353
+          ],
+          "paired": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ]
+          },
+          "confidence": {
+            "n": 3,
+            "groups": 3,
+            "reduction": 0.0046578982341197355,
+            "ci95": [
+              -0.003854382182322036,
+              0.01230186043409276
+            ],
+            "by_status": {
+              "needs_clarification": {
+                "kept": 2
+              },
+              "constraint_conflict": {
+                "missed": 1
+              }
+            }
+          },
+          "rejections": 0
+        },
+        "turkish": {
+          "incumbent": [
+            272,
+            608
+          ],
+          "candidate": [
+            267,
+            608
+          ],
+          "paired": {
+            "gained": 2,
+            "lost": 7,
+            "net": -5,
+            "ci95_pp": [
+              -1.81,
+              0.16
+            ]
+          },
+          "confidence": {
+            "n": 338,
+            "groups": 337,
+            "reduction": 0.00514396225845959,
+            "ci95": [
+              -0.0032390528346781344,
+              0.013982190254770446
+            ],
+            "by_status": {
+              "constraint_conflict": {
+                "missed": 34,
+                "kept": 4,
+                "gained": 2
+              },
+              "selected": {
+                "missed": 136,
+                "lost": 2,
+                "kept": 19
+              },
+              "none_of_the_above": {
+                "kept": 42,
+                "missed": 13,
+                "lost": 5
+              },
+              "needs_clarification": {
+                "kept": 53,
+                "missed": 28
+              }
+            }
+          },
+          "rejections": -5
+        },
+        "multiple": {
+          "incumbent": [
+            1488,
+            4412
+          ],
+          "candidate": [
+            1476,
+            4412
+          ],
+          "paired": {
+            "gained": 56,
+            "lost": 68,
+            "net": -12,
+            "ci95_pp": [
+              -0.76,
+              0.2
+            ]
+          },
+          "confidence": {
+            "n": 3680,
+            "groups": 2789,
+            "reduction": 0.0015727395482542158,
+            "ci95": [
+              -0.0021868011335874843,
+              0.005347483937933045
+            ],
+            "by_status": {
+              "selected": {
+                "missed": 1582,
+                "kept": 283,
+                "lost": 36,
+                "gained": 19
+              },
+              "constraint_conflict": {
+                "gained": 37,
+                "missed": 327,
+                "kept": 41,
+                "lost": 2
+              },
+              "needs_clarification": {
+                "kept": 500,
+                "missed": 368
+              },
+              "none_of_the_above": {
+                "missed": 154,
+                "kept": 301,
+                "lost": 30
+              }
+            }
+          },
+          "rejections": -30
+        }
+      },
+      "checks": {
+        "no_losses": false,
+        "reliable": false,
+        "rejections": false,
+        "confidence": true,
+        "contrasts": true,
+        "sets": true,
+        "stable": true
+      }
+    }
+  },
+  "need_live_verification": []
+}
