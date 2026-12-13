@@ -1,0 +1,328 @@
+{
+  "previous": "a30fa1a30de63953377104abaab5876b8fd0fba61066c8067e1b0a1e4601bd37",
+  "repeat": "d27846fad18ac2e8eed8e3a8c03609a3c75d2f562777f156751112a95eca49e7",
+  "script": "fe0b9047965e9cd9fa0ad260f062764b6d5df05000d5c1d3754dfc11aac51b9a",
+  "cohorts": {
+    "total": {
+      "pro": 2181,
+      "flash": 2160,
+      "ultra": 3459,
+      "jev": 3194,
+      "r418": 2165,
+      "n": 4412,
+      "both_right": 1676,
+      "recoverable": 1783
+    },
+    "reader-mentions": {
+      "pro": 1886,
+      "flash": 1865,
+      "ultra": 2912,
+      "jev": 2694,
+      "r418": 1870,
+      "n": 3680,
+      "both_right": 1482,
+      "recoverable": 1430
+    },
+    "hits-3": {
+      "pro": 281,
+      "flash": 284,
+      "ultra": 470,
+      "jev": 476,
+      "r418": 284,
+      "n": 544,
+      "both_right": 243,
+      "recoverable": 227
+    },
+    "options-3": {
+      "pro": 258,
+      "flash": 265,
+      "ultra": 437,
+      "jev": 442,
+      "r418": 265,
+      "n": 492,
+      "both_right": 229,
+      "recoverable": 208
+    },
+    "questions-1": {
+      "pro": 1372,
+      "flash": 1392,
+      "ultra": 1918,
+      "jev": 1841,
+      "r418": 1396,
+      "n": 2568,
+      "both_right": 999,
+      "recoverable": 919
+    },
+    "gate-True": {
+      "pro": 27,
+      "flash": 26,
+      "ultra": 107,
+      "jev": 110,
+      "r418": 31,
+      "n": 122,
+      "both_right": 25,
+      "recoverable": 82
+    },
+    "path-True": {
+      "pro": 1773,
+      "flash": 1751,
+      "ultra": 2783,
+      "jev": 2569,
+      "r418": 1756,
+      "n": 3544,
+      "both_right": 1374,
+      "recoverable": 1409
+    },
+    "result-True-selected": {
+      "pro": 651,
+      "flash": 668,
+      "ultra": 1622,
+      "jev": 1605,
+      "r418": 664,
+      "n": 1824,
+      "both_right": 628,
+      "recoverable": 994
+    },
+    "gate-False": {
+      "pro": 1746,
+      "flash": 1725,
+      "ultra": 2676,
+      "jev": 2459,
+      "r418": 1725,
+      "n": 3422,
+      "both_right": 1349,
+      "recoverable": 1327
+    },
+    "hits-4": {
+      "pro": 1384,
+      "flash": 1355,
+      "ultra": 2065,
+      "jev": 1850,
+      "r418": 1364,
+      "n": 2677,
+      "both_right": 1072,
+      "recoverable": 993
+    },
+    "options-4": {
+      "pro": 1764,
+      "flash": 1724,
+      "ultra": 2696,
+      "jev": 2436,
+      "r418": 1733,
+      "n": 3504,
+      "both_right": 1337,
+      "recoverable": 1359
+    },
+    "result-True-constraint_conflict": {
+      "pro": 205,
+      "flash": 228,
+      "ultra": 358,
+      "jev": 366,
+      "r418": 223,
+      "n": 387,
+      "both_right": 188,
+      "recoverable": 170
+    },
+    "result-True-needs_clarification": {
+      "pro": 576,
+      "flash": 562,
+      "ultra": 342,
+      "jev": 181,
+      "r418": 563,
+      "n": 862,
+      "both_right": 223,
+      "recoverable": 119
+    },
+    "result-True-none_of_the_above": {
+      "pro": 341,
+      "flash": 293,
+      "ultra": 461,
+      "jev": 417,
+      "r418": 306,
+      "n": 471,
+      "both_right": 335,
+      "recoverable": 126
+    },
+    "hits-7": {
+      "pro": 3,
+      "flash": 2,
+      "ultra": 2,
+      "jev": 2,
+      "r418": 2,
+      "n": 3,
+      "both_right": 2,
+      "recoverable": 0
+    },
+    "options-7": {
+      "pro": 3,
+      "flash": 2,
+      "ultra": 3,
+      "jev": 3,
+      "r418": 2,
+      "n": 4,
+      "both_right": 2,
+      "recoverable": 1
+    },
+    "questions-2": {
+      "pro": 809,
+      "flash": 768,
+      "ultra": 1541,
+      "jev": 1353,
+      "r418": 769,
+      "n": 1844,
+      "both_right": 677,
+      "recoverable": 864
+    },
+    "hits-5": {
+      "pro": 100,
+      "flash": 110,
+      "ultra": 184,
+      "jev": 185,
+      "r418": 106,
+      "n": 224,
+      "both_right": 72,
+      "recoverable": 112
+    },
+    "options-5": {
+      "pro": 152,
+      "flash": 164,
+      "ultra": 312,
+      "jev": 304,
+      "r418": 160,
+      "n": 400,
+      "both_right": 105,
+      "recoverable": 207
+    },
+    "gate-na": {
+      "pro": 408,
+      "flash": 409,
+      "ultra": 676,
+      "jev": 625,
+      "r418": 409,
+      "n": 868,
+      "both_right": 302,
+      "recoverable": 374
+    },
+    "path-False": {
+      "pro": 408,
+      "flash": 409,
+      "ultra": 676,
+      "jev": 625,
+      "r418": 409,
+      "n": 868,
+      "both_right": 302,
+      "recoverable": 374
+    },
+    "result-False-constraint_conflict": {
+      "pro": 18,
+      "flash": 19,
+      "ultra": 46,
+      "jev": 43,
+      "r418": 19,
+      "n": 51,
+      "both_right": 17,
+      "recoverable": 29
+    },
+    "result-False-selected": {
+      "pro": 87,
+      "flash": 87,
+      "ultra": 334,
+      "jev": 323,
+      "r418": 87,
+      "n": 366,
+      "both_right": 85,
+      "recoverable": 249
+    },
+    "hits-6": {
+      "pro": 3,
+      "flash": 4,
+      "ultra": 4,
+      "jev": 3,
+      "r418": 4,
+      "n": 5,
+      "both_right": 2,
+      "recoverable": 2
+    },
+    "options-6": {
+      "pro": 4,
+      "flash": 5,
+      "ultra": 8,
+      "jev": 6,
+      "r418": 5,
+      "n": 9,
+      "both_right": 3,
+      "recoverable": 5
+    },
+    "hits-2": {
+      "pro": 115,
+      "flash": 110,
+      "ultra": 187,
+      "jev": 178,
+      "r418": 110,
+      "n": 227,
+      "both_right": 91,
+      "recoverable": 96
+    },
+    "reader-menu": {
+      "pro": 295,
+      "flash": 295,
+      "ultra": 547,
+      "jev": 500,
+      "r418": 295,
+      "n": 732,
+      "both_right": 194,
+      "recoverable": 353
+    },
+    "hits-1": {
+      "pro": 53,
+      "flash": 53,
+      "ultra": 115,
+      "jev": 88,
+      "r418": 53,
+      "n": 140,
+      "both_right": 45,
+      "recoverable": 70
+    },
+    "result-False-none_of_the_above": {
+      "pro": 193,
+      "flash": 193,
+      "ultra": 251,
+      "jev": 223,
+      "r418": 193,
+      "n": 264,
+      "both_right": 181,
+      "recoverable": 70
+    },
+    "hits-0": {
+      "pro": 242,
+      "flash": 242,
+      "ultra": 432,
+      "jev": 412,
+      "r418": 242,
+      "n": 592,
+      "both_right": 149,
+      "recoverable": 283
+    },
+    "result-False-needs_clarification": {
+      "pro": 110,
+      "flash": 110,
+      "ultra": 45,
+      "jev": 36,
+      "r418": 110,
+      "n": 187,
+      "both_right": 19,
+      "recoverable": 26
+    },
+    "options-2": {
+      "pro": 0,
+      "flash": 0,
+      "ultra": 3,
+      "jev": 3,
+      "r418": 0,
+      "n": 3,
+      "both_right": 0,
+      "recoverable": 3
+    }
+  },
+  "new_api_calls": 0
+}

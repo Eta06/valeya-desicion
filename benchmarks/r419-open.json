@@ -1,0 +1,812 @@
+{
+  "cohort": {
+    "sha256": "4cb1b3c5a56bba8c41810418484d300c0ea576879b41d58adafccaedb09dd9b5",
+    "split": "training",
+    "counts": [
+      64,
+      64,
+      64
+    ],
+    "choices": 4
+  },
+  "ordering": [
+    {
+      "name": "Qwen3.5 0.8B",
+      "repository": "mlx-community/Qwen3.5-0.8B-4bit",
+      "revision": "da28692b5f139cb0ec58a356b437486b7dac7462",
+      "main": "direct",
+      "measures": {
+        "direct": {
+          "n": 192,
+          "pair": 0.61328125,
+          "top": 127,
+          "oracle": 69,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.7317708333333333,
+              "oracle": 35
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.63671875,
+              "oracle": 21
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.47135416666666663,
+              "oracle": 13
+            }
+          },
+          "p50_p95_ms": [
+            34.4075215,
+            41.74266875
+          ]
+        }
+      },
+      "flips": null,
+      "evidence": "19b17bf0d4a6365e9715d466874030cde1d82fd50c60d86e2deed7f32aa5113a"
+    },
+    {
+      "name": "Qwen3.5 2B",
+      "repository": "mlx-community/Qwen3.5-2B-4bit",
+      "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+      "main": "direct",
+      "measures": {
+        "direct": {
+          "n": 192,
+          "pair": 0.6360677083333334,
+          "top": 125,
+          "oracle": 79,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.71875,
+              "oracle": 36
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.658203125,
+              "oracle": 23
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.53125,
+              "oracle": 20
+            }
+          },
+          "p50_p95_ms": [
+            113.80364599999999,
+            169.90460174999998
+          ]
+        }
+      },
+      "flips": null,
+      "evidence": "62841eeb0efdb80a7a1a08e9b0e0d5d2d13a5ecc472199f29b949385cc584090"
+    },
+    {
+      "name": "Qwen3.5 4B",
+      "repository": "mlx-community/Qwen3.5-4B-4bit",
+      "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+      "main": "direct",
+      "measures": {
+        "direct": {
+          "n": 192,
+          "pair": 0.7981770833333334,
+          "top": 162,
+          "oracle": 122,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.8151041666666666,
+              "oracle": 49
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.83203125,
+              "oracle": 37
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.7473958333333333,
+              "oracle": 36
+            }
+          },
+          "p50_p95_ms": [
+            312.96191650000003,
+            431.4653373499999
+          ]
+        }
+      },
+      "flips": null,
+      "evidence": "0a8ac931137c0b8b04aa5991734f891f3077e029c5e863400af5f8910ac2684d"
+    },
+    {
+      "name": "Qwen3.5 9B",
+      "repository": "mlx-community/Qwen3.5-9B-4bit",
+      "revision": "8b2b98c00a6b4d291155e4890773ca8f769aee53",
+      "main": "direct",
+      "measures": {
+        "direct": {
+          "n": 192,
+          "pair": 0.8283420138888888,
+          "top": 157,
+          "oracle": 132,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.8619791666666667,
+              "oracle": 47
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.865234375,
+              "oracle": 45
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.7578125,
+              "oracle": 40
+            }
+          },
+          "p50_p95_ms": [
+            401.6472715,
+            535.56414635
+          ]
+        }
+      },
+      "flips": null,
+      "evidence": "c12e9381b0f5073eeac7fdc7132bc5ba8c766f8abb491600904ab87b40a8aa1b"
+    },
+    {
+      "name": "MiniCPM5 2B Chat",
+      "repository": "mlx-community/MiniCPM5-2B-chat-mlx-4bit",
+      "revision": "813f0481cfbef1e95f529c52fa6300788022247b",
+      "main": "direct",
+      "measures": {
+        "direct": {
+          "n": 192,
+          "pair": 0.7211371527777777,
+          "top": 139,
+          "oracle": 101,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.765625,
+              "oracle": 39
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.736328125,
+              "oracle": 30
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.6614583333333333,
+              "oracle": 32
+            }
+          },
+          "p50_p95_ms": [
+            208.1732285,
+            336.66044579999993
+          ]
+        }
+      },
+      "flips": null,
+      "evidence": "90b55fd3fa608a5242a23f267a4b406a6397f124b675a64928421fc57558ec81"
+    },
+    {
+      "name": "Gemma 4 E2B",
+      "repository": "mlx-community/gemma-4-e2b-it-4bit",
+      "revision": "238767527555cb75a05732a84dff5d6ba0dd6809",
+      "main": "direct",
+      "measures": {
+        "direct": {
+          "n": 192,
+          "pair": 0.7096354166666666,
+          "top": 140,
+          "oracle": 103,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.8333333333333333,
+              "oracle": 45
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.76953125,
+              "oracle": 34
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.5260416666666667,
+              "oracle": 24
+            }
+          },
+          "p50_p95_ms": [
+            98.2733125,
+            124.73364199999999
+          ]
+        }
+      },
+      "flips": null,
+      "evidence": "bea9613f7e9f1474054023e6cfad235b0a073b991703ff729908afcfb3d4beae"
+    },
+    {
+      "name": "Gemma 4 E4B",
+      "repository": "mlx-community/gemma-4-e4b-it-4bit",
+      "revision": "475b9088d29754a3379866cf5aeb6b41acd313c2",
+      "main": "direct",
+      "measures": {
+        "direct": {
+          "n": 192,
+          "pair": 0.818359375,
+          "top": 155,
+          "oracle": 135,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.8489583333333333,
+              "oracle": 47
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.845703125,
+              "oracle": 44
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.7604166666666665,
+              "oracle": 44
+            }
+          },
+          "p50_p95_ms": [
+            239.3112295,
+            292.4405899499999
+          ]
+        }
+      },
+      "flips": null,
+      "evidence": "6cca89dc8157304b41bd3e8ab9e529b2a0e092a3c1c53ae5bcfad23910528a11"
+    },
+    {
+      "name": "WePocket 2B",
+      "repository": "tencent/WePocketModel1.0-2B-MLX-4bit",
+      "revision": "98fa8df6cd0fe3f88bb35cf4bb8541df168407ff",
+      "main": "forward",
+      "measures": {
+        "forward": {
+          "n": 192,
+          "pair": 0.802517361111111,
+          "top": 151,
+          "oracle": 127,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.8411458333333333,
+              "oracle": 45
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.84765625,
+              "oracle": 44
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.71875,
+              "oracle": 38
+            }
+          },
+          "p50_p95_ms": [
+            104.048771,
+            139.88830364999998
+          ]
+        },
+        "reverse": {
+          "n": 192,
+          "pair": 0.796875,
+          "top": 152,
+          "oracle": 123,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.8229166666666667,
+              "oracle": 44
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.8359375,
+              "oracle": 39
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.7317708333333333,
+              "oracle": 40
+            }
+          },
+          "p50_p95_ms": [
+            103.56031250000001,
+            137.6901974
+          ]
+        },
+        "both": {
+          "n": 192,
+          "pair": 0.8098958333333334,
+          "top": 156,
+          "oracle": 131,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.84375,
+              "oracle": 48
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.8515625,
+              "oracle": 43
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.734375,
+              "oracle": 40
+            }
+          },
+          "p50_p95_ms": [
+            206.8197915,
+            276.13960205
+          ]
+        },
+        "binary": {
+          "n": 192,
+          "pair": 0.8255208333333334,
+          "top": 156,
+          "oracle": 133,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.8333333333333334,
+              "oracle": 47
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.8515625,
+              "oracle": 43
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.7916666666666666,
+              "oracle": 43
+            }
+          },
+          "p50_p95_ms": [
+            397.077771,
+            529.1673356
+          ]
+        }
+      },
+      "flips": 51,
+      "evidence": "95a6f5443419034964875847e6ac68268ebfd869a57227ed4ce1b2cb275b40d9"
+    },
+    {
+      "name": "WePocket 4B",
+      "repository": "tencent/WePocketModel1.0-4B-MLX",
+      "revision": "64e072bdad142d2890a6ef5d180db3defddb8461",
+      "main": "forward",
+      "measures": {
+        "forward": {
+          "n": 192,
+          "pair": 0.8428819444444443,
+          "top": 161,
+          "oracle": 142,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.875,
+              "oracle": 51
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.8515625,
+              "oracle": 44
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.8020833333333333,
+              "oracle": 47
+            }
+          },
+          "p50_p95_ms": [
+            217.26210400000002,
+            299.47203139999993
+          ]
+        },
+        "reverse": {
+          "n": 192,
+          "pair": 0.857204861111111,
+          "top": 165,
+          "oracle": 147,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.90625,
+              "oracle": 54
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.87890625,
+              "oracle": 49
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.7864583333333333,
+              "oracle": 44
+            }
+          },
+          "p50_p95_ms": [
+            220.28056199999997,
+            299.16298545
+          ]
+        },
+        "both": {
+          "n": 192,
+          "pair": 0.8411458333333334,
+          "top": 161,
+          "oracle": 142,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.875,
+              "oracle": 51
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.8671875,
+              "oracle": 46
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.78125,
+              "oracle": 45
+            }
+          },
+          "p50_p95_ms": [
+            437.6011665,
+            604.3243953499999
+          ]
+        },
+        "binary": {
+          "n": 192,
+          "pair": 0.86328125,
+          "top": 168,
+          "oracle": 148,
+          "by_count": {
+            "1": {
+              "n": 64,
+              "pair": 0.8958333333333333,
+              "oracle": 54
+            },
+            "2": {
+              "n": 64,
+              "pair": 0.87109375,
+              "oracle": 46
+            },
+            "3": {
+              "n": 64,
+              "pair": 0.8229166666666666,
+              "oracle": 48
+            }
+          },
+          "p50_p95_ms": [
+            806.6826249999999,
+            1175.4514356
+          ]
+        }
+      },
+      "flips": 38,
+      "evidence": "3adffb981ff99738157ed4fa8a2afa52451754b6bde35defb90d50956e839070"
+    }
+  ],
+  "precision": {
+    "n": 48,
+    "plan": "bd46ca973f867c8da649cad585cc55295255ae0cbc177daf53b0efbe3fd837d5",
+    "conditions": [
+      "edd02c96d3392547893e958706358e4ddc5987be5ce399a163dd8bf538d935a1",
+      "3798922cb7f4fc549283ae2c0e160103e7e03d007514c20400222ac98368482d"
+    ],
+    "streams": [
+      "478b4d5b58095f2fbf341141f07d0e978ca52c2ad11d2757426793b17878960d",
+      "6e52b2d4dc8adb0d96f803692221a9698d11635dcac010229f305ebf1283210a"
+    ],
+    "results": {
+      "forward": {
+        "bf16": {
+          "n": 48,
+          "pair": 0.9010416666666666,
+          "top": 42,
+          "oracle": 38,
+          "by_count": {
+            "1": {
+              "n": 16,
+              "pair": 0.8958333333333333,
+              "oracle": 13
+            },
+            "2": {
+              "n": 16,
+              "pair": 0.828125,
+              "oracle": 10
+            },
+            "3": {
+              "n": 16,
+              "pair": 0.9791666666666666,
+              "oracle": 15
+            }
+          },
+          "ms": [
+            242.1858125,
+            308.71767904999996
+          ]
+        },
+        "w4": {
+          "n": 48,
+          "pair": 0.904513888888889,
+          "top": 43,
+          "oracle": 38,
+          "by_count": {
+            "1": {
+              "n": 16,
+              "pair": 0.875,
+              "oracle": 13
+            },
+            "2": {
+              "n": 16,
+              "pair": 0.859375,
+              "oracle": 10
+            },
+            "3": {
+              "n": 16,
+              "pair": 0.9791666666666666,
+              "oracle": 15
+            }
+          },
+          "ms": [
+            221.37239599999998,
+            303.63165219999996
+          ]
+        },
+        "changes": 12,
+        "mae": 0.061446082805559854,
+        "maximum": 0.7203320451080799
+      },
+      "reverse": {
+        "bf16": {
+          "n": 48,
+          "pair": 0.8854166666666666,
+          "top": 41,
+          "oracle": 37,
+          "by_count": {
+            "1": {
+              "n": 16,
+              "pair": 0.8541666666666666,
+              "oracle": 12
+            },
+            "2": {
+              "n": 16,
+              "pair": 0.84375,
+              "oracle": 11
+            },
+            "3": {
+              "n": 16,
+              "pair": 0.9583333333333333,
+              "oracle": 14
+            }
+          },
+          "ms": [
+            238.165625,
+            319.93235
+          ]
+        },
+        "w4": {
+          "n": 48,
+          "pair": 0.9340277777777778,
+          "top": 44,
+          "oracle": 41,
+          "by_count": {
+            "1": {
+              "n": 16,
+              "pair": 0.9166666666666666,
+              "oracle": 14
+            },
+            "2": {
+              "n": 16,
+              "pair": 0.90625,
+              "oracle": 12
+            },
+            "3": {
+              "n": 16,
+              "pair": 0.9791666666666666,
+              "oracle": 15
+            }
+          },
+          "ms": [
+            217.4781875,
+            287.14737049999997
+          ]
+        },
+        "changes": 11,
+        "mae": 0.05696464981732182,
+        "maximum": 0.6337949335575104
+      },
+      "binary": {
+        "bf16": {
+          "n": 48,
+          "pair": 0.9114583333333334,
+          "top": 44,
+          "oracle": 40,
+          "by_count": {
+            "1": {
+              "n": 16,
+              "pair": 0.875,
+              "oracle": 13
+            },
+            "2": {
+              "n": 16,
+              "pair": 0.859375,
+              "oracle": 11
+            },
+            "3": {
+              "n": 16,
+              "pair": 1.0,
+              "oracle": 16
+            }
+          },
+          "ms": [
+            925.4178959999999,
+            1256.9476273999999
+          ]
+        },
+        "w4": {
+          "n": 48,
+          "pair": 0.9322916666666666,
+          "top": 43,
+          "oracle": 42,
+          "by_count": {
+            "1": {
+              "n": 16,
+              "pair": 0.875,
+              "oracle": 13
+            },
+            "2": {
+              "n": 16,
+              "pair": 0.921875,
+              "oracle": 13
+            },
+            "3": {
+              "n": 16,
+              "pair": 1.0,
+              "oracle": 16
+            }
+          },
+          "ms": [
+            803.497709,
+            1143.5366960499998
+          ]
+        },
+        "changes": 10,
+        "mae": 0.0636029121815227,
+        "maximum": 0.463005781173706
+      }
+    }
+  },
+  "conversion": {
+    "original": 9078619721,
+    "packed": 2561019138,
+    "task": 47559824,
+    "ratio": 0.2858347185848621,
+    "grouped": 347
+  },
+  "storage": [
+    {
+      "repository": "Qwen/Qwen4-35B-A3B",
+      "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "shards": 33,
+      "all_safetensors_bytes": 113646722552,
+      "architecture": "qwen4_moe"
+    },
+    {
+      "repository": "mlx-community/Qwen4-35B-A3B-3bit-text",
+      "revision": "4516e87f30a760cf71d80a71b3f36fbdd866242a",
+      "shards": 5,
+      "all_safetensors_bytes": 24324861839,
+      "architecture": "qwen4_moe"
+    },
+    {
+      "repository": "mlx-community/Qwen4-35B-A3B-4bit-text",
+      "revision": "a273992c21ffb7ce7fdfd67c360a6497d5bb364f",
+      "shards": 7,
+      "all_safetensors_bytes": 31261776175,
+      "architecture": "qwen4_moe"
+    },
+    {
+      "repository": "Qwen/Qwen3.8-27B",
+      "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "shards": 18,
+      "all_safetensors_bytes": 55563006776,
+      "architecture": "qwen3_5"
+    },
+    {
+      "repository": "MiniMaxAI/MiniMax-M3.1-Flash",
+      "revision": "ce7f4df87d2e05262f5775f373dac4772f134041",
+      "shards": 49,
+      "all_safetensors_bytes": 252418287306,
+      "architecture": "minimax_m3_vl"
+    },
+    {
+      "repository": "MiniMaxAI/MiniMax-H3",
+      "revision": "12253298adb81e36757eabebb81d2ba1c0cc70cc",
+      "shards": 104,
+      "all_safetensors_bytes": 498329662404,
+      "architecture": null
+    },
+    {
+      "repository": "tencent/Hy4-preview",
+      "revision": "705d81ee51566a186d645b74c974d642ef2828fe",
+      "shards": 131,
+      "all_safetensors_bytes": 1559983809380,
+      "architecture": "hy_v4"
+    },
+    {
+      "repository": "zai-org/GLM-5.3-Flash",
+      "revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+      "shards": 62,
+      "all_safetensors_bytes": 328337455672,
+      "architecture": "glm5_next"
+    },
+    {
+      "repository": "mlx-community/GLM-4.7-Flash-4bit",
+      "revision": "1454cffb1a21737e162f508e5bc70be9def89276",
+      "shards": 4,
+      "all_safetensors_bytes": 16852441819,
+      "architecture": "glm4_moe_lite"
+    },
+    {
+      "repository": "moonshotai/Kimi-K3.1-Pro",
+      "revision": "80aff651e9b2d2f5b9f70f92a0a7a77054418e16",
+      "shards": 96,
+      "all_safetensors_bytes": 1561293160568,
+      "architecture": "kimi_k31"
+    },
+    {
+      "repository": "thinkingmachines/Inkling-2-Mini",
+      "revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+      "shards": 2,
+      "all_safetensors_bytes": 20161820584,
+      "architecture": "inkling2_loop"
+    },
+    {
+      "repository": "mlx-community/Inkling-2-Mini-4bit",
+      "revision": "9c0e2960609ba7cb40daf92c6f7bf8ed56e1dd62",
+      "shards": 4,
+      "all_safetensors_bytes": 17308326283,
+      "architecture": "inkling2_loop"
+    },
+    {
+      "repository": "tencent/WeMM-Decision-4B",
+      "revision": "284215db44620a79bece52ef96b228d7a4d91497",
+      "shards": 5,
+      "all_safetensors_bytes": 9112370220,
+      "architecture": "qwen3_5"
+    },
+    {
+      "repository": "autotrust/AutoTrust-Decider-Mini-9B",
+      "revision": "7ac669b8fb476ba926491e3d1c39f9330d68dbed",
+      "shards": 9,
+      "all_safetensors_bytes": 18421832600,
+      "architecture": "qwen3_5_text"
+    }
+  ],
+  "config": {
+    "src": "6faac8189eda5a7039802c0d0079e62de12bbcdba1d2bbcb3099978373d48992",
+    "mlx": "0.32.5",
+    "backend": "Apple M4 Max"
+  }
+}
