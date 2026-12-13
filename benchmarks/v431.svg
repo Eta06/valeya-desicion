@@ -1,0 +1,66 @@
+<svg width="1160" height="752" viewBox="0 0 1160 752" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">v431 Expert and v400 Pro, more complete answers at higher latency</title>
+<desc id="desc">Expert recovered 368 decisions over Pro. Median time rose from 11.50 to 157.81 milliseconds. Both hosted services still solve more of the shared set.</desc>
+<rect width="1160" height="752" fill="#FAFCFE"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="36" y="39" fill="#405C72" font-size="16" font-weight="650" text-anchor="start">VALEYA    /    v431 EXPERT</text>
+<text x="36" y="91" fill="#162E43" font-size="37" font-weight="730" text-anchor="start">368 more exact decisions with the extra reader</text>
+<text x="36" y="126" fill="#405C72" font-size="21" font-weight="450" text-anchor="start">Across 3,490 requests Expert corrected 452 answers, lost 84 and completed 130 more pairs.</text>
+<rect x="36" y="149" width="1088.00" height="1" rx="0" fill="#E2EAF0"/>
+<text x="36" y="184" fill="#405C72" font-size="18" font-weight="600" text-anchor="start">Model</text>
+<text x="243" y="184" fill="#405C72" font-size="18" font-weight="600" text-anchor="start">Exact on 4,412 decisions</text>
+<text x="898" y="184" fill="#405C72" font-size="18" font-weight="600" text-anchor="end">All correct requests</text>
+<text x="1118" y="184" fill="#405C72" font-size="18" font-weight="600" text-anchor="end">Both of 922</text>
+<text x="36" y="225" fill="#405C72" font-size="22" font-weight="660" text-anchor="start">d1.3 Ultra</text>
+<rect x="243" y="208" width="274.00" height="16" rx="3" fill="#E2EAF0"/>
+<rect x="243" y="208" width="214.82" height="16" rx="3" fill="#405C72"/>
+<text x="626" y="225" fill="#405C72" font-size="21" font-weight="650" text-anchor="end">78.40%</text>
+<text x="705" y="225" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">3,459</text>
+<text x="898" y="225" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,569</text>
+<text x="1118" y="225" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">651</text>
+<text x="36" y="274" fill="#405C72" font-size="22" font-weight="660" text-anchor="start">Jev 1.14</text>
+<rect x="243" y="257" width="274.00" height="16" rx="3" fill="#E2EAF0"/>
+<rect x="243" y="257" width="198.36" height="16" rx="3" fill="#405C72"/>
+<text x="626" y="274" fill="#405C72" font-size="21" font-weight="650" text-anchor="end">72.39%</text>
+<text x="705" y="274" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">3,194</text>
+<text x="898" y="274" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,345</text>
+<text x="1118" y="274" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">504</text>
+<rect x="20" y="291" width="1120.00" height="46" rx="6" fill="#E2F4F0"/>
+<text x="36" y="323" fill="#007765" font-size="22" font-weight="660" text-anchor="start">v431 Expert</text>
+<rect x="243" y="306" width="274.00" height="16" rx="3" fill="#E2EAF0"/>
+<rect x="243" y="306" width="158.30" height="16" rx="3" fill="#007765"/>
+<text x="626" y="323" fill="#007765" font-size="21" font-weight="650" text-anchor="end">57.77%</text>
+<text x="705" y="323" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,549</text>
+<text x="898" y="323" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">1,905</text>
+<text x="1118" y="323" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">333</text>
+<text x="36" y="372" fill="#344F73" font-size="22" font-weight="660" text-anchor="start">v400 Pro</text>
+<rect x="243" y="355" width="274.00" height="16" rx="3" fill="#E2EAF0"/>
+<rect x="243" y="355" width="135.45" height="16" rx="3" fill="#344F73"/>
+<text x="626" y="372" fill="#344F73" font-size="21" font-weight="650" text-anchor="end">49.43%</text>
+<text x="705" y="372" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,181</text>
+<text x="898" y="372" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">1,575</text>
+<text x="1118" y="372" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">203</text>
+<rect x="36" y="396" width="1088.00" height="1" rx="0" fill="#E2EAF0"/>
+<text x="36" y="437" fill="#162E43" font-size="25" font-weight="700" text-anchor="start">Local response time</text>
+<text x="1118" y="437" fill="#405C72" font-size="18" font-weight="550" text-anchor="end">Same 256 requests   /   M4 Max on battery</text>
+<text x="36" y="473" fill="#405C72" font-size="18" font-weight="550" text-anchor="start">Warmed reader</text>
+<text x="243" y="473" fill="#405C72" font-size="18" font-weight="550" text-anchor="start">0 to 450 ms</text>
+<text x="928" y="473" fill="#405C72" font-size="18" font-weight="600" text-anchor="end">Median</text>
+<text x="1118" y="473" fill="#405C72" font-size="18" font-weight="600" text-anchor="end">95th percentile</text>
+<text x="36" y="524" fill="#007765" font-size="22" font-weight="650" text-anchor="start">v431 Expert</text>
+<rect x="243" y="503" width="516.00" height="22" rx="2" fill="#E2EAF0"/>
+<rect x="243" y="503" width="473.07" height="22" rx="2" fill="#97C8BF"/>
+<rect x="243" y="503" width="180.95" height="22" rx="2" fill="#007765"/>
+<text x="928" y="524" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">157.81 ms</text>
+<text x="1118" y="524" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">412.57 ms</text>
+<text x="36" y="585" fill="#344F73" font-size="22" font-weight="650" text-anchor="start">v400 Pro</text>
+<rect x="243" y="564" width="516.00" height="22" rx="2" fill="#E2EAF0"/>
+<rect x="243" y="564" width="25.07" height="22" rx="2" fill="#A5BBD2"/>
+<rect x="243" y="564" width="13.19" height="22" rx="2" fill="#344F73"/>
+<text x="928" y="585" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">11.50 ms</text>
+<text x="1118" y="585" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">21.86 ms</text>
+<rect x="36" y="615" width="1088.00" height="1" rx="0" fill="#E2EAF0"/>
+<text x="36" y="654" fill="#405C72" font-size="18" font-weight="450" text-anchor="start">Solid bars end at the median. Lighter bars extend to p95. Loading and first-use costs are excluded.</text>
+<text x="36" y="688" fill="#405C72" font-size="18" font-weight="450" text-anchor="start">Expert used the fourth reader on 207 timed requests. A request can contain one or two questions.</text>
+<text x="36" y="722" fill="#405C72" font-size="18" font-weight="450" text-anchor="start">Quality uses the full common panel. Hosted quality uses archived decisions. Network times are reported separately.</text>
+</g></svg>

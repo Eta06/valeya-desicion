@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v431 | Added an optional local Expert extension. It gained 368 multi-select decisions over Pro at higher latency. The ZIP contains only Valeya heads, statistics, calibration and notices. [Setup and measurements](docs/releases/v431.md) · [Extension](https://github.com/Eta06/valeya-desicion/releases/tag/v431) |
 | R431–R437 | Recovered 408 complete answers over Pro at a higher compute cost. The fourth reader improved Turkish and multi-question results, with 13 fewer correct clarification decisions than Pro. [Full results](docs/decision-recovery.md) · [Chart](benchmarks/r431-r437.svg) |
 | v400 | Released Pro and Flash for dynamic text menus. Pro recovered 885 and lost 192 decisions compared with v378, for a net 693 on 4,412. Both answers matched on 203 of 922 double-question requests, up from 35. Pro lost one product decision and costs more time than v378. [Report](docs/releases/v400.md) · [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v400) |
 | v378 | Added two optional readers. The packaged model recovered 30 more common decisions and nine more document menus. [Results and trade-offs](docs/releases/v378.md) |

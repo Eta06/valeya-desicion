@@ -11,6 +11,7 @@ dependencies = ["torch>=2.4", "transformers>=4.48,<6", "safetensors>=0.4.5", "se
 
 [project.optional-dependencies]
 mlx = ["mlx>=0.32.5,<0.33"]
+expert = ["mlx==0.32.5", "mlx-lm==0.32.2", "transformers==5.17.0"]
 
 [project.scripts]
 valeya-desicion = "valeya.__main__:main"
