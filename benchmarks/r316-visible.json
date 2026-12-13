@@ -1,0 +1,20 @@
+{
+  "source": "51ddb8ec71cc6109edd81f366073c5c82090912e7c69fb0b7ec1d697d991f1dd",
+  "positive_recall_before": [
+    112,
+    135
+  ],
+  "positive_recall_after": [
+    111,
+    135
+  ],
+  "paired": {
+    "gained": 6,
+    "lost": 7,
+    "net": -1,
+    "ci95_pp": [
+      -5.93,
+      4.44
+    ]
+  }
+}

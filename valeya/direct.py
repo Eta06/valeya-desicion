@@ -1,4 +1,4 @@
-"""Text-only V312 direct scorer. The three readers share the base embedding table."""
+"""Text-only v312 and v316 scorers. The three readers share the base embedding table."""
 
 import copy
 import json
@@ -11,6 +11,7 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from .contrast import CALIBRATION, margins
 from .model import BASE, BASE_HASH, REVISION, digest, resolve, validated
 
 MAX_TOKENS = 320
@@ -18,6 +19,7 @@ MAX_OPTIONS = 8
 PENDING = 256
 SLOTS = 7
 LENGTH = 352
+PAIR_WEIGHTS = "a81b48b7081fd9db4bd2ec659cea2687ca08fe230164c6ce30150a883b9d65cc"
 WEIGHTS = "77d56d0e9acae15c5ce262269461fec4aa510f7a1dd46c56d6aabccb8de7fb2f"
 
 
@@ -488,23 +490,41 @@ def inputs(case):
 
 
 class DirectModel:
-    """V312. Use the supplied status score as a ranking signal, not calibrated confidence."""
+    """Use the supplied status score as an uncalibrated ranking signal."""
 
     def __init__(self, bundle, *, base_dir=None, device="auto"):
         bundle = Path(bundle)
         meta = json.loads((bundle / "manifest.json").read_bytes())
         fp = bundle / "valeya.safetensors"
         if (
-            meta["version"],
-            meta["base_model"],
-            meta["base_revision"],
-            meta["base_sha256"],
-            meta["weights_sha256"],
-            meta["span_threshold"],
-        ) != ("v312", BASE, REVISION, BASE_HASH, WEIGHTS, -2.25) or digest(
-            fp
-        ) != WEIGHTS:
-            raise ValueError("V312 manifest or weight mismatch")
+            meta["version"] not in ("v312", "v316")
+            or (
+                meta["base_model"],
+                meta["base_revision"],
+                meta["base_sha256"],
+                meta["weights_sha256"],
+                meta["span_threshold"],
+            )
+            != (BASE, REVISION, BASE_HASH, WEIGHTS, -2.25)
+            or digest(fp) != WEIGHTS
+        ):
+            raise ValueError("Direct manifest or weight mismatch")
+        self.calibration = CALIBRATION
+        if meta["version"] == "v316":
+            pair_file = bundle / "pair.safetensors"
+            if (
+                meta.get("pair_weights_sha256") != PAIR_WEIGHTS
+                or digest(pair_file) != PAIR_WEIGHTS
+                or meta.get("default_pair_contrast") is not True
+                or meta.get("default_single_evidence") is not False
+            ):
+                raise ValueError("V316 calibration mismatch")
+            delta = load_file(str(pair_file))
+            self.calibration = (
+                tuple(delta["coef"].tolist()),
+                delta["bias"].item(),
+                delta["threshold"].item(),
+            )
         if base_dir is None:
             from huggingface_hub import snapshot_download
 
@@ -594,11 +614,19 @@ class DirectModel:
         )
 
     @torch.inference_mode()
-    def predict(self, case, *, single_evidence=False):
+    def predict(self, case, *, single_evidence=False, pair_contrast=None):
+        if pair_contrast is None:
+            pair_contrast = self.version == "v316"
         rows = inputs(case)
         groups = {"menu": [], "mentions": [], "span": []}
         results = {}
         for r in rows:
+            if pair_contrast and (pairs := parse(r)):
+                margin = margins(self.span, clean(r["text"]), pairs, self.calibration)
+                if margin is not None:
+                    z = distribution([2 * m for m in margin], 0.0)
+                    results[r["qid"]] = dict(**decode(r, z), reader="pair_contrast")
+                    continue
             if single_evidence and (options := single_candidates(r)):
                 question = clean(r["question"])
                 if (
@@ -628,4 +656,6 @@ class DirectModel:
         result = dict(version=self.version, answers=results)
         if single_evidence:
             result["policy"] = "r313-single-evidence"
+        if pair_contrast:
+            result["pair_policy"] = "r316-contrast"
         return result

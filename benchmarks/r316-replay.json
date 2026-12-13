@@ -1,0 +1,19 @@
+{
+  "archive": "62df203deecc358b041d9d814c579357fcbcae56d76334bc62415876f29305f9",
+  "modes": {
+    "contrast_only": {
+      "product": 353,
+      "turkish": 608
+    },
+    "contrast": {
+      "product": 353,
+      "turkish": 608
+    },
+    "r313": {
+      "product": 353,
+      "turkish": 608
+    }
+  },
+  "tydi": 127,
+  "shared": 135
+}

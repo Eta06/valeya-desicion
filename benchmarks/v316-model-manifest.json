@@ -1,0 +1,20 @@
+{
+  "version": "v316",
+  "architecture": "valeya-direct",
+  "base_model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+  "base_revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "base_sha256": "91b323ccf247ec1e3b5925d566230bae7c52de8147e6062b42e250089a3fc80b",
+  "weights_sha256": "77d56d0e9acae15c5ce262269461fec4aa510f7a1dd46c56d6aabccb8de7fb2f",
+  "span_threshold": -2.25,
+  "tensors": 197,
+  "inputs": [
+    "text"
+  ],
+  "pair_weights_sha256": "a81b48b7081fd9db4bd2ec659cea2687ca08fe230164c6ce30150a883b9d65cc",
+  "pair_tensors": 3,
+  "default_pair_contrast": true,
+  "default_single_evidence": false,
+  "archive": "valeya-v316-model.zip",
+  "archive_sha256": "62df203deecc358b041d9d814c579357fcbcae56d76334bc62415876f29305f9",
+  "bytes": 66806645
+}

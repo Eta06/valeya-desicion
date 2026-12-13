@@ -1,5 +1,7 @@
 # Model card
 
+[v316](releases/v316.md) updates the v312 question and answer pair scorer. Use the independent scoring option when several questions share one answer. [Measurements](../benchmarks/r316-benchmark.json)
+
 ## Base and weights
 
 The runner loads [MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli](https://huggingface.co/MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli) at revision `0a71e92a985b6e1ad1828cf67ce9c459639c1dca`. The upstream model card lists MIT. Each model ZIP contains a manifest with the base revision and checksums and the Valeya delta in Safetensors format. The runner verifies the delta hash and checks the base hash when you supply a local base. Upstream model weights and source datasets are obtained separately under their respective terms.

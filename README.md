@@ -2,9 +2,9 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
 
-**Try [v312](https://github.com/Eta06/valeya-desicion/releases/tag/v312)** for multilingual text decisions. The downloadable model scored 129/353 on the product panel and 214/608 on the Turkish archive. Its gains came from natural text and named options. Single-choice accuracy remains low. [Results, limitations and example](docs/releases/v312.md) · [Open model catalog](docs/open-model-inputs.md)
+**[Download v316](https://github.com/Eta06/valeya-desicion/releases/tag/v316)** for passage-based question and answer matching. On the 353-decision product panel, v316 scored **165** with default settings and **203** with `--single-evidence`. The previous scores under the same settings were 129 and 167. [Report and limitations](docs/releases/v316.md) · [Open model catalog](docs/open-model-inputs.md)
 
-**[R313 single-choice option](docs/releases/policy-r313.md)** reuses the v312 weights. With `--single-evidence` the runner reached 167/353 and 273/608. It made more mistakes when the correct answer was missing, so the option defaults to off.
+For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optional because it makes more mistakes when the correct answer is missing. For questions that share an answer, try `--no-pair-contrast`. [Earlier fine-tuning results](docs/r314-r315.md)
 
 **[R309 tool specialist](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309)** ranks supplied English replies for requests already known to require a tool. It scored 2,379/3,423 on the local When2Call panel. It can reject simple factual questions even when the correct answer is supplied. [Usage and limits](docs/releases/tool-r309.md)
 
@@ -16,8 +16,8 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 | Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
 | Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
-| Single choice | 2/48 in v312 and 40/48 with the R313 option on the product panel. |
-| Passage-based QA pairs | v312 scores multiple explicit `Question? → answer` labels against the passage. |
+| Single choice | 2/48 in v312 and v316, 40/48 with the R313 option on the product panel. |
+| Passage-based QA pairs | v316 compares multiple explicit `Question? → answer` labels against the passage. |
 | Generating a new option, phrasing a clarification, double verification | Planned |
 | Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
 | Images, audio and video | Research track. The downloadable runner accepts text inputs. [Open model comparison and Mac media probe](docs/multimodal.md) |
@@ -30,18 +30,18 @@ Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` f
 
 ```bash
 python -m pip install .
-valeya-desicion --bundle /path/to/unzipped-v312 --request examples/span-pairs.json
+valeya-desicion --bundle /path/to/unzipped-v316 --request examples/span-pairs.json
 ```
 
 The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. The published runner was smoke-tested on macOS with MPS. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
 
-V312 returns selected IDs, the active reader and model scores for the complete decision, abstention and clarification. Older versions report independent candidate support. Read [the model card](docs/model-card.md) before using these scores.
+The direct runner returns selected IDs, the active reader and model scores for the complete decision, abstention and clarification. Older versions report independent candidate support. Read [the model card](docs/model-card.md) before using these scores.
 
 ## Benchmarks
 
-![V312, optional R313 and matched alternatives by menu type](benchmarks/r313.svg)
+![Valeya v316 and earlier results on the same 353 decisions](benchmarks/v316.svg)
 
-On identical product questions, V312 direct reached 129/353, V292 direct 106 and the historical Laya adapter 92. V312 trailed Laya on the 144 questions outside the natural text panel. Its warm median was 5.09 ms and p95 was 7.91 ms on Apple M4 Max. The internal research workflow used additional components and reached 175/353. V292 remains the general reference after regressions in tool choice and reading. [V312 study](docs/releases/v312.md) · [Matched scores](benchmarks/v312-laya.json) · [Earlier backbone study](docs/paired-backbones.md)
+On the 305 multiple-selection decisions, exact matches rose from 127 to 163. The 608-decision Turkish archive had no matching pair menus. Results there remained 214 by default and 273 with single evidence enabled. V292 remains the general reference for tool choice. [v316 study](docs/releases/v316.md) · [v312 study](docs/releases/v312.md) · [Matched Laya results](benchmarks/v312-laya.json) · [Earlier backbone study](docs/paired-backbones.md)
 
 ### Earlier V284 comparison
 
@@ -53,6 +53,8 @@ The chart compares identical inputs on Apple M4 Max. These are research workflow
 
 | Version | Change | Artifacts |
 | --- | --- | --- |
+| v316 | Learned comparison of question and answer pairs | [Download](https://github.com/Eta06/valeya-desicion/releases/tag/v316) · [Report](docs/releases/v316.md) |
+| R314 and R315 | Experimental backbone tuning and emotion classification | [Results](docs/r314-r315.md) |
 | policy-r313 | Optional answer extraction for single choices | [Runner and measurements](docs/releases/policy-r313.md) |
 | v312 | Direct scorer with named-option evidence and extractive QA | [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v312) · [Report](docs/releases/v312.md) |
 | tool-r309 | Standalone English tool reply ranker, Python standard library | [Weights and runner](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309) · [Report](docs/releases/tool-r309.md) |

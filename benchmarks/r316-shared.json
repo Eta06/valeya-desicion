@@ -1,0 +1,56 @@
+{
+  "requests": "51ddb8ec71cc6109edd81f366073c5c82090912e7c69fb0b7ec1d697d991f1dd",
+  "by_language": {
+    "ar": 37,
+    "bn": 10,
+    "en": 3,
+    "fi": 6,
+    "id": 19,
+    "ko": 7,
+    "ru": 15,
+    "sw": 22,
+    "te": 16
+  },
+  "source": "8139944554bcd89f6c4b167b93c9a63ec44a6d97b8caebe049061f78fcc0e786",
+  "baseline": {
+    "exact": [
+      112,
+      135
+    ],
+    "distractor": {
+      "in_text": [
+        0,
+        1
+      ],
+      "outside": [
+        112,
+        134
+      ]
+    }
+  },
+  "contrast": {
+    "exact": [
+      1,
+      135
+    ],
+    "distractor": {
+      "in_text": [
+        0,
+        1
+      ],
+      "outside": [
+        1,
+        134
+      ]
+    }
+  },
+  "compare": {
+    "gained": 1,
+    "lost": 112,
+    "net": -111,
+    "ci95_pp": [
+      -88.15,
+      -74.81
+    ]
+  }
+}
