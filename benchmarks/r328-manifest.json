@@ -1,0 +1,107 @@
+{
+  "raw": 98,
+  "disagreement": 4,
+  "agreed": 92,
+  "authored": 96,
+  "reviewed": 96,
+  "developer_prefixes": {
+    "sol": "acdf51c3da6eac717efeb0ef7248806b51d078c6d2b02e6e435ac37728125b5c",
+    "astra": "90d8385035c24ec9e007b4327943d38c7454c3678d532567f1df489ff82c4400"
+  },
+  "accepted": 80,
+  "sha256": "429eee90b5d82b268c35955acefaf6abe1059f14886b38d73d26bf4bcae374dd",
+  "distribution": {
+    "train": 64,
+    "dev": 16
+  },
+  "languages": {
+    "tr": 4,
+    "en": 4,
+    "es": 4,
+    "fr": 4,
+    "de": 4,
+    "ja": 4,
+    "ar": 4,
+    "id": 4,
+    "pt": 4,
+    "nl": 4,
+    "zh": 4,
+    "it": 4,
+    "ru": 4,
+    "ko": 4,
+    "hi": 4,
+    "bn": 4,
+    "ur": 4,
+    "vi": 4,
+    "sw": 4,
+    "pl": 4
+  },
+  "categories": {
+    "model-routing": 80
+  },
+  "statuses": {
+    "constraint_conflict": 20,
+    "selected": 20,
+    "needs_clarification": 20,
+    "none_of_the_above": 20
+  },
+  "states": {
+    "supported": 113,
+    "excluded": 185,
+    "unresolved": 22
+  },
+  "rejections": {
+    "semantic": 2
+  },
+  "usage": {
+    "sol": {
+      "reported": 26,
+      "input": 75769,
+      "output": 24014,
+      "cached": 59020,
+      "hits": 26,
+      "usd": 0.2795399999999999
+    },
+    "astra": {
+      "reported": 10,
+      "input": 36881,
+      "output": 7801,
+      "cached": 19870,
+      "hits": 10,
+      "usd": 0.4560760000000001
+    }
+  },
+  "history": 26593,
+  "center": 0.7977854609489441,
+  "maximum": {
+    "lexical_history": 0.5813749432563782,
+    "semantic_history": 0.8394033312797546,
+    "unrelated": 0.8181191682815552,
+    "centered_history": 0.5369443893432617,
+    "centered_unrelated": 0.4437492787837982
+  },
+  "inventory": {
+    "benchmark_fixtures": {
+      "file_count": 315,
+      "requests": 10347,
+      "decisions": 15246,
+      "unique_requests": 9990,
+      "unique_decisions": 14518
+    },
+    "synthetic_candidate_training": {
+      "file_count": 11,
+      "requests": 10342,
+      "decisions": 10350,
+      "unique_requests": 10342,
+      "unique_decisions": 10350
+    },
+    "historical_api_staging": {
+      "file_count": 3,
+      "requests": 90,
+      "decisions": 90,
+      "unique_requests": 90,
+      "unique_decisions": 90
+    }
+  },
+  "exact_overlap": 0
+}

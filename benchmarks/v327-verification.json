@@ -1,0 +1,176 @@
+{
+  "sha256": "d93d0621502d30c39aef89bcf809e96a53fca8aa48b508d2a30452b3a5726ade",
+  "bytes": 80448875,
+  "fixture": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "live": {
+    "product": {
+      "fallback": {
+        "correct": 207,
+        "n": 353,
+        "changed": 0,
+        "readers": {
+          "menu": 165,
+          "single_span": 39,
+          "clarification_fallback": 9,
+          "mentions": 3,
+          "pair_contrast": 130,
+          "span": 7
+        },
+        "confidence": {
+          "n": 3,
+          "correct": 2,
+          "requests": 3,
+          "raw": {
+            "mean": 0.6367998619874319,
+            "brier": 0.3305619243244437,
+            "ece": 0.3853045205275218
+          },
+          "scaled": {
+            "mean": 0.3206154058376948,
+            "brier": 0.4447988831694549,
+            "ece": 0.6496561020612717
+          },
+          "brier_reduction_ci95": [
+            -0.40380917507610636,
+            0.3507076798560327
+          ]
+        }
+      },
+      "default": {
+        "correct": 165,
+        "n": 353,
+        "changed": 0,
+        "readers": {
+          "menu": 213,
+          "mentions": 3,
+          "pair_contrast": 130,
+          "span": 7
+        },
+        "confidence": null
+      },
+      "single": {
+        "correct": 203,
+        "n": 353,
+        "changed": 0,
+        "readers": {
+          "menu": 174,
+          "single_span": 39,
+          "mentions": 3,
+          "pair_contrast": 130,
+          "span": 7
+        },
+        "confidence": null
+      }
+    },
+    "turkish": {
+      "fallback": {
+        "correct": 270,
+        "n": 608,
+        "changed": 0,
+        "readers": {
+          "single_span": 92,
+          "mentions": 338,
+          "clarification_fallback": 88,
+          "menu": 90
+        },
+        "confidence": {
+          "n": 338,
+          "correct": 123,
+          "requests": 338,
+          "raw": {
+            "mean": 0.7929900644798956,
+            "brier": 0.4008755054356765,
+            "ece": 0.4290847390361086
+          },
+          "scaled": {
+            "mean": 0.5524517765059274,
+            "brier": 0.2489123423796009,
+            "ece": 0.18854645106214038
+          },
+          "brier_reduction_ci95": [
+            0.12582607859016517,
+            0.17836960102193503
+          ]
+        }
+      },
+      "default": {
+        "correct": 214,
+        "n": 608,
+        "changed": 0,
+        "readers": {
+          "menu": 270,
+          "mentions": 338
+        },
+        "confidence": null
+      },
+      "single": {
+        "correct": 273,
+        "n": 608,
+        "changed": 0,
+        "readers": {
+          "single_span": 92,
+          "mentions": 338,
+          "menu": 178
+        },
+        "confidence": null
+      }
+    },
+    "multiple": {
+      "fallback": {
+        "correct": 1449,
+        "n": 4412,
+        "changed": 0,
+        "readers": {
+          "mentions": 3680,
+          "menu": 732
+        },
+        "confidence": {
+          "n": 3680,
+          "correct": 1154,
+          "requests": 2789,
+          "raw": {
+            "mean": 0.7544346379602085,
+            "brier": 0.42215221159645344,
+            "ece": 0.44084768143846936
+          },
+          "scaled": {
+            "mean": 0.5130082759257082,
+            "brier": 0.25904127105442865,
+            "ece": 0.19942131940396907
+          },
+          "brier_reduction_ci95": [
+            0.15530144907981808,
+            0.1711755077034059
+          ]
+        }
+      }
+    }
+  },
+  "controls": {
+    "archive": {
+      "correct": 2453,
+      "n": 3504,
+      "changed": 0
+    },
+    "absent": {
+      "correct": 337,
+      "n": 384,
+      "changed": 0
+    },
+    "belebele": {
+      "correct": 91,
+      "n": 384,
+      "changed": 0
+    },
+    "when2call": {
+      "correct": 830,
+      "n": 3423,
+      "changed": 0
+    }
+  },
+  "tydi": {
+    "n": 252,
+    "correct": 190,
+    "changed": 0
+  }
+}

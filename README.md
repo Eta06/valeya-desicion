@@ -2,6 +2,8 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
 
+**[Download v327](https://github.com/Eta06/valeya-desicion/releases/tag/v327)** · On 3,680 named multi-select menus, confidence error fell from 0.422 to 0.259 with the same answers. The three affected product decisions had higher error. [Measurements and a Turkish failure case](docs/releases/v327.md)
+
 **[Download v321](https://github.com/Eta06/valeya-desicion/releases/tag/v321)** · The optional `--clarification-fallback` improved complete TyDi pairs from 158 to 190 out of 252 and single-choice archive accuracy from 2,361 to 2,453 out of 3,504. Turkish results dropped from 273 to 270 out of 608. Defaults are unchanged. [Usage and latency](docs/releases/v321.md) · [R319–R321 experiments](docs/r319-r321.md)
 
 **[R323–R326 experiments](docs/r323-r326.md)** · R326 gained 15 archived decisions and two Turkish decisions with similar median latency. The intervals include zero. The release stays at v321.
@@ -24,7 +26,7 @@ For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optio
 | Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
 | Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
-| Single choice | 2/48 by default on v312, v316 and v321. The product score rises to 40/48 with single evidence and 44/48 with v321 clarification fallback. |
+| Single choice | 2/48 by default on v312, v316, v321 and v327. The product score rises to 40/48 with single evidence and 44/48 with v321 clarification fallback. |
 | Passage-based QA pairs | v316 compares multiple explicit `Question? → answer` labels against the passage. |
 | Generating a new option, phrasing a clarification, double verification | Planned |
 | Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
@@ -38,7 +40,7 @@ Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` f
 
 ```bash
 python -m pip install .
-valeya-desicion --bundle /path/to/unzipped-v321 --request examples/clarification-fallback.json --clarification-fallback
+valeya-desicion --bundle /path/to/unzipped-v327 --request examples/clarification-fallback.json --clarification-fallback
 ```
 
 The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. The published runner was smoke-tested on macOS with MPS. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
@@ -47,9 +49,13 @@ The direct runner returns selected IDs, the active reader and model scores for t
 
 ## Benchmarks
 
+![Multi-select performance and confidence](benchmarks/r327.svg)
+
+The [v327 release](docs/releases/v327.md) carries forward v321 weights. The experimental Valeya reader gained 86 exact decisions on the multi-select archive, but it lost 159 correct rejections on that panel and one correct product decision. We kept those weights in research.
+
 ![Two matched reading diagnostics across six readers](benchmarks/r321-availability.svg)
 
-The new mode applies when both `ask_clarification` and `none_of_the_above` are enabled on a single-choice question. It includes single evidence. Use `--single-evidence` alone to keep the earlier policy. [Package replay](benchmarks/v321-verification.json) · [Language and tool results](benchmarks/r321-audit.json)
+The clarification fallback applies when both `ask_clarification` and `none_of_the_above` are enabled on a single-choice question. It includes single evidence. Use `--single-evidence` alone to keep the earlier policy. [Package replay](benchmarks/v321-verification.json) · [Language and tool results](benchmarks/r321-audit.json)
 
 ![Valeya v316 and earlier results on the same 353 decisions](benchmarks/v316.svg)
 

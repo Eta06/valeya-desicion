@@ -1,4 +1,4 @@
-"""Text-only v312, v316 and v321 scorers sharing the base embedding table."""
+"""Text-only direct scorers sharing the base embedding table."""
 
 import copy
 import json
@@ -14,6 +14,9 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification
 from .contrast import CALIBRATION, margins
 from .model import BASE, BASE_HASH, REVISION, digest, resolve, validated
 
+DIRECT_VERSIONS = ("v312", "v316", "v321", "v327")
+PAIR_VERSIONS = DIRECT_VERSIONS[1:]
+CLARIFICATION_VERSIONS = DIRECT_VERSIONS[2:]
 MAX_TOKENS = 320
 MAX_OPTIONS = 8
 PENDING = 256
@@ -492,15 +495,34 @@ def inputs(case):
     return rows
 
 
+# Pinned independently of untrusted bundle metadata.
+V327_WEIGHTS = WEIGHTS
+V327_READER = "r310"
+V327_TEMPERATURE = 2.2
+
+
+def mentions_settings(meta):
+    if meta["version"] != "v327":
+        return WEIGHTS, 1.0
+    if (
+        meta.get("mentions_checkpoint") != V327_READER
+        or meta.get("mentions_temperature") != V327_TEMPERATURE
+        or type(meta["mentions_temperature"]) not in (float, int)
+    ):
+        raise ValueError("v327 confidence parameters do not match the released reader")
+    return V327_WEIGHTS, V327_TEMPERATURE
+
+
 class DirectModel:
-    """Use the supplied status score as an uncalibrated ranking signal."""
+    """Scores are ranking signals. v327 scales confidence on named multi-choice menus."""
 
     def __init__(self, bundle, *, base_dir=None, device="auto"):
         bundle = Path(bundle)
         meta = json.loads((bundle / "manifest.json").read_bytes())
         fp = bundle / "valeya.safetensors"
+        expected, self.mentions_temperature = mentions_settings(meta)
         if (
-            meta["version"] not in ("v312", "v316", "v321")
+            meta["version"] not in DIRECT_VERSIONS
             or (
                 meta["base_model"],
                 meta["base_revision"],
@@ -508,12 +530,12 @@ class DirectModel:
                 meta["weights_sha256"],
                 meta["span_threshold"],
             )
-            != (BASE, REVISION, BASE_HASH, WEIGHTS, -2.25)
-            or digest(fp) != WEIGHTS
+            != (BASE, REVISION, BASE_HASH, expected, -2.25)
+            or digest(fp) != expected
         ):
             raise ValueError("Direct manifest or weight mismatch")
         self.calibration = CALIBRATION
-        if meta["version"] in ("v316", "v321"):
+        if meta["version"] in PAIR_VERSIONS:
             pair_file = bundle / "pair.safetensors"
             if (
                 meta.get("pair_weights_sha256") != PAIR_WEIGHTS
@@ -528,7 +550,7 @@ class DirectModel:
                 delta["bias"].item(),
                 delta["threshold"].item(),
             )
-        if meta["version"] == "v321":
+        if meta["version"] in CLARIFICATION_VERSIONS:
             extra = bundle / "clarification.safetensors"
             if (
                 meta.get("clarification_sha256") != CLARIFICATION_WEIGHTS
@@ -536,7 +558,7 @@ class DirectModel:
                 or meta.get("clarification_tensors") != 49
                 or digest(extra) != CLARIFICATION_WEIGHTS
             ):
-                raise ValueError("v321 clarification weights mismatch")
+                raise ValueError(f"{meta['version']} clarification weights mismatch")
         if base_dir is None:
             from huggingface_hub import snapshot_download
 
@@ -595,7 +617,7 @@ class DirectModel:
         self.mentions = branch(4)
         restore(self.mentions.encoder.layer[-2:], "mentions.body.")
         self.support = restore(Support(384), "mentions.head.")
-        if self.version == "v321":
+        if self.version in CLARIFICATION_VERSIONS:
             from .clarification import OutcomeHead
 
             weights = load_file(str(extra))
@@ -646,13 +668,13 @@ class DirectModel:
         clarification_fallback=False,
     ):
         if pair_contrast is None:
-            pair_contrast = self.version in ("v316", "v321")
+            pair_contrast = self.version in PAIR_VERSIONS
         rows = inputs(case)
         groups = {"menu": [], "mentions": [], "span": []}
         results = {}
         if clarification_fallback:
-            if self.version != "v321":
-                raise ValueError("Clarification fallback needs a v321 bundle")
+            if self.version not in CLARIFICATION_VERSIONS:
+                raise ValueError("Clarification fallback needs a v321 or v327 bundle")
             from .clarification import answer
 
             single_evidence = True
@@ -690,6 +712,8 @@ class DirectModel:
                 ]
             else:
                 scores = self.packed(group, mode == "mentions")
+            if mode == "mentions" and self.mentions_temperature != 1.0:
+                scores = scores / self.mentions_temperature
             for r, z in zip(group, scores, strict=True):
                 results[r["qid"]] = dict(**decode(r, z), reader=mode)
         result = dict(version=self.version, answers=results)

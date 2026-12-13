@@ -1,0 +1,119 @@
+{
+  "raw": 1080,
+  "unusable_batches": 1,
+  "agreed": 1008,
+  "invalid": 17,
+  "disagreement": 14,
+  "authored": 1039,
+  "reviewed": 1039,
+  "developer_prefixes": {
+    "sol": "acdf51c3da6eac717efeb0ef7248806b51d078c6d2b02e6e435ac37728125b5c",
+    "astra": "90d8385035c24ec9e007b4327943d38c7454c3678d532567f1df489ff82c4400"
+  },
+  "accepted": 800,
+  "sha256": "4565b6d0dbc6eb6ad9ae28d33f21022a3e4b515b4f88b0daecd7b9046349673f",
+  "distribution": {
+    "train": 640,
+    "dev": 160
+  },
+  "languages": {
+    "tr": 40,
+    "en": 40,
+    "es": 40,
+    "fr": 40,
+    "de": 40,
+    "ja": 40,
+    "ar": 40,
+    "id": 40,
+    "pt": 40,
+    "nl": 40,
+    "zh": 40,
+    "it": 40,
+    "ru": 40,
+    "ko": 40,
+    "hi": 40,
+    "bn": 40,
+    "ur": 40,
+    "vi": 40,
+    "sw": 40,
+    "pl": 40
+  },
+  "categories": {
+    "documents": 80,
+    "tools": 80,
+    "constraints": 80,
+    "logic": 80,
+    "classification": 80,
+    "math": 80,
+    "software": 80,
+    "computer-use": 80,
+    "general-knowledge": 80,
+    "model-routing": 80
+  },
+  "statuses": {
+    "none_of_the_above": 200,
+    "selected": 200,
+    "needs_clarification": 200,
+    "constraint_conflict": 200
+  },
+  "states": {
+    "excluded": 1850,
+    "supported": 1106,
+    "unresolved": 244
+  },
+  "rejections": {
+    "semantic": 90,
+    "lexical": 6
+  },
+  "usage": {
+    "sol": {
+      "reported": 147,
+      "input": 482291,
+      "output": 238155,
+      "cached": 331420,
+      "hits": 146,
+      "usd": 2.7175690000000006
+    },
+    "astra": {
+      "reported": 105,
+      "input": 380029,
+      "output": 85330,
+      "cached": 206648,
+      "hits": 104,
+      "usd": 4.8868812
+    }
+  },
+  "history": 25585,
+  "center": 0.7975690960884094,
+  "maximum": {
+    "lexical_history": 0.5925629138946533,
+    "semantic_history": 0.8508058190345764,
+    "unrelated": 0.8525220155715942,
+    "centered_history": 0.5396890640258789,
+    "centered_unrelated": 0.538401186466217
+  },
+  "inventory": {
+    "benchmark_fixtures": {
+      "file_count": 315,
+      "requests": 10347,
+      "decisions": 15246,
+      "unique_requests": 9990,
+      "unique_decisions": 14518
+    },
+    "synthetic_candidate_training": {
+      "file_count": 10,
+      "requests": 10262,
+      "decisions": 10270,
+      "unique_requests": 10262,
+      "unique_decisions": 10270
+    },
+    "historical_api_staging": {
+      "file_count": 3,
+      "requests": 90,
+      "decisions": 90,
+      "unique_requests": 90,
+      "unique_decisions": 90
+    }
+  },
+  "exact_overlap": 0
+}

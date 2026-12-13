@@ -1,0 +1,38 @@
+{
+  "fixture": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "sha256": "d93d0621502d30c39aef89bcf809e96a53fca8aa48b508d2a30452b3a5726ade",
+  "passes": 3,
+  "device": "Apple M4 Max, MPS",
+  "torch": "2.14.0",
+  "api_calls": 0,
+  "results": {
+    "product": {
+      "v321": {
+        "n": 915,
+        "p50_ms": 5.072,
+        "p95_ms": 9.306,
+        "total_ms": 5348.998
+      },
+      "v327": {
+        "n": 915,
+        "p50_ms": 5.056,
+        "p95_ms": 9.228,
+        "total_ms": 5321.929
+      }
+    },
+    "turkish": {
+      "v321": {
+        "n": 1824,
+        "p50_ms": 5.124,
+        "p95_ms": 9.473,
+        "total_ms": 10231.005
+      },
+      "v327": {
+        "n": 1824,
+        "p50_ms": 5.127,
+        "p95_ms": 9.488,
+        "total_ms": 10237.914
+      }
+    }
+  }
+}

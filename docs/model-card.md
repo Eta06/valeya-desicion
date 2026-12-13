@@ -1,5 +1,7 @@
 # Model card
 
+[v327](releases/v327.md) uses the v321 tensors and temperature 2.2 on the named multiple-choice branch. Status and option IDs stay unchanged. In the multi-select archive, mean confidence on this branch is 51.3% at 31.4% accuracy. Validate scores on your own inputs before automating decisions. The [Turkish example](../examples/named-menu.json) illustrates a missed selection-limit conflict.
+
 [v321](releases/v321.md) adds an optional R317 Valeya reader for single choices that allow both clarification and abstention. It returns a status without generating a question. The extra branch shares the first four MiniLM blocks with the menu reader. The new mode is slower at the Turkish 95th percentile and scored three fewer correct Turkish decisions. Scores are uncalibrated.
 
 [v316](releases/v316.md) updates the v312 question and answer pair scorer. Use the independent scoring option when several questions share one answer. [Measurements](../benchmarks/r316-benchmark.json)

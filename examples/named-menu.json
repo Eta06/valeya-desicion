@@ -1,0 +1,25 @@
+{
+  "id": "museum-return",
+  "input": {
+    "locale": "tr",
+    "text": "Mavi ve Ada depoya döndü. Çınar henüz atölyede. Son kayıtta Pınar da depoya dönen ekipler arasına eklendi."
+  },
+  "questions": [
+    {
+      "id": "returned",
+      "question": "Hangi ekipler depoya döndü?",
+      "options": [
+        {"id": "ada", "label": "Ada"},
+        {"id": "cinar", "label": "Çınar"},
+        {"id": "mavi", "label": "Mavi"},
+        {"id": "pinar", "label": "Pınar"}
+      ],
+      "config": {
+        "selection_mode": "multiple",
+        "max_selections": 2,
+        "none_of_the_above": true,
+        "ask_clarification": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "n": 800,
+  "sha256": "4565b6d0dbc6eb6ad9ae28d33f21022a3e4b515b4f88b0daecd7b9046349673f",
+  "languages": {
+    "tr": 40,
+    "en": 40,
+    "es": 40,
+    "fr": 40,
+    "de": 40,
+    "ja": 40,
+    "ar": 40,
+    "id": 40,
+    "pt": 40,
+    "nl": 40,
+    "zh": 40,
+    "it": 40,
+    "ru": 40,
+    "ko": 40,
+    "hi": 40,
+    "bn": 40,
+    "ur": 40,
+    "vi": 40,
+    "sw": 40,
+    "pl": 40
+  },
+  "chars_p10_p50_p90": [
+    146.9,
+    286.0,
+    344.1
+  ],
+  "passage": {
+    "unique": 800,
+    "max_cosine": 0.5098282694816589,
+    "median_nearest": 0.17583687603473663,
+    "over_060": 0
+  },
+  "names_numbers_masked": {
+    "unique": 800,
+    "max_cosine": 0.6319801211357117,
+    "median_nearest": 0.208261638879776,
+    "over_060": 2
+  }
+}
