@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| R323–R326 | Compared passage matching and three methods for distinguishing missing information from missing options. [Results and release decision](docs/r323-r326.md) |
 | R322 | Trained both readers on matched contrast families. Valeya changed by +1 archive, −1 Turkish and −2 TyDi pairs. [Data, timings and limitations](docs/r322.md) |
 | v321 | Added opt-in clarification fallback. It gained 32 complete TyDi pairs and 92 archived decisions, losing three Turkish decisions. [Release](docs/releases/v321.md) · [R319–R321 study](docs/r319-r321.md) |
 | R317 and R318 | R317 Valeya reached 207/353 with span extraction first but dropped to 185/384 on answer removal. A new control checks both versions of each question. v316 remains the release. [Study](docs/r317-r318.md) |

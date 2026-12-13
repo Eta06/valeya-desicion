@@ -1,0 +1,105 @@
+{
+  "device": "Apple M4 Max, MPS",
+  "torch": "2.14.0",
+  "passes": 2,
+  "fixture": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "api_calls": 0,
+  "splits": {
+    "product": {
+      "r321": {
+        "correct": 207,
+        "n": 353,
+        "p50": 4.971,
+        "p95": 9.37,
+        "timed_requests": 610,
+        "seconds": 3.525,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 165,
+          "constraint_conflict": 30,
+          "selected": 144,
+          "needs_clarification": 14
+        }
+      },
+      "r326": {
+        "correct": 207,
+        "n": 353,
+        "p50": 4.972,
+        "p95": 9.315,
+        "timed_requests": 610,
+        "seconds": 3.493,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 166,
+          "constraint_conflict": 30,
+          "selected": 144,
+          "needs_clarification": 13
+        }
+      }
+    },
+    "turkish": {
+      "r321": {
+        "correct": 270,
+        "n": 608,
+        "p50": 5.055,
+        "p95": 9.522,
+        "timed_requests": 1216,
+        "seconds": 6.776,
+        "changed_decisions": 0,
+        "whole_requests": [
+          270,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "none_of_the_above": 234,
+          "needs_clarification": 171,
+          "selected": 197,
+          "constraint_conflict": 6
+        }
+      },
+      "r326": {
+        "correct": 272,
+        "n": 608,
+        "p50": 5.051,
+        "p95": 9.727,
+        "timed_requests": 1216,
+        "seconds": 6.79,
+        "changed_decisions": 0,
+        "whole_requests": [
+          272,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "none_of_the_above": 230,
+          "needs_clarification": 175,
+          "selected": 197,
+          "constraint_conflict": 6
+        }
+      }
+    }
+  }
+}

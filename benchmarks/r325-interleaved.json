@@ -1,0 +1,197 @@
+{
+  "device": "Apple M4 Max, MPS",
+  "torch": "2.14.0",
+  "passes": 2,
+  "fixture": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "api_calls": 0,
+  "splits": {
+    "product": {
+      "r321": {
+        "correct": 207,
+        "n": 353,
+        "p50": 5.292,
+        "p95": 10.793,
+        "timed_requests": 610,
+        "seconds": 3.84,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 165,
+          "constraint_conflict": 30,
+          "selected": 144,
+          "needs_clarification": 14
+        }
+      },
+      "valeya": {
+        "correct": 207,
+        "n": 353,
+        "p50": 5.265,
+        "p95": 11.186,
+        "timed_requests": 610,
+        "seconds": 3.888,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 166,
+          "constraint_conflict": 30,
+          "selected": 144,
+          "needs_clarification": 13
+        }
+      },
+      "bilge": {
+        "correct": 204,
+        "n": 353,
+        "p50": 5.29,
+        "p95": 10.476,
+        "timed_requests": 610,
+        "seconds": 4.429,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 168,
+          "constraint_conflict": 30,
+          "selected": 141,
+          "needs_clarification": 14
+        }
+      },
+      "probe": {
+        "correct": 208,
+        "n": 353,
+        "p50": 5.312,
+        "p95": 11.023,
+        "timed_requests": 610,
+        "seconds": 3.814,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 165,
+          "constraint_conflict": 30,
+          "selected": 144,
+          "needs_clarification": 14
+        }
+      }
+    },
+    "turkish": {
+      "r321": {
+        "correct": 270,
+        "n": 608,
+        "p50": 5.189,
+        "p95": 9.812,
+        "timed_requests": 1216,
+        "seconds": 6.896,
+        "changed_decisions": 0,
+        "whole_requests": [
+          270,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "selected": 197,
+          "none_of_the_above": 234,
+          "needs_clarification": 171,
+          "constraint_conflict": 6
+        }
+      },
+      "valeya": {
+        "correct": 270,
+        "n": 608,
+        "p50": 5.209,
+        "p95": 9.988,
+        "timed_requests": 1216,
+        "seconds": 6.931,
+        "changed_decisions": 0,
+        "whole_requests": [
+          270,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "selected": 197,
+          "none_of_the_above": 233,
+          "needs_clarification": 172,
+          "constraint_conflict": 6
+        }
+      },
+      "bilge": {
+        "correct": 268,
+        "n": 608,
+        "p50": 5.179,
+        "p95": 36.607,
+        "timed_requests": 1216,
+        "seconds": 11.098,
+        "changed_decisions": 0,
+        "whole_requests": [
+          268,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "selected": 192,
+          "none_of_the_above": 246,
+          "needs_clarification": 164,
+          "constraint_conflict": 6
+        }
+      },
+      "probe": {
+        "correct": 274,
+        "n": 608,
+        "p50": 5.185,
+        "p95": 10.038,
+        "timed_requests": 1216,
+        "seconds": 6.92,
+        "changed_decisions": 0,
+        "whole_requests": [
+          274,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "selected": 197,
+          "none_of_the_above": 228,
+          "needs_clarification": 177,
+          "constraint_conflict": 6
+        }
+      }
+    }
+  }
+}

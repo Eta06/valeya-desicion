@@ -1,5 +1,7 @@
 # Benchmark protocol
 
+[R323–R326](r323-r326.md) compare clarification and rejection errors. [R326 matched timing](../benchmarks/r326-interleaved.json)
+
 [R322 compared both updated backbones](r322.md) with V292 and v321 on fixed panels. [Aggregate results](../benchmarks/r322-benchmark.json) · [Warm request timings](../benchmarks/r322-interleaved.json)
 
 [R319 through v321](r319-r321.md) compare answer removal, tool roles and per-language accuracy. The [v321 package check](releases/v321.md) replayed 6,891 decisions across three settings. [Warm latency](../benchmarks/v321-speed.json) · [Archive by language](../benchmarks/r321-audit.json)
