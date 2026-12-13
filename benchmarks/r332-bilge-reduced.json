@@ -1,0 +1,178 @@
+{
+  "fixture": "e99c1b3f39ca423a7d775dfdead3e91e1ab98b54326a723d86d6f454eae4e6f4",
+  "checkpoints": {
+    "initial": "8f8061f743b61c623cb8467d11a5d47877e17e90c619d254c61c92af51277699",
+    "r331": "cb1258d1c98b1a3d232577d2c129e87a9cac381b78e457ec7503265a01b3ce06",
+    "r332": "6c0db877bd66d47f584b85ef846c0d98a2976ffc68cb5123635a91a22c04d8eb"
+  },
+  "scores": {
+    "initial": {
+      "n": 1600,
+      "correct": 417,
+      "documents": 160,
+      "all_correct": 13,
+      "groups": {
+        "selected": {
+          "n": 696,
+          "correct": 50
+        },
+        "count_1": {
+          "n": 482,
+          "correct": 49
+        },
+        "count_2": {
+          "n": 340,
+          "correct": 5
+        },
+        "none_of_the_above": {
+          "n": 491,
+          "correct": 307
+        },
+        "count_0": {
+          "n": 491,
+          "correct": 307
+        },
+        "constraint_conflict": {
+          "n": 158,
+          "correct": 4
+        },
+        "count_3": {
+          "n": 32,
+          "correct": 0
+        },
+        "resolved": {
+          "n": 145,
+          "correct": 42
+        },
+        "needs_clarification": {
+          "n": 255,
+          "correct": 56
+        },
+        "count_pending": {
+          "n": 255,
+          "correct": 56
+        },
+        "pending_remains": {
+          "n": 255,
+          "correct": 56
+        }
+      },
+      "direct_prefix_checks": 48
+    },
+    "r331": {
+      "n": 1600,
+      "correct": 506,
+      "documents": 160,
+      "all_correct": 28,
+      "groups": {
+        "selected": {
+          "n": 696,
+          "correct": 5
+        },
+        "count_1": {
+          "n": 482,
+          "correct": 2
+        },
+        "count_2": {
+          "n": 340,
+          "correct": 12
+        },
+        "none_of_the_above": {
+          "n": 491,
+          "correct": 448
+        },
+        "count_0": {
+          "n": 491,
+          "correct": 448
+        },
+        "constraint_conflict": {
+          "n": 158,
+          "correct": 11
+        },
+        "count_3": {
+          "n": 32,
+          "correct": 2
+        },
+        "resolved": {
+          "n": 145,
+          "correct": 41
+        },
+        "needs_clarification": {
+          "n": 255,
+          "correct": 42
+        },
+        "count_pending": {
+          "n": 255,
+          "correct": 42
+        },
+        "pending_remains": {
+          "n": 255,
+          "correct": 42
+        }
+      },
+      "direct_prefix_checks": 48
+    },
+    "r332": {
+      "n": 1600,
+      "correct": 493,
+      "documents": 160,
+      "all_correct": 20,
+      "groups": {
+        "selected": {
+          "n": 696,
+          "correct": 17
+        },
+        "count_1": {
+          "n": 482,
+          "correct": 11
+        },
+        "count_2": {
+          "n": 340,
+          "correct": 17
+        },
+        "none_of_the_above": {
+          "n": 491,
+          "correct": 386
+        },
+        "count_0": {
+          "n": 491,
+          "correct": 386
+        },
+        "constraint_conflict": {
+          "n": 158,
+          "correct": 11
+        },
+        "count_3": {
+          "n": 32,
+          "correct": 0
+        },
+        "resolved": {
+          "n": 145,
+          "correct": 37
+        },
+        "needs_clarification": {
+          "n": 255,
+          "correct": 79
+        },
+        "count_pending": {
+          "n": 255,
+          "correct": 79
+        },
+        "pending_remains": {
+          "n": 255,
+          "correct": 79
+        }
+      },
+      "direct_prefix_checks": 48
+    }
+  },
+  "paired": {
+    "gained": 70,
+    "lost": 83,
+    "net": -13,
+    "ci95_pp": [
+      -3.4375000000000004,
+      1.7500000000000002
+    ]
+  }
+}

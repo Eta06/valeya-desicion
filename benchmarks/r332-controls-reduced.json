@@ -1,0 +1,122 @@
+{
+  "fixture": "e99c1b3f39ca423a7d775dfdead3e91e1ab98b54326a723d86d6f454eae4e6f4",
+  "checkpoints": {
+    "V292": "fa1e3b5cfdd237c1a79a236a03fbec995635ef82ea291b7f8bfc4b7dfc95849b",
+    "v327": "77d56d0e9acae15c5ce262269461fec4aa510f7a1dd46c56d6aabccb8de7fb2f"
+  },
+  "scores": {
+    "V292": {
+      "n": 1600,
+      "correct": 416,
+      "documents": 160,
+      "all_correct": 4,
+      "groups": {
+        "selected": {
+          "n": 696,
+          "correct": 68
+        },
+        "count_1": {
+          "n": 482,
+          "correct": 31
+        },
+        "count_2": {
+          "n": 340,
+          "correct": 55
+        },
+        "none_of_the_above": {
+          "n": 491,
+          "correct": 153
+        },
+        "count_0": {
+          "n": 491,
+          "correct": 153
+        },
+        "constraint_conflict": {
+          "n": 158,
+          "correct": 21
+        },
+        "count_3": {
+          "n": 32,
+          "correct": 3
+        },
+        "resolved": {
+          "n": 145,
+          "correct": 7
+        },
+        "needs_clarification": {
+          "n": 255,
+          "correct": 174
+        },
+        "count_pending": {
+          "n": 255,
+          "correct": 174
+        },
+        "pending_remains": {
+          "n": 255,
+          "correct": 174
+        }
+      }
+    },
+    "v327": {
+      "n": 1600,
+      "correct": 528,
+      "documents": 160,
+      "all_correct": 22,
+      "groups": {
+        "selected": {
+          "n": 696,
+          "correct": 46
+        },
+        "count_1": {
+          "n": 482,
+          "correct": 38
+        },
+        "count_2": {
+          "n": 340,
+          "correct": 13
+        },
+        "none_of_the_above": {
+          "n": 491,
+          "correct": 362
+        },
+        "count_0": {
+          "n": 491,
+          "correct": 362
+        },
+        "constraint_conflict": {
+          "n": 158,
+          "correct": 5
+        },
+        "count_3": {
+          "n": 32,
+          "correct": 0
+        },
+        "resolved": {
+          "n": 145,
+          "correct": 40
+        },
+        "needs_clarification": {
+          "n": 255,
+          "correct": 115
+        },
+        "count_pending": {
+          "n": 255,
+          "correct": 115
+        },
+        "pending_remains": {
+          "n": 255,
+          "correct": 115
+        }
+      }
+    }
+  },
+  "paired": {
+    "gained": 324,
+    "lost": 212,
+    "net": 112,
+    "ci95_pp": [
+      0.9359375000000005,
+      12.814062499999975
+    ]
+  }
+}

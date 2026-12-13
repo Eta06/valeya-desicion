@@ -1,0 +1,148 @@
+{
+  "product": {
+    "n": 3,
+    "groups": 3,
+    "reduction": 0.11307829073058147,
+    "ci95": [
+      -0.24067860526393603,
+      0.6549246673044882
+    ],
+    "by_status": {
+      "needs_clarification": {
+        "kept": 1,
+        "lost": 1
+      },
+      "constraint_conflict": {
+        "gained": 1
+      }
+    },
+    "prior": 0.4447987734348855,
+    "current": 0.33172048270430404,
+    "delta_by_language": {
+      "ar": 0,
+      "bn": 0,
+      "en": 1,
+      "es": 0,
+      "fi": 0,
+      "fr": 0,
+      "id": 0,
+      "ja": -1,
+      "ko": 0,
+      "ru": 0,
+      "sw": 0,
+      "te": 0,
+      "tr": 0
+    },
+    "lost_rejections": {}
+  },
+  "turkish": {
+    "n": 338,
+    "groups": 337,
+    "reduction": -0.003773813186121923,
+    "ci95": [
+      -0.027810056778905273,
+      0.019651217622111937
+    ],
+    "by_status": {
+      "constraint_conflict": {
+        "missed": 29,
+        "kept": 3,
+        "gained": 8
+      },
+      "selected": {
+        "missed": 116,
+        "kept": 17,
+        "lost": 4,
+        "gained": 20
+      },
+      "none_of_the_above": {
+        "lost": 15,
+        "missed": 14,
+        "kept": 31
+      },
+      "needs_clarification": {
+        "kept": 51,
+        "missed": 23,
+        "gained": 5,
+        "lost": 2
+      }
+    },
+    "prior": 0.2489123401372798,
+    "current": 0.25268615332340166,
+    "delta_by_language": {
+      "tr": 12
+    },
+    "lost_rejections": {
+      "selected": 11,
+      "constraint_conflict": 3,
+      "needs_clarification": 1
+    }
+  },
+  "multiple": {
+    "n": 3680,
+    "groups": 2789,
+    "reduction": 0.05023554943570797,
+    "ci95": [
+      0.04241975316437297,
+      0.0580551602161148
+    ],
+    "by_status": {
+      "selected": {
+        "missed": 1394,
+        "kept": 200,
+        "gained": 216,
+        "lost": 110
+      },
+      "constraint_conflict": {
+        "gained": 114,
+        "missed": 263,
+        "kept": 23,
+        "lost": 7
+      },
+      "needs_clarification": {
+        "kept": 447,
+        "lost": 43,
+        "gained": 76,
+        "missed": 302
+      },
+      "none_of_the_above": {
+        "missed": 138,
+        "kept": 172,
+        "gained": 23,
+        "lost": 152
+      }
+    },
+    "prior": 0.2590412710586411,
+    "current": 0.20880572162293318,
+    "delta_by_language": {
+      "ar": 14,
+      "bn": -5,
+      "de": 7,
+      "en": 24,
+      "es": 12,
+      "fa": 0,
+      "fi": 0,
+      "fr": 28,
+      "hi": -1,
+      "id": 5,
+      "it": -1,
+      "ja": 20,
+      "ko": 0,
+      "ne": 0,
+      "nl": 2,
+      "pl": 5,
+      "pt": 1,
+      "ru": 1,
+      "sv": 0,
+      "sw": 0,
+      "uk": 0,
+      "vi": 6,
+      "zh": -1
+    },
+    "lost_rejections": {
+      "constraint_conflict": 32,
+      "needs_clarification": 21,
+      "selected": 99
+    }
+  }
+}

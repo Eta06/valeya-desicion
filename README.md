@@ -4,6 +4,8 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 
 **[Download v327](https://github.com/Eta06/valeya-desicion/releases/tag/v327)** · On 3,680 named multi-select menus, confidence error fell from 0.422 to 0.259 with the same answers. The three affected product decisions had higher error. [Measurements and a Turkish failure case](docs/releases/v327.md)
 
+**[R331 and R332 results](docs/r331-r332.md)** · R331 gained 117 exact answers on the multi-select archive with fewer correct rejections. R332 tested how readers respond to shorter menus.
+
 **[R330 development results](docs/r330.md)** · Equal loss weights recovered six correct rejections for Valeya and 19 for Bilge. Both remain below their starting rejection counts.
 
 **[R328 and R329 results](docs/r328-r329.md)** · The new Valeya reader gained 93 correct multi-select decisions and lost 139 correct rejections. Bilge used the same training examples. Both remain experimental.

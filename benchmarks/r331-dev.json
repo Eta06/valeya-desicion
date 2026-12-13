@@ -1,0 +1,350 @@
+{
+  "valeya": {
+    "eligible": [
+      2,
+      5
+    ],
+    "selected": 2,
+    "fit": {
+      "data": "6ae730786390e7eef072fa319d8be61c5c5dd86eb7459528546531e927992e7e",
+      "parent": "28d72d9c46661115a376f6e74e2b42f039ac6692636e765181ee088bd3c5ac66",
+      "checkpoint": "52f8b10ce52686c42783d72a2b38d5e9b0b371f14d7a5bea6d1a3d3b9a305097",
+      "selected": 2,
+      "baseline": {
+        "old": {
+          "n": 215,
+          "exact": 130,
+          "groups": {
+            "supported": [
+              39,
+              111
+            ],
+            "none": [
+              25,
+              29
+            ],
+            "pending": [
+              66,
+              75
+            ]
+          },
+          "macro": 0.6978067722895309,
+          "nll": 1.7966524362564087,
+          "brier": 0.2546713054180145
+        },
+        "new": {
+          "n": 160,
+          "exact": 48,
+          "groups": {
+            "supported": [
+              3,
+              80
+            ],
+            "none": [
+              22,
+              40
+            ],
+            "pending": [
+              23,
+              40
+            ]
+          },
+          "macro": 0.3875,
+          "nll": 6.253807067871094,
+          "brier": 0.4673090875148773
+        },
+        "exact": 178,
+        "nll": 3.698371648788452,
+        "score": 0.5146033756691736
+      },
+      "before": {
+        "old": {
+          "n": 215,
+          "exact": 138,
+          "groups": {
+            "supported": [
+              52,
+              111
+            ],
+            "none": [
+              25,
+              29
+            ],
+            "pending": [
+              61,
+              75
+            ]
+          },
+          "macro": 0.7146235891063477,
+          "nll": 1.3158942461013794,
+          "brier": 0.21708565950393677
+        },
+        "new": {
+          "n": 160,
+          "exact": 61,
+          "groups": {
+            "supported": [
+              10,
+              80
+            ],
+            "none": [
+              31,
+              40
+            ],
+            "pending": [
+              20,
+              40
+            ]
+          },
+          "macro": 0.4666666666666666,
+          "nll": 2.2948553562164307,
+          "brier": 0.22999830543994904
+        },
+        "exact": 199,
+        "nll": 1.7335845232009888,
+        "score": 0.5648548684410152
+      },
+      "after": {
+        "old": {
+          "n": 215,
+          "exact": 134,
+          "groups": {
+            "supported": [
+              50,
+              111
+            ],
+            "none": [
+              23,
+              29
+            ],
+            "pending": [
+              61,
+              75
+            ]
+          },
+          "macro": 0.6856290773532153,
+          "nll": 1.3056598901748657,
+          "brier": 0.2098228633403778
+        },
+        "new": {
+          "n": 160,
+          "exact": 67,
+          "groups": {
+            "supported": [
+              12,
+              80
+            ],
+            "none": [
+              24,
+              40
+            ],
+            "pending": [
+              31,
+              40
+            ]
+          },
+          "macro": 0.5083333333333333,
+          "nll": 2.028496742248535,
+          "brier": 0.2271866798400879
+        },
+        "exact": 201,
+        "nll": 1.6140702962875366,
+        "score": 0.5670935403527024
+      },
+      "replay_error": 0.0,
+      "encoder_lr": 1.6e-05,
+      "head_lr": 0.00038,
+      "epochs": 2,
+      "parameters": 3548928,
+      "l2": 0.3869911690151576,
+      "tensors_changed": 32,
+      "order": "2830e2e0f8c2a1f027c8d2157d8a522fddfc7ac53a61cb7a130f9ab4e3f3f219",
+      "training_seconds": 6.601209416985512
+    },
+    "absolute_differences": [
+      {
+        "dev.old.nll": 2.384185791015625e-07,
+        "dev.old.brier": 5.960464477539063e-08,
+        "dev.new.brier": 1.4901161193847656e-08,
+        "dev.nll": 1.1920928955078125e-07,
+        "grad": 7.686323471034484e-07
+      },
+      {
+        "dev.old.brier": 1.4901161193847656e-08,
+        "dev.new.brier": 4.470348358154297e-08,
+        "dev.nll": 1.1920928955078125e-07,
+        "grad": 3.794589968464379e-06
+      }
+    ],
+    "reference": "164dbb983f6e4f69926a380c9f88f80428de24f9824c05e01a153b459cc4cac3",
+    "reference_selected": 1
+  },
+  "bilge": {
+    "eligible": [
+      1
+    ],
+    "selected": 1,
+    "fit": {
+      "data": "6ae730786390e7eef072fa319d8be61c5c5dd86eb7459528546531e927992e7e",
+      "parent": "8f8061f743b61c623cb8467d11a5d47877e17e90c619d254c61c92af51277699",
+      "checkpoint": "cb1258d1c98b1a3d232577d2c129e87a9cac381b78e457ec7503265a01b3ce06",
+      "selected": 1,
+      "baseline": {
+        "old": {
+          "n": 215,
+          "exact": 72,
+          "groups": {
+            "supported": [
+              8,
+              111
+            ],
+            "none": [
+              17,
+              29
+            ],
+            "pending": [
+              47,
+              75
+            ]
+          },
+          "macro": 0.42831521176348764,
+          "nll": 3.4623959064483643,
+          "brier": 0.2537391185760498
+        },
+        "new": {
+          "n": 160,
+          "exact": 30,
+          "groups": {
+            "supported": [
+              0,
+              80
+            ],
+            "none": [
+              14,
+              40
+            ],
+            "pending": [
+              16,
+              40
+            ]
+          },
+          "macro": 0.25,
+          "nll": 4.239213943481445,
+          "brier": 0.2428116500377655
+        },
+        "exact": 102,
+        "nll": 3.7938385009765625,
+        "score": 0.3043008456331231
+      },
+      "before": {
+        "old": {
+          "n": 215,
+          "exact": 73,
+          "groups": {
+            "supported": [
+              14,
+              111
+            ],
+            "none": [
+              13,
+              29
+            ],
+            "pending": [
+              46,
+              75
+            ]
+          },
+          "macro": 0.39591177384280835,
+          "nll": 2.5422544479370117,
+          "brier": 0.20860233902931213
+        },
+        "new": {
+          "n": 160,
+          "exact": 45,
+          "groups": {
+            "supported": [
+              4,
+              80
+            ],
+            "none": [
+              24,
+              40
+            ],
+            "pending": [
+              17,
+              40
+            ]
+          },
+          "macro": 0.35833333333333334,
+          "nll": 2.311858892440796,
+          "brier": 0.21024897694587708
+        },
+        "exact": 118,
+        "nll": 2.4439523220062256,
+        "score": 0.3388517438248192
+      },
+      "after": {
+        "old": {
+          "n": 215,
+          "exact": 73,
+          "groups": {
+            "supported": [
+              14,
+              111
+            ],
+            "none": [
+              8,
+              29
+            ],
+            "pending": [
+              51,
+              75
+            ]
+          },
+          "macro": 0.36066273169721447,
+          "nll": 2.4708456993103027,
+          "brier": 0.205693781375885
+        },
+        "new": {
+          "n": 160,
+          "exact": 48,
+          "groups": {
+            "supported": [
+              4,
+              80
+            ],
+            "none": [
+              25,
+              40
+            ],
+            "pending": [
+              19,
+              40
+            ]
+          },
+          "macro": 0.3833333333333333,
+          "nll": 2.257000207901001,
+          "brier": 0.21534046530723572
+        },
+        "exact": 121,
+        "nll": 2.3796045780181885,
+        "score": 0.33982444497424447
+      },
+      "replay_error": 0.0,
+      "encoder_lr": 1e-05,
+      "head_lr": 0.00038,
+      "epochs": 2,
+      "parameters": 20975616,
+      "l2": 0.3861493525241601,
+      "tensors_changed": 4,
+      "order": "2830e2e0f8c2a1f027c8d2157d8a522fddfc7ac53a61cb7a130f9ab4e3f3f219",
+      "training_seconds": 11.766283709002892
+    },
+    "absolute_differences": [
+      {},
+      {}
+    ],
+    "reference": "e936c68d05a33102ef175f9cac066b2847cd36a9e7fcaf44beeba11f8ff45afd",
+    "reference_selected": 2
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "inputs": "6ae730786390e7eef072fa319d8be61c5c5dd86eb7459528546531e927992e7e",
+  "supervision": "c6bc30bfe8c0e16a8b157e23234efe67e16f2e8136680b186cde7c0d426657df",
+  "projected_rows": 640,
+  "weight": 0.5,
+  "views_per_source": 10,
+  "original": {
+    "0": 160,
+    "2": 211,
+    "pending": 160,
+    "3": 109
+  },
+  "projected": {
+    "0": 1979,
+    "1": 1937,
+    "2": 1307,
+    "pending": 1068,
+    "3": 109
+  },
+  "from_pending": {
+    "pending": 1068,
+    "0": 168,
+    "1": 344,
+    "2": 20
+  }
+}
