@@ -14,6 +14,33 @@ def load(name):
 
 
 class Matched(unittest.TestCase):
+    def test_loss_ablation(self):
+        ref = load("r328-benchmark")["fits"]
+        report = load("r330-dev")
+        moves = load("r330-transitions")
+        self.assertEqual(report["none_weight"], report["selected_weight"])
+        for name, previous in ref.items():
+            row = report["models"][name]
+            fit = row["fit"]
+            for key in ("order", "data", "parent", "baseline", "epochs", "parameters"):
+                self.assertEqual(fit[key], previous[key])
+            self.assertNotEqual(fit["checkpoint"], previous["checkpoint"])
+            self.assertEqual(row["reference"], previous["checkpoint"])
+            self.assertEqual(row["evaluate"], all(row["checks"].values()))
+            for field in ("language", "source", "status"):
+                cells = moves[name][field].values()
+                self.assertEqual(sum(t["n"] for t in cells), 375)
+                self.assertEqual(sum(t["r330"] for t in cells), fit["after"]["exact"])
+                self.assertEqual(
+                    sum(t["r328"] for t in cells), previous["after"]["exact"]
+                )
+                for t in cells:
+                    self.assertEqual(t["r330"] - t["r328"], t["gained"] - t["lost"])
+            for status, counts in moves[name]["confusion"].items():
+                self.assertEqual(
+                    sum(counts.values()), moves[name]["status"][status]["n"]
+                )
+
     def test_replacements(self):
         a, b = [load(f"r{i}-benchmark") for i in (327, 328)]
         self.assertEqual(len({fit["data"] for fit in b["fits"].values()}), 1)

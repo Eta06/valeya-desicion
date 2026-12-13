@@ -1,0 +1,346 @@
+{
+  "r328_none_weight": 1.0,
+  "none_weight": 1.65,
+  "selected_weight": 1.65,
+  "pending_weight": 1.0,
+  "models": {
+    "valeya": {
+      "fit": {
+        "data": "6ae730786390e7eef072fa319d8be61c5c5dd86eb7459528546531e927992e7e",
+        "parent": "28d72d9c46661115a376f6e74e2b42f039ac6692636e765181ee088bd3c5ac66",
+        "checkpoint": "164dbb983f6e4f69926a380c9f88f80428de24f9824c05e01a153b459cc4cac3",
+        "selected": 1,
+        "baseline": {
+          "old": {
+            "n": 215,
+            "exact": 130,
+            "groups": {
+              "supported": [
+                39,
+                111
+              ],
+              "none": [
+                25,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.6978067722895309,
+            "nll": 1.7966524362564087,
+            "brier": 0.2546713054180145
+          },
+          "new": {
+            "n": 160,
+            "exact": 48,
+            "groups": {
+              "supported": [
+                3,
+                80
+              ],
+              "none": [
+                22,
+                40
+              ],
+              "pending": [
+                23,
+                40
+              ]
+            },
+            "macro": 0.3875,
+            "nll": 6.253807067871094,
+            "brier": 0.4673090875148773
+          },
+          "exact": 178,
+          "nll": 3.698371648788452,
+          "score": 0.5146033756691736
+        },
+        "before": {
+          "old": {
+            "n": 215,
+            "exact": 130,
+            "groups": {
+              "supported": [
+                51,
+                111
+              ],
+              "none": [
+                25,
+                29
+              ],
+              "pending": [
+                54,
+                75
+              ]
+            },
+            "macro": 0.6805094749922337,
+            "nll": 1.4451031684875488,
+            "brier": 0.2225891351699829
+          },
+          "new": {
+            "n": 160,
+            "exact": 66,
+            "groups": {
+              "supported": [
+                12,
+                80
+              ],
+              "none": [
+                29,
+                40
+              ],
+              "pending": [
+                25,
+                40
+              ]
+            },
+            "macro": 0.5,
+            "nll": 2.268467664718628,
+            "brier": 0.24673882126808167
+          },
+          "exact": 196,
+          "nll": 1.79640531539917,
+          "score": 0.5559709432367412
+        },
+        "after": {
+          "old": {
+            "n": 215,
+            "exact": 134,
+            "groups": {
+              "supported": [
+                51,
+                111
+              ],
+              "none": [
+                24,
+                29
+              ],
+              "pending": [
+                59,
+                75
+              ]
+            },
+            "macro": 0.6912374443408926,
+            "nll": 1.4479258060455322,
+            "brier": 0.21944428980350494
+          },
+          "new": {
+            "n": 160,
+            "exact": 68,
+            "groups": {
+              "supported": [
+                14,
+                80
+              ],
+              "none": [
+                22,
+                40
+              ],
+              "pending": [
+                32,
+                40
+              ]
+            },
+            "macro": 0.5083333333333334,
+            "nll": 2.0231833457946777,
+            "brier": 0.24020108580589294
+          },
+          "exact": 202,
+          "nll": 1.6933690309524536,
+          "score": 0.5698962974201146
+        },
+        "replay_error": 0.0,
+        "encoder_lr": 1.6e-05,
+        "head_lr": 0.00038,
+        "epochs": 10,
+        "parameters": 3548928,
+        "l2": 0.2779117147934783,
+        "tensors_changed": 32,
+        "order": "8ddca38a048b8bd374ac23fcdcab95168ad82003e6813691d902e8d85affe510",
+        "training_seconds": 31.793283917970257
+      },
+      "reference": "95a98ccfbe3b0e7410c887db8378676913af5c9d5b4c28aeb74015a722adb07e",
+      "checks": {
+        "net_positive": true,
+        "old_retained": true,
+        "new_retained": true,
+        "supported": true,
+        "pending": true,
+        "none": false
+      },
+      "evaluate": false,
+      "delta_vs_r328": 2
+    },
+    "bilge": {
+      "fit": {
+        "data": "6ae730786390e7eef072fa319d8be61c5c5dd86eb7459528546531e927992e7e",
+        "parent": "8f8061f743b61c623cb8467d11a5d47877e17e90c619d254c61c92af51277699",
+        "checkpoint": "e936c68d05a33102ef175f9cac066b2847cd36a9e7fcaf44beeba11f8ff45afd",
+        "selected": 2,
+        "baseline": {
+          "old": {
+            "n": 215,
+            "exact": 72,
+            "groups": {
+              "supported": [
+                8,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.42831521176348764,
+            "nll": 3.4623959064483643,
+            "brier": 0.2537391185760498
+          },
+          "new": {
+            "n": 160,
+            "exact": 30,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                14,
+                40
+              ],
+              "pending": [
+                16,
+                40
+              ]
+            },
+            "macro": 0.25,
+            "nll": 4.239213943481445,
+            "brier": 0.2428116500377655
+          },
+          "exact": 102,
+          "nll": 3.7938385009765625,
+          "score": 0.3043008456331231
+        },
+        "before": {
+          "old": {
+            "n": 215,
+            "exact": 80,
+            "groups": {
+              "supported": [
+                17,
+                111
+              ],
+              "none": [
+                10,
+                29
+              ],
+              "pending": [
+                53,
+                75
+              ]
+            },
+            "macro": 0.40154913534223874,
+            "nll": 2.669996500015259,
+            "brier": 0.23492766916751862
+          },
+          "new": {
+            "n": 160,
+            "exact": 43,
+            "groups": {
+              "supported": [
+                3,
+                80
+              ],
+              "none": [
+                20,
+                40
+              ],
+              "pending": [
+                20,
+                40
+              ]
+            },
+            "macro": 0.3458333333333334,
+            "nll": 2.4373068809509277,
+            "brier": 0.22469425201416016
+          },
+          "exact": 123,
+          "nll": 2.5707156658172607,
+          "score": 0.3477332641583042
+        },
+        "after": {
+          "old": {
+            "n": 215,
+            "exact": 81,
+            "groups": {
+              "supported": [
+                16,
+                111
+              ],
+              "none": [
+                8,
+                29
+              ],
+              "pending": [
+                57,
+                75
+              ]
+            },
+            "macro": 0.3933354043698871,
+            "nll": 2.6244001388549805,
+            "brier": 0.23358237743377686
+          },
+          "new": {
+            "n": 160,
+            "exact": 44,
+            "groups": {
+              "supported": [
+                2,
+                80
+              ],
+              "none": [
+                20,
+                40
+              ],
+              "pending": [
+                22,
+                40
+              ]
+            },
+            "macro": 0.35833333333333334,
+            "nll": 2.3779282569885254,
+            "brier": 0.22175762057304382
+          },
+          "exact": 125,
+          "nll": 2.5192387104034424,
+          "score": 0.3511973341424825
+        },
+        "replay_error": 0.0,
+        "encoder_lr": 1e-05,
+        "head_lr": 0.00038,
+        "epochs": 10,
+        "parameters": 20975616,
+        "l2": 0.5645318354030244,
+        "tensors_changed": 4,
+        "order": "8ddca38a048b8bd374ac23fcdcab95168ad82003e6813691d902e8d85affe510",
+        "training_seconds": 58.47073362595984
+      },
+      "reference": "7e38c33bc16485b90f743b44467f88ac41c38f43b51d9bd33b2f2bca9188af3b",
+      "checks": {
+        "net_positive": true,
+        "old_retained": true,
+        "new_retained": true,
+        "supported": true,
+        "pending": true,
+        "none": false
+      },
+      "evaluate": false,
+      "delta_vs_r328": 2
+    }
+  }
+}

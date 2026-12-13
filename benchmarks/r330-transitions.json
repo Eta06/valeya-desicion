@@ -1,0 +1,433 @@
+{
+  "valeya": {
+    "status": {
+      "selected": {
+        "n": 126,
+        "r328": 44,
+        "r330": 46,
+        "gained": 8,
+        "lost": 6
+      },
+      "none_of_the_above": {
+        "n": 69,
+        "r328": 40,
+        "r330": 46,
+        "gained": 10,
+        "lost": 4
+      },
+      "needs_clarification": {
+        "n": 115,
+        "r328": 94,
+        "r330": 91,
+        "gained": 5,
+        "lost": 8
+      },
+      "constraint_conflict": {
+        "n": 65,
+        "r328": 22,
+        "r330": 19,
+        "gained": 4,
+        "lost": 7
+      }
+    },
+    "source": {
+      "previous": {
+        "n": 215,
+        "r328": 135,
+        "r330": 134,
+        "gained": 11,
+        "lost": 12
+      },
+      "new": {
+        "n": 160,
+        "r328": 65,
+        "r330": 68,
+        "gained": 16,
+        "lost": 13
+      }
+    },
+    "language": {
+      "en": {
+        "n": 51,
+        "r328": 24,
+        "r330": 23,
+        "gained": 2,
+        "lost": 3
+      },
+      "ar": {
+        "n": 34,
+        "r328": 16,
+        "r330": 19,
+        "gained": 5,
+        "lost": 2
+      },
+      "tr": {
+        "n": 56,
+        "r328": 35,
+        "r330": 35,
+        "gained": 3,
+        "lost": 3
+      },
+      "ja": {
+        "n": 17,
+        "r328": 8,
+        "r330": 10,
+        "gained": 3,
+        "lost": 1
+      },
+      "pt": {
+        "n": 13,
+        "r328": 5,
+        "r330": 4,
+        "gained": 0,
+        "lost": 1
+      },
+      "id": {
+        "n": 19,
+        "r328": 10,
+        "r330": 10,
+        "gained": 0,
+        "lost": 0
+      },
+      "de": {
+        "n": 18,
+        "r328": 10,
+        "r330": 9,
+        "gained": 1,
+        "lost": 2
+      },
+      "fr": {
+        "n": 43,
+        "r328": 28,
+        "r330": 28,
+        "gained": 3,
+        "lost": 3
+      },
+      "es": {
+        "n": 30,
+        "r328": 22,
+        "r330": 23,
+        "gained": 2,
+        "lost": 1
+      },
+      "ko": {
+        "n": 11,
+        "r328": 5,
+        "r330": 4,
+        "gained": 1,
+        "lost": 2
+      },
+      "hi": {
+        "n": 11,
+        "r328": 6,
+        "r330": 5,
+        "gained": 0,
+        "lost": 1
+      },
+      "nl": {
+        "n": 8,
+        "r328": 3,
+        "r330": 3,
+        "gained": 1,
+        "lost": 1
+      },
+      "zh": {
+        "n": 8,
+        "r328": 2,
+        "r330": 1,
+        "gained": 0,
+        "lost": 1
+      },
+      "it": {
+        "n": 8,
+        "r328": 3,
+        "r330": 3,
+        "gained": 0,
+        "lost": 0
+      },
+      "ru": {
+        "n": 8,
+        "r328": 2,
+        "r330": 4,
+        "gained": 2,
+        "lost": 0
+      },
+      "bn": {
+        "n": 8,
+        "r328": 3,
+        "r330": 5,
+        "gained": 2,
+        "lost": 0
+      },
+      "ur": {
+        "n": 8,
+        "r328": 5,
+        "r330": 4,
+        "gained": 0,
+        "lost": 1
+      },
+      "vi": {
+        "n": 8,
+        "r328": 4,
+        "r330": 5,
+        "gained": 1,
+        "lost": 0
+      },
+      "sw": {
+        "n": 8,
+        "r328": 4,
+        "r330": 5,
+        "gained": 1,
+        "lost": 0
+      },
+      "pl": {
+        "n": 8,
+        "r328": 5,
+        "r330": 2,
+        "gained": 0,
+        "lost": 3
+      }
+    },
+    "confusion": {
+      "selected": {
+        "selected": 70,
+        "needs_clarification": 29,
+        "constraint_conflict": 3,
+        "none_of_the_above": 24
+      },
+      "none_of_the_above": {
+        "needs_clarification": 15,
+        "none_of_the_above": 46,
+        "selected": 7,
+        "constraint_conflict": 1
+      },
+      "needs_clarification": {
+        "selected": 13,
+        "constraint_conflict": 2,
+        "needs_clarification": 91,
+        "none_of_the_above": 9
+      },
+      "constraint_conflict": {
+        "constraint_conflict": 27,
+        "none_of_the_above": 19,
+        "selected": 8,
+        "needs_clarification": 11
+      }
+    }
+  },
+  "bilge": {
+    "status": {
+      "selected": {
+        "n": 126,
+        "r328": 14,
+        "r330": 14,
+        "gained": 5,
+        "lost": 5
+      },
+      "none_of_the_above": {
+        "n": 69,
+        "r328": 9,
+        "r330": 28,
+        "gained": 22,
+        "lost": 3
+      },
+      "needs_clarification": {
+        "n": 115,
+        "r328": 94,
+        "r330": 79,
+        "gained": 5,
+        "lost": 20
+      },
+      "constraint_conflict": {
+        "n": 65,
+        "r328": 6,
+        "r330": 4,
+        "gained": 1,
+        "lost": 3
+      }
+    },
+    "source": {
+      "previous": {
+        "n": 215,
+        "r328": 79,
+        "r330": 81,
+        "gained": 14,
+        "lost": 12
+      },
+      "new": {
+        "n": 160,
+        "r328": 44,
+        "r330": 44,
+        "gained": 19,
+        "lost": 19
+      }
+    },
+    "language": {
+      "en": {
+        "n": 51,
+        "r328": 21,
+        "r330": 24,
+        "gained": 5,
+        "lost": 2
+      },
+      "ar": {
+        "n": 34,
+        "r328": 14,
+        "r330": 12,
+        "gained": 3,
+        "lost": 5
+      },
+      "tr": {
+        "n": 56,
+        "r328": 20,
+        "r330": 19,
+        "gained": 4,
+        "lost": 5
+      },
+      "ja": {
+        "n": 17,
+        "r328": 8,
+        "r330": 7,
+        "gained": 1,
+        "lost": 2
+      },
+      "pt": {
+        "n": 13,
+        "r328": 3,
+        "r330": 4,
+        "gained": 1,
+        "lost": 0
+      },
+      "id": {
+        "n": 19,
+        "r328": 7,
+        "r330": 6,
+        "gained": 0,
+        "lost": 1
+      },
+      "de": {
+        "n": 18,
+        "r328": 7,
+        "r330": 5,
+        "gained": 0,
+        "lost": 2
+      },
+      "fr": {
+        "n": 43,
+        "r328": 8,
+        "r330": 9,
+        "gained": 4,
+        "lost": 3
+      },
+      "es": {
+        "n": 30,
+        "r328": 10,
+        "r330": 13,
+        "gained": 3,
+        "lost": 0
+      },
+      "ko": {
+        "n": 11,
+        "r328": 3,
+        "r330": 4,
+        "gained": 3,
+        "lost": 2
+      },
+      "hi": {
+        "n": 11,
+        "r328": 4,
+        "r330": 3,
+        "gained": 1,
+        "lost": 2
+      },
+      "nl": {
+        "n": 8,
+        "r328": 2,
+        "r330": 1,
+        "gained": 0,
+        "lost": 1
+      },
+      "zh": {
+        "n": 8,
+        "r328": 2,
+        "r330": 3,
+        "gained": 1,
+        "lost": 0
+      },
+      "it": {
+        "n": 8,
+        "r328": 2,
+        "r330": 2,
+        "gained": 0,
+        "lost": 0
+      },
+      "ru": {
+        "n": 8,
+        "r328": 2,
+        "r330": 1,
+        "gained": 1,
+        "lost": 2
+      },
+      "bn": {
+        "n": 8,
+        "r328": 3,
+        "r330": 1,
+        "gained": 0,
+        "lost": 2
+      },
+      "ur": {
+        "n": 8,
+        "r328": 1,
+        "r330": 3,
+        "gained": 2,
+        "lost": 0
+      },
+      "vi": {
+        "n": 8,
+        "r328": 2,
+        "r330": 2,
+        "gained": 0,
+        "lost": 0
+      },
+      "sw": {
+        "n": 8,
+        "r328": 2,
+        "r330": 2,
+        "gained": 1,
+        "lost": 1
+      },
+      "pl": {
+        "n": 8,
+        "r328": 2,
+        "r330": 4,
+        "gained": 3,
+        "lost": 1
+      }
+    },
+    "confusion": {
+      "selected": {
+        "selected": 31,
+        "needs_clarification": 58,
+        "none_of_the_above": 37
+      },
+      "none_of_the_above": {
+        "needs_clarification": 30,
+        "none_of_the_above": 28,
+        "selected": 10,
+        "constraint_conflict": 1
+      },
+      "needs_clarification": {
+        "needs_clarification": 79,
+        "none_of_the_above": 22,
+        "selected": 12,
+        "constraint_conflict": 2
+      },
+      "constraint_conflict": {
+        "needs_clarification": 33,
+        "selected": 5,
+        "constraint_conflict": 7,
+        "none_of_the_above": 20
+      }
+    }
+  }
+}
