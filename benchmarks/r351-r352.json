@@ -1,0 +1,761 @@
+{
+  "reference": "v339",
+  "development": {
+    "q35": {
+      "names": {
+        "epoch": 1,
+        "policy": "retain",
+        "metrics": {
+          "old": {
+            "n": 215,
+            "exact": 130,
+            "groups": {
+              "supported": [
+                39,
+                111
+              ],
+              "none": [
+                25,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.6978067722895309,
+            "nll": 1.4893066883087158,
+            "brier": 0.27711331844329834
+          },
+          "new": {
+            "n": 160,
+            "exact": 50,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                26,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4166666666666667,
+            "nll": 2.550112247467041,
+            "brier": 0.21357011795043945
+          },
+          "exact": 180,
+          "nll": 1.9419169425964355,
+          "score": 0.5219367090025069
+        },
+        "checks": {
+          "net_positive": false,
+          "old_retained": false,
+          "new_retained": false,
+          "supported": false,
+          "pending": true,
+          "none": true,
+          "old_none": false,
+          "old_supported": false,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": false,
+          "new_pending": true
+        },
+        "rank": [
+          false,
+          0.5219367090025069,
+          -1.9419169425964355
+        ],
+        "diagnostic": false
+      },
+      "menus": {
+        "epoch": 10,
+        "policy": "retain",
+        "metrics": {
+          "groups": {
+            "request": {
+              "set": 51,
+              "set_n": 96,
+              "exact": 115,
+              "n": 168,
+              "predicted_empty": 36,
+              "predicted_unknown": 36,
+              "none": 28,
+              "none_n": 36,
+              "unknown": 36,
+              "unknown_n": 36
+            },
+            "all": {
+              "set": 124,
+              "set_n": 330,
+              "exact": 234,
+              "n": 460,
+              "predicted_empty": 145,
+              "predicted_unknown": 36,
+              "none": 74,
+              "none_n": 94,
+              "unknown": 36,
+              "unknown_n": 36
+            },
+            "natural": {
+              "set": 73,
+              "set_n": 234,
+              "exact": 119,
+              "n": 292,
+              "predicted_empty": 109,
+              "predicted_unknown": 0,
+              "none": 46,
+              "none_n": 58
+            }
+          },
+          "exact": 234,
+          "n": 460,
+          "brier": 0.20528310537338257,
+          "nll": 1.822126865386963
+        },
+        "checks": {
+          "total": true,
+          "request": true,
+          "natural": true,
+          "clarification": true
+        },
+        "rank": [
+          true,
+          1.092058056099152,
+          -1.822126865386963
+        ],
+        "diagnostic": true
+      }
+    },
+    "rerank": {
+      "names": {
+        "epoch": 2,
+        "policy": "retain",
+        "metrics": {
+          "old": {
+            "n": 215,
+            "exact": 133,
+            "groups": {
+              "supported": [
+                41,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.7153070311691002,
+            "nll": 1.484154462814331,
+            "brier": 0.28221234679222107
+          },
+          "new": {
+            "n": 160,
+            "exact": 52,
+            "groups": {
+              "supported": [
+                4,
+                80
+              ],
+              "none": [
+                24,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4166666666666667,
+            "nll": 2.6909608840942383,
+            "brier": 0.23504319787025452
+          },
+          "exact": 185,
+          "nll": 1.999058485031128,
+          "score": 0.5343036238323327
+        },
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": false,
+          "supported": false,
+          "pending": true,
+          "none": false,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": false,
+          "new_pending": true
+        },
+        "rank": [
+          false,
+          0.5343036238323327,
+          -1.999058485031128
+        ],
+        "diagnostic": false
+      },
+      "menus": {
+        "epoch": 7,
+        "policy": "retain",
+        "metrics": {
+          "groups": {
+            "request": {
+              "set": 24,
+              "set_n": 96,
+              "exact": 92,
+              "n": 168,
+              "predicted_empty": 42,
+              "predicted_unknown": 36,
+              "none": 32,
+              "none_n": 36,
+              "unknown": 36,
+              "unknown_n": 36
+            },
+            "all": {
+              "set": 72,
+              "set_n": 330,
+              "exact": 188,
+              "n": 460,
+              "predicted_empty": 178,
+              "predicted_unknown": 36,
+              "none": 80,
+              "none_n": 94,
+              "unknown": 36,
+              "unknown_n": 36
+            },
+            "natural": {
+              "set": 48,
+              "set_n": 234,
+              "exact": 96,
+              "n": 292,
+              "predicted_empty": 136,
+              "predicted_unknown": 0,
+              "none": 48,
+              "none_n": 58
+            }
+          },
+          "exact": 188,
+          "n": 460,
+          "brier": 0.18611453473567963,
+          "nll": 2.085528612136841
+        },
+        "checks": {
+          "total": true,
+          "request": true,
+          "natural": true,
+          "clarification": true
+        },
+        "rank": [
+          true,
+          0.8763861709067189,
+          -2.085528612136841
+        ],
+        "diagnostic": true
+      }
+    }
+  },
+  "comparisons": {
+    "q35": {
+      "phase": "single warm pass, concurrent research, not a deployment latency estimate",
+      "batched_single": {
+        "menus": {
+          "n": 20,
+          "different": 0,
+          "mean_tv": 0.012681903317570686,
+          "max_delta": 0.028411298990249634
+        }
+      },
+      "qualified": [
+        "menus"
+      ],
+      "api_calls": 0,
+      "panels": {
+        "archive": {
+          "exact": {
+            "total": 281,
+            "reference": 167,
+            "candidate": 166,
+            "gained": 9,
+            "lost": 10
+          },
+          "ci95_pp": [
+            -3.436426116838488,
+            2.797202797202797
+          ],
+          "brier": [
+            0.1414632723146909,
+            0.13344293675978933
+          ],
+          "confidence_n": 263,
+          "multi_question": {
+            "requests": 24,
+            "reference": 9,
+            "candidate": 8
+          }
+        },
+        "diagnostic": {
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 46,
+            "gained": 0,
+            "lost": 0
+          },
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "brier": [
+            0.1964262434958583,
+            0.1964262434958583
+          ],
+          "confidence_n": 160,
+          "multi_question": {}
+        },
+        "product": {
+          "exact": {
+            "total": 353,
+            "reference": 207,
+            "candidate": 200,
+            "gained": 10,
+            "lost": 17
+          },
+          "ci95_pp": [
+            -4.899489430460928,
+            0.84985835694051
+          ],
+          "brier": [
+            0.1511479800606511,
+            0.1421192730176667
+          ],
+          "confidence_n": 314,
+          "multi_question": {
+            "requests": 48,
+            "reference": 11,
+            "candidate": 10
+          }
+        },
+        "turkish": {
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 274,
+            "gained": 7,
+            "lost": 5
+          },
+          "ci95_pp": [
+            -0.8223684210526315,
+            1.4802631578947367
+          ],
+          "brier": [
+            0.24317832667302303,
+            0.2436056513104061
+          ],
+          "confidence_n": 516,
+          "multi_question": {}
+        },
+        "labels": {
+          "exact": {
+            "total": 384,
+            "reference": 125,
+            "candidate": 170,
+            "gained": 72,
+            "lost": 27
+          },
+          "ci95_pp": [
+            6.770833333333333,
+            16.40625
+          ],
+          "brier": [
+            0.21948228147463042,
+            0.24122220753515178
+          ],
+          "confidence_n": 384,
+          "multi_question": {}
+        },
+        "contrast": {
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 47,
+            "gained": 0,
+            "lost": 0
+          },
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "brier": [
+            0.259557716251602,
+            0.259557716251602
+          ],
+          "confidence_n": 120,
+          "multi_question": {}
+        },
+        "multiple": {
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 1543,
+            "gained": 80,
+            "lost": 25
+          },
+          "ci95_pp": [
+            0.7968989257624215,
+            1.7002947177510768
+          ],
+          "brier": [
+            0.22165807284106462,
+            0.22133053265760122
+          ],
+          "confidence_n": 4412,
+          "multi_question": {
+            "requests": 922,
+            "reference": 35,
+            "candidate": 36
+          }
+        }
+      }
+    },
+    "rerank": {
+      "phase": "single warm pass, concurrent research, not a deployment latency estimate",
+      "batched_single": {
+        "menus": {
+          "n": 20,
+          "different": 1,
+          "mean_tv": 0.033910710364580154,
+          "max_delta": 0.21333558857440948
+        }
+      },
+      "qualified": [
+        "menus"
+      ],
+      "api_calls": 0,
+      "panels": {
+        "archive": {
+          "exact": {
+            "total": 281,
+            "reference": 167,
+            "candidate": 155,
+            "gained": 3,
+            "lost": 15
+          },
+          "ci95_pp": [
+            -6.95970695970696,
+            -1.4814814814814816
+          ],
+          "brier": [
+            0.1414632723146909,
+            0.11290985457583064
+          ],
+          "confidence_n": 263,
+          "multi_question": {
+            "requests": 24,
+            "reference": 9,
+            "candidate": 7
+          }
+        },
+        "diagnostic": {
+          "exact": {
+            "total": 160,
+            "reference": 46,
+            "candidate": 46,
+            "gained": 0,
+            "lost": 0
+          },
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "brier": [
+            0.1964262434958583,
+            0.1964262434958583
+          ],
+          "confidence_n": 160,
+          "multi_question": {}
+        },
+        "product": {
+          "exact": {
+            "total": 353,
+            "reference": 207,
+            "candidate": 184,
+            "gained": 3,
+            "lost": 26
+          },
+          "ci95_pp": [
+            -9.34844192634561,
+            -3.793939178458841
+          ],
+          "brier": [
+            0.1511479800606511,
+            0.11383591914740805
+          ],
+          "confidence_n": 314,
+          "multi_question": {
+            "requests": 48,
+            "reference": 11,
+            "candidate": 9
+          }
+        },
+        "turkish": {
+          "exact": {
+            "total": 608,
+            "reference": 272,
+            "candidate": 266,
+            "gained": 4,
+            "lost": 10
+          },
+          "ci95_pp": [
+            -2.2988505747126435,
+            0.16474464579901155
+          ],
+          "brier": [
+            0.24317832667302303,
+            0.23917260166312945
+          ],
+          "confidence_n": 516,
+          "multi_question": {}
+        },
+        "labels": {
+          "exact": {
+            "total": 384,
+            "reference": 125,
+            "candidate": 135,
+            "gained": 48,
+            "lost": 38
+          },
+          "ci95_pp": [
+            -2.34375,
+            7.291666666666667
+          ],
+          "brier": [
+            0.21948228147463042,
+            0.22298253543859178
+          ],
+          "confidence_n": 384,
+          "multi_question": {}
+        },
+        "contrast": {
+          "exact": {
+            "total": 120,
+            "reference": 47,
+            "candidate": 47,
+            "gained": 0,
+            "lost": 0
+          },
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "brier": [
+            0.259557716251602,
+            0.259557716251602
+          ],
+          "confidence_n": 120,
+          "multi_question": {}
+        },
+        "multiple": {
+          "exact": {
+            "total": 4412,
+            "reference": 1488,
+            "candidate": 1493,
+            "gained": 53,
+            "lost": 48
+          },
+          "ci95_pp": [
+            -0.338829907386492,
+            0.5483427255745523
+          ],
+          "brier": [
+            0.22165807284106462,
+            0.21986622797880356
+          ],
+          "confidence_n": 4412,
+          "multi_question": {
+            "requests": 922,
+            "reference": 35,
+            "candidate": 34
+          }
+        }
+      }
+    }
+  },
+  "timing": "Concurrent work, exclude R351 timing from latency comparisons",
+  "adaptation": {
+    "train": 3185,
+    "development": 375,
+    "baseline": 187,
+    "zero": {
+      "direct": 114,
+      "retain": 184
+    },
+    "api_calls": 0,
+    "matched_epochs": 5,
+    "arms": {
+      "fixed": {
+        "params": {
+          "head": 165613,
+          "suffix": 0
+        },
+        "chosen": {
+          "epoch": 3,
+          "policy": "retain",
+          "metrics": {
+            "old": {
+              "n": 215,
+              "exact": 125,
+              "groups": {
+                "supported": [
+                  33,
+                  111
+                ],
+                "none": [
+                  26,
+                  29
+                ],
+                "pending": [
+                  66,
+                  75
+                ]
+              },
+              "macro": 0.6912830071450761,
+              "nll": 1.635213017463684,
+              "brier": 0.2854198217391968
+            },
+            "new": {
+              "n": 160,
+              "exact": 56,
+              "groups": {
+                "supported": [
+                  4,
+                  80
+                ],
+                "none": [
+                  28,
+                  40
+                ],
+                "pending": [
+                  24,
+                  40
+                ]
+              },
+              "macro": 0.44999999999999996,
+              "nll": 2.5385689735412598,
+              "brier": 0.23214158415794373
+            },
+            "exact": 181,
+            "nll": 2.0206449031829834,
+            "score": 0.5259136175469775
+          },
+          "checks": {
+            "net_positive": false,
+            "old_retained": false,
+            "new_retained": true,
+            "supported": false,
+            "pending": true,
+            "none": true,
+            "old_none": true,
+            "old_supported": false,
+            "old_pending": true,
+            "new_none": true,
+            "new_supported": false,
+            "new_pending": true
+          },
+          "rank": [
+            false,
+            0.5259136175469775,
+            -2.0206449031829834
+          ],
+          "diagnostic": false
+        }
+      },
+      "adapt": {
+        "params": {
+          "head": 165613,
+          "suffix": 655360
+        },
+        "chosen": {
+          "epoch": 2,
+          "policy": "retain",
+          "metrics": {
+            "old": {
+              "n": 215,
+              "exact": 128,
+              "groups": {
+                "supported": [
+                  39,
+                  111
+                ],
+                "none": [
+                  23,
+                  29
+                ],
+                "pending": [
+                  66,
+                  75
+                ]
+              },
+              "macro": 0.6748182665424044,
+              "nll": 1.5416641235351562,
+              "brier": 0.27970364689826965
+            },
+            "new": {
+              "n": 160,
+              "exact": 53,
+              "groups": {
+                "supported": [
+                  2,
+                  80
+                ],
+                "none": [
+                  27,
+                  40
+                ],
+                "pending": [
+                  24,
+                  40
+                ]
+              },
+              "macro": 0.43333333333333335,
+              "nll": 2.3869423866271973,
+              "brier": 0.22245728969573975
+            },
+            "exact": 181,
+            "nll": 1.9023164510726929,
+            "score": 0.5206895491521996
+          },
+          "checks": {
+            "net_positive": false,
+            "old_retained": false,
+            "new_retained": false,
+            "supported": false,
+            "pending": true,
+            "none": false,
+            "old_none": false,
+            "old_supported": false,
+            "old_pending": true,
+            "new_none": true,
+            "new_supported": false,
+            "new_pending": true
+          },
+          "rank": [
+            false,
+            0.5206895491521996,
+            -1.9023164510726929
+          ],
+          "diagnostic": false
+        }
+      }
+    }
+  }
+}

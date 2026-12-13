@@ -4,6 +4,8 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 
 **[Download v356](https://github.com/Eta06/valeya-desicion/releases/tag/v356)** · Valeya now matches 113 of 127 document menus, up from 103. The common archive improved from 167 to 171/281. Jev 1.14 scored 197 and d1.3 Ultra scored 199. [Paired results and latency](docs/releases/v356.md) · [Weights manifest](benchmarks/v356-model-manifest.json)
 
+**[Qwen experiments R351–R352](docs/r351-r352.md)** · A 2B encoder gained 80 correct answers on 460 indirect development tasks. It lost seven decisions on product. Adapting a smaller reranker also failed to improve the named menus.
+
 **[Training experiments R347–R350](docs/r347-r350.md)** · We added 640 checked training decisions. R350 improved independent emotion selection by 40/384 and lost 12 product decisions. Those trials kept v339.
 
 **[Faster inference on Apple silicon](docs/r348-mlx.md)** · Run v339 with `--device mlx`. Median Turkish latency fell from 5.824 ms to 2.486 ms on M4 Max. The two backends agreed on all decisions across four panels. [Latency chart](benchmarks/r348-speed.svg)
