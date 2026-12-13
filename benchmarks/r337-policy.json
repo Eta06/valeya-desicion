@@ -1,0 +1,1797 @@
+{
+  "valeya": {
+    "trials": {
+      "blend_blend_all_none": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 137,
+            "groups": {
+              "supported": [
+                46,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                65,
+                75
+              ]
+            },
+            "macro": 0.7258776017396708,
+            "nll": 1.5356212854385376,
+            "brier": 0.23194265365600586
+          },
+          "new": {
+            "n": 160,
+            "exact": 61,
+            "groups": {
+              "supported": [
+                6,
+                80
+              ],
+              "none": [
+                32,
+                40
+              ],
+              "pending": [
+                23,
+                40
+              ]
+            },
+            "macro": 0.48333333333333334,
+            "nll": 4.817383766174316,
+            "brier": 0.38809409737586975
+          },
+          "exact": 198,
+          "nll": 2.935839891433716,
+          "score": 0.5677375909389742
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 30,
+          "set_pending_set": 13,
+          "none_pending_pending": 6,
+          "pending_pending_set": 4,
+          "set_set_pending": 4,
+          "set_none_none": 55,
+          "pending_pending_pending": 84,
+          "none_none_none": 47,
+          "pending_none_none": 17,
+          "pending_set_pending": 4,
+          "pending_set_set": 5,
+          "none_set_none": 5,
+          "none_pending_set": 2,
+          "set_set_none": 5,
+          "pending_pending_none": 1,
+          "none_pending_none": 6,
+          "none_set_pending": 1,
+          "set_pending_none": 1,
+          "none_set_set": 2
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 198,
+            "brier": 0.2985672652721405,
+            "ece": 0.2102484554052353,
+            "nll": 2.935839891433716,
+            "mean": 0.724996030330658
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 198,
+            "brier": 0.28317275643348694,
+            "ece": 0.18460321426391602,
+            "nll": 1.9994676113128662,
+            "mean": 0.3772684335708618
+          },
+          "temperatures": [
+            3.05,
+            3.1,
+            2.5,
+            3.05,
+            2.85
+          ],
+          "temperature": 2.9
+        }
+      },
+      "blend_blend_confident_none": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 138,
+            "groups": {
+              "supported": [
+                47,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                65,
+                75
+              ]
+            },
+            "macro": 0.7288806047426738,
+            "nll": 1.5271577835083008,
+            "brier": 0.23165033757686615
+          },
+          "new": {
+            "n": 160,
+            "exact": 59,
+            "groups": {
+              "supported": [
+                6,
+                80
+              ],
+              "none": [
+                30,
+                40
+              ],
+              "pending": [
+                23,
+                40
+              ]
+            },
+            "macro": 0.4666666666666666,
+            "nll": 4.811981678009033,
+            "brier": 0.3856150209903717
+          },
+          "exact": 197,
+          "nll": 2.928683042526245,
+          "score": 0.5645988417246436
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 30,
+          "set_pending_set": 13,
+          "none_pending_pending": 6,
+          "pending_pending_set": 4,
+          "set_set_pending": 4,
+          "set_none_none": 52,
+          "pending_pending_pending": 84,
+          "none_none_none": 45,
+          "set_none_set": 3,
+          "pending_none_none": 17,
+          "pending_set_pending": 4,
+          "pending_set_set": 5,
+          "none_set_none": 5,
+          "none_pending_set": 2,
+          "set_set_none": 5,
+          "pending_pending_none": 1,
+          "none_pending_none": 6,
+          "none_set_pending": 1,
+          "set_pending_none": 1,
+          "none_set_set": 2,
+          "none_none_set": 1,
+          "none_none_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 197,
+            "brier": 0.297341912984848,
+            "ece": 0.20915396511554718,
+            "nll": 2.928683042526245,
+            "mean": 0.7240670323371887
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 197,
+            "brier": 0.2812829911708832,
+            "ece": 0.18286637961864471,
+            "nll": 2.0022456645965576,
+            "mean": 0.3770112693309784
+          },
+          "temperatures": [
+            3.0,
+            3.1,
+            2.5,
+            3.05,
+            2.85
+          ],
+          "temperature": 2.9
+        }
+      },
+      "blend_blend_protect_both": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 137,
+            "groups": {
+              "supported": [
+                42,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                69,
+                75
+              ]
+            },
+            "macro": 0.7316433675054365,
+            "nll": 1.5955244302749634,
+            "brier": 0.23540061712265015
+          },
+          "new": {
+            "n": 160,
+            "exact": 55,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                26,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4375,
+            "nll": 5.434353828430176,
+            "brier": 0.41928568482398987
+          },
+          "exact": 192,
+          "nll": 3.2334251403808594,
+          "score": 0.5527817350831183
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 44,
+          "none_pending_pending": 14,
+          "pending_pending_pending": 89,
+          "set_set_pending": 4,
+          "set_none_none": 55,
+          "none_none_none": 47,
+          "pending_none_none": 17,
+          "pending_set_pending": 4,
+          "pending_set_set": 5,
+          "none_set_none": 5,
+          "set_set_none": 5,
+          "none_set_pending": 1,
+          "none_set_set": 2
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 192,
+            "brier": 0.3138582706451416,
+            "ece": 0.25431710481643677,
+            "nll": 3.2334251403808594,
+            "mean": 0.7522999048233032
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 192,
+            "brier": 0.2703680098056793,
+            "ece": 0.18556880950927734,
+            "nll": 1.9939302206039429,
+            "mean": 0.3691060245037079
+          },
+          "temperatures": [
+            3.4,
+            3.5,
+            2.9,
+            3.45,
+            3.25
+          ],
+          "temperature": 3.3
+        }
+      },
+      "blend_blend_prevent_pick": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 138,
+            "groups": {
+              "supported": [
+                46,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.7303220461841152,
+            "nll": 1.482991099357605,
+            "brier": 0.22956302762031555
+          },
+          "new": {
+            "n": 160,
+            "exact": 66,
+            "groups": {
+              "supported": [
+                6,
+                80
+              ],
+              "none": [
+                31,
+                40
+              ],
+              "pending": [
+                29,
+                40
+              ]
+            },
+            "macro": 0.525,
+            "nll": 4.57936429977417,
+            "brier": 0.35508713126182556
+          },
+          "exact": 204,
+          "nll": 2.804110288619995,
+          "score": 0.5844432110940131
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 30,
+          "set_pending_set": 13,
+          "none_pending_pending": 6,
+          "pending_pending_set": 4,
+          "set_set_pending": 4,
+          "set_none_none": 51,
+          "pending_pending_pending": 84,
+          "none_none_none": 46,
+          "set_none_pending": 4,
+          "pending_none_none": 10,
+          "pending_none_pending": 7,
+          "pending_set_pending": 4,
+          "pending_set_set": 5,
+          "none_set_none": 5,
+          "none_pending_set": 2,
+          "set_set_none": 5,
+          "pending_pending_none": 1,
+          "none_pending_none": 6,
+          "none_set_pending": 1,
+          "set_pending_none": 1,
+          "none_set_set": 2,
+          "none_none_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 204,
+            "brier": 0.2831200063228607,
+            "ece": 0.1967235654592514,
+            "nll": 2.804110288619995,
+            "mean": 0.719578206539154
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 204,
+            "brier": 0.2788429260253906,
+            "ece": 0.19144123792648315,
+            "nll": 1.963665246963501,
+            "mean": 0.3893870413303375
+          },
+          "temperatures": [
+            2.85,
+            2.9,
+            2.4,
+            2.9,
+            2.75
+          ],
+          "temperature": 2.75
+        }
+      },
+      "parent_blend_all_none": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 129,
+            "groups": {
+              "supported": [
+                44,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                59,
+                75
+              ]
+            },
+            "macro": 0.693204929066998,
+            "nll": 1.58151113986969,
+            "brier": 0.238932266831398
+          },
+          "new": {
+            "n": 160,
+            "exact": 58,
+            "groups": {
+              "supported": [
+                6,
+                80
+              ],
+              "none": [
+                31,
+                40
+              ],
+              "pending": [
+                21,
+                40
+              ]
+            },
+            "macro": 0.4583333333333333,
+            "nll": 5.050629615783691,
+            "brier": 0.39910486340522766
+          },
+          "exact": 187,
+          "nll": 3.061668634414673,
+          "score": 0.5379897017707362
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": false,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": false
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 32,
+          "set_pending_set": 11,
+          "none_pending_pending": 8,
+          "pending_pending_set": 5,
+          "set_set_pending": 1,
+          "set_none_none": 55,
+          "pending_pending_pending": 79,
+          "none_none_none": 47,
+          "pending_pending_none": 5,
+          "pending_none_none": 17,
+          "pending_set_set": 8,
+          "none_set_none": 4,
+          "set_set_none": 8,
+          "none_pending_none": 6,
+          "none_set_pending": 1,
+          "none_set_set": 3,
+          "set_pending_none": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 187,
+            "brier": 0.3072725534439087,
+            "ece": 0.2237788438796997,
+            "nll": 3.061668634414673,
+            "mean": 0.718013346195221
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 187,
+            "brier": 0.2742269039154053,
+            "ece": 0.17140930891036987,
+            "nll": 2.017223596572876,
+            "mean": 0.36387911438941956
+          },
+          "temperatures": [
+            3.15,
+            3.25,
+            2.65,
+            3.25,
+            3.0
+          ],
+          "temperature": 3.05
+        }
+      },
+      "parent_blend_confident_none": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 130,
+            "groups": {
+              "supported": [
+                45,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                59,
+                75
+              ]
+            },
+            "macro": 0.696207932070001,
+            "nll": 1.576530933380127,
+            "brier": 0.23820823431015015
+          },
+          "new": {
+            "n": 160,
+            "exact": 56,
+            "groups": {
+              "supported": [
+                6,
+                80
+              ],
+              "none": [
+                29,
+                40
+              ],
+              "pending": [
+                21,
+                40
+              ]
+            },
+            "macro": 0.44166666666666665,
+            "nll": 5.039565086364746,
+            "brier": 0.39585599303245544
+          },
+          "exact": 186,
+          "nll": 3.0540924072265625,
+          "score": 0.5348509525564056
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": false
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 32,
+          "set_pending_set": 11,
+          "none_pending_pending": 8,
+          "pending_pending_set": 5,
+          "set_set_pending": 1,
+          "set_none_none": 53,
+          "pending_pending_pending": 79,
+          "none_none_none": 45,
+          "pending_pending_none": 5,
+          "set_none_set": 2,
+          "pending_none_none": 17,
+          "pending_set_set": 8,
+          "none_set_none": 4,
+          "set_set_none": 8,
+          "none_pending_none": 6,
+          "none_set_pending": 1,
+          "none_set_set": 3,
+          "none_none_set": 1,
+          "set_pending_none": 1,
+          "none_none_pending": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 186,
+            "brier": 0.305471271276474,
+            "ece": 0.22530636191368103,
+            "nll": 3.0540924072265625,
+            "mean": 0.7168741226196289
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 186,
+            "brier": 0.2722303569316864,
+            "ece": 0.16751834750175476,
+            "nll": 2.0194973945617676,
+            "mean": 0.36456891894340515
+          },
+          "temperatures": [
+            3.15,
+            3.25,
+            2.65,
+            3.2,
+            2.95
+          ],
+          "temperature": 3.05
+        }
+      },
+      "parent_blend_protect_both": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 133,
+            "groups": {
+              "supported": [
+                41,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.7153070311691002,
+            "nll": 1.6328879594802856,
+            "brier": 0.24304211139678955
+          },
+          "new": {
+            "n": 160,
+            "exact": 54,
+            "groups": {
+              "supported": [
+                5,
+                80
+              ],
+              "none": [
+                25,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.4291666666666667,
+            "nll": 5.572894096374512,
+            "brier": 0.4242628216743469
+          },
+          "exact": 187,
+          "nll": 3.313957691192627,
+          "score": 0.5393036238323327
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 44,
+          "none_pending_pending": 14,
+          "pending_pending_pending": 89,
+          "set_set_pending": 1,
+          "set_none_none": 55,
+          "none_none_none": 47,
+          "pending_none_none": 17,
+          "pending_set_set": 8,
+          "none_set_none": 4,
+          "set_set_none": 8,
+          "none_set_pending": 1,
+          "none_set_set": 3,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 187,
+            "brier": 0.32036295533180237,
+            "ece": 0.25926122069358826,
+            "nll": 3.313957691192627,
+            "mean": 0.7534956932067871
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 187,
+            "brier": 0.26618602871894836,
+            "ece": 0.15989966690540314,
+            "nll": 2.003554582595825,
+            "mean": 0.3638390302658081
+          },
+          "temperatures": [
+            3.5,
+            3.55,
+            3.0,
+            3.55,
+            3.3
+          ],
+          "temperature": 3.35
+        }
+      },
+      "parent_blend_prevent_pick": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 130,
+            "groups": {
+              "supported": [
+                44,
+                111
+              ],
+              "none": [
+                26,
+                29
+              ],
+              "pending": [
+                60,
+                75
+              ]
+            },
+            "macro": 0.6976493735114425,
+            "nll": 1.5752309560775757,
+            "brier": 0.23862779140472412
+          },
+          "new": {
+            "n": 160,
+            "exact": 60,
+            "groups": {
+              "supported": [
+                6,
+                80
+              ],
+              "none": [
+                30,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.47500000000000003,
+            "nll": 4.983048439025879,
+            "brier": 0.38311895728111267
+          },
+          "exact": 190,
+          "nll": 3.029232978820801,
+          "score": 0.5463203219257751
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 32,
+          "set_pending_set": 11,
+          "none_pending_pending": 8,
+          "pending_pending_set": 5,
+          "set_set_pending": 1,
+          "set_none_none": 54,
+          "pending_pending_pending": 79,
+          "none_none_none": 46,
+          "pending_pending_none": 5,
+          "pending_none_none": 13,
+          "pending_none_pending": 4,
+          "pending_set_set": 8,
+          "none_set_none": 4,
+          "set_set_none": 8,
+          "none_pending_none": 6,
+          "none_set_pending": 1,
+          "none_set_set": 3,
+          "set_pending_none": 1,
+          "none_none_pending": 1,
+          "pending_set_pending": 1,
+          "set_none_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 190,
+            "brier": 0.30027735233306885,
+            "ece": 0.2125740796327591,
+            "nll": 3.029232978820801,
+            "mean": 0.7148085236549377
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 190,
+            "brier": 0.2742727994918823,
+            "ece": 0.1645221710205078,
+            "nll": 2.0105650424957275,
+            "mean": 0.36455997824668884
+          },
+          "temperatures": [
+            3.15,
+            3.2,
+            2.65,
+            3.2,
+            2.95
+          ],
+          "temperature": 3.0
+        }
+      }
+    },
+    "order": "9a724b40d57164f5e869e65484b68d41ef39482b9c6731187b653b869b6ced49",
+    "inputs": "2b311109ec3ecdd5027d729a2c64d3a5f351df7339ed702e04320aaf90bd2352",
+    "outputs": "f7882991422630726ff9eac3891f60ac03ae931214f4036a0389562d412b2fe5"
+  },
+  "bilge": {
+    "trials": {
+      "blend_blend_all_none": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 70,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                44,
+                75
+              ]
+            },
+            "macro": 0.41798488143315726,
+            "nll": 3.357461929321289,
+            "brier": 0.25073134899139404
+          },
+          "new": {
+            "n": 160,
+            "exact": 33,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                18,
+                40
+              ],
+              "pending": [
+                15,
+                40
+              ]
+            },
+            "macro": 0.27499999999999997,
+            "nll": 3.7826054096221924,
+            "brier": 0.23437221348285675
+          },
+          "exact": 103,
+          "nll": 3.5388565063476562,
+          "score": 0.3068785692870095
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": false,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": false
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 61,
+          "none_pending_pending": 20,
+          "pending_pending_pending": 58,
+          "set_pending_set": 5,
+          "set_none_none": 84,
+          "pending_none_none": 41,
+          "pending_pending_none": 4,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "set_pending_none": 5,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "pending_pending_set": 1,
+          "none_pending_set": 1,
+          "none_set_pending": 1,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_pending_none": 3,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 103,
+            "brier": 0.24375146627426147,
+            "ece": 0.19765034317970276,
+            "nll": 3.5388565063476562,
+            "mean": 0.4715465009212494
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 103,
+            "brier": 0.21069347858428955,
+            "ece": 0.10304547846317291,
+            "nll": 2.5166659355163574,
+            "mean": 0.18129809200763702
+          },
+          "temperatures": [
+            3.6,
+            3.6,
+            3.45,
+            4.2,
+            3.45
+          ],
+          "temperature": 3.65
+        }
+      },
+      "blend_blend_confident_none": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.2719788551330566,
+            "brier": 0.2489674985408783
+          },
+          "new": {
+            "n": 160,
+            "exact": 34,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                18,
+                40
+              ],
+              "pending": [
+                16,
+                40
+              ]
+            },
+            "macro": 0.2833333333333334,
+            "nll": 3.6461944580078125,
+            "brier": 0.23120832443237305
+          },
+          "exact": 107,
+          "nll": 3.4316442012786865,
+          "score": 0.3179120964187925
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 61,
+          "none_pending_pending": 20,
+          "pending_pending_pending": 58,
+          "set_pending_set": 5,
+          "set_none_none": 76,
+          "pending_none_pending": 4,
+          "pending_pending_none": 4,
+          "pending_none_none": 36,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "set_pending_none": 5,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "pending_pending_set": 1,
+          "set_none_pending": 6,
+          "none_pending_set": 1,
+          "none_set_pending": 1,
+          "set_none_set": 2,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_pending_none": 3,
+          "pending_none_set": 1,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 107,
+            "brier": 0.24139024317264557,
+            "ece": 0.17936579883098602,
+            "nll": 3.4316442012786865,
+            "mean": 0.4639286994934082
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 107,
+            "brier": 0.2166687399148941,
+            "ece": 0.10657604783773422,
+            "nll": 2.5162031650543213,
+            "mean": 0.1823267638683319
+          },
+          "temperatures": [
+            3.45,
+            3.45,
+            3.25,
+            4.0,
+            3.3
+          ],
+          "temperature": 3.45
+        }
+      },
+      "blend_blend_protect_both": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.447476625442505,
+            "brier": 0.2572413384914398
+          },
+          "new": {
+            "n": 160,
+            "exact": 32,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                15,
+                40
+              ],
+              "pending": [
+                17,
+                40
+              ]
+            },
+            "macro": 0.26666666666666666,
+            "nll": 4.085834980010986,
+            "brier": 0.24188390374183655
+          },
+          "exact": 105,
+          "nll": 3.7198431491851807,
+          "score": 0.31232876308545915
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 71,
+          "none_pending_pending": 24,
+          "pending_pending_pending": 63,
+          "set_none_none": 84,
+          "pending_none_none": 41,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "none_set_pending": 1,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 105,
+            "brier": 0.2506888210773468,
+            "ece": 0.21295106410980225,
+            "nll": 3.7198431491851807,
+            "mean": 0.48260098695755005
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 105,
+            "brier": 0.21274824440479279,
+            "ece": 0.11158086359500885,
+            "nll": 2.5167605876922607,
+            "mean": 0.1788678765296936
+          },
+          "temperatures": [
+            3.9,
+            3.9,
+            3.7,
+            4.5,
+            3.75
+          ],
+          "temperature": 3.95
+        }
+      },
+      "blend_blend_prevent_pick": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.3430609703063965,
+            "brier": 0.2525671422481537
+          },
+          "new": {
+            "n": 160,
+            "exact": 35,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                18,
+                40
+              ],
+              "pending": [
+                17,
+                40
+              ]
+            },
+            "macro": 0.2916666666666667,
+            "nll": 3.7338314056396484,
+            "brier": 0.2338920384645462
+          },
+          "exact": 108,
+          "nll": 3.5097899436950684,
+          "score": 0.3207037630854591
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 61,
+          "none_pending_pending": 20,
+          "pending_pending_pending": 58,
+          "set_pending_set": 5,
+          "set_none_none": 78,
+          "pending_none_pending": 5,
+          "pending_pending_none": 4,
+          "pending_none_none": 36,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "set_pending_none": 5,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "pending_pending_set": 1,
+          "set_none_pending": 6,
+          "none_pending_set": 1,
+          "none_set_pending": 1,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_pending_none": 3,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 108,
+            "brier": 0.24459907412528992,
+            "ece": 0.18278563022613525,
+            "nll": 3.5097899436950684,
+            "mean": 0.47001513838768005
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 108,
+            "brier": 0.21898527443408966,
+            "ece": 0.11654201149940491,
+            "nll": 2.5153636932373047,
+            "mean": 0.18145285546779633
+          },
+          "temperatures": [
+            3.55,
+            3.6,
+            3.4,
+            4.15,
+            3.4
+          ],
+          "temperature": 3.6
+        }
+      },
+      "parent_blend_all_none": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 70,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                44,
+                75
+              ]
+            },
+            "macro": 0.41798488143315726,
+            "nll": 3.3662912845611572,
+            "brier": 0.25105270743370056
+          },
+          "new": {
+            "n": 160,
+            "exact": 34,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                19,
+                40
+              ],
+              "pending": [
+                15,
+                40
+              ]
+            },
+            "macro": 0.2833333333333333,
+            "nll": 3.8110077381134033,
+            "brier": 0.23745045065879822
+          },
+          "exact": 104,
+          "nll": 3.5560367107391357,
+          "score": 0.3096702359536762
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": false,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": false
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 60,
+          "none_pending_pending": 19,
+          "pending_pending_pending": 58,
+          "set_pending_set": 5,
+          "set_none_none": 84,
+          "pending_none_none": 41,
+          "pending_pending_none": 4,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "set_pending_none": 6,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "pending_pending_set": 1,
+          "none_pending_set": 1,
+          "none_set_pending": 1,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_pending_none": 4,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 104,
+            "brier": 0.24524910748004913,
+            "ece": 0.19646257162094116,
+            "nll": 3.5560367107391357,
+            "mean": 0.4719112813472748
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 104,
+            "brier": 0.21265418827533722,
+            "ece": 0.10592060536146164,
+            "nll": 2.51552414894104,
+            "mean": 0.18093489110469818
+          },
+          "temperatures": [
+            3.65,
+            3.65,
+            3.45,
+            4.2,
+            3.5
+          ],
+          "temperature": 3.7
+        }
+      },
+      "parent_blend_confident_none": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.2862021923065186,
+            "brier": 0.24974258244037628
+          },
+          "new": {
+            "n": 160,
+            "exact": 35,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                19,
+                40
+              ],
+              "pending": [
+                16,
+                40
+              ]
+            },
+            "macro": 0.2916666666666667,
+            "nll": 3.6848113536834717,
+            "brier": 0.23468470573425293
+          },
+          "exact": 108,
+          "nll": 3.456275463104248,
+          "score": 0.3207037630854591
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 60,
+          "none_pending_pending": 19,
+          "pending_pending_pending": 58,
+          "set_pending_set": 5,
+          "set_none_none": 78,
+          "pending_none_pending": 4,
+          "pending_pending_none": 4,
+          "pending_none_none": 36,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "set_pending_none": 6,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "pending_pending_set": 1,
+          "set_none_pending": 4,
+          "none_pending_set": 1,
+          "none_set_pending": 1,
+          "set_none_set": 2,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_pending_none": 4,
+          "pending_none_set": 1,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 108,
+            "brier": 0.24331791698932648,
+            "ece": 0.18300862610340118,
+            "nll": 3.456275463104248,
+            "mean": 0.46585094928741455
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 108,
+            "brier": 0.21877360343933105,
+            "ece": 0.10877877473831177,
+            "nll": 2.515998125076294,
+            "mean": 0.18255944550037384
+          },
+          "temperatures": [
+            3.5,
+            3.45,
+            3.3,
+            4.05,
+            3.3
+          ],
+          "temperature": 3.5
+        }
+      },
+      "parent_blend_protect_both": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.4489314556121826,
+            "brier": 0.2572709321975708
+          },
+          "new": {
+            "n": 160,
+            "exact": 32,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                15,
+                40
+              ],
+              "pending": [
+                17,
+                40
+              ]
+            },
+            "macro": 0.26666666666666666,
+            "nll": 4.095951557159424,
+            "brier": 0.24252867698669434
+          },
+          "exact": 105,
+          "nll": 3.7249932289123535,
+          "score": 0.31232876308545915
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 71,
+          "none_pending_pending": 24,
+          "pending_pending_pending": 63,
+          "set_none_none": 84,
+          "pending_none_none": 41,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "none_set_pending": 1,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 105,
+            "brier": 0.2509808838367462,
+            "ece": 0.21316055953502655,
+            "nll": 3.7249932289123535,
+            "mean": 0.48284465074539185
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 105,
+            "brier": 0.21279866993427277,
+            "ece": 0.11134696751832962,
+            "nll": 2.5168209075927734,
+            "mean": 0.1791025996208191
+          },
+          "temperatures": [
+            3.9,
+            3.9,
+            3.7,
+            4.5,
+            3.75
+          ],
+          "temperature": 3.95
+        }
+      },
+      "parent_blend_prevent_pick": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 73,
+            "groups": {
+              "supported": [
+                9,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4313182147664906,
+            "nll": 3.362342119216919,
+            "brier": 0.2528390884399414
+          },
+          "new": {
+            "n": 160,
+            "exact": 35,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                19,
+                40
+              ],
+              "pending": [
+                16,
+                40
+              ]
+            },
+            "macro": 0.2916666666666667,
+            "nll": 3.7796852588653564,
+            "brier": 0.23778529465198517
+          },
+          "exact": 108,
+          "nll": 3.5404086112976074,
+          "score": 0.3207037630854591
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 60,
+          "none_pending_pending": 19,
+          "pending_pending_pending": 58,
+          "set_pending_set": 5,
+          "set_none_none": 80,
+          "pending_none_pending": 4,
+          "pending_pending_none": 4,
+          "pending_none_none": 37,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "set_pending_none": 6,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "pending_pending_set": 1,
+          "set_none_pending": 4,
+          "none_pending_set": 1,
+          "none_set_pending": 1,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_pending_none": 4,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        },
+        "calibration": {
+          "raw": {
+            "n": 375,
+            "correct": 108,
+            "brier": 0.2464161366224289,
+            "ece": 0.18371327221393585,
+            "nll": 3.5404086112976074,
+            "mean": 0.4709348678588867
+          },
+          "crossfit": {
+            "n": 375,
+            "correct": 108,
+            "brier": 0.219461590051651,
+            "ece": 0.11681855469942093,
+            "nll": 2.516008138656616,
+            "mean": 0.18083679676055908
+          },
+          "temperatures": [
+            3.6,
+            3.65,
+            3.45,
+            4.2,
+            3.45
+          ],
+          "temperature": 3.65
+        }
+      }
+    },
+    "order": "9a724b40d57164f5e869e65484b68d41ef39482b9c6731187b653b869b6ced49",
+    "inputs": "2b311109ec3ecdd5027d729a2c64d3a5f351df7339ed702e04320aaf90bd2352",
+    "outputs": "5e9fd32125bd59d333e1b76edacb222a62f659a676a3fc4993f92dc22a746d01"
+  }
+}

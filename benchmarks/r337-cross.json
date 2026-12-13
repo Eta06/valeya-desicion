@@ -1,0 +1,688 @@
+{
+  "valeya": {
+    "entries": {
+      "parent_parent": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 130,
+            "groups": {
+              "supported": [
+                39,
+                111
+              ],
+              "none": [
+                25,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.6978067722895309,
+            "nll": 1.7966524362564087,
+            "brier": 0.2546713054180145
+          },
+          "new": {
+            "n": 160,
+            "exact": 48,
+            "groups": {
+              "supported": [
+                3,
+                80
+              ],
+              "none": [
+                22,
+                40
+              ],
+              "pending": [
+                23,
+                40
+              ]
+            },
+            "macro": 0.3875,
+            "nll": 6.253807067871094,
+            "brier": 0.4673090875148773
+          },
+          "exact": 178,
+          "nll": 3.698371648788452,
+          "score": 0.5146033756691736
+        },
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 92,
+          "set_pending_pending": 44,
+          "none_pending_pending": 14,
+          "pending_pending_pending": 89,
+          "set_none_none": 55,
+          "none_none_none": 47,
+          "pending_none_none": 17,
+          "pending_set_set": 9,
+          "none_set_set": 8
+        }
+      },
+      "parent_blend": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 132,
+            "groups": {
+              "supported": [
+                47,
+                111
+              ],
+              "none": [
+                25,
+                29
+              ],
+              "pending": [
+                60,
+                75
+              ]
+            },
+            "macro": 0.6951641296468883,
+            "nll": 1.2991148233413696,
+            "brier": 0.21386651694774628
+          },
+          "new": {
+            "n": 160,
+            "exact": 60,
+            "groups": {
+              "supported": [
+                7,
+                80
+              ],
+              "none": [
+                29,
+                40
+              ],
+              "pending": [
+                24,
+                40
+              ]
+            },
+            "macro": 0.47083333333333327,
+            "nll": 3.2721104621887207,
+            "brier": 0.27890780568122864
+          },
+          "exact": 192,
+          "nll": 2.1409263610839844,
+          "score": 0.5488429943576295
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": false,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": false,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 32,
+          "set_pending_set": 11,
+          "none_pending_pending": 8,
+          "pending_pending_set": 5,
+          "set_set_pending": 1,
+          "set_none_set": 11,
+          "pending_pending_pending": 79,
+          "set_none_none": 43,
+          "none_none_none": 44,
+          "none_none_set": 2,
+          "pending_pending_none": 5,
+          "pending_none_none": 12,
+          "pending_none_pending": 4,
+          "pending_none_set": 1,
+          "pending_set_set": 8,
+          "none_set_none": 4,
+          "set_set_none": 8,
+          "none_pending_none": 6,
+          "none_set_pending": 1,
+          "none_set_set": 3,
+          "set_pending_none": 1,
+          "none_none_pending": 1,
+          "pending_set_pending": 1,
+          "set_none_pending": 1
+        }
+      },
+      "blend_parent": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 135,
+            "groups": {
+              "supported": [
+                44,
+                111
+              ],
+              "none": [
+                23,
+                29
+              ],
+              "pending": [
+                68,
+                75
+              ]
+            },
+            "macro": 0.6987221704463084,
+            "nll": 1.4097809791564941,
+            "brier": 0.22186169028282166
+          },
+          "new": {
+            "n": 160,
+            "exact": 50,
+            "groups": {
+              "supported": [
+                7,
+                80
+              ],
+              "none": [
+                13,
+                40
+              ],
+              "pending": [
+                30,
+                40
+              ]
+            },
+            "macro": 0.3875,
+            "nll": 4.603957653045654,
+            "brier": 0.3403962254524231
+          },
+          "exact": 185,
+          "nll": 2.772629499435425,
+          "score": 0.5271153767239574
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": false,
+          "old_none": false,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": false,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 88,
+          "set_pending_pending": 42,
+          "none_pending_pending": 14,
+          "pending_pending_pending": 88,
+          "set_set_pending": 4,
+          "set_none_set": 16,
+          "set_none_none": 35,
+          "set_pending_set": 2,
+          "none_none_none": 36,
+          "none_none_pending": 3,
+          "pending_none_none": 11,
+          "pending_none_set": 1,
+          "pending_set_pending": 5,
+          "pending_set_set": 4,
+          "none_none_set": 8,
+          "none_set_set": 7,
+          "pending_none_pending": 5,
+          "set_none_pending": 4,
+          "none_set_pending": 1,
+          "pending_pending_set": 1
+        }
+      },
+      "blend_blend": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 142,
+            "groups": {
+              "supported": [
+                51,
+                111
+              ],
+              "none": [
+                25,
+                29
+              ],
+              "pending": [
+                66,
+                75
+              ]
+            },
+            "macro": 0.7338428083255669,
+            "nll": 1.1483561992645264,
+            "brier": 0.2006843537092209
+          },
+          "new": {
+            "n": 160,
+            "exact": 64,
+            "groups": {
+              "supported": [
+                8,
+                80
+              ],
+              "none": [
+                27,
+                40
+              ],
+              "pending": [
+                29,
+                40
+              ]
+            },
+            "macro": 0.5,
+            "nll": 2.6010313034057617,
+            "brier": 0.23108024895191193
+          },
+          "exact": 206,
+          "nll": 1.7681642770767212,
+          "score": 0.5856883850972062
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 83,
+          "set_pending_pending": 30,
+          "set_pending_set": 13,
+          "none_pending_pending": 6,
+          "pending_pending_set": 4,
+          "set_set_pending": 4,
+          "set_none_set": 18,
+          "pending_pending_pending": 84,
+          "set_none_none": 33,
+          "none_none_none": 41,
+          "none_none_set": 5,
+          "set_none_pending": 4,
+          "pending_none_set": 2,
+          "pending_none_pending": 7,
+          "pending_set_pending": 4,
+          "pending_set_set": 5,
+          "none_set_none": 5,
+          "none_pending_set": 2,
+          "set_set_none": 5,
+          "pending_none_none": 8,
+          "pending_pending_none": 1,
+          "none_pending_none": 6,
+          "none_set_pending": 1,
+          "set_pending_none": 1,
+          "none_set_set": 2,
+          "none_none_pending": 1
+        }
+      }
+    },
+    "outputs": "f7882991422630726ff9eac3891f60ac03ae931214f4036a0389562d412b2fe5",
+    "order": "9a724b40d57164f5e869e65484b68d41ef39482b9c6731187b653b869b6ced49",
+    "inputs": "2b311109ec3ecdd5027d729a2c64d3a5f351df7339ed702e04320aaf90bd2352"
+  },
+  "bilge": {
+    "entries": {
+      "parent_parent": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 72,
+            "groups": {
+              "supported": [
+                8,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.42831521176348764,
+            "nll": 3.4623959064483643,
+            "brier": 0.2537391185760498
+          },
+          "new": {
+            "n": 160,
+            "exact": 30,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                14,
+                40
+              ],
+              "pending": [
+                16,
+                40
+              ]
+            },
+            "macro": 0.25,
+            "nll": 4.239213943481445,
+            "brier": 0.2428116500377655
+          },
+          "exact": 102,
+          "nll": 3.7938385009765625,
+          "score": 0.3043008456331231
+        },
+        "checks": {
+          "net_positive": false,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 36,
+          "set_pending_pending": 71,
+          "none_pending_pending": 24,
+          "pending_pending_pending": 63,
+          "set_none_none": 84,
+          "pending_none_none": 41,
+          "none_none_none": 31,
+          "none_set_set": 14,
+          "pending_set_set": 11
+        }
+      },
+      "parent_blend": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 74,
+            "groups": {
+              "supported": [
+                10,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4343212177694937,
+            "nll": 3.058427333831787,
+            "brier": 0.24058055877685547
+          },
+          "new": {
+            "n": 160,
+            "exact": 35,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                19,
+                40
+              ],
+              "pending": [
+                16,
+                40
+              ]
+            },
+            "macro": 0.2916666666666667,
+            "nll": 3.406978130340576,
+            "brier": 0.2218949794769287
+          },
+          "exact": 109,
+          "nll": 3.2071423530578613,
+          "score": 0.3231483472044619
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 60,
+          "none_pending_pending": 19,
+          "pending_pending_pending": 58,
+          "set_pending_set": 5,
+          "set_none_none": 77,
+          "pending_none_pending": 4,
+          "pending_pending_none": 4,
+          "pending_none_none": 36,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "set_none_set": 3,
+          "set_pending_none": 6,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "pending_pending_set": 1,
+          "set_none_pending": 4,
+          "none_pending_set": 1,
+          "none_set_pending": 1,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_pending_none": 4,
+          "pending_none_set": 1,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        }
+      },
+      "blend_parent": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 74,
+            "groups": {
+              "supported": [
+                8,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                49,
+                75
+              ]
+            },
+            "macro": 0.4372041006523765,
+            "nll": 3.421123504638672,
+            "brier": 0.2505488693714142
+          },
+          "new": {
+            "n": 160,
+            "exact": 30,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                14,
+                40
+              ],
+              "pending": [
+                16,
+                40
+              ]
+            },
+            "macro": 0.25,
+            "nll": 4.1497721672058105,
+            "brier": 0.23845699429512024
+          },
+          "exact": 104,
+          "nll": 3.732013702392578,
+          "score": 0.3097954192765339
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 36,
+          "set_pending_pending": 70,
+          "none_pending_pending": 24,
+          "pending_pending_pending": 63,
+          "set_pending_set": 1,
+          "set_none_none": 81,
+          "pending_none_pending": 2,
+          "pending_none_none": 38,
+          "none_none_none": 31,
+          "none_set_set": 14,
+          "pending_set_set": 11,
+          "set_none_pending": 3,
+          "pending_none_set": 1
+        }
+      },
+      "blend_blend": {
+        "dev": {
+          "old": {
+            "n": 215,
+            "exact": 74,
+            "groups": {
+              "supported": [
+                10,
+                111
+              ],
+              "none": [
+                17,
+                29
+              ],
+              "pending": [
+                47,
+                75
+              ]
+            },
+            "macro": 0.4343212177694937,
+            "nll": 3.0254452228546143,
+            "brier": 0.23719292879104614
+          },
+          "new": {
+            "n": 160,
+            "exact": 35,
+            "groups": {
+              "supported": [
+                0,
+                80
+              ],
+              "none": [
+                18,
+                40
+              ],
+              "pending": [
+                17,
+                40
+              ]
+            },
+            "macro": 0.2916666666666667,
+            "nll": 3.3453755378723145,
+            "brier": 0.21666717529296875
+          },
+          "exact": 109,
+          "nll": 3.1619486808776855,
+          "score": 0.3231483472044619
+        },
+        "checks": {
+          "net_positive": true,
+          "old_retained": true,
+          "new_retained": true,
+          "supported": true,
+          "pending": true,
+          "none": true,
+          "old_none": true,
+          "old_supported": true,
+          "old_pending": true,
+          "new_none": true,
+          "new_supported": true,
+          "new_pending": true
+        },
+        "changes": {
+          "set_set_set": 32,
+          "set_pending_pending": 61,
+          "none_pending_pending": 20,
+          "pending_pending_pending": 58,
+          "set_pending_set": 5,
+          "set_none_none": 74,
+          "pending_none_pending": 5,
+          "pending_pending_none": 4,
+          "pending_none_none": 35,
+          "none_none_none": 31,
+          "none_set_set": 12,
+          "set_none_set": 4,
+          "set_pending_none": 5,
+          "pending_set_set": 8,
+          "set_set_pending": 3,
+          "pending_pending_set": 1,
+          "set_none_pending": 6,
+          "none_pending_set": 1,
+          "none_set_pending": 1,
+          "pending_set_none": 2,
+          "set_set_none": 1,
+          "none_pending_none": 3,
+          "pending_none_set": 1,
+          "none_set_none": 1,
+          "pending_set_pending": 1
+        }
+      }
+    },
+    "outputs": "5e9fd32125bd59d333e1b76edacb222a62f659a676a3fc4993f92dc22a746d01",
+    "order": "9a724b40d57164f5e869e65484b68d41ef39482b9c6731187b653b869b6ced49",
+    "inputs": "2b311109ec3ecdd5027d729a2c64d3a5f351df7339ed702e04320aaf90bd2352"
+  }
+}

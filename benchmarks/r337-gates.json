@@ -1,0 +1,688 @@
+{
+  "v327_contrasts": 43,
+  "measurements": {
+    "product": {
+      "missed": 0,
+      "documents": 0,
+      "languages": {},
+      "r336_status": {},
+      "results": {
+        "r337": {
+          "valeya": {
+            "n": 3,
+            "groups": 3,
+            "reduction": 0.1903538664770903,
+            "ci95": [
+              -0.25074553575908376,
+              0.67024094362813
+            ],
+            "by_status": {
+              "needs_clarification": {
+                "kept": 1,
+                "lost": 1
+              },
+              "constraint_conflict": {
+                "missed": 1
+              }
+            },
+            "prior": 0.4447987734348855,
+            "current": 0.2544449069577952,
+            "recovered": 0
+          },
+          "bilge": {
+            "n": 3,
+            "groups": 3,
+            "reduction": -0.15170333063081198,
+            "ci95": [
+              -0.37965799775953357,
+              0.10224214437037915
+            ],
+            "by_status": {
+              "needs_clarification": {
+                "kept": 2
+              },
+              "constraint_conflict": {
+                "missed": 1
+              }
+            },
+            "prior": 0.4447987734348855,
+            "current": 0.5965021040656975,
+            "recovered": 0
+          }
+        },
+        "r338": {
+          "valeya": {
+            "n": 3,
+            "groups": 3,
+            "reduction": -0.04352421519326229,
+            "ci95": [
+              -0.20820341732171266,
+              0.16736772546772438
+            ],
+            "by_status": {
+              "needs_clarification": {
+                "kept": 2
+              },
+              "constraint_conflict": {
+                "missed": 1
+              }
+            },
+            "prior": 0.4447987734348855,
+            "current": 0.48832298862814777,
+            "recovered": 0
+          },
+          "bilge": {
+            "n": 3,
+            "groups": 3,
+            "reduction": -0.14102829040483797,
+            "ci95": [
+              -0.36495688275118376,
+              0.12216970044452324
+            ],
+            "by_status": {
+              "needs_clarification": {
+                "kept": 2
+              },
+              "constraint_conflict": {
+                "missed": 1
+              }
+            },
+            "prior": 0.4447987734348855,
+            "current": 0.5858270638397235,
+            "recovered": 0
+          }
+        },
+        "r339": {
+          "valeya": {
+            "n": 3,
+            "groups": 3,
+            "reduction": -0.051420167504820036,
+            "ci95": [
+              -0.214246166692444,
+              0.15244524867437992
+            ],
+            "by_status": {
+              "needs_clarification": {
+                "kept": 2
+              },
+              "constraint_conflict": {
+                "missed": 1
+              }
+            },
+            "prior": 0.4447987734348855,
+            "current": 0.49621894093970553,
+            "recovered": 0
+          },
+          "bilge": {
+            "n": 3,
+            "groups": 3,
+            "reduction": -0.14102829040483797,
+            "ci95": [
+              -0.36495688275118376,
+              0.12216970044452324
+            ],
+            "by_status": {
+              "needs_clarification": {
+                "kept": 2
+              },
+              "constraint_conflict": {
+                "missed": 1
+              }
+            },
+            "prior": 0.4447987734348855,
+            "current": 0.5858270638397235,
+            "recovered": 0
+          }
+        }
+      }
+    },
+    "turkish": {
+      "missed": 9,
+      "documents": 9,
+      "languages": {
+        "tr": 9
+      },
+      "r336_status": {
+        "selected": 6,
+        "needs_clarification": 2,
+        "constraint_conflict": 1
+      },
+      "results": {
+        "r337": {
+          "valeya": {
+            "n": 338,
+            "groups": 337,
+            "reduction": 0.013478905655847223,
+            "ci95": [
+              -0.00570780277659262,
+              0.03240924176680603
+            ],
+            "by_status": {
+              "constraint_conflict": {
+                "missed": 36,
+                "kept": 3,
+                "gained": 1
+              },
+              "selected": {
+                "missed": 126,
+                "kept": 17,
+                "lost": 4,
+                "gained": 10
+              },
+              "none_of_the_above": {
+                "kept": 44,
+                "missed": 14,
+                "lost": 2
+              },
+              "needs_clarification": {
+                "kept": 52,
+                "missed": 24,
+                "gained": 4,
+                "lost": 1
+              }
+            },
+            "prior": 0.24891234013727975,
+            "current": 0.23543343448143256,
+            "recovered": 7
+          },
+          "bilge": {
+            "n": 338,
+            "groups": 337,
+            "reduction": 0.05683866689153572,
+            "ci95": [
+              0.0207841196201616,
+              0.09445861382716804
+            ],
+            "by_status": {
+              "constraint_conflict": {
+                "missed": 35,
+                "lost": 3,
+                "gained": 2
+              },
+              "selected": {
+                "missed": 132,
+                "lost": 18,
+                "gained": 4,
+                "kept": 3
+              },
+              "none_of_the_above": {
+                "lost": 9,
+                "missed": 7,
+                "gained": 7,
+                "kept": 37
+              },
+              "needs_clarification": {
+                "lost": 29,
+                "kept": 24,
+                "missed": 23,
+                "gained": 5
+              }
+            },
+            "prior": 0.24891234013727975,
+            "current": 0.19207367324574406,
+            "recovered": 6
+          }
+        },
+        "r338": {
+          "valeya": {
+            "n": 338,
+            "groups": 337,
+            "reduction": 0.026354834833883813,
+            "ci95": [
+              0.006466466105128887,
+              0.04561464153385894
+            ],
+            "by_status": {
+              "constraint_conflict": {
+                "missed": 36,
+                "kept": 3,
+                "gained": 1
+              },
+              "selected": {
+                "missed": 130,
+                "kept": 17,
+                "lost": 4,
+                "gained": 6
+              },
+              "none_of_the_above": {
+                "kept": 46,
+                "missed": 14
+              },
+              "needs_clarification": {
+                "kept": 53,
+                "missed": 27,
+                "gained": 1
+              }
+            },
+            "prior": 0.24891234013727975,
+            "current": 0.22255750530339596,
+            "recovered": 9
+          },
+          "bilge": {
+            "n": 338,
+            "groups": 337,
+            "reduction": 0.07532878161064634,
+            "ci95": [
+              0.04012620227603711,
+              0.11182381784698925
+            ],
+            "by_status": {
+              "constraint_conflict": {
+                "missed": 37,
+                "lost": 3
+              },
+              "selected": {
+                "missed": 132,
+                "lost": 18,
+                "gained": 4,
+                "kept": 3
+              },
+              "none_of_the_above": {
+                "kept": 35,
+                "gained": 8,
+                "missed": 6,
+                "lost": 11
+              },
+              "needs_clarification": {
+                "lost": 35,
+                "kept": 18,
+                "missed": 22,
+                "gained": 6
+              }
+            },
+            "prior": 0.24891234013727975,
+            "current": 0.17358355852663343,
+            "recovered": 6
+          }
+        },
+        "r339": {
+          "valeya": {
+            "n": 338,
+            "groups": 337,
+            "reduction": 0.029547447849821107,
+            "ci95": [
+              0.009796519896955227,
+              0.04955671004153578
+            ],
+            "by_status": {
+              "constraint_conflict": {
+                "missed": 36,
+                "kept": 3,
+                "gained": 1
+              },
+              "selected": {
+                "missed": 133,
+                "kept": 18,
+                "gained": 3,
+                "lost": 3
+              },
+              "none_of_the_above": {
+                "kept": 46,
+                "missed": 13,
+                "gained": 1
+              },
+              "needs_clarification": {
+                "kept": 53,
+                "missed": 28
+              }
+            },
+            "prior": 0.24891234013727975,
+            "current": 0.21936489228745865,
+            "recovered": 9
+          },
+          "bilge": {
+            "n": 338,
+            "groups": 337,
+            "reduction": 0.07528244922580571,
+            "ci95": [
+              0.04007689067082314,
+              0.11179312363003167
+            ],
+            "by_status": {
+              "constraint_conflict": {
+                "missed": 37,
+                "lost": 3
+              },
+              "selected": {
+                "missed": 132,
+                "lost": 18,
+                "gained": 4,
+                "kept": 3
+              },
+              "none_of_the_above": {
+                "kept": 35,
+                "gained": 8,
+                "missed": 6,
+                "lost": 11
+              },
+              "needs_clarification": {
+                "lost": 35,
+                "kept": 18,
+                "missed": 22,
+                "gained": 6
+              }
+            },
+            "prior": 0.24891234013727975,
+            "current": 0.17362989091147407,
+            "recovered": 6
+          }
+        }
+      }
+    },
+    "multiple": {
+      "missed": 117,
+      "documents": 117,
+      "languages": {
+        "ko": 1,
+        "id": 7,
+        "fr": 22,
+        "en": 19,
+        "ar": 6,
+        "es": 25,
+        "ja": 7,
+        "de": 11,
+        "hi": 6,
+        "bn": 2,
+        "pl": 1,
+        "ne": 1,
+        "pt": 2,
+        "vi": 2,
+        "zh": 4,
+        "nl": 1
+      },
+      "r336_status": {
+        "needs_clarification": 23,
+        "constraint_conflict": 11,
+        "selected": 83
+      },
+      "results": {
+        "r337": {
+          "valeya": {
+            "n": 3680,
+            "groups": 2789,
+            "reduction": 0.022524279459608307,
+            "ci95": [
+              0.016405306442676446,
+              0.028730023585128016
+            ],
+            "by_status": {
+              "selected": {
+                "missed": 1518,
+                "kept": 247,
+                "lost": 63,
+                "gained": 92
+              },
+              "constraint_conflict": {
+                "missed": 338,
+                "gained": 39,
+                "kept": 25,
+                "lost": 5
+              },
+              "needs_clarification": {
+                "kept": 459,
+                "missed": 300,
+                "gained": 78,
+                "lost": 31
+              },
+              "none_of_the_above": {
+                "missed": 154,
+                "kept": 301,
+                "lost": 23,
+                "gained": 7
+              }
+            },
+            "prior": 0.2590412710586411,
+            "current": 0.23651699159903283,
+            "recovered": 94
+          },
+          "bilge": {
+            "n": 3680,
+            "groups": 2789,
+            "reduction": 0.10365817969688484,
+            "ci95": [
+              0.09343052776883526,
+              0.11383573644741628
+            ],
+            "by_status": {
+              "selected": {
+                "missed": 1552,
+                "lost": 270,
+                "kept": 40,
+                "gained": 58
+              },
+              "constraint_conflict": {
+                "missed": 370,
+                "gained": 7,
+                "lost": 28,
+                "kept": 2
+              },
+              "needs_clarification": {
+                "lost": 264,
+                "kept": 226,
+                "gained": 95,
+                "missed": 283
+              },
+              "none_of_the_above": {
+                "missed": 83,
+                "lost": 139,
+                "kept": 185,
+                "gained": 78
+              }
+            },
+            "prior": 0.2590412710586411,
+            "current": 0.1553830913617563,
+            "recovered": 62
+          }
+        },
+        "r338": {
+          "valeya": {
+            "n": 3680,
+            "groups": 2789,
+            "reduction": 0.038648827797753124,
+            "ci95": [
+              0.032248314539307696,
+              0.045102473686994424
+            ],
+            "by_status": {
+              "selected": {
+                "missed": 1548,
+                "kept": 247,
+                "lost": 63,
+                "gained": 62
+              },
+              "constraint_conflict": {
+                "missed": 348,
+                "kept": 25,
+                "gained": 29,
+                "lost": 5
+              },
+              "needs_clarification": {
+                "kept": 490,
+                "missed": 358,
+                "gained": 20
+              },
+              "none_of_the_above": {
+                "missed": 156,
+                "kept": 324,
+                "gained": 5
+              }
+            },
+            "prior": 0.2590412710586411,
+            "current": 0.220392443260888,
+            "recovered": 117
+          },
+          "bilge": {
+            "n": 3680,
+            "groups": 2789,
+            "reduction": 0.1029133677751141,
+            "ci95": [
+              0.09263213202488023,
+              0.1133214218057035
+            ],
+            "by_status": {
+              "selected": {
+                "missed": 1562,
+                "lost": 274,
+                "kept": 36,
+                "gained": 48
+              },
+              "constraint_conflict": {
+                "missed": 371,
+                "gained": 6,
+                "lost": 28,
+                "kept": 2
+              },
+              "needs_clarification": {
+                "lost": 253,
+                "kept": 237,
+                "gained": 114,
+                "missed": 264
+              },
+              "none_of_the_above": {
+                "missed": 83,
+                "lost": 137,
+                "kept": 187,
+                "gained": 78
+              }
+            },
+            "prior": 0.2590412710586411,
+            "current": 0.15612790328352705,
+            "recovered": 64
+          }
+        },
+        "r339": {
+          "valeya": {
+            "n": 3680,
+            "groups": 2789,
+            "reduction": 0.03926503058571877,
+            "ci95": [
+              0.03290025738268111,
+              0.045596064805412145
+            ],
+            "by_status": {
+              "selected": {
+                "missed": 1566,
+                "kept": 275,
+                "lost": 35,
+                "gained": 44
+              },
+              "constraint_conflict": {
+                "missed": 360,
+                "kept": 26,
+                "gained": 17,
+                "lost": 4
+              },
+              "needs_clarification": {
+                "kept": 490,
+                "missed": 368,
+                "gained": 10
+              },
+              "none_of_the_above": {
+                "missed": 154,
+                "kept": 324,
+                "gained": 7
+              }
+            },
+            "prior": 0.2590412710586411,
+            "current": 0.21977624047292238,
+            "recovered": 117
+          },
+          "bilge": {
+            "n": 3680,
+            "groups": 2789,
+            "reduction": 0.10460458349609135,
+            "ci95": [
+              0.09434881391483636,
+              0.11483076587087011
+            ],
+            "by_status": {
+              "selected": {
+                "missed": 1562,
+                "lost": 276,
+                "kept": 34,
+                "gained": 48
+              },
+              "constraint_conflict": {
+                "missed": 371,
+                "gained": 6,
+                "lost": 28,
+                "kept": 2
+              },
+              "needs_clarification": {
+                "lost": 258,
+                "kept": 232,
+                "gained": 112,
+                "missed": 266
+              },
+              "none_of_the_above": {
+                "missed": 84,
+                "lost": 136,
+                "kept": 188,
+                "gained": 77
+              }
+            },
+            "prior": 0.2590412710586411,
+            "current": 0.1544366875625498,
+            "recovered": 64
+          }
+        }
+      }
+    }
+  },
+  "criteria": {
+    "r337": {
+      "valeya": {
+        "retained": false,
+        "lower_bound": true,
+        "rejections": false,
+        "calibration": true,
+        "contrasts": true,
+        "stable": true
+      },
+      "bilge": {
+        "retained": false,
+        "lower_bound": false,
+        "rejections": false,
+        "calibration": true,
+        "contrasts": false,
+        "stable": true
+      }
+    },
+    "r338": {
+      "valeya": {
+        "retained": true,
+        "lower_bound": true,
+        "rejections": true,
+        "calibration": true,
+        "contrasts": true,
+        "stable": true
+      },
+      "bilge": {
+        "retained": false,
+        "lower_bound": false,
+        "rejections": false,
+        "calibration": true,
+        "contrasts": false,
+        "stable": true
+      }
+    },
+    "r339": {
+      "valeya": {
+        "retained": true,
+        "lower_bound": true,
+        "rejections": true,
+        "calibration": true,
+        "contrasts": true,
+        "stable": true
+      },
+      "bilge": {
+        "retained": false,
+        "lower_bound": false,
+        "rejections": false,
+        "calibration": true,
+        "contrasts": false,
+        "stable": true
+      }
+    }
+  }
+}
