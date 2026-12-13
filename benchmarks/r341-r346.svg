@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 484" role="img" aria-labelledby="title desc">
+<title id="title">Exact decisions on the 160 withheld large-set questions</title>
+<desc id="desc">The four segments count correct rejections, clarification requests, triples and quadruples. Every category has 40 cases.</desc>
+<rect width="940" height="484" fill="#fafbff"/>
+<g font-family="Arial, sans-serif" fill="#11213c">
+<text x="26" y="38" font-size="25" font-weight="700">Where correct decisions came from</text>
+<text x="26" y="66" font-size="16" font-weight="400">160 questions across 20 languages  /  40 questions per answer type</text>
+<rect x="26" y="91" width="15" height="15" fill="#2761af"/>
+<text x="49" y="104" font-size="16" font-weight="400">None</text>
+<rect x="231" y="91" width="15" height="15" fill="#097365"/>
+<text x="254" y="104" font-size="16" font-weight="400">Clarification</text>
+<rect x="436" y="91" width="15" height="15" fill="#79439b"/>
+<text x="459" y="104" font-size="16" font-weight="400">Three matches</text>
+<rect x="641" y="91" width="15" height="15" fill="#ad4d21"/>
+<text x="664" y="104" font-size="16" font-weight="400">Four matches</text>
+<text x="26" y="148" font-size="15" font-weight="700">Reader</text>
+<text x="201" y="148" font-size="15" font-weight="700">Correct decisions</text>
+<text x="806" y="148" font-size="15" font-weight="700">Total / 160</text>
+<text x="26" y="184" font-size="16" font-weight="700">V292</text>
+<rect x="201" y="164" width="144" height="28" fill="#2761af"/>
+<text x="273" y="183" text-anchor="middle" font-size="14" fill="#fff">18</text>
+<rect x="345" y="164" width="160" height="28" fill="#097365"/>
+<text x="425" y="183" text-anchor="middle" font-size="14" fill="#fff">20</text>
+<rect x="505" y="164" width="8" height="28" fill="#79439b"/>
+<text x="806" y="184" font-size="16" font-weight="700">39  (24.4%)</text>
+<text x="26" y="224" font-size="16" font-weight="700">v339 · released</text>
+<rect x="201" y="204" width="208" height="28" fill="#2761af"/>
+<text x="305" y="223" text-anchor="middle" font-size="14" fill="#fff">26</text>
+<rect x="409" y="204" width="144" height="28" fill="#097365"/>
+<text x="481" y="223" text-anchor="middle" font-size="14" fill="#fff">18</text>
+<rect x="553" y="204" width="16" height="28" fill="#79439b"/>
+<text x="806" y="224" font-size="16" font-weight="700">46  (28.8%)</text>
+<text x="26" y="264" font-size="16" font-weight="700">Valeya R341</text>
+<rect x="201" y="244" width="224" height="28" fill="#2761af"/>
+<text x="313" y="263" text-anchor="middle" font-size="14" fill="#fff">28</text>
+<rect x="425" y="244" width="192" height="28" fill="#097365"/>
+<text x="521" y="263" text-anchor="middle" font-size="14" fill="#fff">24</text>
+<rect x="617" y="244" width="32" height="28" fill="#79439b"/>
+<text x="633" y="263" text-anchor="middle" font-size="14" fill="#fff">4</text>
+<rect x="649" y="244" width="80" height="28" fill="#ad4d21"/>
+<text x="689" y="263" text-anchor="middle" font-size="14" fill="#fff">10</text>
+<text x="806" y="264" font-size="16" font-weight="700">66  (41.2%)</text>
+<text x="26" y="304" font-size="16" font-weight="700">Bilge R341</text>
+<rect x="201" y="284" width="296" height="28" fill="#2761af"/>
+<text x="349" y="303" text-anchor="middle" font-size="14" fill="#fff">37</text>
+<rect x="497" y="284" width="16" height="28" fill="#097365"/>
+<rect x="513" y="284" width="8" height="28" fill="#79439b"/>
+<rect x="521" y="284" width="32" height="28" fill="#ad4d21"/>
+<text x="537" y="303" text-anchor="middle" font-size="14" fill="#fff">4</text>
+<text x="806" y="304" font-size="16" font-weight="700">44  (27.5%)</text>
+<text x="26" y="344" font-size="16" font-weight="700">Valeya R344</text>
+<rect x="201" y="324" width="184" height="28" fill="#2761af"/>
+<text x="293" y="343" text-anchor="middle" font-size="14" fill="#fff">23</text>
+<rect x="385" y="324" width="144" height="28" fill="#097365"/>
+<text x="457" y="343" text-anchor="middle" font-size="14" fill="#fff">18</text>
+<rect x="529" y="324" width="48" height="28" fill="#79439b"/>
+<text x="553" y="343" text-anchor="middle" font-size="14" fill="#fff">6</text>
+<rect x="577" y="324" width="48" height="28" fill="#ad4d21"/>
+<text x="601" y="343" text-anchor="middle" font-size="14" fill="#fff">6</text>
+<text x="806" y="344" font-size="16" font-weight="700">53  (33.1%)</text>
+<text x="26" y="384" font-size="16" font-weight="700">Valeya R346</text>
+<rect x="201" y="364" width="216" height="28" fill="#2761af"/>
+<text x="309" y="383" text-anchor="middle" font-size="14" fill="#fff">27</text>
+<rect x="417" y="364" width="160" height="28" fill="#097365"/>
+<text x="497" y="383" text-anchor="middle" font-size="14" fill="#fff">20</text>
+<rect x="577" y="364" width="56" height="28" fill="#79439b"/>
+<text x="605" y="383" text-anchor="middle" font-size="14" fill="#fff">7</text>
+<rect x="633" y="364" width="112" height="28" fill="#ad4d21"/>
+<text x="689" y="383" text-anchor="middle" font-size="14" fill="#fff">14</text>
+<text x="806" y="384" font-size="16" font-weight="700">68  (42.5%)</text>
+<text x="26" y="424" font-size="16" font-weight="700">Bilge R346</text>
+<rect x="201" y="404" width="304" height="28" fill="#2761af"/>
+<text x="353" y="423" text-anchor="middle" font-size="14" fill="#fff">38</text>
+<rect x="505" y="404" width="40" height="28" fill="#097365"/>
+<text x="525" y="423" text-anchor="middle" font-size="14" fill="#fff">5</text>
+<rect x="545" y="404" width="16" height="28" fill="#ad4d21"/>
+<text x="806" y="424" font-size="16" font-weight="700">45  (28.1%)</text>
+<text x="26" y="466" font-size="14" font-weight="400">Each bar counts exact decisions. The tests include cap conflicts. A wrong choice set gets no credit.</text>
+</g></svg>

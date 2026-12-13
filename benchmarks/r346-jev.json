@@ -1,0 +1,33 @@
+{
+  "model": "typesafe/jev-1.14-20261014",
+  "panels": {
+    "r341": {
+      "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+      "exact": [
+        80,
+        160
+      ],
+      "requests": 160,
+      "by_status": {
+        "selected:total": 40,
+        "selected:correct": 27,
+        "constraint_conflict:total": 40,
+        "constraint_conflict:correct": 29,
+        "needs_clarification:total": 40,
+        "needs_clarification:correct": 2,
+        "none_of_the_above:total": 40,
+        "none_of_the_above:correct": 22
+      },
+      "p50_p95_ms": [
+        449.1843335,
+        678.63779855
+      ],
+      "warm_p50_p95_ms": [
+        449.809667,
+        678.6686381
+      ]
+    }
+  },
+  "provider_usd": 0.00469749,
+  "protocol": "sequential single pass"
+}

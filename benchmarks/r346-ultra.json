@@ -1,0 +1,109 @@
+{
+  "model": "liquid/d1.3-ultra-20261130",
+  "panels": {
+    "product-eval-v296-verbatim-verdict": {
+      "fixture": "2c60561d7e0c353f0e65d9e7bf30ff5a3331c6fb9416fce20a95c480396029e4",
+      "exact": [
+        29,
+        36
+      ],
+      "requests": 24,
+      "by_status": {
+        "selected:total": 14,
+        "selected:correct": 14,
+        "needs_clarification:total": 8,
+        "needs_clarification:correct": 2,
+        "none_of_the_above:total": 8,
+        "none_of_the_above:correct": 8,
+        "constraint_conflict:total": 6,
+        "constraint_conflict:correct": 5
+      },
+      "p50_p95_ms": [
+        520.905229,
+        729.4343044
+      ],
+      "warm_p50_p95_ms": [
+        520.741167,
+        711.6521829999998
+      ]
+    },
+    "product-eval-v292-synthetic-transfer": {
+      "fixture": "897c81ef3fd791a3e17d89a14fc3125c4881f43ae197ed542ed260935ab93591",
+      "exact": [
+        26,
+        36
+      ],
+      "requests": 24,
+      "by_status": {
+        "selected:total": 18,
+        "selected:correct": 16,
+        "needs_clarification:total": 6,
+        "needs_clarification:correct": 0,
+        "none_of_the_above:total": 6,
+        "none_of_the_above:correct": 6,
+        "constraint_conflict:total": 6,
+        "constraint_conflict:correct": 4
+      },
+      "p50_p95_ms": [
+        523.149271,
+        870.2641999499996
+      ],
+      "warm_p50_p95_ms": [
+        523.18775,
+        878.8691332999997
+      ]
+    },
+    "product-eval-v282-natural-multiselect": {
+      "fixture": "c77cce2241931dad514862db91b1cce709cc5ba38e060755ecf79a51a0b8706f",
+      "exact": [
+        144,
+        209
+      ],
+      "requests": 209,
+      "by_status": {
+        "constraint_conflict:total": 35,
+        "constraint_conflict:correct": 23,
+        "none_of_the_above:total": 41,
+        "none_of_the_above:correct": 36,
+        "selected:total": 133,
+        "selected:correct": 85
+      },
+      "p50_p95_ms": [
+        522.324583,
+        609.4810497999999
+      ],
+      "warm_p50_p95_ms": [
+        522.3317705,
+        609.7601164499998
+      ]
+    },
+    "r341": {
+      "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+      "exact": [
+        94,
+        160
+      ],
+      "requests": 160,
+      "by_status": {
+        "selected:total": 40,
+        "selected:correct": 28,
+        "constraint_conflict:total": 40,
+        "constraint_conflict:correct": 23,
+        "needs_clarification:total": 40,
+        "needs_clarification:correct": 8,
+        "none_of_the_above:total": 40,
+        "none_of_the_above:correct": 35
+      },
+      "p50_p95_ms": [
+        522.8736455000001,
+        555.1690937499998
+      ],
+      "warm_p50_p95_ms": [
+        522.877291,
+        555.7843124999998
+      ]
+    }
+  },
+  "provider_usd": 0.00818076,
+  "protocol": "sequential single pass"
+}

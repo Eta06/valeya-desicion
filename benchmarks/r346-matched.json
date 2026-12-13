@@ -1,0 +1,209 @@
+{
+  "archive_281": {
+    "v339": 167,
+    "GPT-6 Luna Decisions": 185,
+    "typesafe/jev-1.14-20261014": 197,
+    "LiquidAI/d1-Omni-2B MLX 8-bit": 123,
+    "packed-minilm-v292-synthetic": 108,
+    "packed-minilm-v297-teacher-control": 105,
+    "packed-minilm-v297-elephant-distilled": 104,
+    "Laya Multilingual": 58,
+    "ultra": 199
+  },
+  "panels": {
+    "product-eval-v296-verbatim-verdict": {
+      "ultra": 29,
+      "v339": 16,
+      "total": 36,
+      "ultra_only": 17,
+      "valeya_only": 4
+    },
+    "product-eval-v292-synthetic-transfer": {
+      "ultra": 26,
+      "v339": 22,
+      "total": 36,
+      "ultra_only": 9,
+      "valeya_only": 5
+    },
+    "product-eval-v282-natural-multiselect": {
+      "ultra": 144,
+      "v339": 129,
+      "total": 209,
+      "ultra_only": 34,
+      "valeya_only": 19
+    }
+  },
+  "diagnostic_160": {
+    "V292": {
+      "exact": 39,
+      "n": 160,
+      "by_status": {
+        "needs_clarification": 20,
+        "none_of_the_above": 18,
+        "selected": 1
+      },
+      "vs_valeya_r346": {
+        "gained": 9,
+        "lost": 38,
+        "net": -29,
+        "ci95_pp": [
+          -25.624999999999996,
+          -11.25
+        ]
+      }
+    },
+    "v339": {
+      "exact": 46,
+      "n": 160,
+      "by_status": {
+        "needs_clarification": 18,
+        "none_of_the_above": 26,
+        "constraint_conflict": 2
+      },
+      "vs_valeya_r346": {
+        "gained": 9,
+        "lost": 31,
+        "net": -22,
+        "ci95_pp": [
+          -20.0,
+          -8.109375000000227
+        ]
+      }
+    },
+    "valeya_r341": {
+      "exact": 66,
+      "n": 160,
+      "by_status": {
+        "selected": 6,
+        "constraint_conflict": 8,
+        "needs_clarification": 24,
+        "none_of_the_above": 28
+      },
+      "vs_valeya_r346": {
+        "gained": 10,
+        "lost": 12,
+        "net": -2,
+        "ci95_pp": [
+          -6.25,
+          3.75
+        ]
+      }
+    },
+    "bilge_r341": {
+      "exact": 44,
+      "n": 160,
+      "by_status": {
+        "selected": 1,
+        "none_of_the_above": 37,
+        "constraint_conflict": 4,
+        "needs_clarification": 2
+      },
+      "vs_valeya_r346": {
+        "gained": 15,
+        "lost": 39,
+        "net": -24,
+        "ci95_pp": [
+          -22.5,
+          -6.875000000000001
+        ]
+      }
+    },
+    "valeya_r346": {
+      "exact": 68,
+      "n": 160,
+      "by_status": {
+        "selected": 12,
+        "constraint_conflict": 9,
+        "needs_clarification": 20,
+        "none_of_the_above": 27
+      },
+      "vs_valeya_r346": {
+        "gained": 0,
+        "lost": 0,
+        "net": 0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "bilge_r346": {
+      "exact": 45,
+      "n": 160,
+      "by_status": {
+        "selected": 1,
+        "none_of_the_above": 38,
+        "needs_clarification": 5,
+        "constraint_conflict": 1
+      },
+      "vs_valeya_r346": {
+        "gained": 14,
+        "lost": 37,
+        "net": -23,
+        "ci95_pp": [
+          -22.5,
+          -6.25
+        ]
+      }
+    },
+    "ultra": {
+      "exact": 94,
+      "n": 160,
+      "by_status": {
+        "selected": 28,
+        "none_of_the_above": 35,
+        "constraint_conflict": 23,
+        "needs_clarification": 8
+      },
+      "vs_valeya_r346": {
+        "gained": 56,
+        "lost": 30,
+        "net": 26,
+        "ci95_pp": [
+          6.875000000000001,
+          25.624999999999996
+        ]
+      }
+    },
+    "jev": {
+      "exact": 80,
+      "n": 160,
+      "by_status": {
+        "selected": 27,
+        "constraint_conflict": 29,
+        "none_of_the_above": 22,
+        "needs_clarification": 2
+      },
+      "vs_valeya_r346": {
+        "gained": 49,
+        "lost": 37,
+        "net": 12,
+        "ci95_pp": [
+          -1.875,
+          16.875
+        ]
+      }
+    },
+    "laya": {
+      "exact": 41,
+      "n": 160,
+      "by_status": {
+        "selected": 7,
+        "constraint_conflict": 5,
+        "none_of_the_above": 27,
+        "needs_clarification": 2
+      },
+      "vs_valeya_r346": {
+        "gained": 10,
+        "lost": 37,
+        "net": -27,
+        "ci95_pp": [
+          -25.0,
+          -8.75
+        ]
+      }
+    }
+  },
+  "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+  "openrouter_usd": 0.01287825
+}

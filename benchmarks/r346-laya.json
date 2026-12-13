@@ -1,0 +1,83 @@
+{
+  "fixture": "b1fc49246dc8c4289ea0d2e3043b63263ce7ace5ba5e367e04ad3d5e9e441363",
+  "checkpoint": "9d628fd971b700382ac6f65920a86f149777b2e748e0c955fb3b19695aa8f204",
+  "sdk": "0.3.6",
+  "status_menu": true,
+  "exact": [
+    41,
+    160
+  ],
+  "latency": {
+    "requests": 480,
+    "p50_ms": 38.85,
+    "p95_ms": 54.98
+  },
+  "device": "MPS",
+  "api_calls": 0,
+  "confusion": {
+    "selected": {
+      "selected": 11,
+      "none_of_the_above": 28,
+      "needs_clarification": 1
+    },
+    "constraint_conflict": {
+      "constraint_conflict": 9,
+      "none_of_the_above": 29,
+      "selected": 1,
+      "needs_clarification": 1
+    },
+    "needs_clarification": {
+      "constraint_conflict": 4,
+      "none_of_the_above": 26,
+      "selected": 8,
+      "needs_clarification": 2
+    },
+    "none_of_the_above": {
+      "none_of_the_above": 27,
+      "constraint_conflict": 4,
+      "selected": 9
+    }
+  },
+  "comparison": {
+    "r341_V292": {
+      "exact": 39,
+      "gained": 26,
+      "lost": 28
+    },
+    "r341_v339": {
+      "exact": 46,
+      "gained": 27,
+      "lost": 22
+    },
+    "r341_valeya_parent": {
+      "exact": 42,
+      "gained": 24,
+      "lost": 23
+    },
+    "r341_bilge_parent": {
+      "exact": 37,
+      "gained": 19,
+      "lost": 23
+    },
+    "r341_valeya": {
+      "exact": 66,
+      "gained": 38,
+      "lost": 13
+    },
+    "r341_bilge": {
+      "exact": 44,
+      "gained": 15,
+      "lost": 12
+    },
+    "r346_valeya": {
+      "exact": 68,
+      "gained": 37,
+      "lost": 10
+    },
+    "r346_bilge": {
+      "exact": 45,
+      "gained": 16,
+      "lost": 12
+    }
+  }
+}
