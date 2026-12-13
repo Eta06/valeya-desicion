@@ -14,18 +14,24 @@ valeya-desicion --bundle /path/to/unzipped-v339 --device mlx \
   --request examples/named-menu.json --clarification-fallback
 ```
 
-For repeated decisions, construct the reader once and reuse it.
+## Long-running workers
+
+For repeated decisions, construct the reader once and reuse it. In a dedicated process serving many different sequence lengths, the optional `inference_cache` context limits how much unused MLX storage the allocator tries to retain. The example works with the v339 and [v356](releases/v356.md) bundles from the current checkout.
 
 ```python
 import json
 from pathlib import Path
 from valeya.direct import DirectModel
+from valeya.mlx_encoder import inference_cache
 
-model = DirectModel("/path/to/unzipped-v339", device="mlx")
-for path in [Path("examples/named-menu.json"), Path("examples/span-pairs.json")]:
-    request = json.loads(path.read_text())
-    print(model.predict(request, clarification_fallback=True))
+with inference_cache(limit_mib=512):
+    model = DirectModel("/path/to/unzipped-v339", device="mlx")
+    for path in [Path("examples/named-menu.json"), Path("examples/span-pairs.json")]:
+        request = json.loads(path.read_text())
+        print(model.predict(request, clarification_fallback=True))
 ```
+
+Use this context **once around the lifetime of a dedicated worker**. The MLX allocator is process-wide. Avoid changing it inside concurrent handlers. A stricter existing setting is preserved and the previous value is restored on exit, including on errors. Active weights, in-flight computation, the Python process and total system memory can all exceed 512 MiB. The context makes no changes to PyTorch or to the model. Ordinary construction leaves the allocator policy untouched.
 
 The default `auto` path stays unchanged. MLX runs the six encoder layers. It packs the three attention projections into one matrix operation and shares weights across readers. The existing CPU heads use the same masks, option constraints and calibration. Bundle integrity checks run before conversion. No separate model download is needed for MLX.
 

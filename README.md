@@ -69,7 +69,7 @@ python -m pip install .
 valeya-desicion --bundle /path/to/unzipped-v356 --request examples/clarification-fallback.json --clarification-fallback
 ```
 
-The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. On Apple silicon, [the optional MLX backend](docs/r348-mlx.md) is available with `--device mlx`. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
+The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. On Apple silicon, [the optional MLX backend](docs/r348-mlx.md) is available with `--device mlx`. A [long-running worker](docs/r348-mlx.md#long-running-workers) can also bound the cache of unused MLX buffers. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
 
 The direct runner returns selected IDs, the active reader and model scores for the complete decision, abstention and clarification. Older versions report independent candidate support. Read [the model card](docs/model-card.md) before using these scores.
 

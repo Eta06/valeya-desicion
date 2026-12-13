@@ -4,10 +4,31 @@ All heads, token offsets, probability calibration and action constraints still r
 through DirectModel. Parameters come from its verified, fully restored state.
 """
 
+from contextlib import contextmanager
 from types import SimpleNamespace
 import numpy as np
 import torch
 import mlx.core as mx
+
+
+@contextmanager
+def inference_cache(limit_mib=512):
+    """Bound reusable MLX buffers in a dedicated inference worker.
+
+    MLX owns a process-wide allocator. Use once around the worker's full
+    lifetime, outside any concurrent request handlers. This does not limit
+    the memory required for live weights or computations.
+    """
+    if type(limit_mib) is not int or limit_mib < 0:
+        raise ValueError("Supply a nonnegative integer cache size in MiB")
+    requested = limit_mib * 1024**2
+    previous = mx.set_cache_limit(requested)
+    try:
+        if previous < requested:
+            mx.set_cache_limit(previous)
+        yield
+    finally:
+        mx.set_cache_limit(previous)
 
 
 def parameters(module):
