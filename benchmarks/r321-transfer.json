@@ -1,0 +1,700 @@
+{
+  "protocol": {
+    "parent": "f942195234bb3e67f54d6c402e160b9664a55aec31313201f585db637d5042e9",
+    "source": "faccaf5a8a479a671cf03df13980e3514ed0b5cb9360e236a5785d3bace197ca",
+    "n": 252,
+    "documents": 126,
+    "langs": {
+      "ar": 112,
+      "bn": 4,
+      "en": 4,
+      "fi": 34,
+      "id": 12,
+      "ru": 20,
+      "sw": 6,
+      "te": 60
+    },
+    "skipped": {
+      "ko": 2
+    },
+    "overlap": 0,
+    "derived_only": true
+  },
+  "results": {
+    "V292": {
+      "n": 252,
+      "right": 29,
+      "absent": 205,
+      "matched": 21,
+      "always_none": 174,
+      "balanced_pct": 46.429,
+      "languages": {
+        "ar": {
+          "n": 112,
+          "right": 8,
+          "absent": 88,
+          "matched": 6,
+          "always_none": 78,
+          "balanced_pct": 42.857
+        },
+        "bn": {
+          "n": 4,
+          "right": 0,
+          "absent": 4,
+          "matched": 0,
+          "always_none": 4,
+          "balanced_pct": 50.0
+        },
+        "en": {
+          "n": 4,
+          "right": 0,
+          "absent": 3,
+          "matched": 0,
+          "always_none": 3,
+          "balanced_pct": 37.5
+        },
+        "fi": {
+          "n": 34,
+          "right": 6,
+          "absent": 30,
+          "matched": 5,
+          "always_none": 23,
+          "balanced_pct": 52.941
+        },
+        "id": {
+          "n": 12,
+          "right": 2,
+          "absent": 9,
+          "matched": 2,
+          "always_none": 4,
+          "balanced_pct": 45.833
+        },
+        "ru": {
+          "n": 20,
+          "right": 5,
+          "absent": 14,
+          "matched": 3,
+          "always_none": 11,
+          "balanced_pct": 47.5
+        },
+        "sw": {
+          "n": 6,
+          "right": 0,
+          "absent": 5,
+          "matched": 0,
+          "always_none": 5,
+          "balanced_pct": 41.667
+        },
+        "te": {
+          "n": 60,
+          "right": 8,
+          "absent": 52,
+          "matched": 5,
+          "always_none": 46,
+          "balanced_pct": 50.0
+        }
+      },
+      "unnecessary_questions": 9
+    },
+    "v316": {
+      "n": 252,
+      "right": 1,
+      "absent": 232,
+      "matched": 1,
+      "always_none": 226,
+      "balanced_pct": 46.23,
+      "languages": {
+        "ar": {
+          "n": 112,
+          "right": 0,
+          "absent": 102,
+          "matched": 0,
+          "always_none": 101,
+          "balanced_pct": 45.536
+        },
+        "bn": {
+          "n": 4,
+          "right": 0,
+          "absent": 4,
+          "matched": 0,
+          "always_none": 4,
+          "balanced_pct": 50.0
+        },
+        "en": {
+          "n": 4,
+          "right": 0,
+          "absent": 3,
+          "matched": 0,
+          "always_none": 2,
+          "balanced_pct": 37.5
+        },
+        "fi": {
+          "n": 34,
+          "right": 1,
+          "absent": 33,
+          "matched": 1,
+          "always_none": 32,
+          "balanced_pct": 50.0
+        },
+        "id": {
+          "n": 12,
+          "right": 0,
+          "absent": 10,
+          "matched": 0,
+          "always_none": 10,
+          "balanced_pct": 41.667
+        },
+        "ru": {
+          "n": 20,
+          "right": 0,
+          "absent": 18,
+          "matched": 0,
+          "always_none": 18,
+          "balanced_pct": 45.0
+        },
+        "sw": {
+          "n": 6,
+          "right": 0,
+          "absent": 6,
+          "matched": 0,
+          "always_none": 6,
+          "balanced_pct": 50.0
+        },
+        "te": {
+          "n": 60,
+          "right": 0,
+          "absent": 56,
+          "matched": 0,
+          "always_none": 53,
+          "balanced_pct": 46.667
+        }
+      },
+      "unnecessary_questions": 18
+    },
+    "v316-single": {
+      "n": 252,
+      "right": 177,
+      "absent": 202,
+      "matched": 158,
+      "always_none": 40,
+      "balanced_pct": 75.198,
+      "languages": {
+        "ar": {
+          "n": 112,
+          "right": 77,
+          "absent": 82,
+          "matched": 66,
+          "always_none": 15,
+          "balanced_pct": 70.982
+        },
+        "bn": {
+          "n": 4,
+          "right": 3,
+          "absent": 3,
+          "matched": 3,
+          "always_none": 0,
+          "balanced_pct": 75.0
+        },
+        "en": {
+          "n": 4,
+          "right": 3,
+          "absent": 3,
+          "matched": 2,
+          "always_none": 0,
+          "balanced_pct": 75.0
+        },
+        "fi": {
+          "n": 34,
+          "right": 23,
+          "absent": 30,
+          "matched": 23,
+          "always_none": 7,
+          "balanced_pct": 77.941
+        },
+        "id": {
+          "n": 12,
+          "right": 8,
+          "absent": 8,
+          "matched": 6,
+          "always_none": 2,
+          "balanced_pct": 66.667
+        },
+        "ru": {
+          "n": 20,
+          "right": 10,
+          "absent": 15,
+          "matched": 8,
+          "always_none": 7,
+          "balanced_pct": 62.5
+        },
+        "sw": {
+          "n": 6,
+          "right": 4,
+          "absent": 6,
+          "matched": 4,
+          "always_none": 2,
+          "balanced_pct": 83.333
+        },
+        "te": {
+          "n": 60,
+          "right": 49,
+          "absent": 55,
+          "matched": 46,
+          "always_none": 7,
+          "balanced_pct": 86.667
+        }
+      },
+      "unnecessary_questions": 11
+    },
+    "r320": {
+      "n": 252,
+      "right": 192,
+      "absent": 176,
+      "matched": 151,
+      "always_none": 21,
+      "balanced_pct": 73.016,
+      "languages": {
+        "ar": {
+          "n": 112,
+          "right": 86,
+          "absent": 72,
+          "matched": 65,
+          "always_none": 6,
+          "balanced_pct": 70.536
+        },
+        "bn": {
+          "n": 4,
+          "right": 3,
+          "absent": 3,
+          "matched": 3,
+          "always_none": 0,
+          "balanced_pct": 75.0
+        },
+        "en": {
+          "n": 4,
+          "right": 3,
+          "absent": 3,
+          "matched": 2,
+          "always_none": 0,
+          "balanced_pct": 75.0
+        },
+        "fi": {
+          "n": 34,
+          "right": 27,
+          "absent": 24,
+          "matched": 21,
+          "always_none": 3,
+          "balanced_pct": 75.0
+        },
+        "id": {
+          "n": 12,
+          "right": 8,
+          "absent": 8,
+          "matched": 6,
+          "always_none": 2,
+          "balanced_pct": 66.667
+        },
+        "ru": {
+          "n": 20,
+          "right": 14,
+          "absent": 12,
+          "matched": 10,
+          "always_none": 2,
+          "balanced_pct": 65.0
+        },
+        "sw": {
+          "n": 6,
+          "right": 4,
+          "absent": 4,
+          "matched": 2,
+          "always_none": 2,
+          "balanced_pct": 66.667
+        },
+        "te": {
+          "n": 60,
+          "right": 47,
+          "absent": 50,
+          "matched": 42,
+          "always_none": 6,
+          "balanced_pct": 80.833
+        }
+      },
+      "unnecessary_questions": 10
+    },
+    "r321": {
+      "n": 252,
+      "right": 204,
+      "absent": 212,
+      "matched": 190,
+      "always_none": 12,
+      "balanced_pct": 82.54,
+      "languages": {
+        "ar": {
+          "n": 112,
+          "right": 92,
+          "absent": 89,
+          "matched": 84,
+          "always_none": 3,
+          "balanced_pct": 80.804
+        },
+        "bn": {
+          "n": 4,
+          "right": 4,
+          "absent": 3,
+          "matched": 3,
+          "always_none": 0,
+          "balanced_pct": 87.5
+        },
+        "en": {
+          "n": 4,
+          "right": 4,
+          "absent": 3,
+          "matched": 3,
+          "always_none": 0,
+          "balanced_pct": 87.5
+        },
+        "fi": {
+          "n": 34,
+          "right": 26,
+          "absent": 30,
+          "matched": 25,
+          "always_none": 2,
+          "balanced_pct": 82.353
+        },
+        "id": {
+          "n": 12,
+          "right": 8,
+          "absent": 9,
+          "matched": 7,
+          "always_none": 2,
+          "balanced_pct": 70.833
+        },
+        "ru": {
+          "n": 20,
+          "right": 14,
+          "absent": 16,
+          "matched": 13,
+          "always_none": 2,
+          "balanced_pct": 75.0
+        },
+        "sw": {
+          "n": 6,
+          "right": 5,
+          "absent": 6,
+          "matched": 5,
+          "always_none": 0,
+          "balanced_pct": 91.667
+        },
+        "te": {
+          "n": 60,
+          "right": 51,
+          "absent": 56,
+          "matched": 50,
+          "always_none": 3,
+          "balanced_pct": 89.167
+        }
+      },
+      "unnecessary_questions": 0
+    },
+    "valeya-direct": {
+      "n": 252,
+      "right": 186,
+      "absent": 230,
+      "matched": 182,
+      "always_none": 39,
+      "balanced_pct": 82.54,
+      "languages": {
+        "ar": {
+          "n": 112,
+          "right": 81,
+          "absent": 96,
+          "matched": 78,
+          "always_none": 16,
+          "balanced_pct": 79.018
+        },
+        "bn": {
+          "n": 4,
+          "right": 4,
+          "absent": 4,
+          "matched": 4,
+          "always_none": 0,
+          "balanced_pct": 100.0
+        },
+        "en": {
+          "n": 4,
+          "right": 4,
+          "absent": 4,
+          "matched": 4,
+          "always_none": 0,
+          "balanced_pct": 100.0
+        },
+        "fi": {
+          "n": 34,
+          "right": 25,
+          "absent": 33,
+          "matched": 25,
+          "always_none": 6,
+          "balanced_pct": 85.294
+        },
+        "id": {
+          "n": 12,
+          "right": 8,
+          "absent": 10,
+          "matched": 8,
+          "always_none": 2,
+          "balanced_pct": 75.0
+        },
+        "ru": {
+          "n": 20,
+          "right": 12,
+          "absent": 19,
+          "matched": 12,
+          "always_none": 5,
+          "balanced_pct": 77.5
+        },
+        "sw": {
+          "n": 6,
+          "right": 4,
+          "absent": 6,
+          "matched": 4,
+          "always_none": 1,
+          "balanced_pct": 83.333
+        },
+        "te": {
+          "n": 60,
+          "right": 48,
+          "absent": 58,
+          "matched": 47,
+          "always_none": 9,
+          "balanced_pct": 88.333
+        }
+      },
+      "unnecessary_questions": 0
+    },
+    "valeya-keep_span": {
+      "n": 252,
+      "right": 189,
+      "absent": 215,
+      "matched": 177,
+      "always_none": 35,
+      "balanced_pct": 80.159,
+      "languages": {
+        "ar": {
+          "n": 112,
+          "right": 82,
+          "absent": 89,
+          "matched": 74,
+          "always_none": 15,
+          "balanced_pct": 76.339
+        },
+        "bn": {
+          "n": 4,
+          "right": 4,
+          "absent": 3,
+          "matched": 3,
+          "always_none": 0,
+          "balanced_pct": 87.5
+        },
+        "en": {
+          "n": 4,
+          "right": 4,
+          "absent": 4,
+          "matched": 4,
+          "always_none": 0,
+          "balanced_pct": 100.0
+        },
+        "fi": {
+          "n": 34,
+          "right": 25,
+          "absent": 30,
+          "matched": 24,
+          "always_none": 6,
+          "balanced_pct": 80.882
+        },
+        "id": {
+          "n": 12,
+          "right": 8,
+          "absent": 9,
+          "matched": 7,
+          "always_none": 2,
+          "balanced_pct": 70.833
+        },
+        "ru": {
+          "n": 20,
+          "right": 12,
+          "absent": 17,
+          "matched": 12,
+          "always_none": 4,
+          "balanced_pct": 72.5
+        },
+        "sw": {
+          "n": 6,
+          "right": 4,
+          "absent": 6,
+          "matched": 4,
+          "always_none": 1,
+          "balanced_pct": 83.333
+        },
+        "te": {
+          "n": 60,
+          "right": 50,
+          "absent": 57,
+          "matched": 49,
+          "always_none": 7,
+          "balanced_pct": 89.167
+        }
+      },
+      "unnecessary_questions": 0
+    },
+    "bilge-direct": {
+      "n": 252,
+      "right": 162,
+      "absent": 238,
+      "matched": 161,
+      "always_none": 59,
+      "balanced_pct": 79.365,
+      "languages": {
+        "ar": {
+          "n": 112,
+          "right": 67,
+          "absent": 103,
+          "matched": 66,
+          "always_none": 25,
+          "balanced_pct": 75.893
+        },
+        "bn": {
+          "n": 4,
+          "right": 4,
+          "absent": 4,
+          "matched": 4,
+          "always_none": 0,
+          "balanced_pct": 100.0
+        },
+        "en": {
+          "n": 4,
+          "right": 3,
+          "absent": 4,
+          "matched": 3,
+          "always_none": 1,
+          "balanced_pct": 87.5
+        },
+        "fi": {
+          "n": 34,
+          "right": 20,
+          "absent": 33,
+          "matched": 20,
+          "always_none": 12,
+          "balanced_pct": 77.941
+        },
+        "id": {
+          "n": 12,
+          "right": 8,
+          "absent": 12,
+          "matched": 8,
+          "always_none": 2,
+          "balanced_pct": 83.333
+        },
+        "ru": {
+          "n": 20,
+          "right": 10,
+          "absent": 18,
+          "matched": 10,
+          "always_none": 6,
+          "balanced_pct": 70.0
+        },
+        "sw": {
+          "n": 6,
+          "right": 4,
+          "absent": 5,
+          "matched": 4,
+          "always_none": 1,
+          "balanced_pct": 75.0
+        },
+        "te": {
+          "n": 60,
+          "right": 46,
+          "absent": 59,
+          "matched": 46,
+          "always_none": 12,
+          "balanced_pct": 87.5
+        }
+      },
+      "unnecessary_questions": 0
+    },
+    "bilge-keep_span": {
+      "n": 252,
+      "right": 185,
+      "absent": 215,
+      "matched": 174,
+      "always_none": 38,
+      "balanced_pct": 79.365,
+      "languages": {
+        "ar": {
+          "n": 112,
+          "right": 81,
+          "absent": 90,
+          "matched": 74,
+          "always_none": 14,
+          "balanced_pct": 76.339
+        },
+        "bn": {
+          "n": 4,
+          "right": 4,
+          "absent": 3,
+          "matched": 3,
+          "always_none": 0,
+          "balanced_pct": 87.5
+        },
+        "en": {
+          "n": 4,
+          "right": 3,
+          "absent": 4,
+          "matched": 3,
+          "always_none": 1,
+          "balanced_pct": 87.5
+        },
+        "fi": {
+          "n": 34,
+          "right": 23,
+          "absent": 30,
+          "matched": 23,
+          "always_none": 7,
+          "balanced_pct": 77.941
+        },
+        "id": {
+          "n": 12,
+          "right": 9,
+          "absent": 9,
+          "matched": 7,
+          "always_none": 2,
+          "balanced_pct": 75.0
+        },
+        "ru": {
+          "n": 20,
+          "right": 12,
+          "absent": 17,
+          "matched": 12,
+          "always_none": 4,
+          "balanced_pct": 72.5
+        },
+        "sw": {
+          "n": 6,
+          "right": 4,
+          "absent": 5,
+          "matched": 4,
+          "always_none": 1,
+          "balanced_pct": 75.0
+        },
+        "te": {
+          "n": 60,
+          "right": 49,
+          "absent": 57,
+          "matched": 48,
+          "always_none": 9,
+          "balanced_pct": 88.333
+        }
+      },
+      "unnecessary_questions": 0
+    }
+  }
+}

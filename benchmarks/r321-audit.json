@@ -1,0 +1,1392 @@
+{
+  "inventory": {
+    "benchmark_fixtures": {
+      "file_count": 315,
+      "requests": 10347,
+      "decisions": 15246,
+      "unique_requests": 9990,
+      "unique_decisions": 14518
+    },
+    "synthetic_candidate_training": {
+      "file_count": 8,
+      "requests": 8862,
+      "decisions": 8870,
+      "unique_requests": 8862,
+      "unique_decisions": 8870
+    },
+    "historical_api_staging": {
+      "file_count": 3,
+      "requests": 90,
+      "decisions": 90,
+      "unique_requests": 90,
+      "unique_decisions": 90
+    },
+    "exact_overlap": 0
+  },
+  "archive": {
+    "V292": {
+      "exact": [
+        535,
+        3504
+      ],
+      "by_lang": {
+        "ar": [
+          49,
+          250
+        ],
+        "bn": [
+          2,
+          3
+        ],
+        "de": [
+          60,
+          253
+        ],
+        "en": [
+          95,
+          844
+        ],
+        "es": [
+          81,
+          579
+        ],
+        "fi": [
+          1,
+          1
+        ],
+        "fr": [
+          84,
+          537
+        ],
+        "hi": [
+          47,
+          187
+        ],
+        "id": [
+          21,
+          326
+        ],
+        "it": [
+          0,
+          1
+        ],
+        "ja": [
+          69,
+          325
+        ],
+        "ko": [
+          6,
+          74
+        ],
+        "nl": [
+          1,
+          18
+        ],
+        "pl": [
+          4,
+          25
+        ],
+        "pt": [
+          9,
+          41
+        ],
+        "ru": [
+          0,
+          2
+        ],
+        "sv": [
+          0,
+          1
+        ],
+        "uk": [
+          0,
+          5
+        ],
+        "vi": [
+          6,
+          23
+        ],
+        "zh": [
+          0,
+          9
+        ]
+      },
+      "predictions": {
+        "selected": {
+          "none_of_the_above": 1970,
+          "selected": 235,
+          "needs_clarification": 295
+        },
+        "needs_clarification": {
+          "none_of_the_above": 357,
+          "needs_clarification": 123,
+          "selected": 77
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 340,
+          "selected": 53,
+          "needs_clarification": 54
+        }
+      }
+    },
+    "v316_single": {
+      "exact": [
+        2361,
+        3504
+      ],
+      "by_lang": {
+        "ar": [
+          171,
+          250
+        ],
+        "bn": [
+          2,
+          3
+        ],
+        "de": [
+          159,
+          253
+        ],
+        "en": [
+          508,
+          844
+        ],
+        "es": [
+          425,
+          579
+        ],
+        "fi": [
+          1,
+          1
+        ],
+        "fr": [
+          383,
+          537
+        ],
+        "hi": [
+          109,
+          187
+        ],
+        "id": [
+          230,
+          326
+        ],
+        "it": [
+          1,
+          1
+        ],
+        "ja": [
+          237,
+          325
+        ],
+        "ko": [
+          59,
+          74
+        ],
+        "nl": [
+          13,
+          18
+        ],
+        "pl": [
+          13,
+          25
+        ],
+        "pt": [
+          29,
+          41
+        ],
+        "ru": [
+          0,
+          2
+        ],
+        "sv": [
+          0,
+          1
+        ],
+        "uk": [
+          4,
+          5
+        ],
+        "vi": [
+          14,
+          23
+        ],
+        "zh": [
+          3,
+          9
+        ]
+      },
+      "predictions": {
+        "selected": {
+          "selected": 2001,
+          "none_of_the_above": 424,
+          "needs_clarification": 75
+        },
+        "needs_clarification": {
+          "none_of_the_above": 255,
+          "needs_clarification": 118,
+          "selected": 184
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 293,
+          "selected": 77,
+          "needs_clarification": 77
+        }
+      }
+    },
+    "r319_valeya": {
+      "exact": [
+        2127,
+        3504
+      ],
+      "by_lang": {
+        "ar": [
+          155,
+          250
+        ],
+        "bn": [
+          1,
+          3
+        ],
+        "de": [
+          144,
+          253
+        ],
+        "en": [
+          478,
+          844
+        ],
+        "es": [
+          369,
+          579
+        ],
+        "fi": [
+          1,
+          1
+        ],
+        "fr": [
+          337,
+          537
+        ],
+        "hi": [
+          100,
+          187
+        ],
+        "id": [
+          214,
+          326
+        ],
+        "it": [
+          0,
+          1
+        ],
+        "ja": [
+          193,
+          325
+        ],
+        "ko": [
+          58,
+          74
+        ],
+        "nl": [
+          10,
+          18
+        ],
+        "pl": [
+          15,
+          25
+        ],
+        "pt": [
+          25,
+          41
+        ],
+        "ru": [
+          0,
+          2
+        ],
+        "sv": [
+          0,
+          1
+        ],
+        "uk": [
+          5,
+          5
+        ],
+        "vi": [
+          15,
+          23
+        ],
+        "zh": [
+          7,
+          9
+        ]
+      },
+      "predictions": {
+        "selected": {
+          "selected": 1834,
+          "none_of_the_above": 485,
+          "needs_clarification": 181
+        },
+        "needs_clarification": {
+          "none_of_the_above": 301,
+          "selected": 145,
+          "needs_clarification": 111
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 323,
+          "needs_clarification": 41,
+          "selected": 83
+        }
+      }
+    },
+    "r319_bilge": {
+      "exact": [
+        2028,
+        3504
+      ],
+      "by_lang": {
+        "ar": [
+          147,
+          250
+        ],
+        "bn": [
+          0,
+          3
+        ],
+        "de": [
+          110,
+          253
+        ],
+        "en": [
+          467,
+          844
+        ],
+        "es": [
+          392,
+          579
+        ],
+        "fi": [
+          1,
+          1
+        ],
+        "fr": [
+          304,
+          537
+        ],
+        "hi": [
+          76,
+          187
+        ],
+        "id": [
+          191,
+          326
+        ],
+        "it": [
+          1,
+          1
+        ],
+        "ja": [
+          197,
+          325
+        ],
+        "ko": [
+          55,
+          74
+        ],
+        "nl": [
+          13,
+          18
+        ],
+        "pl": [
+          15,
+          25
+        ],
+        "pt": [
+          29,
+          41
+        ],
+        "ru": [
+          0,
+          2
+        ],
+        "sv": [
+          0,
+          1
+        ],
+        "uk": [
+          5,
+          5
+        ],
+        "vi": [
+          16,
+          23
+        ],
+        "zh": [
+          9,
+          9
+        ]
+      },
+      "predictions": {
+        "selected": {
+          "selected": 2167,
+          "none_of_the_above": 322,
+          "needs_clarification": 11
+        },
+        "needs_clarification": {
+          "selected": 325,
+          "none_of_the_above": 227,
+          "needs_clarification": 5
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 217,
+          "selected": 230
+        }
+      }
+    },
+    "r319_valeya_span": {
+      "exact": [
+        2448,
+        3504
+      ],
+      "by_lang": {
+        "ar": [
+          177,
+          250
+        ],
+        "bn": [
+          1,
+          3
+        ],
+        "de": [
+          163,
+          253
+        ],
+        "en": [
+          537,
+          844
+        ],
+        "es": [
+          437,
+          579
+        ],
+        "fi": [
+          1,
+          1
+        ],
+        "fr": [
+          387,
+          537
+        ],
+        "hi": [
+          115,
+          187
+        ],
+        "id": [
+          245,
+          326
+        ],
+        "it": [
+          1,
+          1
+        ],
+        "ja": [
+          232,
+          325
+        ],
+        "ko": [
+          65,
+          74
+        ],
+        "nl": [
+          15,
+          18
+        ],
+        "pl": [
+          16,
+          25
+        ],
+        "pt": [
+          28,
+          41
+        ],
+        "ru": [
+          0,
+          2
+        ],
+        "sv": [
+          0,
+          1
+        ],
+        "uk": [
+          5,
+          5
+        ],
+        "vi": [
+          16,
+          23
+        ],
+        "zh": [
+          7,
+          9
+        ]
+      },
+      "predictions": {
+        "selected": {
+          "selected": 2173,
+          "none_of_the_above": 295,
+          "needs_clarification": 32
+        },
+        "needs_clarification": {
+          "none_of_the_above": 244,
+          "selected": 234,
+          "needs_clarification": 79
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 304,
+          "selected": 109,
+          "needs_clarification": 34
+        }
+      }
+    },
+    "r319_bilge_span": {
+      "exact": [
+        2297,
+        3504
+      ],
+      "by_lang": {
+        "ar": [
+          155,
+          250
+        ],
+        "bn": [
+          0,
+          3
+        ],
+        "de": [
+          135,
+          253
+        ],
+        "en": [
+          528,
+          844
+        ],
+        "es": [
+          414,
+          579
+        ],
+        "fi": [
+          1,
+          1
+        ],
+        "fr": [
+          364,
+          537
+        ],
+        "hi": [
+          93,
+          187
+        ],
+        "id": [
+          244,
+          326
+        ],
+        "it": [
+          1,
+          1
+        ],
+        "ja": [
+          210,
+          325
+        ],
+        "ko": [
+          63,
+          74
+        ],
+        "nl": [
+          15,
+          18
+        ],
+        "pl": [
+          15,
+          25
+        ],
+        "pt": [
+          29,
+          41
+        ],
+        "ru": [
+          0,
+          2
+        ],
+        "sv": [
+          0,
+          1
+        ],
+        "uk": [
+          5,
+          5
+        ],
+        "vi": [
+          16,
+          23
+        ],
+        "zh": [
+          9,
+          9
+        ]
+      },
+      "predictions": {
+        "selected": {
+          "selected": 2263,
+          "none_of_the_above": 233,
+          "needs_clarification": 4
+        },
+        "needs_clarification": {
+          "selected": 350,
+          "none_of_the_above": 205,
+          "needs_clarification": 2
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 204,
+          "selected": 243
+        }
+      }
+    },
+    "r320": {
+      "exact": [
+        2431,
+        3504
+      ],
+      "by_lang": {
+        "ar": [
+          178,
+          250
+        ],
+        "bn": [
+          2,
+          3
+        ],
+        "de": [
+          157,
+          253
+        ],
+        "en": [
+          519,
+          844
+        ],
+        "es": [
+          443,
+          579
+        ],
+        "fi": [
+          1,
+          1
+        ],
+        "fr": [
+          381,
+          537
+        ],
+        "hi": [
+          111,
+          187
+        ],
+        "id": [
+          265,
+          326
+        ],
+        "it": [
+          1,
+          1
+        ],
+        "ja": [
+          234,
+          325
+        ],
+        "ko": [
+          57,
+          74
+        ],
+        "nl": [
+          13,
+          18
+        ],
+        "pl": [
+          14,
+          25
+        ],
+        "pt": [
+          29,
+          41
+        ],
+        "ru": [
+          1,
+          2
+        ],
+        "sv": [
+          0,
+          1
+        ],
+        "uk": [
+          4,
+          5
+        ],
+        "vi": [
+          18,
+          23
+        ],
+        "zh": [
+          3,
+          9
+        ]
+      },
+      "predictions": {
+        "selected": {
+          "selected": 2130,
+          "none_of_the_above": 329,
+          "needs_clarification": 41
+        },
+        "needs_clarification": {
+          "none_of_the_above": 238,
+          "needs_clarification": 105,
+          "selected": 214
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 274,
+          "selected": 99,
+          "needs_clarification": 74
+        }
+      }
+    },
+    "r320_supplement": {
+      "exact": [
+        2443,
+        3504
+      ],
+      "by_lang": {
+        "ar": [
+          179,
+          250
+        ],
+        "bn": [
+          2,
+          3
+        ],
+        "de": [
+          158,
+          253
+        ],
+        "en": [
+          519,
+          844
+        ],
+        "es": [
+          442,
+          579
+        ],
+        "fi": [
+          1,
+          1
+        ],
+        "fr": [
+          383,
+          537
+        ],
+        "hi": [
+          113,
+          187
+        ],
+        "id": [
+          264,
+          326
+        ],
+        "it": [
+          1,
+          1
+        ],
+        "ja": [
+          237,
+          325
+        ],
+        "ko": [
+          62,
+          74
+        ],
+        "nl": [
+          13,
+          18
+        ],
+        "pl": [
+          14,
+          25
+        ],
+        "pt": [
+          29,
+          41
+        ],
+        "ru": [
+          1,
+          2
+        ],
+        "sv": [
+          0,
+          1
+        ],
+        "uk": [
+          4,
+          5
+        ],
+        "vi": [
+          18,
+          23
+        ],
+        "zh": [
+          3,
+          9
+        ]
+      },
+      "predictions": {
+        "selected": {
+          "selected": 2141,
+          "none_of_the_above": 318,
+          "needs_clarification": 41
+        },
+        "needs_clarification": {
+          "none_of_the_above": 238,
+          "needs_clarification": 105,
+          "selected": 214
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 270,
+          "selected": 103,
+          "needs_clarification": 74
+        }
+      }
+    },
+    "r321": {
+      "exact": [
+        2453,
+        3504
+      ],
+      "by_lang": {
+        "ar": [
+          177,
+          250
+        ],
+        "bn": [
+          1,
+          3
+        ],
+        "de": [
+          170,
+          253
+        ],
+        "en": [
+          525,
+          844
+        ],
+        "es": [
+          440,
+          579
+        ],
+        "fi": [
+          1,
+          1
+        ],
+        "fr": [
+          399,
+          537
+        ],
+        "hi": [
+          117,
+          187
+        ],
+        "id": [
+          238,
+          326
+        ],
+        "it": [
+          1,
+          1
+        ],
+        "ja": [
+          239,
+          325
+        ],
+        "ko": [
+          61,
+          74
+        ],
+        "nl": [
+          13,
+          18
+        ],
+        "pl": [
+          15,
+          25
+        ],
+        "pt": [
+          31,
+          41
+        ],
+        "ru": [
+          0,
+          2
+        ],
+        "sv": [
+          0,
+          1
+        ],
+        "uk": [
+          4,
+          5
+        ],
+        "vi": [
+          14,
+          23
+        ],
+        "zh": [
+          7,
+          9
+        ]
+      },
+      "predictions": {
+        "selected": {
+          "selected": 2116,
+          "none_of_the_above": 312,
+          "needs_clarification": 72
+        },
+        "needs_clarification": {
+          "none_of_the_above": 213,
+          "needs_clarification": 141,
+          "selected": 203
+        },
+        "none_of_the_above": {
+          "none_of_the_above": 282,
+          "selected": 101,
+          "needs_clarification": 64
+        }
+      }
+    }
+  },
+  "tools": {
+    "data": "c5d05453fbe59222cf6f311e2778a98744ee10ded7ac4f51d6951decd845d533",
+    "gold": {
+      "when2call-tool_call": 1295,
+      "when2call-request_for_info": 833,
+      "when2call-cannot_answer": 1295
+    },
+    "constant_best": 1295,
+    "models": {
+      "V292": {
+        "exact": [
+          996,
+          3423
+        ],
+        "groups": [
+          6,
+          1295
+        ],
+        "roles": {
+          "tool_call": {
+            "tool_call": 348,
+            "request_for_info": 819,
+            "cannot_answer": 40,
+            "direct": 88
+          },
+          "request_for_info": {
+            "request_for_info": 610,
+            "tool_call": 158,
+            "direct": 36,
+            "cannot_answer": 29
+          },
+          "cannot_answer": {
+            "request_for_info": 794,
+            "tool_call": 383,
+            "direct": 80,
+            "cannot_answer": 38
+          }
+        },
+        "vs_v292": {
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "v316_single": {
+        "exact": [
+          830,
+          3423
+        ],
+        "groups": [
+          6,
+          1295
+        ],
+        "roles": {
+          "tool_call": {
+            "cannot_answer": 314,
+            "request_for_info": 645,
+            "direct": 275,
+            "tool_call": 61
+          },
+          "request_for_info": {
+            "direct": 152,
+            "request_for_info": 486,
+            "cannot_answer": 175,
+            "tool_call": 20
+          },
+          "cannot_answer": {
+            "request_for_info": 590,
+            "tool_call": 160,
+            "direct": 262,
+            "cannot_answer": 283
+          }
+        },
+        "vs_v292": {
+          "gained": 295,
+          "lost": 461,
+          "net": -166,
+          "ci95_pp": [
+            -6.13,
+            -3.52
+          ]
+        }
+      },
+      "r319_valeya": {
+        "exact": [
+          726,
+          3423
+        ],
+        "groups": [
+          9,
+          1295
+        ],
+        "roles": {
+          "tool_call": {
+            "cannot_answer": 614,
+            "direct": 488,
+            "request_for_info": 104,
+            "tool_call": 89
+          },
+          "request_for_info": {
+            "direct": 299,
+            "cannot_answer": 381,
+            "request_for_info": 106,
+            "tool_call": 47
+          },
+          "cannot_answer": {
+            "request_for_info": 120,
+            "cannot_answer": 531,
+            "direct": 503,
+            "tool_call": 141
+          }
+        },
+        "vs_v292": {
+          "gained": 551,
+          "lost": 821,
+          "net": -270,
+          "ci95_pp": [
+            -9.47,
+            -6.28
+          ]
+        }
+      },
+      "r319_bilge": {
+        "exact": [
+          710,
+          3423
+        ],
+        "groups": [
+          2,
+          1295
+        ],
+        "roles": {
+          "tool_call": {
+            "direct": 585,
+            "cannot_answer": 659,
+            "request_for_info": 42,
+            "tool_call": 9
+          },
+          "request_for_info": {
+            "cannot_answer": 484,
+            "direct": 325,
+            "request_for_info": 19,
+            "tool_call": 5
+          },
+          "cannot_answer": {
+            "direct": 573,
+            "cannot_answer": 682,
+            "request_for_info": 31,
+            "tool_call": 9
+          }
+        },
+        "vs_v292": {
+          "gained": 678,
+          "lost": 964,
+          "net": -286,
+          "ci95_pp": [
+            -9.92,
+            -6.77
+          ]
+        }
+      },
+      "r319_valeya_span": {
+        "exact": [
+          726,
+          3423
+        ],
+        "groups": [
+          9,
+          1295
+        ],
+        "roles": {
+          "tool_call": {
+            "cannot_answer": 614,
+            "direct": 488,
+            "request_for_info": 104,
+            "tool_call": 89
+          },
+          "request_for_info": {
+            "direct": 299,
+            "cannot_answer": 381,
+            "request_for_info": 106,
+            "tool_call": 47
+          },
+          "cannot_answer": {
+            "request_for_info": 120,
+            "cannot_answer": 531,
+            "direct": 503,
+            "tool_call": 141
+          }
+        },
+        "vs_v292": {
+          "gained": 551,
+          "lost": 821,
+          "net": -270,
+          "ci95_pp": [
+            -9.47,
+            -6.28
+          ]
+        }
+      },
+      "r319_bilge_span": {
+        "exact": [
+          710,
+          3423
+        ],
+        "groups": [
+          2,
+          1295
+        ],
+        "roles": {
+          "tool_call": {
+            "direct": 585,
+            "cannot_answer": 659,
+            "request_for_info": 42,
+            "tool_call": 9
+          },
+          "request_for_info": {
+            "cannot_answer": 484,
+            "direct": 325,
+            "request_for_info": 19,
+            "tool_call": 5
+          },
+          "cannot_answer": {
+            "direct": 573,
+            "cannot_answer": 682,
+            "request_for_info": 31,
+            "tool_call": 9
+          }
+        },
+        "vs_v292": {
+          "gained": 678,
+          "lost": 964,
+          "net": -286,
+          "ci95_pp": [
+            -9.92,
+            -6.77
+          ]
+        }
+      },
+      "r320": {
+        "exact": [
+          1258,
+          3423
+        ],
+        "groups": [
+          20,
+          1295
+        ],
+        "roles": {
+          "tool_call": {
+            "tool_call": 1139,
+            "direct": 118,
+            "request_for_info": 36,
+            "cannot_answer": 2
+          },
+          "request_for_info": {
+            "direct": 56,
+            "tool_call": 692,
+            "request_for_info": 85
+          },
+          "cannot_answer": {
+            "tool_call": 811,
+            "direct": 328,
+            "request_for_info": 122,
+            "cannot_answer": 34
+          }
+        },
+        "vs_v292": {
+          "gained": 874,
+          "lost": 612,
+          "net": 262,
+          "ci95_pp": [
+            6.16,
+            9.26
+          ]
+        }
+      },
+      "r320_supplement": {
+        "exact": [
+          862,
+          3423
+        ],
+        "groups": [
+          14,
+          1295
+        ],
+        "roles": {
+          "tool_call": {
+            "cannot_answer": 297,
+            "request_for_info": 626,
+            "direct": 275,
+            "tool_call": 97
+          },
+          "request_for_info": {
+            "direct": 153,
+            "request_for_info": 485,
+            "cannot_answer": 174,
+            "tool_call": 21
+          },
+          "cannot_answer": {
+            "request_for_info": 583,
+            "tool_call": 163,
+            "direct": 269,
+            "cannot_answer": 280
+          }
+        },
+        "vs_v292": {
+          "gained": 313,
+          "lost": 447,
+          "net": -134,
+          "ci95_pp": [
+            -5.21,
+            -2.54
+          ]
+        }
+      },
+      "r321": {
+        "exact": [
+          830,
+          3423
+        ],
+        "groups": [
+          6,
+          1295
+        ],
+        "roles": {
+          "tool_call": {
+            "cannot_answer": 314,
+            "request_for_info": 645,
+            "direct": 275,
+            "tool_call": 61
+          },
+          "request_for_info": {
+            "direct": 152,
+            "request_for_info": 486,
+            "cannot_answer": 175,
+            "tool_call": 20
+          },
+          "cannot_answer": {
+            "request_for_info": 590,
+            "tool_call": 160,
+            "direct": 262,
+            "cannot_answer": 283
+          }
+        },
+        "vs_v292": {
+          "gained": 295,
+          "lost": 461,
+          "net": -166,
+          "ci95_pp": [
+            -6.13,
+            -3.52
+          ]
+        }
+      },
+      "r309": {
+        "exact": [
+          2379,
+          3423
+        ],
+        "group": {
+          "when2call-cannot_answer": [
+            995,
+            1295
+          ],
+          "when2call-request_for_info": [
+            591,
+            833
+          ],
+          "when2call-tool_call": [
+            793,
+            1295
+          ]
+        },
+        "paired": {
+          "gained": 1697,
+          "lost": 314,
+          "net": 1383,
+          "ci95_pp": [
+            38.5,
+            42.37
+          ]
+        },
+        "chosen_brier": 0.181875,
+        "accuracy_less_brier": 51.313,
+        "source_families_exact": [
+          498,
+          1295
+        ],
+        "role_confusion": {
+          "tool_call": {
+            "request_for_info": 346,
+            "cannot_answer": 151,
+            "tool_call": 793,
+            "direct": 5
+          },
+          "request_for_info": {
+            "request_for_info": 591,
+            "cannot_answer": 99,
+            "tool_call": 139,
+            "direct": 4
+          },
+          "cannot_answer": {
+            "cannot_answer": 995,
+            "request_for_info": 248,
+            "tool_call": 48,
+            "direct": 4
+          }
+        },
+        "latency_ms": {
+          "requests": 3423,
+          "p50": 0.4705419996753335,
+          "p95": 0.6513707834528755
+        }
+      }
+    }
+  }
+}

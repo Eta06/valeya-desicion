@@ -1,5 +1,7 @@
 # Model card
 
+[v321](releases/v321.md) adds an optional R317 Valeya reader for single choices that allow both clarification and abstention. It returns a status without generating a question. The extra branch shares the first four MiniLM blocks with the menu reader. The new mode is slower at the Turkish 95th percentile and scored three fewer correct Turkish decisions. Scores are uncalibrated.
+
 [v316](releases/v316.md) updates the v312 question and answer pair scorer. Use the independent scoring option when several questions share one answer. [Measurements](../benchmarks/r316-benchmark.json)
 
 ## Base and weights

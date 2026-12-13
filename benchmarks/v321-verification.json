@@ -1,0 +1,97 @@
+{
+  "sha256": "d9cfcce761ff16fcaf9610aa1e5be2e47da67fb1b9077e99871faab393f3cc0b",
+  "bytes": 80448846,
+  "live": {
+    "product": {
+      "fallback": {
+        "correct": 207,
+        "n": 353,
+        "changed": 0,
+        "readers": {
+          "menu": 165,
+          "single_span": 39,
+          "clarification_fallback": 9,
+          "mentions": 3,
+          "pair_contrast": 130,
+          "span": 7
+        }
+      },
+      "default": {
+        "correct": 165,
+        "n": 353,
+        "changed": 0,
+        "readers": {
+          "menu": 213,
+          "mentions": 3,
+          "pair_contrast": 130,
+          "span": 7
+        }
+      },
+      "single": {
+        "correct": 203,
+        "n": 353,
+        "changed": 0,
+        "readers": {
+          "menu": 174,
+          "single_span": 39,
+          "mentions": 3,
+          "pair_contrast": 130,
+          "span": 7
+        }
+      }
+    },
+    "turkish": {
+      "fallback": {
+        "correct": 270,
+        "n": 608,
+        "changed": 0,
+        "readers": {
+          "single_span": 92,
+          "mentions": 338,
+          "clarification_fallback": 88,
+          "menu": 90
+        }
+      },
+      "default": {
+        "correct": 214,
+        "n": 608,
+        "changed": 0,
+        "readers": {
+          "menu": 270,
+          "mentions": 338
+        }
+      },
+      "single": {
+        "correct": 273,
+        "n": 608,
+        "changed": 0,
+        "readers": {
+          "single_span": 92,
+          "mentions": 338,
+          "menu": 178
+        }
+      }
+    }
+  },
+  "fixture": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "tydi": {
+    "paired": {
+      "gained": 33,
+      "lost": 1,
+      "net": 32,
+      "ci95_pp": [
+        8.73,
+        17.06
+      ]
+    },
+    "n": 252,
+    "documents": 126,
+    "changed": 0,
+    "matched": 190
+  },
+  "archive": {
+    "n": 3504,
+    "correct": 2453,
+    "changed": 0
+  }
+}

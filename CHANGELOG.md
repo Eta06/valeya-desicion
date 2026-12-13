@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v321 | Added opt-in clarification fallback. It gained 32 complete TyDi pairs and 92 archived decisions, losing three Turkish decisions. [Release](docs/releases/v321.md) · [R319–R321 study](docs/r319-r321.md) |
 | R317 and R318 | R317 Valeya reached 207/353 with span extraction first but dropped to 185/384 on answer removal. A new control checks both versions of each question. v316 remains the release. [Study](docs/r317-r318.md) |
 | v316 | Paired answer matching gained 36/353 with both single-choice settings. [Report](docs/releases/v316.md) |
 | R314 and R315 | Tested matched Valeya and Bilge tuning, plus an emotion classifier. Both studies showed regressions. [Details](docs/r314-r315.md) |

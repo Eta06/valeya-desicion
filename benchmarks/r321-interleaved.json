@@ -1,0 +1,301 @@
+{
+  "device": "Apple M4 Max, MPS",
+  "torch": "2.14.0",
+  "fixture": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "api_calls": 0,
+  "timed_passes": 2,
+  "splits": {
+    "product": {
+      "V292": {
+        "correct": 106,
+        "n": 353,
+        "p50": 5.434,
+        "p95": 8.074,
+        "timed_requests": 610,
+        "seconds": 3.43,
+        "changed_decisions": 0,
+        "whole_requests": [
+          92,
+          305
+        ],
+        "multiple_questions": [
+          0,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 228,
+          "selected": 83,
+          "needs_clarification": 19,
+          "constraint_conflict": 23
+        },
+        "batch_correct": 106
+      },
+      "v316_single": {
+        "correct": 203,
+        "n": 353,
+        "p50": 5.261,
+        "p95": 9.621,
+        "timed_requests": 610,
+        "seconds": 3.576,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 165,
+          "selected": 145,
+          "needs_clarification": 13,
+          "constraint_conflict": 30
+        },
+        "batch_correct": 203
+      },
+      "valeya": {
+        "correct": 207,
+        "n": 353,
+        "p50": 5.271,
+        "p95": 9.906,
+        "timed_requests": 610,
+        "seconds": 3.76,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 166,
+          "selected": 144,
+          "needs_clarification": 13,
+          "constraint_conflict": 30
+        },
+        "batch_correct": 207
+      },
+      "bilge": {
+        "correct": 204,
+        "n": 353,
+        "p50": 5.268,
+        "p95": 9.817,
+        "timed_requests": 610,
+        "seconds": 4.38,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 169,
+          "selected": 141,
+          "needs_clarification": 13,
+          "constraint_conflict": 30
+        },
+        "batch_correct": 204
+      },
+      "r320": {
+        "correct": 204,
+        "n": 353,
+        "p50": 5.241,
+        "p95": 10.235,
+        "timed_requests": 610,
+        "seconds": 3.782,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 164,
+          "selected": 146,
+          "needs_clarification": 13,
+          "constraint_conflict": 30
+        },
+        "batch_correct": 204
+      },
+      "r321": {
+        "correct": 207,
+        "n": 353,
+        "p50": 5.228,
+        "p95": 9.87,
+        "timed_requests": 610,
+        "seconds": 3.772,
+        "changed_decisions": 0,
+        "whole_requests": [
+          162,
+          305
+        ],
+        "multiple_questions": [
+          11,
+          48
+        ],
+        "outcomes": {
+          "none_of_the_above": 165,
+          "selected": 144,
+          "needs_clarification": 14,
+          "constraint_conflict": 30
+        },
+        "batch_correct": 207
+      }
+    },
+    "turkish": {
+      "V292": {
+        "correct": 152,
+        "n": 608,
+        "p50": 5.014,
+        "p95": 5.522,
+        "timed_requests": 1216,
+        "seconds": 6.081,
+        "changed_decisions": 0,
+        "whole_requests": [
+          152,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "none_of_the_above": 226,
+          "needs_clarification": 201,
+          "selected": 165,
+          "constraint_conflict": 16
+        },
+        "batch_correct": 152
+      },
+      "v316_single": {
+        "correct": 273,
+        "n": 608,
+        "p50": 5.133,
+        "p95": 9.079,
+        "timed_requests": 1216,
+        "seconds": 6.532,
+        "changed_decisions": 0,
+        "whole_requests": [
+          273,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "none_of_the_above": 238,
+          "selected": 189,
+          "needs_clarification": 175,
+          "constraint_conflict": 6
+        },
+        "batch_correct": 273
+      },
+      "valeya": {
+        "correct": 275,
+        "n": 608,
+        "p50": 5.211,
+        "p95": 9.86,
+        "timed_requests": 1216,
+        "seconds": 6.961,
+        "changed_decisions": 0,
+        "whole_requests": [
+          275,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "none_of_the_above": 238,
+          "selected": 200,
+          "needs_clarification": 164,
+          "constraint_conflict": 6
+        },
+        "batch_correct": 275
+      },
+      "bilge": {
+        "correct": 255,
+        "n": 608,
+        "p50": 5.215,
+        "p95": 36.675,
+        "timed_requests": 1216,
+        "seconds": 11.194,
+        "changed_decisions": 1,
+        "whole_requests": [
+          255,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "selected": 219,
+          "none_of_the_above": 238,
+          "needs_clarification": 145,
+          "constraint_conflict": 6
+        },
+        "batch_correct": 255
+      },
+      "r320": {
+        "correct": 272,
+        "n": 608,
+        "p50": 5.21,
+        "p95": 13.232,
+        "timed_requests": 1216,
+        "seconds": 7.234,
+        "changed_decisions": 0,
+        "whole_requests": [
+          272,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "none_of_the_above": 231,
+          "selected": 200,
+          "needs_clarification": 171,
+          "constraint_conflict": 6
+        },
+        "batch_correct": 272
+      },
+      "r321": {
+        "correct": 270,
+        "n": 608,
+        "p50": 5.218,
+        "p95": 9.903,
+        "timed_requests": 1216,
+        "seconds": 6.925,
+        "changed_decisions": 0,
+        "whole_requests": [
+          270,
+          608
+        ],
+        "multiple_questions": [
+          0,
+          0
+        ],
+        "outcomes": {
+          "none_of_the_above": 234,
+          "selected": 197,
+          "needs_clarification": 171,
+          "constraint_conflict": 6
+        },
+        "batch_correct": 270
+      }
+    }
+  }
+}

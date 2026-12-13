@@ -2,11 +2,13 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
 
+**[Download v321](https://github.com/Eta06/valeya-desicion/releases/tag/v321)** · The optional `--clarification-fallback` improved complete TyDi pairs from 158 to 190 out of 252 and single-choice archive accuracy from 2,361 to 2,453 out of 3,504. Turkish results dropped from 273 to 270 out of 608. Defaults are unchanged. [Usage and latency](docs/releases/v321.md) · [R319–R321 experiments](docs/r319-r321.md)
+
 **[Download v316](https://github.com/Eta06/valeya-desicion/releases/tag/v316)** for passage-based question and answer matching. On the 353-decision product panel, v316 scored **165** with default settings and **203** with `--single-evidence`. The previous scores under the same settings were 129 and 167. [Report and limitations](docs/releases/v316.md) · [Open model catalog](docs/open-model-inputs.md)
 
 For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optional because it makes more mistakes when the correct answer is missing. For questions that share an answer, try `--no-pair-contrast`. [Earlier fine-tuning results](docs/r314-r315.md)
 
-**Answer removal check.** On 384 paired reading questions, v316 default abstained on both menus 382 times. With single evidence it solved both versions of 19 pairs. [R317 and R318](docs/r317-r318.md) tested two tuned backbones and a lightweight calibration step. The improvements did not hold across tasks, so v316 remains the latest release.
+**Answer removal check.** On 384 paired reading questions, v316 default abstained on both menus 382 times. With single evidence it solved both versions of 19 pairs. [R317 and R318](docs/r317-r318.md) tested two tuned backbones and a lightweight calibration step. The v321 fallback stays off on this panel because clarification is disabled.
 
 **[R309 tool specialist](https://github.com/Eta06/valeya-desicion/releases/tag/tool-r309)** ranks supplied English replies for requests already known to require a tool. It scored 2,379/3,423 on the local When2Call panel. It can reject simple factual questions even when the correct answer is supplied. [Usage and limits](docs/releases/tool-r309.md)
 
@@ -18,7 +20,7 @@ For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optio
 | Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
 | Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
-| Single choice | 2/48 in v312 and v316, 40/48 with the R313 option on the product panel. |
+| Single choice | 2/48 by default on v312, v316 and v321. The product score rises to 40/48 with single evidence and 44/48 with v321 clarification fallback. |
 | Passage-based QA pairs | v316 compares multiple explicit `Question? → answer` labels against the passage. |
 | Generating a new option, phrasing a clarification, double verification | Planned |
 | Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
@@ -32,7 +34,7 @@ Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` f
 
 ```bash
 python -m pip install .
-valeya-desicion --bundle /path/to/unzipped-v316 --request examples/span-pairs.json
+valeya-desicion --bundle /path/to/unzipped-v321 --request examples/clarification-fallback.json --clarification-fallback
 ```
 
 The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. The published runner was smoke-tested on macOS with MPS. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
@@ -40,6 +42,10 @@ The runner fetches the pinned upstream model on first use. Use `--base-dir /path
 The direct runner returns selected IDs, the active reader and model scores for the complete decision, abstention and clarification. Older versions report independent candidate support. Read [the model card](docs/model-card.md) before using these scores.
 
 ## Benchmarks
+
+![Two matched reading diagnostics across six readers](benchmarks/r321-availability.svg)
+
+The new mode applies when both `ask_clarification` and `none_of_the_above` are enabled on a single-choice question. It includes single evidence. Use `--single-evidence` alone to keep the earlier policy. [Package replay](benchmarks/v321-verification.json) · [Language and tool results](benchmarks/r321-audit.json)
 
 ![Valeya v316 and earlier results on the same 353 decisions](benchmarks/v316.svg)
 
