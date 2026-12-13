@@ -4,6 +4,8 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 
 **[Download v321](https://github.com/Eta06/valeya-desicion/releases/tag/v321)** · The optional `--clarification-fallback` improved complete TyDi pairs from 158 to 190 out of 252 and single-choice archive accuracy from 2,361 to 2,453 out of 3,504. Turkish results dropped from 273 to 270 out of 608. Defaults are unchanged. [Usage and latency](docs/releases/v321.md) · [R319–R321 experiments](docs/r319-r321.md)
 
+**[R322 training results](docs/r322.md)** · Both Valeya and Bilge used the same 480 new training decisions and replay data. We held out 120 new decisions for development. Valeya gained one archived decision and lost two TyDi pairs. The recommended version is still v321.
+
 **[Download v316](https://github.com/Eta06/valeya-desicion/releases/tag/v316)** for passage-based question and answer matching. On the 353-decision product panel, v316 scored **165** with default settings and **203** with `--single-evidence`. The previous scores under the same settings were 129 and 167. [Report and limitations](docs/releases/v316.md) · [Open model catalog](docs/open-model-inputs.md)
 
 For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optional because it makes more mistakes when the correct answer is missing. For questions that share an answer, try `--no-pair-contrast`. [Earlier fine-tuning results](docs/r314-r315.md)

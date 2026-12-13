@@ -1,0 +1,76 @@
+{
+  "raw_branches": 810,
+  "unusable_sol_batches": 1,
+  "authored": 801,
+  "reviewed": 801,
+  "agreed": 794,
+  "developer_prefixes": {
+    "sol": "3013c4d070bb8da1a5ac783d54f0d3f119c0c680b20fd7d45cf18d28416b381b",
+    "astra": "a2a4092bae3a2a2b4f4783d6bb436a359db14aa93c696a57f873f92ff80bb11c"
+  },
+  "accepted": 600,
+  "family_count": 200,
+  "whole_families": true,
+  "slots_per_outcome": 200,
+  "distribution": {
+    "train": 480,
+    "dev": 120
+  },
+  "usage": {
+    "sol": {
+      "reported": 110,
+      "input": 295873,
+      "output": 142286,
+      "cached": 246885,
+      "hits": 109,
+      "usd": 1.5466570000000002
+    },
+    "astra": {
+      "reported": 87,
+      "input": 295846,
+      "output": 38418,
+      "cached": 170022,
+      "hits": 86,
+      "usd": 2.6152748000000012
+    }
+  },
+  "sha256": "a1a7a670eec9c460d0873a188875c6d903285b41d3be366b2a511b5da6894dc9",
+  "history": 24805,
+  "center_norm": 0.7974388003349304,
+  "maximum": {
+    "lexical_history": 0.503125011920929,
+    "semantic_history": 0.8489324450492859,
+    "within_family": 0.964461088180542,
+    "unrelated": 0.8436105847358704,
+    "centered_history": 0.5367224812507629,
+    "centered_unrelated": 0.5155168175697327
+  },
+  "rejected_families": {
+    "pilot calibration": 3,
+    "semantic": 28
+  },
+  "inventory": {
+    "benchmark_fixtures": {
+      "file_count": 315,
+      "requests": 10347,
+      "decisions": 15246,
+      "unique_requests": 9990,
+      "unique_decisions": 14518
+    },
+    "synthetic_candidate_training": {
+      "file_count": 9,
+      "requests": 9462,
+      "decisions": 9470,
+      "unique_requests": 9462,
+      "unique_decisions": 9470
+    },
+    "historical_api_staging": {
+      "file_count": 3,
+      "requests": 90,
+      "decisions": 90,
+      "unique_requests": 90,
+      "unique_decisions": 90
+    }
+  },
+  "exact_overlap": 0
+}

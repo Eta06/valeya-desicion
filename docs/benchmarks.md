@@ -1,5 +1,7 @@
 # Benchmark protocol
 
+[R322 compared both updated backbones](r322.md) with V292 and v321 on fixed panels. [Aggregate results](../benchmarks/r322-benchmark.json) · [Warm request timings](../benchmarks/r322-interleaved.json)
+
 [R319 through v321](r319-r321.md) compare answer removal, tool roles and per-language accuracy. The [v321 package check](releases/v321.md) replayed 6,891 decisions across three settings. [Warm latency](../benchmarks/v321-speed.json) · [Archive by language](../benchmarks/r321-audit.json)
 
 [R317 and R318](r317-r318.md) compare two tuned single-choice readers and a calibration change. The [matched removal check](../benchmarks/r317-matched-removal.json) holds the three-option menu size and abstention permissions fixed across both versions of each reading question. It reuses existing questions and is excluded from the unique question count.
