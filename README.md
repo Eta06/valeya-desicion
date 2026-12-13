@@ -4,6 +4,8 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 
 **[Download v356](https://github.com/Eta06/valeya-desicion/releases/tag/v356)** · Valeya now matches 113 of 127 document menus, up from 103. The common archive improved from 167 to 171/281. Jev 1.14 scored 197 and d1.3 Ultra scored 199. [Paired results and latency](docs/releases/v356.md) · [Weights manifest](benchmarks/v356-model-manifest.json)
 
+**[R374 research comparison](docs/r373-r374.md)** · Two optional readers reached **206/281** on the common archive, compared with d1.3 Ultra at 199 and Jev 1.14 at 197. The lead is concentrated in the natural text panel. Local p95 rose from 5.04 to 12.52 ms. [Scores and timing](benchmarks/r373-r374.svg)
+
 **[Research results R368–R372](docs/r368-r372.md)** · A specialized reader scored 196/281 on the common archive. It changed only emotion decisions and required 1.11 GB of additional tensors. A second calibration raised correct empty responses on the separate emotion panel from 82 to 108 of 118. [Head-to-head chart](benchmarks/r368-r372.svg)
 
 **[Batch independent requests](docs/r369-throughput.md)** · The current Python runner adds `predict_many` for existing weights. On an M4 Max, throughput rose from 340 to 587 requests/s on the Turkish panel. All seven panels preserved their decisions. [Throughput chart](benchmarks/r369-throughput.svg)

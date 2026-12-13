@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="942" viewBox="0 0 1120 942" role="img" aria-labelledby="title desc">
+<title id="title">Valeya R374 on the common archive</title>
+<desc id="desc">R374 got 206 of 281 decisions right. It solved more natural menus and fewer transfer questions than d1.3 Ultra. Local p95 rose to 12.52 milliseconds.</desc>
+<rect x="0" y="0" width="1120.00" height="942" fill="#ffffff"/>
+<rect x="0" y="0" width="1120.00" height="7" fill="#027a68"/>
+<text x="48" y="52" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#027a68">VALEYA    /    R374     +     COMMON ARCHIVE</text>
+<text x="1072" y="52" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#53687c">RESEARCH    ·    257 REQUESTS</text>
+<text x="48" y="106" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="700" fill="#172839">Where the 35 extra correct decisions came from</text>
+<text x="48" y="144" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#53687c">Exact option set and status on the same 281 decisions. Longer bars mean more correct answers.</text>
+<rect x="294.0" y="202" width="1.00" height="278" fill="#dbe3e6"/>
+<text x="294.0" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#53687c">0</text>
+<rect x="450.19217081850536" y="202" width="1.00" height="278" fill="#dbe3e6"/>
+<text x="450.19217081850536" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#53687c">70</text>
+<rect x="606.3843416370107" y="202" width="1.00" height="278" fill="#dbe3e6"/>
+<text x="606.3843416370107" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#53687c">140</text>
+<rect x="762.576512455516" y="202" width="1.00" height="278" fill="#dbe3e6"/>
+<text x="762.576512455516" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#53687c">210</text>
+<rect x="921.0" y="202" width="1.00" height="278" fill="#dbe3e6"/>
+<text x="921.0" y="192" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#53687c">281</text>
+<text x="48" y="235" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#027a68">Valeya R374</text>
+<rect x="294" y="219" width="459.65" height="20" fill="#027a68"/>
+<text x="981" y="235" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#027a68">206</text>
+<text x="1072" y="234" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#53687c">73.3%</text>
+<text x="48" y="280" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">d1.3 Ultra</text>
+<rect x="294" y="264" width="444.03" height="20" fill="#172839"/>
+<text x="981" y="280" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#172839">199</text>
+<text x="1072" y="279" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#53687c">70.8%</text>
+<text x="48" y="325" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">Jev 1.14</text>
+<rect x="294" y="309" width="439.57" height="20" fill="#172839"/>
+<text x="981" y="325" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#172839">197</text>
+<text x="1072" y="324" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#53687c">70.1%</text>
+<text x="48" y="370" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">GPT-6 Luna Decisions</text>
+<rect x="294" y="354" width="412.79" height="20" fill="#172839"/>
+<text x="981" y="370" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#172839">185</text>
+<text x="1072" y="369" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#53687c">65.8%</text>
+<text x="48" y="415" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#456bb0">Valeya v356</text>
+<rect x="294" y="399" width="381.56" height="20" fill="#456bb0"/>
+<text x="981" y="415" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#456bb0">171</text>
+<text x="1072" y="414" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#53687c">60.9%</text>
+<text x="48" y="460" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">Laya Multilingual</text>
+<rect x="294" y="444" width="129.42" height="20" fill="#172839"/>
+<text x="981" y="460" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#172839">58</text>
+<text x="1072" y="459" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#53687c">20.6%</text>
+<text x="48" y="512" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#53687c">R374 gained 36 and lost one against v356. The same input can support several decisions.</text>
+<rect x="48" y="538" width="1024.00" height="1" fill="#dbe3e6"/>
+<text x="48" y="582" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#172839">Three parts of the archive</text>
+<text x="708" y="582" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#172839">Local response time</text>
+<text x="48" y="625" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#53687c">Panel</text>
+<text x="342" y="625" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#53687c">R374</text>
+<text x="475" y="625" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#53687c">Ultra</text>
+<text x="589" y="625" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#53687c">Jev</text>
+<text x="708" y="625" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#53687c">M4 Max</text>
+<text x="945" y="625" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#53687c">Median</text>
+<text x="1072" y="625" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#53687c">p95</text>
+<rect x="48" y="641" width="541.00" height="1" fill="#dbe3e6"/>
+<rect x="708" y="641" width="364.00" height="1" fill="#dbe3e6"/>
+<text x="48" y="678" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">Verbatim</text>
+<text x="342" y="678" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#ae471b">16 / 36</text>
+<text x="475" y="678" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">29</text>
+<text x="589" y="678" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">28</text>
+<text x="48" y="722" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">Transfer</text>
+<text x="342" y="722" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#ae471b">22 / 36</text>
+<text x="475" y="722" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">26</text>
+<text x="589" y="722" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">26</text>
+<text x="48" y="766" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">Natural</text>
+<text x="342" y="766" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#027a68">168 / 209</text>
+<text x="475" y="766" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">144</text>
+<text x="589" y="766" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#172839">143</text>
+<text x="708" y="678" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#456bb0">v356</text>
+<text x="945" y="678" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#456bb0">2.90 ms</text>
+<text x="1072" y="678" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#456bb0">5.04 ms</text>
+<text x="708" y="722" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#027a68">R374</text>
+<text x="945" y="722" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#027a68">3.88 ms</text>
+<text x="1072" y="722" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#027a68">12.52 ms</text>
+<text x="708" y="766" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#53687c">MLX  ·  warm, batch of one</text>
+<rect x="48" y="798" width="1024.00" height="1" fill="#dbe3e6"/>
+<text x="48" y="843" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#172839">R374 led Ultra by 7 decisions. The 95% interval for the difference includes zero.</text>
+<text x="48" y="878" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#53687c">Bootstrap by 178 distinct texts, 20,000 draws. Range from −4.15 to +8.97 percentage points.</text>
+<text x="48" y="912" text-anchor="start" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#53687c">Historical API replies include network time. Only local models appear in the timing table.</text>
+</svg>
