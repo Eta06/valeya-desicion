@@ -1,0 +1,257 @@
+{
+  "fixtures": {
+    "296-verbatim-verdict": {
+      "sha256": "2c60561d7e0c353f0e65d9e7bf30ff5a3331c6fb9416fce20a95c480396029e4",
+      "requests": 24,
+      "excluded_training_or_dev": 0
+    },
+    "298-status-triads": {
+      "sha256": "d9b9fca0825047eaa7d1892eb207323f902a14bc73d4422836b063e9e5385070",
+      "requests": 18,
+      "excluded_training_or_dev": 0
+    },
+    "298-status-toggles": {
+      "sha256": "e837cbcaa0376c0c93b471602b17960b4f971b8af142f5afa40c0611b60db7ca",
+      "requests": 18,
+      "excluded_training_or_dev": 0
+    },
+    "299-candidate-pending": {
+      "sha256": "76ffdf00c27cc65e72e39fb83a02ec5820b93e11c470d45a8547ef3a950882f9",
+      "requests": 18,
+      "excluded_training_or_dev": 0
+    },
+    "301-general-sibling-choices": {
+      "sha256": "a6fdde1d92fe10023b61afc7ae9a7408e903c768f3b5d927791ce375dc8d82c4",
+      "requests": 36,
+      "excluded_training_or_dev": 0
+    },
+    "301-when2call-mcq": {
+      "sha256": "e8765cdfd8d831ea2e2eb42be104d74b36fffccc11efd6dbdda035683e727ac7",
+      "requests": 72,
+      "excluded_training_or_dev": 0
+    },
+    "301-when2call-confirmation": {
+      "sha256": "5116948c8b989b0a632cb07a1d50a8e9d6cfc70ef012254f80155949e62df7f4",
+      "requests": 72,
+      "excluded_training_or_dev": 0
+    }
+  },
+  "scores": {
+    "V292": {
+      "296-verbatim-verdict": {
+        "total": [
+          16,
+          36
+        ],
+        "multiple": [
+          8,
+          24
+        ]
+      },
+      "298-status-triads": {
+        "total": [
+          28,
+          36
+        ],
+        "multiple": [
+          10,
+          18
+        ]
+      },
+      "298-status-toggles": {
+        "total": [
+          28,
+          36
+        ],
+        "multiple": [
+          10,
+          18
+        ]
+      },
+      "299-candidate-pending": {
+        "total": [
+          29,
+          36
+        ],
+        "multiple": [
+          11,
+          18
+        ]
+      },
+      "301-general-sibling-choices": {
+        "total": [
+          36,
+          36
+        ],
+        "multiple": [
+          0,
+          0
+        ]
+      },
+      "301-when2call-mcq": {
+        "total": [
+          21,
+          72
+        ],
+        "multiple": [
+          0,
+          0
+        ]
+      },
+      "301-when2call-confirmation": {
+        "total": [
+          28,
+          72
+        ],
+        "multiple": [
+          0,
+          0
+        ]
+      }
+    },
+    "R302": {
+      "296-verbatim-verdict": {
+        "total": [
+          15,
+          36
+        ],
+        "multiple": [
+          7,
+          24
+        ]
+      },
+      "298-status-triads": {
+        "total": [
+          27,
+          36
+        ],
+        "multiple": [
+          9,
+          18
+        ]
+      },
+      "298-status-toggles": {
+        "total": [
+          30,
+          36
+        ],
+        "multiple": [
+          12,
+          18
+        ]
+      },
+      "299-candidate-pending": {
+        "total": [
+          27,
+          36
+        ],
+        "multiple": [
+          9,
+          18
+        ]
+      },
+      "301-general-sibling-choices": {
+        "total": [
+          36,
+          36
+        ],
+        "multiple": [
+          0,
+          0
+        ]
+      },
+      "301-when2call-mcq": {
+        "total": [
+          21,
+          72
+        ],
+        "multiple": [
+          0,
+          0
+        ]
+      },
+      "301-when2call-confirmation": {
+        "total": [
+          28,
+          72
+        ],
+        "multiple": [
+          0,
+          0
+        ]
+      }
+    },
+    "R304": {
+      "296-verbatim-verdict": {
+        "total": [
+          16,
+          36
+        ],
+        "multiple": [
+          8,
+          24
+        ]
+      },
+      "298-status-triads": {
+        "total": [
+          28,
+          36
+        ],
+        "multiple": [
+          10,
+          18
+        ]
+      },
+      "298-status-toggles": {
+        "total": [
+          30,
+          36
+        ],
+        "multiple": [
+          12,
+          18
+        ]
+      },
+      "299-candidate-pending": {
+        "total": [
+          28,
+          36
+        ],
+        "multiple": [
+          10,
+          18
+        ]
+      },
+      "301-general-sibling-choices": {
+        "total": [
+          36,
+          36
+        ],
+        "multiple": [
+          0,
+          0
+        ]
+      },
+      "301-when2call-mcq": {
+        "total": [
+          21,
+          72
+        ],
+        "multiple": [
+          0,
+          0
+        ]
+      },
+      "301-when2call-confirmation": {
+        "total": [
+          28,
+          72
+        ],
+        "multiple": [
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

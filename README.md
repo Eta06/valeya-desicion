@@ -2,7 +2,7 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The portable checkpoints build on a pinned 107M-parameter multilingual MiniLMv2 encoder.
 
-**Start with [v283](https://github.com/Eta06/valeya-desicion/releases/tag/v283)** for the downloadable count and resolution experiment. **[v298](docs/releases/v298.md)** is the latest research report. [Open-weight model input catalog](docs/open-model-inputs.md).
+**Start with [v283](https://github.com/Eta06/valeya-desicion/releases/tag/v283)** for the downloadable count and resolution experiment. See the **[R302–R304 backbone study](docs/paired-backbones.md)** for the latest research results. [Open-weight model input catalog](docs/open-model-inputs.md).
 
 ## Capabilities
 
@@ -33,6 +33,12 @@ The runner fetches the pinned upstream model on first use. Use `--base-dir /path
 The response includes selected IDs and per-candidate support scores. Those scores represent independent candidate membership and do not sum to one. Treat them as research outputs. Read [the model card](docs/model-card.md) before using them as confidence thresholds.
 
 ## Benchmarks
+
+![Valeya workflow on two matched panels](benchmarks/r302-r304.svg)
+
+R304 scored 153/353 on the product panel and 272/608 on the Turkish archive, compared with 150/353 and 252/608 for V292. The product difference remains uncertain. V292 stays the workflow reference. The [study](docs/paired-backbones.md) compares the direct MiniLM and Bilge decision networks, the complete workflow and reading comprehension. It covers 20 training languages and 13 product test languages. [Aggregate data](benchmarks/r302-r304.json).
+
+### Earlier V284 comparison
 
 ![Exact decisions and p95 latency on the V284 Mac panel](benchmarks/v284-comparison.svg)
 

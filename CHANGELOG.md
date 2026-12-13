@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| R302–R304 | Fine-tuned Valeya and Bilge on a shared 10,005-example split. R304 improved clarification from 13 to 18 out of 26. Exact selected sets fell from 66 to 64 out of 201. The release stays unchanged. [Study](docs/paired-backbones.md) |
 | v298 | Six-language triads expose 1/6 clarification on fresh multi-selection. Additional resolution loss ties the matched control on that fixture and reaches 70/209 on the natural replay. [Report](docs/releases/v298.md) |
 | v297 | On the same hard labels, adding Elephant option probabilities ties the control on both product panels and moves natural exactness from 66/209 to 65/209. [Report](docs/releases/v297.md) |
 | v296 | Tested direct evidence verdicts. With supplied evidence, mixed training improves from 71/115 to 84/115 option labels and from 7/23 to 8/23 complete decisions. [Report](docs/releases/v296.md) |
