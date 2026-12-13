@@ -2,6 +2,8 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
 
+**[Download v339](https://github.com/Eta06/valeya-desicion/releases/tag/v339)** · Multi-select exact matches rose from 1,449 to **1,488 out of 4,412**. The new head keeps the original reader's requests for clarification and rejections. Turkish median latency rose from 5.130 to 5.185 ms. [Results by language and action](docs/releases/v339.md) · [Valeya and Bilge experiments](docs/r337-r340.md)
+
 **[Download v327](https://github.com/Eta06/valeya-desicion/releases/tag/v327)** · On 3,680 named multi-select menus, confidence error fell from 0.422 to 0.259 with the same answers. The three affected product decisions had higher error. [Measurements and a Turkish failure case](docs/releases/v327.md)
 
 **[R336 weight interpolation](docs/r336.md)** · Valeya scored 1,564/4,412 on multi-select questions and 281/608 on Turkish decisions. It still missed 112 more rejections than v327. [Bilge context study](docs/r335.md)
@@ -38,7 +40,7 @@ For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optio
 | Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
 | Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
-| Single choice | 2/48 by default on v312, v316, v321 and v327. The product score rises to 40/48 with single evidence and 44/48 with v321 clarification fallback. |
+| Single choice | 2/48 by default on v312, v316, v321, v327 and v339. The product score rises to 40/48 with single evidence and 44/48 with v321 clarification fallback. |
 | Passage-based QA pairs | v316 compares multiple explicit `Question? → answer` labels against the passage. |
 | Generating a new option, phrasing a clarification, double verification | Planned |
 | Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
@@ -52,7 +54,7 @@ Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` f
 
 ```bash
 python -m pip install .
-valeya-desicion --bundle /path/to/unzipped-v327 --request examples/clarification-fallback.json --clarification-fallback
+valeya-desicion --bundle /path/to/unzipped-v339 --request examples/clarification-fallback.json --clarification-fallback
 ```
 
 The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. The published runner was smoke-tested on macOS with MPS. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
@@ -60,6 +62,10 @@ The runner fetches the pinned upstream model on first use. Use `--base-dir /path
 The direct runner returns selected IDs, the active reader and model scores for the complete decision, abstention and clarification. Older versions report independent candidate support. Read [the model card](docs/model-card.md) before using these scores.
 
 ## Benchmarks
+
+![v339 corrections and regressions by outcome and Turkish request timings](benchmarks/v339.svg)
+
+On [v339](docs/releases/v339.md), accuracy on the multi-select archive is **33.7%**. Product accuracy held at 207/353. The two extra correct Turkish decisions are within sampling uncertainty. [Package verification](benchmarks/v339-verification.json) · [Speed](benchmarks/v339-speed.json)
 
 ![Multi-select performance and confidence](benchmarks/r327.svg)
 

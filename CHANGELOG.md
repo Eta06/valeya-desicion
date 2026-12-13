@@ -4,6 +4,9 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| R340 | Updated both backbones on the same 1,905 examples. Old-source rejections declined in both families. [Measurements](docs/r337-r340.md#r340-training) |
+| v339 | Reused one encoder for two decision heads. Gained 39 exact multi-select matches and kept all correct abstentions. [Release](docs/releases/v339.md) |
+| R337–R338 | Compared two ways to protect previous rejections. The two-suffix model took 7.315 ms at the Turkish median. [Comparison](docs/r337-r340.md) |
 | R336 | Blended trained and starting weights in a single reader. Valeya recovered 36 net rejections relative to R334 and lost one product decision. [Results](docs/r336.md) |
 | R335 | Restored all 110 truncated Bilge passages. The longer inputs added latency without a net gain in correct answers. [Four-way comparison](docs/r335.md) |
 | R334 | Trained both readers on matched evidence changes across 20 languages. The archive improved overall, but rejection and confidence errors prevented release. [Paired results](docs/r334.md) |

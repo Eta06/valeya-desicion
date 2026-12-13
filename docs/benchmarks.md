@@ -1,5 +1,7 @@
 # Benchmark protocol
 
+[v339](releases/v339.md) uses three interleaved passes on warmed models. We compare exact decision changes on the full panels and chosen-answer Brier on the named-menu subset. Confidence intervals use 5,000 paired resamples by request on the multi-select archive and by normalized passage for Turkish. [Release checks](../benchmarks/r337-gates.json) · [Three-pass timing](../benchmarks/v339-speed.json) · [R337–R340 experiments](r337-r340.md)
+
 [R323–R326](r323-r326.md) compare clarification and rejection errors. [R326 matched timing](../benchmarks/r326-interleaved.json)
 
 [R322 compared both updated backbones](r322.md) with V292 and v321 on fixed panels. [Aggregate results](../benchmarks/r322-benchmark.json) · [Warm request timings](../benchmarks/r322-interleaved.json)

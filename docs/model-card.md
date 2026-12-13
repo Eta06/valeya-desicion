@@ -1,5 +1,7 @@
 # Model card
 
+[v339](releases/v339.md) adds a second head for named multi-select menus. Both heads use the v327 encoder. If the original head chooses a permitted abstention, the runner keeps it, including when that abstention was wrong. A temperature of 3.35 applies to the final named-menu scores. The archive accuracy of 33.73% and 43/438 correct cap conflicts limit autonomous use. Inputs remain text only.
+
 [v327](releases/v327.md) uses the v321 tensors and temperature 2.2 on the named multiple-choice branch. Status and option IDs stay unchanged. In the multi-select archive, mean confidence on this branch is 51.3% at 31.4% accuracy. Validate scores on your own inputs before automating decisions. The [Turkish example](../examples/named-menu.json) illustrates a missed selection-limit conflict.
 
 [v321](releases/v321.md) adds an optional R317 Valeya reader for single choices that allow both clarification and abstention. It returns a status without generating a question. The extra branch shares the first four MiniLM blocks with the menu reader. The new mode is slower at the Turkish 95th percentile and scored three fewer correct Turkish decisions. Scores are uncalibrated.
