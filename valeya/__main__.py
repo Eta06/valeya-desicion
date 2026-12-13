@@ -35,20 +35,38 @@ def main():
         help="From v321 onward, enable single evidence and resolve uncertain single choices when both clarification and abstention are allowed.",
     )
     parser.add_argument("--decoder", default="context", choices=("scalar", "context"))
+    parser.add_argument(
+        "--profile", choices=("pro", "flash"), help="v400 set reader, default pro"
+    )
     args = parser.parse_args()
     version = json.loads((args.bundle / "manifest.json").read_bytes())["version"]
-    extended = version == "v378"
-    if args.clarification_fallback and not extended and version not in CLARIFICATION_VERSIONS:
-        parser.error("--clarification-fallback requires v321, v327, v339, v356 or v378")
+    extended = version in ("v378", "v400")
+    opts = {}
+    if args.profile is not None and version != "v400":
+        parser.error("--profile requires v400")
+    if (
+        args.clarification_fallback
+        and not extended
+        and version not in CLARIFICATION_VERSIONS
+    ):
+        parser.error(
+            "--clarification-fallback requires v321, v327, v339, v356, v378 or v400"
+        )
     if args.device == "mlx" and not extended and version not in DIRECT_VERSIONS:
         parser.error("--device mlx requires a direct text bundle")
     if extended or version in DIRECT_VERSIONS:
-        if extended:
+        if version == "v400":
+            from .dynamic import DynamicModel
+
+            runner = DynamicModel
+            opts["profile"] = args.profile or "pro"
+        elif extended:
             from .extended import EnhancedModel
+
             runner = EnhancedModel
         else:
             runner = DirectModel
-        model = runner(args.bundle, base_dir=args.base_dir, device=args.device)
+        model = runner(args.bundle, base_dir=args.base_dir, device=args.device, **opts)
         settings = {
             "single_evidence": args.single_evidence,
             "pair_contrast": args.pair_contrast,
@@ -56,9 +74,13 @@ def main():
         }
     else:
         if args.pair_contrast is not None:
-            parser.error("--pair-contrast requires v312, v316, v321, v327, v339 or v356")
+            parser.error(
+                "--pair-contrast requires v312, v316, v321, v327, v339 or v356"
+            )
         if args.single_evidence:
-            parser.error("--single-evidence requires v312, v316, v321, v327, v339 or v356")
+            parser.error(
+                "--single-evidence requires v312, v316, v321, v327, v339 or v356"
+            )
         model = DecisionModel(
             args.bundle,
             base_dir=args.base_dir,

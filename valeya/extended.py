@@ -37,11 +37,12 @@ class EnhancedModel:
     """
 
     version = "v378"
+    core_type = DirectModel
 
     def __init__(self, bundle, *, base_dir=None, device="auto"):
         root = Path(bundle)
         meta = verified(root)
-        self.core = DirectModel(root / "core", base_dir=base_dir, device=device)
+        self.core = self.core_type(root / "core", base_dir=base_dir, device=device)
         where = "mlx" if device == "mlx" else self.core.device
         self.documents = Documents(root / "doc", meta["document"], where)
         self.emotions = Emotions(root / "affect", meta["affect"], where)

@@ -7,10 +7,10 @@ name = "valeya-desicion"
 version = "0.1.0"
 description = "Research inference runner for multilingual typed decisions"
 requires-python = ">=3.11"
-dependencies = ["torch>=2.4", "transformers>=4.48,<6", "safetensors>=0.4.5", "sentencepiece>=0.2"]
+dependencies = ["torch>=2.4", "transformers>=4.48,<6", "safetensors>=0.4.5", "sentencepiece>=0.2", "numpy>=1.26"]
 
 [project.optional-dependencies]
-mlx = ["mlx>=0.32.5,<0.33", "numpy>=1.26"]
+mlx = ["mlx>=0.32.5,<0.33"]
 
 [project.scripts]
 valeya-desicion = "valeya.__main__:main"
