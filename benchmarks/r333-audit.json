@@ -1,0 +1,311 @@
+{
+  "fixture": "e99c1b3f39ca423a7d775dfdead3e91e1ab98b54326a723d86d6f454eae4e6f4",
+  "train_text_overlap": 0,
+  "counts": {
+    "controls": {
+      "V292": {
+        "empty_source": {
+          "n": 400,
+          "correct": 130,
+          "nonempty": 184,
+          "none": 130,
+          "ask": 86
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 17,
+          "nonempty": 18,
+          "ask": 13,
+          "none": 17
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 6,
+          "ask": 27,
+          "nonempty": 10,
+          "none": 6
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 31,
+          "ask": 168,
+          "nonempty": 149,
+          "none": 165
+        }
+      },
+      "v327": {
+        "empty_source": {
+          "n": 400,
+          "correct": 300,
+          "none": 300,
+          "nonempty": 31,
+          "ask": 69
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 34,
+          "ask": 8,
+          "nonempty": 6,
+          "none": 34
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 28,
+          "none": 28,
+          "ask": 13,
+          "nonempty": 2
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 38,
+          "ask": 84,
+          "none": 338,
+          "nonempty": 60
+        }
+      }
+    },
+    "valeya": {
+      "initial": {
+        "empty_source": {
+          "n": 400,
+          "correct": 300,
+          "none": 300,
+          "nonempty": 31,
+          "ask": 69
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 34,
+          "ask": 8,
+          "nonempty": 6,
+          "none": 34
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 28,
+          "none": 28,
+          "ask": 13,
+          "nonempty": 2
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 38,
+          "ask": 84,
+          "none": 338,
+          "nonempty": 60
+        }
+      },
+      "r331": {
+        "empty_source": {
+          "n": 400,
+          "correct": 334,
+          "none": 334,
+          "nonempty": 28,
+          "ask": 38
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 35,
+          "ask": 9,
+          "none": 35,
+          "nonempty": 4
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 30,
+          "none": 30,
+          "ask": 12,
+          "nonempty": 1
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 0,
+          "ask": 87,
+          "none": 373,
+          "nonempty": 22
+        }
+      },
+      "r332": {
+        "empty_source": {
+          "n": 400,
+          "correct": 290,
+          "none": 290,
+          "nonempty": 52,
+          "ask": 58
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 29,
+          "ask": 9,
+          "none": 29,
+          "nonempty": 10
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 22,
+          "none": 22,
+          "ask": 18,
+          "nonempty": 3
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 47,
+          "ask": 102,
+          "none": 282,
+          "nonempty": 98
+        }
+      },
+      "r333": {
+        "empty_source": {
+          "n": 400,
+          "correct": 221,
+          "none": 221,
+          "nonempty": 122,
+          "ask": 57
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 24,
+          "none": 24,
+          "ask": 7,
+          "nonempty": 17
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 25,
+          "none": 25,
+          "ask": 16,
+          "nonempty": 2
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 85,
+          "ask": 101,
+          "none": 226,
+          "nonempty": 155
+        }
+      }
+    },
+    "bilge": {
+      "initial": {
+        "empty_source": {
+          "n": 400,
+          "correct": 240,
+          "none": 240,
+          "ask": 66,
+          "nonempty": 94
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 36,
+          "nonempty": 9,
+          "none": 36,
+          "ask": 3
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 31,
+          "none": 31,
+          "ask": 5,
+          "nonempty": 7
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 49,
+          "nonempty": 101,
+          "ask": 72,
+          "none": 309
+        }
+      },
+      "r331": {
+        "empty_source": {
+          "n": 400,
+          "correct": 362,
+          "none": 362,
+          "ask": 22,
+          "nonempty": 16
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 45,
+          "none": 45,
+          "nonempty": 2,
+          "ask": 1
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 41,
+          "none": 41,
+          "ask": 1,
+          "nonempty": 1
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 2,
+          "none": 446,
+          "nonempty": 10,
+          "ask": 26
+        }
+      },
+      "r332": {
+        "empty_source": {
+          "n": 400,
+          "correct": 309,
+          "none": 309,
+          "nonempty": 27,
+          "ask": 64
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 41,
+          "none": 41,
+          "nonempty": 5,
+          "ask": 2
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 36,
+          "nonempty": 4,
+          "none": 36,
+          "ask": 3
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 11,
+          "none": 381,
+          "ask": 68,
+          "nonempty": 33
+        }
+      },
+      "r333": {
+        "empty_source": {
+          "n": 400,
+          "correct": 275,
+          "none": 275,
+          "nonempty": 94,
+          "ask": 31
+        },
+        "positives_omitted": {
+          "n": 48,
+          "correct": 35,
+          "ask": 2,
+          "nonempty": 11,
+          "none": 35
+        },
+        "uncertainty_omitted": {
+          "n": 43,
+          "correct": 30,
+          "nonempty": 13,
+          "none": 30
+        },
+        "one_match": {
+          "n": 482,
+          "correct": 47,
+          "nonempty": 103,
+          "none": 358,
+          "ask": 21
+        }
+      }
+    }
+  }
+}

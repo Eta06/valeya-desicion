@@ -1,0 +1,87 @@
+{
+  "fixture": "e99c1b3f39ca423a7d775dfdead3e91e1ab98b54326a723d86d6f454eae4e6f4",
+  "checkpoint": "82e9bbec7738760a3a4d800548ab3b23184125b508d5f5a0cc8e4741666cd0ff",
+  "scores": {
+    "r333": {
+      "n": 1600,
+      "correct": 571,
+      "documents": 160,
+      "all_correct": 11,
+      "groups": {
+        "selected": {
+          "n": 696,
+          "correct": 130
+        },
+        "count_1": {
+          "n": 482,
+          "correct": 85
+        },
+        "count_2": {
+          "n": 340,
+          "correct": 65
+        },
+        "none_of_the_above": {
+          "n": 491,
+          "correct": 270
+        },
+        "count_0": {
+          "n": 491,
+          "correct": 270
+        },
+        "constraint_conflict": {
+          "n": 158,
+          "correct": 25
+        },
+        "count_3": {
+          "n": 32,
+          "correct": 5
+        },
+        "resolved": {
+          "n": 145,
+          "correct": 42
+        },
+        "needs_clarification": {
+          "n": 255,
+          "correct": 146
+        },
+        "count_pending": {
+          "n": 255,
+          "correct": 146
+        },
+        "pending_remains": {
+          "n": 255,
+          "correct": 146
+        }
+      }
+    }
+  },
+  "paired": {
+    "initial": {
+      "gained": 199,
+      "lost": 156,
+      "net": 43,
+      "ci95_pp": [
+        -1.7500000000000002,
+        7.375000000000001
+      ]
+    },
+    "r331": {
+      "gained": 162,
+      "lost": 150,
+      "net": 12,
+      "ci95_pp": [
+        -3.4375000000000004,
+        4.876562499999977
+      ]
+    },
+    "r332": {
+      "gained": 103,
+      "lost": 116,
+      "net": -13,
+      "ci95_pp": [
+        -3.8125,
+        2.25
+      ]
+    }
+  }
+}

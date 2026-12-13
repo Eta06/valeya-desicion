@@ -27,6 +27,47 @@ def check_guard(start, current):
 
 
 class Reports(unittest.TestCase):
+    def test_reencoded_training(self):
+        pool = read("r333-inputs")
+        runs = read("r333-dev")["models"]
+        archive = read("r333-audit")
+        self.assertEqual(pool["widths"], {"2": 320, "3": 320})
+        self.assertEqual(pool["training"], 1425 + 640)
+        self.assertEqual(pool["original"], read("r332-views")["inputs"])
+        self.assertEqual(sorted(pool["languages"].values()), [32] * 20)
+        self.assertEqual(archive["train_text_overlap"], 0)
+        self.assertEqual(len({r["fit"]["order"] for r in runs.values()}), 1)
+        for name, rec in runs.items():
+            fit = rec["fit"]
+            old = read("r332-" + name + "-reduced")
+            new = read("r333-" + name + "-reduced")
+            self.assertEqual(new["fixture"], old["fixture"])
+            self.assertEqual(new["fixture"], archive["fixture"])
+            self.assertEqual(fit["checkpoint"], new["checkpoint"])
+            self.assertEqual(fit["data"], pool["combined"])
+            self.assertGreater(fit["tensors_changed"], 0)
+            self.assertGreater(fit["l2"], 0)
+            self.assertEqual(check_guard(fit["baseline"], fit["after"]), rec["advance"])
+            self.assertFalse(rec["advance"])
+            score = new["scores"]["r333"]
+            for tag, before in old["scores"].items():
+                paired = new["paired"][tag]
+                self.assertEqual(paired["net"], score["correct"] - before["correct"])
+                self.assertEqual(paired["net"], paired["gained"] - paired["lost"])
+            for tag, block in archive["counts"][name].items():
+                groups = (score if tag == "r333" else old["scores"][tag])["groups"]
+                for outcome in block.values():
+                    self.assertEqual(
+                        outcome["n"],
+                        sum(outcome.get(k, 0) for k in ("none", "ask", "nonempty")),
+                    )
+                for key in ("n", "correct"):
+                    self.assertEqual(block["one_match"][key], groups["count_1"][key])
+                    self.assertEqual(
+                        sum(v[key] for k, v in block.items() if k != "one_match"),
+                        groups["count_0"][key],
+                    )
+
     def test_replay(self):
         doc = read("r331-benchmark")
         control = read("r330-dev")["models"]

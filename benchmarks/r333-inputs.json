@@ -1,0 +1,47 @@
+{
+  "original": "6ae730786390e7eef072fa319d8be61c5c5dd86eb7459528546531e927992e7e",
+  "combined": "ea5a0ae7ce56cfa0a00cf01742e6b71262065f27e6777a5b7de4cf9f3b9cf945",
+  "slots": "7756e3855fbaa97e84017a2d8c2482ac7d38d7fdb3b084cf3810df52366774ff",
+  "extra": 640,
+  "training": 2065,
+  "dev": 399,
+  "languages": {
+    "tr": 32,
+    "en": 32,
+    "es": 32,
+    "fr": 32,
+    "de": 32,
+    "ja": 32,
+    "ar": 32,
+    "id": 32,
+    "pt": 32,
+    "nl": 32,
+    "zh": 32,
+    "it": 32,
+    "ru": 32,
+    "ko": 32,
+    "hi": 32,
+    "bn": 32,
+    "ur": 32,
+    "vi": 32,
+    "sw": 32,
+    "pl": 32
+  },
+  "widths": {
+    "3": 320,
+    "2": 320
+  },
+  "answers": {
+    "0": 182,
+    "1": 200,
+    "pending": 114,
+    "2": 135,
+    "3": 9
+  },
+  "status": {
+    "none_of_the_above": 182,
+    "selected": 293,
+    "needs_clarification": 114,
+    "constraint_conflict": 51
+  }
+}
