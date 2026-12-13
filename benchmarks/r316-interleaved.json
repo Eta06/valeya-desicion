@@ -1,0 +1,543 @@
+{
+  "device": "Apple M4 Max, MPS",
+  "torch": "2.14.0",
+  "fixture": "e3086f1db124233f8625dd2db934370289391bb9ee5475147dbec8c04e7fdaab",
+  "timed_passes": 2,
+  "api_calls": 0,
+  "splits": {
+    "product": {
+      "V292": {
+        "exact": [
+          106,
+          353
+        ],
+        "requests": 610,
+        "p50": 5.128,
+        "p95": 6.091,
+        "total_elapsed": 3.181,
+        "vs_v292": {
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "status": {
+          "constraint_conflict": {
+            "exact": [
+              10,
+              59
+            ],
+            "outputs": {
+              "none_of_the_above": 35,
+              "constraint_conflict": 23,
+              "selected": 1
+            }
+          },
+          "needs_clarification": {
+            "exact": [
+              11,
+              26
+            ],
+            "outputs": {
+              "needs_clarification": 11,
+              "none_of_the_above": 11,
+              "selected": 4
+            }
+          },
+          "none_of_the_above": {
+            "exact": [
+              60,
+              67
+            ],
+            "outputs": {
+              "none_of_the_above": 60,
+              "selected": 7
+            }
+          },
+          "selected": {
+            "exact": [
+              25,
+              201
+            ],
+            "outputs": {
+              "needs_clarification": 8,
+              "none_of_the_above": 122,
+              "selected": 71
+            }
+          }
+        }
+      },
+      "R313": {
+        "exact": [
+          167,
+          353
+        ],
+        "requests": 610,
+        "p50": 5.091,
+        "p95": 9.305,
+        "total_elapsed": 3.434,
+        "vs_v292": {
+          "gained": 80,
+          "lost": 19,
+          "net": 61,
+          "ci95_pp": [
+            11.8,
+            22.92
+          ]
+        },
+        "status": {
+          "constraint_conflict": {
+            "exact": [
+              13,
+              59
+            ],
+            "outputs": {
+              "none_of_the_above": 31,
+              "constraint_conflict": 20,
+              "selected": 7,
+              "needs_clarification": 1
+            }
+          },
+          "needs_clarification": {
+            "exact": [
+              11,
+              26
+            ],
+            "outputs": {
+              "needs_clarification": 11,
+              "none_of_the_above": 12,
+              "selected": 3
+            }
+          },
+          "none_of_the_above": {
+            "exact": [
+              58,
+              67
+            ],
+            "outputs": {
+              "none_of_the_above": 58,
+              "selected": 8,
+              "needs_clarification": 1
+            }
+          },
+          "selected": {
+            "exact": [
+              85,
+              201
+            ],
+            "outputs": {
+              "selected": 125,
+              "none_of_the_above": 76
+            }
+          }
+        }
+      },
+      "v316": {
+        "exact": [
+          165,
+          353
+        ],
+        "requests": 610,
+        "p50": 4.98,
+        "p95": 6.305,
+        "total_elapsed": 3.152,
+        "vs_v292": {
+          "gained": 70,
+          "lost": 11,
+          "net": 59,
+          "ci95_pp": [
+            11.34,
+            22.32
+          ]
+        },
+        "status": {
+          "constraint_conflict": {
+            "exact": [
+              21,
+              59
+            ],
+            "outputs": {
+              "none_of_the_above": 26,
+              "constraint_conflict": 30,
+              "needs_clarification": 1,
+              "selected": 2
+            }
+          },
+          "needs_clarification": {
+            "exact": [
+              11,
+              26
+            ],
+            "outputs": {
+              "needs_clarification": 11,
+              "none_of_the_above": 12,
+              "selected": 3
+            }
+          },
+          "none_of_the_above": {
+            "exact": [
+              60,
+              67
+            ],
+            "outputs": {
+              "none_of_the_above": 60,
+              "selected": 6,
+              "needs_clarification": 1
+            }
+          },
+          "selected": {
+            "exact": [
+              73,
+              201
+            ],
+            "outputs": {
+              "none_of_the_above": 94,
+              "selected": 97,
+              "needs_clarification": 10
+            }
+          }
+        }
+      },
+      "v316+single": {
+        "exact": [
+          203,
+          353
+        ],
+        "requests": 610,
+        "p50": 5.058,
+        "p95": 9.306,
+        "total_elapsed": 3.424,
+        "vs_v292": {
+          "gained": 108,
+          "lost": 11,
+          "net": 97,
+          "ci95_pp": [
+            21.81,
+            33.04
+          ]
+        },
+        "status": {
+          "constraint_conflict": {
+            "exact": [
+              21,
+              59
+            ],
+            "outputs": {
+              "none_of_the_above": 26,
+              "constraint_conflict": 30,
+              "needs_clarification": 1,
+              "selected": 2
+            }
+          },
+          "needs_clarification": {
+            "exact": [
+              11,
+              26
+            ],
+            "outputs": {
+              "needs_clarification": 11,
+              "none_of_the_above": 12,
+              "selected": 3
+            }
+          },
+          "none_of_the_above": {
+            "exact": [
+              60,
+              67
+            ],
+            "outputs": {
+              "none_of_the_above": 60,
+              "selected": 6,
+              "needs_clarification": 1
+            }
+          },
+          "selected": {
+            "exact": [
+              111,
+              201
+            ],
+            "outputs": {
+              "selected": 134,
+              "none_of_the_above": 67
+            }
+          }
+        }
+      }
+    },
+    "turkish": {
+      "V292": {
+        "exact": [
+          152,
+          608
+        ],
+        "requests": 1216,
+        "p50": 4.893,
+        "p95": 5.444,
+        "total_elapsed": 5.935,
+        "vs_v292": {
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "status": {
+          "constraint_conflict": {
+            "exact": [
+              0,
+              45
+            ],
+            "outputs": {
+              "none_of_the_above": 18,
+              "needs_clarification": 21,
+              "selected": 5,
+              "constraint_conflict": 1
+            }
+          },
+          "needs_clarification": {
+            "exact": [
+              88,
+              152
+            ],
+            "outputs": {
+              "needs_clarification": 88,
+              "none_of_the_above": 37,
+              "selected": 26,
+              "constraint_conflict": 1
+            }
+          },
+          "none_of_the_above": {
+            "exact": [
+              53,
+              125
+            ],
+            "outputs": {
+              "constraint_conflict": 4,
+              "selected": 40,
+              "none_of_the_above": 53,
+              "needs_clarification": 28
+            }
+          },
+          "selected": {
+            "exact": [
+              11,
+              286
+            ],
+            "outputs": {
+              "none_of_the_above": 118,
+              "selected": 94,
+              "needs_clarification": 64,
+              "constraint_conflict": 10
+            }
+          }
+        }
+      },
+      "R313": {
+        "exact": [
+          273,
+          608
+        ],
+        "requests": 1216,
+        "p50": 5.13,
+        "p95": 8.923,
+        "total_elapsed": 6.476,
+        "vs_v292": {
+          "gained": 152,
+          "lost": 31,
+          "net": 121,
+          "ci95_pp": [
+            15.82,
+            24.01
+          ]
+        },
+        "status": {
+          "constraint_conflict": {
+            "exact": [
+              3,
+              45
+            ],
+            "outputs": {
+              "none_of_the_above": 24,
+              "selected": 6,
+              "needs_clarification": 10,
+              "constraint_conflict": 5
+            }
+          },
+          "needs_clarification": {
+            "exact": [
+              85,
+              152
+            ],
+            "outputs": {
+              "needs_clarification": 85,
+              "selected": 24,
+              "none_of_the_above": 43
+            }
+          },
+          "none_of_the_above": {
+            "exact": [
+              87,
+              125
+            ],
+            "outputs": {
+              "none_of_the_above": 87,
+              "selected": 15,
+              "needs_clarification": 22,
+              "constraint_conflict": 1
+            }
+          },
+          "selected": {
+            "exact": [
+              98,
+              286
+            ],
+            "outputs": {
+              "selected": 144,
+              "needs_clarification": 58,
+              "none_of_the_above": 84
+            }
+          }
+        }
+      },
+      "v316": {
+        "exact": [
+          214,
+          608
+        ],
+        "requests": 1216,
+        "p50": 5.074,
+        "p95": 5.752,
+        "total_elapsed": 6.173,
+        "vs_v292": {
+          "gained": 87,
+          "lost": 25,
+          "net": 62,
+          "ci95_pp": [
+            7.05,
+            13.65
+          ]
+        },
+        "status": {
+          "constraint_conflict": {
+            "exact": [
+              3,
+              45
+            ],
+            "outputs": {
+              "none_of_the_above": 24,
+              "selected": 6,
+              "needs_clarification": 10,
+              "constraint_conflict": 5
+            }
+          },
+          "needs_clarification": {
+            "exact": [
+              94,
+              152
+            ],
+            "outputs": {
+              "needs_clarification": 94,
+              "none_of_the_above": 46,
+              "selected": 12
+            }
+          },
+          "none_of_the_above": {
+            "exact": [
+              89,
+              125
+            ],
+            "outputs": {
+              "none_of_the_above": 89,
+              "selected": 13,
+              "needs_clarification": 22,
+              "constraint_conflict": 1
+            }
+          },
+          "selected": {
+            "exact": [
+              28,
+              286
+            ],
+            "outputs": {
+              "none_of_the_above": 146,
+              "selected": 70,
+              "needs_clarification": 70
+            }
+          }
+        }
+      },
+      "v316+single": {
+        "exact": [
+          273,
+          608
+        ],
+        "requests": 1216,
+        "p50": 5.109,
+        "p95": 8.914,
+        "total_elapsed": 6.475,
+        "vs_v292": {
+          "gained": 152,
+          "lost": 31,
+          "net": 121,
+          "ci95_pp": [
+            15.82,
+            24.01
+          ]
+        },
+        "status": {
+          "constraint_conflict": {
+            "exact": [
+              3,
+              45
+            ],
+            "outputs": {
+              "none_of_the_above": 24,
+              "selected": 6,
+              "needs_clarification": 10,
+              "constraint_conflict": 5
+            }
+          },
+          "needs_clarification": {
+            "exact": [
+              85,
+              152
+            ],
+            "outputs": {
+              "needs_clarification": 85,
+              "selected": 24,
+              "none_of_the_above": 43
+            }
+          },
+          "none_of_the_above": {
+            "exact": [
+              87,
+              125
+            ],
+            "outputs": {
+              "none_of_the_above": 87,
+              "selected": 15,
+              "needs_clarification": 22,
+              "constraint_conflict": 1
+            }
+          },
+          "selected": {
+            "exact": [
+              98,
+              286
+            ],
+            "outputs": {
+              "selected": 144,
+              "needs_clarification": 58,
+              "none_of_the_above": 84
+            }
+          }
+        }
+      }
+    }
+  }
+}

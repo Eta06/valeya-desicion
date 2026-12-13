@@ -1,0 +1,29 @@
+{
+  "publication": "https://github.com/Eta06/valeya-desicion/releases/tag/v316",
+  "published_at": "2026-12-13T04:46:01Z",
+  "commit": "587c8fda7182fd064a809f7c5d0c6e4d58a00694",
+  "prerelease": true,
+  "file": "valeya-v316-model.zip",
+  "bytes": 66806645,
+  "published_sha256": "62df203deecc358b041d9d814c579357fcbcae56d76334bc62415876f29305f9",
+  "download_sha256": "62df203deecc358b041d9d814c579357fcbcae56d76334bc62415876f29305f9",
+  "matched_replay": {
+    "archive": "62df203deecc358b041d9d814c579357fcbcae56d76334bc62415876f29305f9",
+    "modes": {
+      "contrast_only": {
+        "product": 353,
+        "turkish": 608
+      },
+      "contrast": {
+        "product": 353,
+        "turkish": 608
+      },
+      "r313": {
+        "product": 353,
+        "turkish": 608
+      }
+    },
+    "tydi": 127,
+    "shared": 135
+  }
+}
