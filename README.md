@@ -4,6 +4,8 @@ Valeya chooses among 2–8 options supplied with each question. It reads multili
 
 **[v443 Expert](docs/releases/v443.md)** solves **2,717/4,412 (61.58%)** multi-select questions, up 168 from v431. It now reads descriptions for choices whose labels are absent from the text. On 256 warmed requests its median was 216.94 ms on an M4 Max with AC power. It uses the v400 parent and a separate Gemma checkpoint. [Download the extension](https://github.com/Eta06/valeya-desicion/releases/tag/v443) · [Chart](benchmarks/v443.svg) · [Weights and hashes](benchmarks/v443-model-manifest.json) · [Matched comparison](benchmarks/v443-comparison.json)
 
+[**Why multi-select loses points**](docs/decision-errors.md) · v443 abstained on 860 questions with a supported answer. R456 recovered 105 decisions and lost 34 for a net gain of 71. It remains experimental after losing six on the contrast panel. [Chart](benchmarks/r456.svg) · [Data](benchmarks/r456-comparison.json)
+
 **[Optional v431 Expert](docs/releases/v431.md)** · Expert solved **2,549 of 4,412** multi-select decisions and **333 of 922** question pairs. Its fourth reader raises the warmed median from 11.50 to 157.81 ms in a paired battery test. It requires MLX, v400 and a separate Gemma checkpoint. [Download the extension](https://github.com/Eta06/valeya-desicion/releases/tag/v431) · [Hashes](benchmarks/v431-model-manifest.json) · [Chart](benchmarks/v431.svg)
 
 **[Download v400](https://github.com/Eta06/valeya-desicion/releases/tag/v400)** · [Installation and measurements](docs/releases/v400.md) · [Weight checksums](benchmarks/v400-model-manifest.json) · [Model card](docs/model-card.md)
@@ -14,7 +16,7 @@ Pro recovered **693 additional complete decisions** over v378 on 4,412 multi-sel
 
 In a direct comparison on 4,412 decisions, **d1.3 Ultra scored 78.40%, Jev 1.14 scored 72.39% and Pro scored 49.43%**. Pro correctly requested missing information more often. Both services recovered far more complete positive sets. Median response time was 8.33 ms for Pro and 7.74 ms for Flash locally on MLX. The hosted figures include network time. [Full comparison and limits](docs/releases/v400.md#matched-providers)
 
-[**Fixed panel · R431–R437**](docs/decision-recovery.md) · The latest full research scorer reached **2,589/4,412 (58.68%)** and solved both questions on **347/922** requests. It gains 408 over Pro and trails Ultra by 870. The selective R435 variant needed 923 extra reads and scored 2,390. [Comparison chart](benchmarks/r431-r437.svg) · [Data](benchmarks/r431-r437.json)
+[**Fixed panel · R431–R437**](docs/decision-recovery.md) · R437 reached **2,589/4,412 (58.68%)** and solved both questions on **347/922** requests. It gains 408 over Pro and trails Ultra by 870. The selective R435 variant needed 923 extra reads and scored 2,390. [Comparison chart](benchmarks/r431-r437.svg) · [Data](benchmarks/r431-r437.json)
 
 [**How much depth helps?**](docs/layer-studies.md) · A [corrected 24-layer Qwen reader](docs/layer-studies.md#can-we-repair-the-shortcut) cut median time by **25.9%** on 192 training questions. Independent exact sets dropped from 80 to 77. We also tested repeating Valeya blocks and learning a feedback connection. [Matched chart](benchmarks/r427-r429.svg)
 

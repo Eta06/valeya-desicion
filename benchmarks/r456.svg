@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1120" viewBox="0 0 1120 1120" role="img" aria-labelledby="title desc">
+<title id="title">Where multi-select answers go wrong</title><desc id="desc">On the same 4,412 questions R456 gains 71 exact decisions over v443, but loses six on a separate contrast panel.</desc>
+<rect width="1120" height="1120" fill="#FFFFFF"/><g font-family="Helvetica Neue,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="40" y="39" font-size="15" fill="#007969" font-weight="700" text-anchor="start">VALEYA   /   v443    +    R456</text>
+<text x="1080" y="39" font-size="15" fill="#2B485F" font-weight="600" text-anchor="end">RESEARCH   ·   TEXT</text>
+<text x="40" y="88" font-size="37" fill="#112F43" font-weight="700" text-anchor="start">Where multi-select answers go wrong</text>
+<text x="40" y="124" font-size="20" fill="#2B485F" font-weight="400" text-anchor="start">v443 had to pick one or more options in 2,507 decisions with full scores. Only exact sets count.</text>
+<rect x="40" y="153" width="546" height="57" fill="#007969" rx="3"/>
+<text x="314.0" y="190" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">1,321</text>
+<rect x="40" y="237" width="12" height="12" fill="#007969" rx="2"/>
+<text x="61" y="250" font-size="17" fill="#112F43" font-weight="550" text-anchor="start">Exact answer</text>
+<text x="61" y="277" font-size="19" fill="#007969" font-weight="700" text-anchor="start">52.7%</text>
+<rect x="588" y="153" width="119" height="57" fill="#466395" rx="3"/>
+<text x="648.5" y="190" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">291</text>
+<rect x="303" y="237" width="12" height="12" fill="#466395" rx="2"/>
+<text x="324" y="250" font-size="17" fill="#112F43" font-weight="550" text-anchor="start">Abstained¹</text>
+<text x="324" y="277" font-size="19" fill="#466395" font-weight="700" text-anchor="start">11.6%</text>
+<rect x="709" y="153" width="218" height="57" fill="#A94D29" rx="3"/>
+<text x="819.0" y="190" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">531</text>
+<rect x="566" y="237" width="12" height="12" fill="#A94D29" rx="2"/>
+<text x="587" y="250" font-size="17" fill="#112F43" font-weight="550" text-anchor="start">Wrong count²</text>
+<text x="587" y="277" font-size="19" fill="#A94D29" font-weight="700" text-anchor="start">21.2%</text>
+<rect x="929" y="153" width="149" height="57" fill="#973957" rx="3"/>
+<text x="1004.5" y="190" font-size="24" fill="#FFFFFF" font-weight="700" text-anchor="middle">364</text>
+<rect x="829" y="237" width="12" height="12" fill="#973957" rx="2"/>
+<text x="850" y="250" font-size="17" fill="#112F43" font-weight="550" text-anchor="start">Wrong members³</text>
+<text x="850" y="277" font-size="19" fill="#973957" font-weight="700" text-anchor="start">14.5%</text>
+<text x="40" y="314" font-size="18" fill="#2B485F" font-weight="400" text-anchor="start">1    The right set led among positive answers, but v443 chose none or asked for information.</text>
+<text x="40" y="341" font-size="18" fill="#2B485F" font-weight="400" text-anchor="start">2    The right set led only when the evaluation restricted the choices to the true answer size.</text>
+<text x="40" y="368" font-size="18" fill="#2B485F" font-weight="400" text-anchor="start">3    Even with the correct count, v443 ranked at least one other set higher.</text>
+<rect x="40" y="389" width="1040" height="1" fill="#DDE7EC" rx="0"/>
+<text x="40" y="428" font-size="26" fill="#112F43" font-weight="700" text-anchor="start">The same 4,412 decisions</text>
+<text x="1080" y="428" font-size="17" fill="#2B485F" font-weight="500" text-anchor="end">Correct / total</text>
+<text x="40" y="468" font-size="19" fill="#112F43" font-weight="600" text-anchor="start">d1.3 Ultra</text>
+<rect x="220" y="450" width="568" height="20" fill="#DDE7EC" rx="3"/>
+<rect x="220" y="450" width="445" height="20" fill="#2B485F" rx="3"/>
+<text x="883" y="468" font-size="20" fill="#2B485F" font-weight="700" text-anchor="end">78.4%</text>
+<text x="1080" y="468" font-size="18" fill="#2B485F" font-weight="500" text-anchor="end">3,459 / 4,412</text>
+<text x="40" y="513" font-size="19" fill="#112F43" font-weight="600" text-anchor="start">Jev 1.14</text>
+<rect x="220" y="495" width="568" height="20" fill="#DDE7EC" rx="3"/>
+<rect x="220" y="495" width="411" height="20" fill="#2B485F" rx="3"/>
+<text x="883" y="513" font-size="20" fill="#2B485F" font-weight="700" text-anchor="end">72.4%</text>
+<text x="1080" y="513" font-size="18" fill="#2B485F" font-weight="500" text-anchor="end">3,194 / 4,412</text>
+<text x="40" y="558" font-size="19" fill="#112F43" font-weight="600" text-anchor="start">Valeya R456</text>
+<rect x="220" y="540" width="568" height="20" fill="#DDE7EC" rx="3"/>
+<rect x="220" y="540" width="359" height="20" fill="#007969" rx="3"/>
+<text x="883" y="558" font-size="20" fill="#007969" font-weight="700" text-anchor="end">63.2%</text>
+<text x="1080" y="558" font-size="18" fill="#2B485F" font-weight="500" text-anchor="end">2,788 / 4,412</text>
+<text x="40" y="603" font-size="19" fill="#112F43" font-weight="600" text-anchor="start">Valeya v443</text>
+<rect x="220" y="585" width="568" height="20" fill="#DDE7EC" rx="3"/>
+<rect x="220" y="585" width="350" height="20" fill="#466395" rx="3"/>
+<text x="883" y="603" font-size="20" fill="#466395" font-weight="700" text-anchor="end">61.6%</text>
+<text x="1080" y="603" font-size="18" fill="#2B485F" font-weight="500" text-anchor="end">2,717 / 4,412</text>
+<rect x="40" y="641" width="1040" height="1" fill="#DDE7EC" rx="0"/>
+<text x="40" y="681" font-size="25" fill="#112F43" font-weight="700" text-anchor="start">What the small projection changed</text>
+<rect x="40" y="703" width="336" height="95" fill="#F6F9FA" rx="5"/>
+<text x="56" y="733" font-size="18" fill="#2B485F" font-weight="500" text-anchor="start">Shared decisions</text>
+<text x="56" y="775" font-size="24" fill="#112F43" font-weight="700" text-anchor="start">2,717  →  2,788</text>
+<text x="356" y="775" font-size="24" fill="#007969" font-weight="700" text-anchor="end">+71</text>
+<rect x="392" y="703" width="336" height="95" fill="#F6F9FA" rx="5"/>
+<text x="408" y="733" font-size="18" fill="#2B485F" font-weight="500" text-anchor="start">Turkish</text>
+<text x="408" y="775" font-size="24" fill="#112F43" font-weight="700" text-anchor="start">378  →  384</text>
+<text x="708" y="775" font-size="24" fill="#007969" font-weight="700" text-anchor="end">+6</text>
+<rect x="744" y="703" width="336" height="95" fill="#F6F9FA" rx="5"/>
+<text x="760" y="733" font-size="18" fill="#2B485F" font-weight="500" text-anchor="start">Contrast</text>
+<text x="760" y="775" font-size="24" fill="#112F43" font-weight="700" text-anchor="start">88  →  82</text>
+<text x="1060" y="775" font-size="24" fill="#973957" font-weight="700" text-anchor="end">-6</text>
+<rect x="40" y="822" width="1040" height="1" fill="#DDE7EC" rx="0"/>
+<text x="40" y="862" font-size="24" fill="#112F43" font-weight="700" text-anchor="start">When only one option applies</text>
+<text x="1080" y="862" font-size="17" fill="#2B485F" font-weight="500" text-anchor="end">497 multi-select cases</text>
+<text x="40" y="909" font-size="18" fill="#112F43" font-weight="550" text-anchor="start">Valeya v443</text>
+<text x="273" y="909" font-size="19" fill="#466395" font-weight="700" text-anchor="end">26.6%</text>
+<rect x="40" y="924" width="233" height="14" fill="#DDE7EC" rx="2"/>
+<rect x="40" y="924" width="62" height="14" fill="#466395" rx="2"/>
+<text x="40" y="969" font-size="17" fill="#2B485F" font-weight="500" text-anchor="start">132 / 497</text>
+<text x="304" y="909" font-size="18" fill="#112F43" font-weight="550" text-anchor="start">Valeya R456</text>
+<text x="537" y="909" font-size="19" fill="#007969" font-weight="700" text-anchor="end">28.4%</text>
+<rect x="304" y="924" width="233" height="14" fill="#DDE7EC" rx="2"/>
+<rect x="304" y="924" width="66" height="14" fill="#007969" rx="2"/>
+<text x="304" y="969" font-size="17" fill="#2B485F" font-weight="500" text-anchor="start">141 / 497</text>
+<text x="568" y="909" font-size="18" fill="#112F43" font-weight="550" text-anchor="start">Jev 1.14</text>
+<text x="801" y="909" font-size="19" fill="#2B485F" font-weight="700" text-anchor="end">69.6%</text>
+<rect x="568" y="924" width="233" height="14" fill="#DDE7EC" rx="2"/>
+<rect x="568" y="924" width="162" height="14" fill="#2B485F" rx="2"/>
+<text x="568" y="969" font-size="17" fill="#2B485F" font-weight="500" text-anchor="start">346 / 497</text>
+<text x="832" y="909" font-size="18" fill="#112F43" font-weight="550" text-anchor="start">d1.3 Ultra</text>
+<text x="1065" y="909" font-size="19" fill="#2B485F" font-weight="700" text-anchor="end">81.9%</text>
+<rect x="832" y="924" width="233" height="14" fill="#DDE7EC" rx="2"/>
+<rect x="832" y="924" width="191" height="14" fill="#2B485F" rx="2"/>
+<text x="832" y="969" font-size="17" fill="#2B485F" font-weight="500" text-anchor="start">407 / 497</text>
+<rect x="40" y="997" width="1040" height="1" fill="#DDE7EC" rx="0"/>
+<text x="40" y="1042" font-size="17" fill="#2B485F" font-weight="400" text-anchor="start">The known-size check is for diagnosis only. Neither model sees the reference count at inference.</text>
+<text x="40" y="1075" font-size="17" fill="#2B485F" font-weight="400" text-anchor="start">R456 is an experiment. Panels overlap and totals should be read separately. No new hosted calls.</text>
+</g></svg>
