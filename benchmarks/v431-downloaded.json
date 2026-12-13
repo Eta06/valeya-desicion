@@ -1,0 +1,121 @@
+{
+  "script": "da546ed4394e6a167b79a800e1be37beb3fbc78c98a0f3ed1a14131de844ba54",
+  "archive": "6fa00b879ed7a4a61255b89071fed435c2446f57d5653ba7b573db7a3eaf6e33",
+  "source": {
+    "expert_head": "c8b02a38e4f97ae4bd4b602077082e65b793cd032b52995ce438173b4a46d6d9",
+    "expert": "1de9b03c2da429f75e0c9f859b2f31f905f9536e03d4d15a668c78ebcf1867ed",
+    "dynamic": "0a79afd61dcb317011c2eafc1f398ead37b5414c7a230383e94392b884b22e1b",
+    "direct": "f33b92754e31f5ba0830670197b2b39e5999b5d6068ca741518eb9f020d11bd6",
+    "set_scores": "ed27c457398feb4e74fab9fd7c1fe5efc7817034d5a6b310b9026a9e49c911df",
+    "set_mlx": "70116199e4d2dad654985462a6d956f8b9ffbb260c40f195d4ec0881fae7bf6e"
+  },
+  "trial": "9095a67facb12734d11b3054f12094ca0271db3804e748947c2c96b3d93fec37",
+  "scope": "Recorded Pro votes and frozen E4B activations. Exact token replay. Fresh public heads, combination and decision decoding.",
+  "decisions": 6715,
+  "unique_menus": 4153,
+  "prompts": 16526,
+  "changes": 0,
+  "maximum_error": 0.0,
+  "panels": {
+    "documents": {
+      "decisions": 127,
+      "expert_calls": 0,
+      "passed_through": 127,
+      "requests": 127,
+      "exact": 122,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "d3a6a45d93035817d6fe21a73ea85088f12351dc1122d44d1d281765481cdf54"
+    },
+    "shared": {
+      "decisions": 135,
+      "expert_calls": 0,
+      "passed_through": 135,
+      "requests": 135,
+      "exact": 112,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "f3be5f4de2f7506c41d4f27361eb40cb9e5f470e39ae9a4f4ec1bb153c2fbe83"
+    },
+    "visible": {
+      "decisions": 135,
+      "expert_calls": 0,
+      "passed_through": 135,
+      "requests": 135,
+      "exact": 114,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "44d74acae986865653a87c7cdddc3674d78c0fe7f21cf21a26b8959a04817003"
+    },
+    "archive": {
+      "decisions": 281,
+      "expert_calls": 8,
+      "passed_through": 273,
+      "requests": 257,
+      "exact": 203,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e"
+    },
+    "diagnostic": {
+      "decisions": 160,
+      "expert_calls": 160,
+      "passed_through": 0,
+      "requests": 160,
+      "exact": 90,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d"
+    },
+    "product": {
+      "decisions": 353,
+      "expert_calls": 2,
+      "passed_through": 351,
+      "requests": 305,
+      "exact": 240,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa"
+    },
+    "turkish": {
+      "decisions": 608,
+      "expert_calls": 323,
+      "passed_through": 285,
+      "requests": 608,
+      "exact": 368,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9"
+    },
+    "labels": {
+      "decisions": 384,
+      "expert_calls": 0,
+      "passed_through": 384,
+      "requests": 384,
+      "exact": 217,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e"
+    },
+    "contrast": {
+      "decisions": 120,
+      "expert_calls": 120,
+      "passed_through": 0,
+      "requests": 120,
+      "exact": 86,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525"
+    },
+    "multiple": {
+      "decisions": 4412,
+      "expert_calls": 3544,
+      "passed_through": 868,
+      "requests": 3490,
+      "exact": 2549,
+      "changes": 0,
+      "maximum_error": 0.0,
+      "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef"
+    }
+  }
+}
