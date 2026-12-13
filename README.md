@@ -2,6 +2,8 @@
 
 Valeya chooses among 2–8 options supplied with each question. It reads multilingual text and returns structured decisions without generating tokens. Multiple questions can share a passage. A caller can enable empty answers and clarification, limit selections and inspect every supported option when the limit is exceeded.
 
+**[v443 Expert](docs/releases/v443.md)** solves **2,717/4,412 (61.58%)** multi-select questions, up 168 from v431. It now reads descriptions for choices whose labels are absent from the text. On 256 warmed requests its median was 216.94 ms on an M4 Max with AC power. It uses the v400 parent and a separate Gemma checkpoint. [Download the extension](https://github.com/Eta06/valeya-desicion/releases/tag/v443) · [Chart](benchmarks/v443.svg) · [Weights and hashes](benchmarks/v443-model-manifest.json) · [Matched comparison](benchmarks/v443-comparison.json)
+
 **[Optional v431 Expert](docs/releases/v431.md)** · Expert solved **2,549 of 4,412** multi-select decisions and **333 of 922** question pairs. Its fourth reader raises the warmed median from 11.50 to 157.81 ms in a paired battery test. It requires MLX, v400 and a separate Gemma checkpoint. [Download the extension](https://github.com/Eta06/valeya-desicion/releases/tag/v431) · [Hashes](benchmarks/v431-model-manifest.json) · [Chart](benchmarks/v431.svg)
 
 **[Download v400](https://github.com/Eta06/valeya-desicion/releases/tag/v400)** · [Installation and measurements](docs/releases/v400.md) · [Weight checksums](benchmarks/v400-model-manifest.json) · [Model card](docs/model-card.md)

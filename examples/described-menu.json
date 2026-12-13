@@ -1,0 +1,36 @@
+{
+  "id": "bookshop-shift",
+  "input": {
+    "locale": "tr",
+    "text": "Sabah vardiyasında kargoyla gelen kitaplar raflara yerleştirildi. Kasadaki nakit de sayıldı. İnternet siparişleri yarın hazırlanacak."
+  },
+  "questions": [
+    {
+      "id": "done",
+      "question": "Hangi işler tamamlandı?",
+      "options": [
+        {
+          "id": "shelf",
+          "label": "Stok",
+          "description": "Gelen ürünleri rafa dizmek"
+        },
+        {
+          "id": "balance",
+          "label": "Kasa kontrolü",
+          "description": "Nakit mevcudunu belirlemek"
+        },
+        {
+          "id": "dispatch",
+          "label": "Sevkiyat",
+          "description": "Çevrim içi siparişleri paketlemek"
+        }
+      ],
+      "config": {
+        "selection_mode": "multiple",
+        "max_selections": 3,
+        "none_of_the_above": true,
+        "ask_clarification": true
+      }
+    }
+  ]
+}

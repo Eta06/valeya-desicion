@@ -1,5 +1,9 @@
 # Model card
 
+[v443 Expert](releases/v443.md) is a local text extension for Apple silicon. It shares one Gemma 4 E4B text backbone between named choices and descriptions. Each path has its own pair of Valeya decision heads. Both empty answers and clarification must be enabled. Other requests use the v400 parent. Four-bit input tables are mapped read-only. [Setup and limitations](releases/v443.md) · [Hashes](../benchmarks/v443-model-manifest.json)
+
+It solved 2,717 of 4,412 multi-select decisions, 349 of 922 pairs and 378 of 608 Turkish questions. The most frequent error was an empty or uncertain answer despite evidence for a choice. It identified 681 of 1,049 genuine clarification cases. Jev and Ultra solved more of the large panel overall. Separate release tests still overlap. [Full results](../benchmarks/v443-comparison.json)
+
 [v431 Expert](releases/v431.md) is an optional Apple silicon text reader for the v400 bundle. It needs the pinned [Gemma 4 E4B conversion](https://huggingface.co/mlx-community/gemma-4-e4b-it-4bit/tree/475b9088d29754a3379866cf5aeb6b41acd313c2) and calls it only on eligible named multiple-selection questions with both empty and clarification enabled. The add-on contains two trained heads and calibration for the four-reader combination. The upstream weights must be obtained separately.
 
 On 4,412 common decisions it gained 368 correct answers and reduced the chosen-answer Brier score from 0.2115 to 0.1906. It solved 333 of 922 pairs and 368 of 608 questions on the separate Turkish panel. It still returned none on 716 questions with supported items. On 256 warmed requests its median was 157.81 ms against Pro's 11.50 ms. Keep Pro for a faster default. [Comparison and limitations](../benchmarks/v431-comparison.json) · [Hashes](../benchmarks/v431-model-manifest.json)

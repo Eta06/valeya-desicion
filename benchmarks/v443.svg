@@ -1,0 +1,88 @@
+<svg width="1160" height="1032" viewBox="0 0 1160 1032" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Valeya v443 on 4,412 common decisions and 256 warmed requests</title>
+<desc id="desc">Valeya v443 solves 168 more decisions than v431. It still trails both hosted services overall. Incorrect abstentions account for 860 errors.</desc>
+<rect width="1160" height="1032" fill="#FAFCFE"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="36" y="39" fill="#405C72" font-size="16" font-weight="650" text-anchor="start">VALEYA    /    v443 EXPERT</text>
+<text x="36" y="89" fill="#162E43" font-size="38" font-weight="730" text-anchor="start">168 more complete answers than v431</text>
+<text x="36" y="126" fill="#405C72" font-size="20" font-weight="450" text-anchor="start">On 3,490 requests, the new reader corrected 258 decisions and lost 90. The lead is 3.81 percentage points.</text>
+<rect x="36" y="149" width="1088.00" height="1" rx="0" fill="#E2EAF0"/>
+<text x="36" y="184" fill="#405C72" font-size="18" font-weight="600" text-anchor="start">Model</text>
+<text x="243" y="184" fill="#405C72" font-size="18" font-weight="600" text-anchor="start">Exact on 4,412 decisions</text>
+<text x="932" y="184" fill="#405C72" font-size="18" font-weight="600" text-anchor="end">Complete requests</text>
+<text x="1118" y="184" fill="#405C72" font-size="18" font-weight="600" text-anchor="end">Both of 922</text>
+<text x="36" y="226" fill="#405C72" font-size="22" font-weight="660" text-anchor="start">d1.3 Ultra</text>
+<rect x="243" y="209" width="274.00" height="16" rx="3" fill="#E2EAF0"/>
+<rect x="243" y="209" width="214.82" height="16" rx="3" fill="#405C72"/>
+<text x="625" y="226" fill="#405C72" font-size="21" font-weight="650" text-anchor="end">78.40%</text>
+<text x="725" y="226" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">3,459</text>
+<text x="932" y="226" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,569</text>
+<text x="1118" y="226" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">651</text>
+<text x="36" y="275" fill="#405C72" font-size="22" font-weight="660" text-anchor="start">Jev 1.14</text>
+<rect x="243" y="258" width="274.00" height="16" rx="3" fill="#E2EAF0"/>
+<rect x="243" y="258" width="198.36" height="16" rx="3" fill="#405C72"/>
+<text x="625" y="275" fill="#405C72" font-size="21" font-weight="650" text-anchor="end">72.39%</text>
+<text x="725" y="275" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">3,194</text>
+<text x="932" y="275" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,345</text>
+<text x="1118" y="275" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">504</text>
+<rect x="20" y="292" width="1120.00" height="46" rx="6" fill="#E2F4F0"/>
+<text x="36" y="324" fill="#007765" font-size="22" font-weight="660" text-anchor="start">v443 Expert</text>
+<rect x="243" y="307" width="274.00" height="16" rx="3" fill="#E2EAF0"/>
+<rect x="243" y="307" width="168.73" height="16" rx="3" fill="#007765"/>
+<text x="625" y="324" fill="#007765" font-size="21" font-weight="650" text-anchor="end">61.58%</text>
+<text x="725" y="324" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,717</text>
+<text x="932" y="324" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,064</text>
+<text x="1118" y="324" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">349</text>
+<text x="36" y="373" fill="#344F73" font-size="22" font-weight="660" text-anchor="start">v431 Expert</text>
+<rect x="243" y="356" width="274.00" height="16" rx="3" fill="#E2EAF0"/>
+<rect x="243" y="356" width="158.30" height="16" rx="3" fill="#344F73"/>
+<text x="625" y="373" fill="#344F73" font-size="21" font-weight="650" text-anchor="end">57.77%</text>
+<text x="725" y="373" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,549</text>
+<text x="932" y="373" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">1,905</text>
+<text x="1118" y="373" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">333</text>
+<text x="36" y="422" fill="#344F73" font-size="22" font-weight="660" text-anchor="start">v400 Pro</text>
+<rect x="243" y="405" width="274.00" height="16" rx="3" fill="#E2EAF0"/>
+<rect x="243" y="405" width="135.45" height="16" rx="3" fill="#344F73"/>
+<text x="625" y="422" fill="#344F73" font-size="21" font-weight="650" text-anchor="end">49.43%</text>
+<text x="725" y="422" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">2,181</text>
+<text x="932" y="422" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">1,575</text>
+<text x="1118" y="422" fill="#162E43" font-size="21" font-weight="500" text-anchor="end">203</text>
+<rect x="36" y="454" width="1088.00" height="1" rx="0" fill="#E2EAF0"/>
+<text x="36" y="497" fill="#162E43" font-size="25" font-weight="700" text-anchor="start">Where v443 still loses points</text>
+<text x="1118" y="497" fill="#405C72" font-size="18" font-weight="550" text-anchor="end">1,695 missed decisions</text>
+<rect x="36" y="523" width="549.02" height="29" rx="2" fill="#9B4328"/>
+<text x="36" y="587" fill="#9B4328" font-size="18" font-weight="630" text-anchor="start">860  Supported choices skipped</text>
+<rect x="588.023598820059" y="523" width="221.66" height="29" rx="2" fill="#A97013"/>
+<text x="588.023598820059" y="587" fill="#A97013" font-size="18" font-weight="630" text-anchor="start">350  Incorrect set</text>
+<rect x="812.6843657817109" y="523" width="308.32" height="29" rx="2" fill="#344F73"/>
+<text x="812.6843657817109" y="587" fill="#344F73" font-size="18" font-weight="630" text-anchor="start">485  Missed empty or unclear cases</text>
+<text x="36" y="621" fill="#405C72" font-size="18" font-weight="450" text-anchor="start">When evidence supported at least one option, v443 returned “none” 594 times and asked for more detail 266 times.</text>
+<rect x="36" y="650" width="1088.00" height="1" rx="0" fill="#E2EAF0"/>
+<text x="36" y="693" fill="#162E43" font-size="25" font-weight="700" text-anchor="start">Local response time</text>
+<text x="1118" y="693" fill="#405C72" font-size="18" font-weight="550" text-anchor="end">Same 256 warmed requests   /   M4 Max on AC power</text>
+<text x="36" y="732" fill="#405C72" font-size="18" font-weight="550" text-anchor="start">Reader</text>
+<text x="264" y="732" fill="#405C72" font-size="18" font-weight="550" text-anchor="start">0 to 600 ms</text>
+<text x="933" y="732" fill="#405C72" font-size="18" font-weight="600" text-anchor="end">Median</text>
+<text x="1118" y="732" fill="#405C72" font-size="18" font-weight="600" text-anchor="end">95th percentile</text>
+<text x="36" y="782" fill="#007765" font-size="22" font-weight="650" text-anchor="start">v443 Expert</text>
+<rect x="264" y="762" width="493.00" height="21" rx="2" fill="#E2EAF0"/>
+<rect x="264" y="762" width="434.25" height="21" rx="2" fill="#97C8BF"/>
+<rect x="264" y="762" width="178.25" height="21" rx="2" fill="#007765"/>
+<text x="933" y="782" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">216.94 ms</text>
+<text x="1118" y="782" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">528.50 ms</text>
+<text x="36" y="838" fill="#344F73" font-size="22" font-weight="650" text-anchor="start">v431 mapped</text>
+<rect x="264" y="818" width="493.00" height="21" rx="2" fill="#E2EAF0"/>
+<rect x="264" y="818" width="490.27" height="21" rx="2" fill="#A5BBD2"/>
+<rect x="264" y="818" width="172.45" height="21" rx="2" fill="#344F73"/>
+<text x="933" y="838" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">209.88 ms</text>
+<text x="1118" y="838" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">596.68 ms</text>
+<text x="36" y="894" fill="#344F73" font-size="22" font-weight="650" text-anchor="start">v400 Pro</text>
+<rect x="264" y="874" width="493.00" height="21" rx="2" fill="#E2EAF0"/>
+<rect x="264" y="874" width="25.72" height="21" rx="2" fill="#A5BBD2"/>
+<rect x="264" y="874" width="10.97" height="21" rx="2" fill="#344F73"/>
+<text x="933" y="894" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">13.36 ms</text>
+<text x="1118" y="894" fill="#162E43" font-size="22" font-weight="600" text-anchor="end">31.30 ms</text>
+<rect x="36" y="925" width="1088.00" height="1" rx="0" fill="#E2EAF0"/>
+<text x="36" y="963" fill="#405C72" font-size="18" font-weight="450" text-anchor="start">Dark bars show medians. The lighter extension ends at p95. Both Expert paths use the same mapped lookup tables.</text>
+<text x="36" y="999" fill="#405C72" font-size="18" font-weight="450" text-anchor="start">Startup is excluded. Hosted scores use archived answers to the same questions. See the report for network latency.</text>
+</g></svg>
