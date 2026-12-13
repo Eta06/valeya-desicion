@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="654" viewBox="0 0 1120 654" role="img" aria-labelledby="title desc">
+<title id="title">Valeya on the common archive and the separate emotion panel</title>
+<desc id="desc">On the same 281 decisions, R368 improved from 171 to 196. R372 reached 194 and retained more correct empty sets on the separate panel.</desc>
+<rect width="1120" height="654" fill="#fafbf9"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="38" y="42" font-size="14" text-anchor="start" font-weight="700" fill="#00725e">VALEYA    /    R368 – R372</text>
+<text x="38" y="84" font-size="33" text-anchor="start" font-weight="700" fill="#142e40">How much does a specialist add?</text>
+<text x="38" y="114" font-size="18" text-anchor="start" font-weight="400" fill="#526979">Exact decisions, including the full set of choices and the outcome when a limit applies</text>
+<path d="M38 139L1080 139" stroke="#d7dfe2" stroke-width="1"/>
+<text x="38" y="179" font-size="22" text-anchor="start" font-weight="700" fill="#142e40">Common archive</text>
+<text x="38" y="205" font-size="15" text-anchor="start" font-weight="400" fill="#526979">Correct out of 281</text>
+<text x="620" y="179" font-size="22" text-anchor="start" font-weight="700" fill="#142e40">Separate emotion panel</text>
+<text x="620" y="205" font-size="15" text-anchor="start" font-weight="400" fill="#526979">Correctly selected or rejected all offered labels</text>
+<path d="M585 163L585 560" stroke="#d7dfe2" stroke-width="1"/>
+<text x="38" y="245" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">d1.3 Ultra</text>
+<rect x="187" y="232" width="315.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="187" y="232" width="223.08" height="16" rx="2" fill="#748895"/>
+<text x="549" y="246" font-size="18" text-anchor="end" font-weight="700" fill="#748895">199</text>
+<text x="38" y="287" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">Jev 1.14</text>
+<rect x="187" y="274" width="315.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="187" y="274" width="220.84" height="16" rx="2" fill="#748895"/>
+<text x="549" y="288" font-size="18" text-anchor="end" font-weight="700" fill="#748895">197</text>
+<text x="38" y="329" font-size="16" text-anchor="start" font-weight="600" fill="#142e40">Valeya R368</text>
+<rect x="187" y="316" width="315.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="187" y="316" width="219.72" height="16" rx="2" fill="#00725e"/>
+<text x="549" y="330" font-size="18" text-anchor="end" font-weight="700" fill="#00725e">196</text>
+<text x="38" y="371" font-size="16" text-anchor="start" font-weight="600" fill="#142e40">Valeya R372</text>
+<rect x="187" y="358" width="315.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="187" y="358" width="217.47" height="16" rx="2" fill="#00725e"/>
+<text x="549" y="372" font-size="18" text-anchor="end" font-weight="700" fill="#00725e">194</text>
+<text x="38" y="413" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">Luna Decisions</text>
+<rect x="187" y="400" width="315.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="187" y="400" width="207.38" height="16" rx="2" fill="#748895"/>
+<text x="549" y="414" font-size="18" text-anchor="end" font-weight="700" fill="#748895">185</text>
+<text x="38" y="455" font-size="16" text-anchor="start" font-weight="600" fill="#142e40">Valeya v356</text>
+<rect x="187" y="442" width="315.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="187" y="442" width="191.69" height="16" rx="2" fill="#142e40"/>
+<text x="549" y="456" font-size="18" text-anchor="end" font-weight="700" fill="#142e40">171</text>
+<text x="38" y="497" font-size="16" text-anchor="start" font-weight="600" fill="#142e40">Valeya R370</text>
+<rect x="187" y="484" width="315.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="187" y="484" width="188.33" height="16" rx="2" fill="#b24023"/>
+<text x="549" y="498" font-size="18" text-anchor="end" font-weight="700" fill="#b24023">168</text>
+<text x="38" y="539" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">Laya</text>
+<rect x="187" y="526" width="315.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="187" y="526" width="65.02" height="16" rx="2" fill="#748895"/>
+<text x="549" y="540" font-size="18" text-anchor="end" font-weight="700" fill="#748895">58</text>
+<text x="620" y="245" font-size="17" text-anchor="start" font-weight="600" fill="#142e40">All menus</text>
+<text x="1080" y="245" font-size="15" text-anchor="end" font-weight="400" fill="#526979">out of 384</text>
+<text x="620" y="285" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">v356</text>
+<rect x="688" y="271" width="334.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="688" y="271" width="108.72" height="16" rx="2" fill="#142e40"/>
+<text x="1080" y="285" font-size="18" text-anchor="end" font-weight="700" fill="#142e40">125</text>
+<text x="620" y="320" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">R368</text>
+<rect x="688" y="306" width="334.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="688" y="306" width="190.48" height="16" rx="2" fill="#50857e"/>
+<text x="1080" y="320" font-size="18" text-anchor="end" font-weight="700" fill="#50857e">219</text>
+<text x="620" y="355" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">R372</text>
+<rect x="688" y="341" width="334.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="688" y="341" width="192.22" height="16" rx="2" fill="#00725e"/>
+<text x="1080" y="355" font-size="18" text-anchor="end" font-weight="700" fill="#00725e">221</text>
+<text x="620" y="417" font-size="17" text-anchor="start" font-weight="600" fill="#142e40">None of the above</text>
+<text x="1080" y="417" font-size="15" text-anchor="end" font-weight="400" fill="#526979">out of 118</text>
+<text x="620" y="457" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">v356</text>
+<rect x="688" y="443" width="334.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="688" y="443" width="294.37" height="16" rx="2" fill="#142e40"/>
+<text x="1080" y="457" font-size="18" text-anchor="end" font-weight="700" fill="#142e40">104</text>
+<text x="620" y="492" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">R368</text>
+<rect x="688" y="478" width="334.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="688" y="478" width="232.10" height="16" rx="2" fill="#50857e"/>
+<text x="1080" y="492" font-size="18" text-anchor="end" font-weight="700" fill="#50857e">82</text>
+<text x="620" y="527" font-size="16" text-anchor="start" font-weight="400" fill="#142e40">R372</text>
+<rect x="688" y="513" width="334.00" height="16" rx="2" fill="#e3e9e9"/>
+<rect x="688" y="513" width="305.69" height="16" rx="2" fill="#00725e"/>
+<text x="1080" y="527" font-size="18" text-anchor="end" font-weight="700" fill="#00725e">108</text>
+<path d="M38 584L1080 584" stroke="#d7dfe2" stroke-width="1"/>
+<text x="38" y="611" font-size="16" text-anchor="start" font-weight="400" fill="#526979">R368 and R372 route 72 of 281 decisions to an extra English, Arabic and Spanish emotion reader.</text>
+<text x="38" y="634" font-size="15" text-anchor="start" font-weight="400" fill="#526979">The trials are experimental. Panel totals overlap. These counts are separate from the Artificial Analysis Decision Index.</text>
+</g></svg>
