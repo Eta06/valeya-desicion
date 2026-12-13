@@ -1,4 +1,4 @@
-"""R316 contrasts each proposed answer with other questions in the same menu."""
+"""Score explicit question and answer pairs using one shared table of span scores."""
 
 import math
 
@@ -43,8 +43,65 @@ def signals(pairs, table):
     return out
 
 
-def margins(reader, text, pairs, calibration=CALIBRATION):
+def _prior(pairs, table, calibration):
     weights, bias, threshold = calibration
+    offset = bias - math.log(threshold / (1 - threshold))
+    return [
+        offset + sum(x * y for x, y in zip(f, weights, strict=True))
+        if table[k] > -39
+        else -20.0
+        for k, f in zip(pairs, signals(pairs, table), strict=True)
+    ]
+
+
+def _shared(pairs, scores):
+    owners = {}
+    for (question, answer), score in zip(pairs, scores, strict=True):
+        # Match the positive boundary in distribution(), including its tie offset.
+        if score >= -1e-6 and owners.setdefault(answer, question) != question:
+            return True
+    return False
+
+
+def _assign(pairs, table, calibration, assignment):
+    """Contrast both directions of a possible swap without enforcing a bijection."""
+    cross = list(table)
+    prior = _prior(cross, table, calibration)
+    if _shared(cross, prior):
+        keep = dict(zip(cross, prior, strict=True))
+        return [keep[pair] for pair in pairs]
+
+    weights, bias = assignment
+    bounded = {k: max(-14.0, min(0.0, s)) for k, s in table.items()}
+    questions = sorted({q for q, _ in table})
+    answers = sorted({a for (_, a), s in table.items() if s > -39})
+    out = []
+    for (q, a), features in zip(pairs, signals(pairs, table), strict=True):
+        if table[q, a] <= -39:
+            out.append(-20.0)
+            continue
+        s = bounded[q, a]
+        others = [p for p in questions if p != q]
+        alternatives = [b for b in answers if b != a]
+        gap = s - max(bounded[q, b] for b in alternatives)
+        competitor = max(
+            bounded[p, a] - max(bounded[p, b] for b in alternatives) for p in others
+        )
+        swaps = [
+            s + bounded[p, b] - bounded[q, b] - bounded[p, a]
+            for p in others
+            for b in alternatives
+        ]
+        lead = s - max(bounded[p, a] for p in others)
+        raw = [gap, gap - competitor, min(swaps), max(swaps), lead]
+        features.extend(raw)
+        features.extend(math.tanh(v / 2) for v in raw)
+        features.extend([min(lead, gap), max(lead, gap), math.exp(s / 4)])
+        out.append(bias + sum(x * y for x, y in zip(features, weights, strict=True)))
+    return out
+
+
+def margins(reader, text, pairs, calibration=CALIBRATION, *, assignment=None):
     questions = sorted({q for q, _ in pairs})
     answers = sorted({a for _, a in pairs})
     # Competition is unsupported when all questions have only one visible answer.
@@ -55,10 +112,6 @@ def margins(reader, text, pairs, calibration=CALIBRATION):
     table = dict(zip(cross, values, strict=True))
     if len({a for (_, a), v in table.items() if v > -39}) < 2:
         return None
-    offset = bias - math.log(threshold / (1 - threshold))
-    return [
-        offset + sum(x * y for x, y in zip(f, weights, strict=True))
-        if table[k] > -39
-        else -20.0
-        for k, f in zip(pairs, signals(pairs, table), strict=True)
-    ]
+    if assignment is None:
+        return _prior(pairs, table, calibration)
+    return _assign(pairs, table, calibration, assignment)

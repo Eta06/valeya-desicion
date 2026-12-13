@@ -14,9 +14,11 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification
 from .contrast import CALIBRATION, margins
 from .model import BASE, BASE_HASH, REVISION, digest, resolve, validated
 
-DIRECT_VERSIONS = ("v312", "v316", "v321", "v327", "v339")
+DIRECT_VERSIONS = ("v312", "v316", "v321", "v327", "v339", "v356")
 PAIR_VERSIONS = DIRECT_VERSIONS[1:]
 CLARIFICATION_VERSIONS = DIRECT_VERSIONS[2:]
+REVISION_VERSIONS = ("v339", "v356")
+ASSIGNMENT_WEIGHTS = "3cf0cb29ac6078a5baef9928ad5f86b6e454799c07a25799a7f059fc598e8d2f"
 MAX_TOKENS = 320
 MAX_OPTIONS = 8
 PENDING = 256
@@ -521,8 +523,25 @@ def revisable(rows, scores):
     return output
 
 
+def assignment_settings(bundle, meta):
+    if meta["version"] != "v356":
+        return None
+    path = bundle / "assignment.safetensors"
+    if (
+        meta.get("assignment_policy") != "shared-answer-v1"
+        or meta.get("assignment_features") != 19
+        or meta.get("assignment_tensors") != 2
+        or meta.get("assignment_sha256") != ASSIGNMENT_WEIGHTS
+        or not path.is_file()
+        or digest(path) != ASSIGNMENT_WEIGHTS
+    ):
+        raise ValueError("v356 assignment weights or policy mismatch")
+    learned = load_file(str(path))
+    return tuple(learned["coefficients"].tolist()), learned["intercept"].item()
+
+
 def mentions_settings(meta):
-    if meta["version"] == "v339":
+    if meta["version"] in REVISION_VERSIONS:
         if (
             meta.get("mentions_checkpoint") != "r310+r336-head"
             or meta.get("mentions_temperature") != V339_TEMPERATURE
@@ -530,7 +549,7 @@ def mentions_settings(meta):
             or meta.get("revision_sha256") != REVISION_WEIGHTS
             or meta.get("revision_tensors") != 19
         ):
-            raise ValueError("v339 revision settings mismatch")
+            raise ValueError(f"{meta['version']} revision settings mismatch")
         return WEIGHTS, V339_TEMPERATURE
     if meta["version"] != "v327":
         return WEIGHTS, 1.0
@@ -564,6 +583,7 @@ class DirectModel:
             or digest(fp) != expected
         ):
             raise ValueError("Direct manifest or weight mismatch")
+        self.assignment = assignment_settings(bundle, meta)
         self.calibration = CALIBRATION
         if meta["version"] in PAIR_VERSIONS:
             pair_file = bundle / "pair.safetensors"
@@ -657,10 +677,10 @@ class DirectModel:
         restore(self.mentions.encoder.layer[-2:], "mentions.body.")
         self.support = restore(Support(384), "mentions.head.")
         self.revision = None
-        if self.version == "v339":
+        if self.version in REVISION_VERSIONS:
             second = bundle / "revision.safetensors"
             if digest(second) != REVISION_WEIGHTS:
-                raise ValueError("v339 revision weights mismatch")
+                raise ValueError(f"{self.version} revision weights mismatch")
             self.revision = restore(Support(384), "", load_file(str(second)))
         if self.version in CLARIFICATION_VERSIONS:
             from .clarification import OutcomeHead
@@ -728,7 +748,7 @@ class DirectModel:
         results = {}
         if clarification_fallback:
             if self.version not in CLARIFICATION_VERSIONS:
-                raise ValueError("Clarification fallback requires v321, v327 or v339")
+                raise ValueError("Clarification fallback requires v321, v327, v339 or v356")
             from .clarification import answer
 
             single_evidence = True
@@ -737,7 +757,10 @@ class DirectModel:
             if r["qid"] in results:
                 continue
             if pair_contrast and (pairs := parse(r)):
-                margin = margins(self.span, clean(r["text"]), pairs, self.calibration)
+                margin = margins(
+                    self.span, clean(r["text"]), pairs, self.calibration,
+                    assignment=self.assignment,
+                )
                 if margin is not None:
                     z = distribution([2 * m for m in margin], 0.0)
                     results[r["qid"]] = dict(**decode(r, z), reader="pair_contrast")
@@ -776,5 +799,7 @@ class DirectModel:
         if clarification_fallback:
             result["policy"] = "r321-clarification-fallback"
         if pair_contrast:
-            result["pair_policy"] = "r316-contrast"
+            result["pair_policy"] = (
+                "r356-assignment" if self.assignment is not None else "r316-contrast"
+            )
         return result

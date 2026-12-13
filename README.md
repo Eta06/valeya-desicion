@@ -2,7 +2,9 @@
 
 Valeya Desicion is a research model for choosing from options supplied at request time. It reads text, evaluates candidate answers, and returns structured decisions without generating text. The multilingual checkpoints build on a pinned 107M-parameter MiniLMv2 encoder.
 
-**[Training experiments R347–R350](docs/r347-r350.md)** · We added 640 checked training decisions. R350 improved independent emotion selection by 40/384 and lost 12 product decisions. The recommended weights remain v339.
+**[Download v356](https://github.com/Eta06/valeya-desicion/releases/tag/v356)** · Valeya now matches 113 of 127 document menus, up from 103. The common archive improved from 167 to 171/281. Jev 1.14 scored 197 and d1.3 Ultra scored 199. [Paired results and latency](docs/releases/v356.md) · [Weights manifest](benchmarks/v356-model-manifest.json)
+
+**[Training experiments R347–R350](docs/r347-r350.md)** · We added 640 checked training decisions. R350 improved independent emotion selection by 40/384 and lost 12 product decisions. Those trials kept v339.
 
 **[Faster inference on Apple silicon](docs/r348-mlx.md)** · Run v339 with `--device mlx`. Median Turkish latency fell from 5.824 ms to 2.486 ms on M4 Max. The two backends agreed on all decisions across four panels. [Latency chart](benchmarks/r348-speed.svg)
 
@@ -28,7 +30,7 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 
 **[R323–R326 experiments](docs/r323-r326.md)** · R326 gained 15 archived decisions and two Turkish decisions with similar median latency. The intervals include zero. The release stays at v321.
 
-**[R322 training results](docs/r322.md)** · Both Valeya and Bilge used the same 480 new training decisions and replay data. We held out 120 new decisions for development. Valeya gained one archived decision and lost two TyDi pairs. The recommended version is still v321.
+**[R322 training results](docs/r322.md)** · Both Valeya and Bilge used the same 480 new training decisions and replay data. We held out 120 new decisions for development. Valeya gained one archived decision and lost two TyDi pairs. That comparison retained v321.
 
 **[Download v316](https://github.com/Eta06/valeya-desicion/releases/tag/v316)** for passage-based question and answer matching. On the 353-decision product panel, v316 scored **165** with default settings and **203** with `--single-evidence`. The previous scores under the same settings were 129 and 167. [Report and limitations](docs/releases/v316.md) · [Open model catalog](docs/open-model-inputs.md)
 
@@ -46,8 +48,8 @@ For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optio
 | Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
 | Ask clarification and none of the above | Available as separate, opt-in outcomes. The runner returns `undetermined` if a predicted outcome is disabled and it has no supported decision. |
 | Multiple questions in one request | Available for multiple-selection questions sharing one text input |
-| Single choice | 2/48 by default on v312, v316, v321, v327 and v339. The product score rises to 40/48 with single evidence and 44/48 with v321 clarification fallback. |
-| Passage-based QA pairs | v316 compares multiple explicit `Question? → answer` labels against the passage. |
+| Single choice | 2/48 by default on v312, v316, v321, v327, v339 and v356. The product score rises to 40/48 with single evidence and 44/48 with v321 clarification fallback. |
+| Passage-based QA pairs | v356 checks how swapping two answers affects both questions. It accepts explicit `Question? → answer` labels against the passage. |
 | Generating a new option, phrasing a clarification, double verification | Planned |
 | Tool selection and arguments | Tool names can be input options. [R309](docs/releases/tool-r309.md) also ranks proposed calls. Argument generation and execution remain separate. |
 | Images, audio and video | Research track. The downloadable runner accepts text inputs. [Open model comparison and Mac media probe](docs/multimodal.md) |
@@ -60,14 +62,18 @@ Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` f
 
 ```bash
 python -m pip install .
-valeya-desicion --bundle /path/to/unzipped-v339 --request examples/clarification-fallback.json --clarification-fallback
+valeya-desicion --bundle /path/to/unzipped-v356 --request examples/clarification-fallback.json --clarification-fallback
 ```
 
-The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. The published runner was smoke-tested on macOS with MPS. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
+The runner fetches the pinned upstream model on first use. Use `--base-dir /path/to/pinned-model` with a checksum-matching local copy for offline use. Device selection is automatic, with explicit `--device mps`, `--device cpu` and `--device cuda` overrides. On Apple silicon, [the optional MLX backend](docs/r348-mlx.md) is available with `--device mlx`. Older checkpoints use candidate-state classification. With v283, `--decoder scalar` selects the scalar count head and `--decoder context` selects the contextual head.
 
 The direct runner returns selected IDs, the active reader and model scores for the complete decision, abstention and clarification. Older versions report independent candidate support. Read [the model card](docs/model-card.md) before using these scores.
 
 ## Benchmarks
+
+![Shared archive and document scores for Valeya, Jev, d1.3 Ultra and other readers](benchmarks/r356.svg)
+
+On [v356](docs/releases/v356.md), product accuracy rose to 211/353. Three over-limit sets and two selections were corrected and one rejection was lost. Accuracy on 608 Turkish decisions and the 4,412-question multi-select panel held steady. [Per-language results](benchmarks/r356-comparison.json) · [MLX](benchmarks/v356-speed-mlx.json) · [MPS](benchmarks/v356-speed-mps.json)
 
 ![v339 corrections and regressions by outcome and Turkish request timings](benchmarks/v339.svg)
 

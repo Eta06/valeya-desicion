@@ -22,23 +22,23 @@ def main():
         "--pair-contrast",
         action=argparse.BooleanOptionalAction,
         default=None,
-        help="Compare explicit question → answer options. Enabled by default on v316, v321, v327 and v339.",
+        help="Compare explicit question → answer options. Enabled by default on v316, v321, v327, v339 and v356.",
     )
     parser.add_argument(
         "--single-evidence",
         action="store_true",
-        help="Try the R313 extractive single-choice policy on v312, v316, v321, v327 or v339.",
+        help="Try the R313 extractive single-choice policy on v312, v316, v321, v327, v339 or v356.",
     )
     parser.add_argument(
         "--clarification-fallback",
         action="store_true",
-        help="On v321, v327 or v339, enable single evidence and resolve uncertain single choices when both clarification and abstention are allowed.",
+        help="On v321, v327, v339 or v356, enable single evidence and resolve uncertain single choices when both clarification and abstention are allowed.",
     )
     parser.add_argument("--decoder", default="context", choices=("scalar", "context"))
     args = parser.parse_args()
     version = json.loads((args.bundle / "manifest.json").read_bytes())["version"]
     if args.clarification_fallback and version not in CLARIFICATION_VERSIONS:
-        parser.error("--clarification-fallback requires v321, v327 or v339")
+        parser.error("--clarification-fallback requires v321, v327, v339 or v356")
     if args.device == "mlx" and version not in DIRECT_VERSIONS:
         parser.error("--device mlx requires a direct text bundle")
     if version in DIRECT_VERSIONS:
@@ -50,9 +50,9 @@ def main():
         }
     else:
         if args.pair_contrast is not None:
-            parser.error("--pair-contrast requires v312, v316, v321, v327 or v339")
+            parser.error("--pair-contrast requires v312, v316, v321, v327, v339 or v356")
         if args.single_evidence:
-            parser.error("--single-evidence requires v312, v316, v321, v327 or v339")
+            parser.error("--single-evidence requires v312, v316, v321, v327, v339 or v356")
         model = DecisionModel(
             args.bundle,
             base_dir=args.base_dir,

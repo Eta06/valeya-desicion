@@ -1,5 +1,7 @@
 # Benchmark protocol
 
+[v356](releases/v356.md) evaluates ten existing panels. An optional clarification fallback is enabled for the main comparisons. We replayed the model ZIP through the public runner and compared the decisions with the original experiment. Seven panels have interleaved request timing on [MPS](../benchmarks/v356-speed-mps.json) and [MLX](../benchmarks/v356-speed-mlx.json). The shared-answer check with additional alternatives measures positive-set recall. The common archive and product panel overlap. [Exact counts](../benchmarks/r356-comparison.json) · [Replay](../benchmarks/v356-local-cpu.json)
+
 [v339](releases/v339.md) uses three interleaved passes on warmed models. We compare exact decision changes on the full panels and chosen-answer Brier on the named-menu subset. Confidence intervals use 5,000 paired resamples by request on the multi-select archive and by normalized passage for Turkish. [Release checks](../benchmarks/r337-gates.json) · [Three-pass timing](../benchmarks/v339-speed.json) · [R337–R340 experiments](r337-r340.md)
 
 [R323–R326](r323-r326.md) compare clarification and rejection errors. [R326 matched timing](../benchmarks/r326-interleaved.json)

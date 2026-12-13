@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="615" viewBox="0 0 1080 615" role="img" aria-labelledby="t d">
+<title id="t">Valeya v356 paired results</title>
+<desc id="d">The assignment model increases document matches from 103 to 113 of 127 while keeping 111 of 135 supported sets. It trails Ultra by 28 on the archive.</desc>
+<rect width="1080" height="615" rx="12" fill="#fcfbf8"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="36" y="42" font-size="15" font-weight="700" text-anchor="start" fill="#00785f">VALEYA     /     v356</text>
+<text x="1044" y="42" font-size="14" font-weight="600" text-anchor="end" fill="#516473">TEXT  ·  MATCHED EVALUATION</text>
+<text x="36" y="86" font-size="32" font-weight="700" text-anchor="start" fill="#132c40">Ten more document matches. Shared answers retained.</text>
+<path d="M36,113 L1044,113" stroke="#dee5e6" stroke-width="1" fill="none"/>
+<text x="36" y="150" font-size="23" font-weight="700" text-anchor="start" fill="#132c40">Common archive</text>
+<text x="36" y="178" font-size="16" font-weight="400" text-anchor="start" fill="#516473">Correct status and full set of IDs, out of 281</text>
+<text x="36" y="222" font-size="16" font-weight="500" text-anchor="start" fill="#132c40">d1.3 Ultra</text>
+<rect x="176" y="209" width="287.00" height="16" rx="3" fill="#dee5e6"/>
+<rect x="176" y="209" width="203.25" height="16" rx="3" fill="#132c40"/>
+<text x="509" y="223" font-size="17" font-weight="700" text-anchor="end" fill="#132c40">199</text>
+<text x="36" y="263" font-size="16" font-weight="500" text-anchor="start" fill="#132c40">Jev 1.14</text>
+<rect x="176" y="250" width="287.00" height="16" rx="3" fill="#dee5e6"/>
+<rect x="176" y="250" width="201.21" height="16" rx="3" fill="#132c40"/>
+<text x="509" y="264" font-size="17" font-weight="700" text-anchor="end" fill="#132c40">197</text>
+<text x="36" y="304" font-size="16" font-weight="500" text-anchor="start" fill="#132c40">Luna Decisions</text>
+<rect x="176" y="291" width="287.00" height="16" rx="3" fill="#dee5e6"/>
+<rect x="176" y="291" width="188.95" height="16" rx="3" fill="#768895"/>
+<text x="509" y="305" font-size="17" font-weight="700" text-anchor="end" fill="#132c40">185</text>
+<text x="36" y="345" font-size="16" font-weight="700" text-anchor="start" fill="#00785f">Valeya v356</text>
+<rect x="176" y="332" width="287.00" height="16" rx="3" fill="#dee5e6"/>
+<rect x="176" y="332" width="174.65" height="16" rx="3" fill="#00785f"/>
+<text x="509" y="346" font-size="17" font-weight="700" text-anchor="end" fill="#00785f">171</text>
+<text x="36" y="386" font-size="16" font-weight="700" text-anchor="start" fill="#132c40">Valeya v339</text>
+<rect x="176" y="373" width="287.00" height="16" rx="3" fill="#dee5e6"/>
+<rect x="176" y="373" width="170.57" height="16" rx="3" fill="#548ba7"/>
+<text x="509" y="387" font-size="17" font-weight="700" text-anchor="end" fill="#132c40">167</text>
+<text x="36" y="427" font-size="16" font-weight="500" text-anchor="start" fill="#132c40">d1 Omni 2B</text>
+<rect x="176" y="414" width="287.00" height="16" rx="3" fill="#dee5e6"/>
+<rect x="176" y="414" width="125.63" height="16" rx="3" fill="#768895"/>
+<text x="509" y="428" font-size="17" font-weight="700" text-anchor="end" fill="#132c40">123</text>
+<text x="36" y="468" font-size="16" font-weight="500" text-anchor="start" fill="#132c40">Laya</text>
+<rect x="176" y="455" width="287.00" height="16" rx="3" fill="#dee5e6"/>
+<rect x="176" y="455" width="59.24" height="16" rx="3" fill="#768895"/>
+<text x="509" y="469" font-size="17" font-weight="700" text-anchor="end" fill="#132c40">58</text>
+<path d="M539,138 L539,495" stroke="#dee5e6" stroke-width="1" fill="none"/>
+<text x="571" y="150" font-size="23" font-weight="700" text-anchor="start" fill="#132c40">Where the guard matters</text>
+<text x="571" y="178" font-size="16" font-weight="400" text-anchor="start" fill="#516473">Same four experiments, two separate checks</text>
+<rect x="571" y="201" width="14.00" height="14" rx="3" fill="#00785f"/>
+<text x="595" y="214" font-size="15" font-weight="600" text-anchor="start" fill="#00785f">Documents /127</text>
+<rect x="775" y="201" width="14.00" height="14" rx="3" fill="#aa421c"/>
+<text x="799" y="214" font-size="15" font-weight="600" text-anchor="start" fill="#aa421c">Positive sets retained /135</text>
+<text x="571" y="259" font-size="16" font-weight="700" text-anchor="start" fill="#132c40">v339</text>
+<rect x="636" y="237" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="237" width="280.61" height="12" rx="3" fill="#00785f"/>
+<text x="1039" y="248" font-size="15" font-weight="700" text-anchor="end" fill="#00785f">103</text>
+<rect x="636" y="257" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="257" width="284.49" height="12" rx="3" fill="#aa421c"/>
+<text x="1039" y="268" font-size="15" font-weight="700" text-anchor="end" fill="#aa421c">111</text>
+<text x="571" y="310" font-size="16" font-weight="400" text-anchor="start" fill="#132c40">R353</text>
+<rect x="636" y="288" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="288" width="318.76" height="12" rx="3" fill="#00785f"/>
+<text x="1039" y="299" font-size="15" font-weight="700" text-anchor="end" fill="#00785f">117</text>
+<rect x="636" y="308" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="308" width="2.56" height="12" rx="3" fill="#aa421c"/>
+<text x="1039" y="319" font-size="15" font-weight="700" text-anchor="end" fill="#aa421c">1</text>
+<text x="571" y="361" font-size="16" font-weight="400" text-anchor="start" fill="#132c40">R354</text>
+<rect x="636" y="339" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="339" width="294.24" height="12" rx="3" fill="#00785f"/>
+<text x="1039" y="350" font-size="15" font-weight="700" text-anchor="end" fill="#00785f">108</text>
+<rect x="636" y="359" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="359" width="284.49" height="12" rx="3" fill="#aa421c"/>
+<text x="1039" y="370" font-size="15" font-weight="700" text-anchor="end" fill="#aa421c">111</text>
+<text x="571" y="412" font-size="16" font-weight="400" text-anchor="start" fill="#132c40">R355</text>
+<rect x="636" y="390" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="390" width="318.76" height="12" rx="3" fill="#00785f"/>
+<text x="1039" y="401" font-size="15" font-weight="700" text-anchor="end" fill="#00785f">117</text>
+<rect x="636" y="410" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="410" width="261.42" height="12" rx="3" fill="#aa421c"/>
+<text x="1039" y="421" font-size="15" font-weight="700" text-anchor="end" fill="#aa421c">102</text>
+<text x="571" y="463" font-size="16" font-weight="700" text-anchor="start" fill="#132c40">v356</text>
+<rect x="636" y="441" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="441" width="307.86" height="12" rx="3" fill="#00785f"/>
+<text x="1039" y="452" font-size="15" font-weight="700" text-anchor="end" fill="#00785f">113</text>
+<rect x="636" y="461" width="346.00" height="12" rx="3" fill="#dee5e6"/>
+<rect x="636" y="461" width="284.49" height="12" rx="3" fill="#aa421c"/>
+<text x="1039" y="472" font-size="15" font-weight="700" text-anchor="end" fill="#aa421c">111</text>
+<path d="M36,506 L1044,506" stroke="#dee5e6" stroke-width="1" fill="none"/>
+<text x="36" y="541" font-size="18" font-weight="700" text-anchor="start" fill="#132c40">Gap to Ultra    32 → 28 decisions</text>
+<text x="571" y="541" font-size="17" font-weight="700" text-anchor="start" fill="#00785f">Only v356 retains all 111 and adds 10 matches.</text>
+<text x="36" y="583" font-size="16" font-weight="400" text-anchor="start" fill="#516473">The positive-set check measures recall with extra alternatives. Panels overlap. Counts cannot be pooled.</text>
+</g>
+</svg>
