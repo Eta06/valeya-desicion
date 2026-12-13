@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="638" viewBox="0 0 1080 638" role="img" aria-labelledby="title desc">
+<title id="title">v356 throughput with 32-question batches</title>
+<desc id="desc">Requests per second on an Apple M4 Max. The same text decisions ran separately and in groups. All seven panels kept the same outcomes.</desc>
+<rect width="1080" height="638" fill="#f8f8f4"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="38" y="40" font-size="14" text-anchor="start" fill="#306866" font-weight="700">VALEYA   /   v356    +    R369</text>
+<text x="1042" y="40" font-size="14" text-anchor="end" fill="#485966" font-weight="700">MLX    /    M4 MAX</text>
+<text x="37" y="86" font-size="33" text-anchor="start" fill="#182b3e" font-weight="700">More requests served with the same decisions</text>
+<text x="38" y="117" font-size="18" text-anchor="start" fill="#4c616a" font-weight="400">Requests per second     ·     Higher is faster     ·     Groups of up to 32 questions</text>
+<path d="M38.0 140L1042.0 140" fill="none" stroke="#bcc8c4" stroke-width="1"/>
+<text x="38" y="172" font-size="15" text-anchor="start" fill="#4e5c69" font-weight="700">Workload</text>
+<text x="267.0" y="172" font-size="14" text-anchor="middle" fill="#51636c" font-weight="400">0</text>
+<path d="M267.0 185L267.0 548" fill="none" stroke="#d8dedb" stroke-width="1"/>
+<text x="399.0" y="172" font-size="14" text-anchor="middle" fill="#51636c" font-weight="400">400</text>
+<path d="M399.0 185L399.0 548" fill="none" stroke="#d8dedb" stroke-width="1"/>
+<text x="531.0" y="172" font-size="14" text-anchor="middle" fill="#51636c" font-weight="400">800</text>
+<path d="M531.0 185L531.0 548" fill="none" stroke="#d8dedb" stroke-width="1"/>
+<text x="663.0" y="172" font-size="14" text-anchor="middle" fill="#51636c" font-weight="400">1200</text>
+<path d="M663.0 185L663.0 548" fill="none" stroke="#d8dedb" stroke-width="1"/>
+<circle cx="764.0" cy="167" r="6" fill="#55687e" stroke="#f8f8f4" stroke-width="1.5"/>
+<text x="777" y="172" font-size="15" text-anchor="start" fill="#55687e" font-weight="700">Serial</text>
+<circle cx="865.0" cy="167" r="6" fill="#007869" stroke="#f8f8f4" stroke-width="1.5"/>
+<text x="878" y="172" font-size="15" text-anchor="start" fill="#007869" font-weight="700">Batch</text>
+<text x="1040" y="172" font-size="15" text-anchor="end" fill="#55687e" font-weight="700">Ratio</text>
+<text x="38" y="216" font-size="17" text-anchor="start" fill="#182b3e" font-weight="700">Common archive</text>
+<path d="M379.9 210L397.6 210" fill="none" stroke="#97c6b9" stroke-width="5"/>
+<circle cx="379.9" cy="210" r="6" fill="#55687e" stroke="#f8f8f4" stroke-width="1.5"/>
+<circle cx="397.6" cy="210" r="7" fill="#007869" stroke="#f8f8f4" stroke-width="1.5"/>
+<text x="819" y="216" font-size="18" text-anchor="end" fill="#55687e" font-weight="400">342</text>
+<text x="920" y="216" font-size="18" text-anchor="end" fill="#007869" font-weight="700">396</text>
+<text x="1040" y="216" font-size="18" text-anchor="end" fill="#173449" font-weight="700">1.16×</text>
+<text x="38" y="268" font-size="17" text-anchor="start" fill="#182b3e" font-weight="700">Product mix</text>
+<path d="M373.6 262L398.9 262" fill="none" stroke="#97c6b9" stroke-width="5"/>
+<circle cx="373.6" cy="262" r="6" fill="#55687e" stroke="#f8f8f4" stroke-width="1.5"/>
+<circle cx="398.9" cy="262" r="7" fill="#007869" stroke="#f8f8f4" stroke-width="1.5"/>
+<text x="819" y="268" font-size="18" text-anchor="end" fill="#55687e" font-weight="400">323</text>
+<text x="920" y="268" font-size="18" text-anchor="end" fill="#007869" font-weight="700">400</text>
+<text x="1040" y="268" font-size="18" text-anchor="end" fill="#173449" font-weight="700">1.24×</text>
+<text x="38" y="320" font-size="17" text-anchor="start" fill="#182b3e" font-weight="700">20-language diagnostic</text>
+<path d="M402.6 314L563.6 314" fill="none" stroke="#97c6b9" stroke-width="5"/>
+<circle cx="402.6" cy="314" r="6" fill="#55687e" stroke="#f8f8f4" stroke-width="1.5"/>
+<circle cx="563.6" cy="314" r="7" fill="#007869" stroke="#f8f8f4" stroke-width="1.5"/>
+<text x="819" y="320" font-size="18" text-anchor="end" fill="#55687e" font-weight="400">411</text>
+<text x="920" y="320" font-size="18" text-anchor="end" fill="#007869" font-weight="700">899</text>
+<text x="1040" y="320" font-size="18" text-anchor="end" fill="#173449" font-weight="700">2.19×</text>
+<text x="38" y="372" font-size="17" text-anchor="start" fill="#182b3e" font-weight="700">Turkish</text>
+<path d="M379.2 366L460.6 366" fill="none" stroke="#97c6b9" stroke-width="5"/>
+<circle cx="379.2" cy="366" r="6" fill="#55687e" stroke="#f8f8f4" stroke-width="1.5"/>
+<circle cx="460.6" cy="366" r="7" fill="#007869" stroke="#f8f8f4" stroke-width="1.5"/>
+<text x="819" y="372" font-size="18" text-anchor="end" fill="#55687e" font-weight="400">340</text>
+<text x="920" y="372" font-size="18" text-anchor="end" fill="#007869" font-weight="700">587</text>
+<text x="1040" y="372" font-size="18" text-anchor="end" fill="#173449" font-weight="700">1.73×</text>
+<text x="38" y="424" font-size="17" text-anchor="start" fill="#182b3e" font-weight="700">Multiple selection</text>
+<path d="M363.7 418L392.3 418" fill="none" stroke="#97c6b9" stroke-width="5"/>
+<circle cx="363.7" cy="418" r="6" fill="#55687e" stroke="#f8f8f4" stroke-width="1.5"/>
+<circle cx="392.3" cy="418" r="7" fill="#007869" stroke="#f8f8f4" stroke-width="1.5"/>
+<text x="819" y="424" font-size="18" text-anchor="end" fill="#55687e" font-weight="400">293</text>
+<text x="920" y="424" font-size="18" text-anchor="end" fill="#007869" font-weight="700">380</text>
+<text x="1040" y="424" font-size="18" text-anchor="end" fill="#173449" font-weight="700">1.30×</text>
+<text x="38" y="476" font-size="17" text-anchor="start" fill="#182b3e" font-weight="700">Contrast</text>
+<path d="M387.7 470L482.0 470" fill="none" stroke="#97c6b9" stroke-width="5"/>
+<circle cx="387.7" cy="470" r="6" fill="#55687e" stroke="#f8f8f4" stroke-width="1.5"/>
+<circle cx="482.0" cy="470" r="7" fill="#007869" stroke="#f8f8f4" stroke-width="1.5"/>
+<text x="819" y="476" font-size="18" text-anchor="end" fill="#55687e" font-weight="400">366</text>
+<text x="920" y="476" font-size="18" text-anchor="end" fill="#007869" font-weight="700">651</text>
+<text x="1040" y="476" font-size="18" text-anchor="end" fill="#173449" font-weight="700">1.78×</text>
+<text x="38" y="528" font-size="17" text-anchor="start" fill="#182b3e" font-weight="700">Emotion labels</text>
+<path d="M418.2 522L716.3 522" fill="none" stroke="#97c6b9" stroke-width="5"/>
+<circle cx="418.2" cy="522" r="6" fill="#55687e" stroke="#f8f8f4" stroke-width="1.5"/>
+<circle cx="716.3" cy="522" r="7" fill="#007869" stroke="#f8f8f4" stroke-width="1.5"/>
+<text x="819" y="528" font-size="18" text-anchor="end" fill="#55687e" font-weight="400">458</text>
+<text x="920" y="528" font-size="18" text-anchor="end" fill="#007869" font-weight="700">1,361</text>
+<text x="1040" y="528" font-size="18" text-anchor="end" fill="#173449" font-weight="700">2.97×</text>
+<path d="M38.0 553L1042.0 553" fill="none" stroke="#bcc8c4" stroke-width="1"/>
+<text x="38" y="585" font-size="16" text-anchor="start" fill="#364f5e" font-weight="400">Wall time includes tokenization, scoring and decisions. Throughput counts completed requests per second.</text>
+<text x="38" y="611" font-size="16" text-anchor="start" fill="#364f5e" font-weight="400">Panels overlap. No service calls. All 6,318 panel decisions matched the serial path.</text>
+</g>
+</svg>

@@ -741,9 +741,35 @@ class DirectModel:
         pair_contrast=None,
         clarification_fallback=False,
     ):
+        return self._predict_rows(
+            inputs(case), single_evidence=single_evidence,
+            pair_contrast=pair_contrast, clarification_fallback=clarification_fallback,
+        )
+
+    @torch.inference_mode()
+    def predict_many(
+        self,
+        cases,
+        *,
+        batch_size=8,
+        single_evidence=False,
+        pair_contrast=None,
+        clarification_fallback=False,
+    ):
+        """Return ordinary responses in request order. Batch size counts questions."""
+        from .batch import predict_many
+
+        return predict_many(
+            self, cases, batch_size, single_evidence=single_evidence,
+            pair_contrast=pair_contrast, clarification_fallback=clarification_fallback,
+        )
+
+    def _predict_rows(
+        self, rows, *, single_evidence, pair_contrast, clarification_fallback,
+        batch_spans=False,
+    ):
         if pair_contrast is None:
             pair_contrast = self.version in PAIR_VERSIONS
-        rows = inputs(case)
         groups = {"menu": [], "mentions": [], "span": []}
         results = {}
         if clarification_fallback:
@@ -753,12 +779,17 @@ class DirectModel:
 
             single_evidence = True
             results = answer(self, rows)
+        span = self.span
+        if batch_spans and len(rows) > 1:
+            from .batch import SpanBatch
+
+            span = SpanBatch(self, rows, results, single_evidence, pair_contrast)
         for r in rows:
             if r["qid"] in results:
                 continue
             if pair_contrast and (pairs := parse(r)):
                 margin = margins(
-                    self.span, clean(r["text"]), pairs, self.calibration,
+                    span, clean(r["text"]), pairs, self.calibration,
                     assignment=self.assignment,
                 )
                 if margin is not None:
@@ -771,7 +802,7 @@ class DirectModel:
                     len(self.tok(question, add_special_tokens=False)["input_ids"])
                     <= LENGTH - 16
                 ):
-                    scores = self.span.score(
+                    scores = span.score(
                         [(clean(r["text"]), question, a) for _, a in options]
                     )
                     selected = select_span(r, options, scores, self.cutoff)
@@ -785,7 +816,7 @@ class DirectModel:
                 continue
             if mode == "span":
                 scores = [
-                    distribution(v, self.cutoff) for v in menu_scores(self.span, group)
+                    distribution(v, self.cutoff) for v in menu_scores(span, group)
                 ]
             else:
                 scores = self.packed(group, mode == "mentions")

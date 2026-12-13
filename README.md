@@ -4,6 +4,10 @@ Valeya Desicion is a research model for choosing from options supplied at reques
 
 **[Download v356](https://github.com/Eta06/valeya-desicion/releases/tag/v356)** · Valeya now matches 113 of 127 document menus, up from 103. The common archive improved from 167 to 171/281. Jev 1.14 scored 197 and d1.3 Ultra scored 199. [Paired results and latency](docs/releases/v356.md) · [Weights manifest](benchmarks/v356-model-manifest.json)
 
+**[Batch independent requests](docs/r369-throughput.md)** · The current Python runner adds `predict_many` for existing weights. On an M4 Max, throughput rose from 340 to 587 requests/s on the Turkish panel. All seven panels preserved their decisions. [Throughput chart](benchmarks/r369-throughput.svg)
+
+**[Option ranking and precision R362–R367](docs/r362-r367.md)** · We tested shared context, semantic correspondence, order sensitivity and float32 optimizations. No model change qualified.
+
 **[Classification and paired training R357–R361](docs/r357-r361.md)** · R357 reached 181/281 on the common archive with an extra emotion encoder. R361 gained 53 correct multi-select answers and lost 66 correct rejections. [Speed and quality chart](benchmarks/r357-r361.svg)
 
 **[Qwen experiments R351–R352](docs/r351-r352.md)** · A 2B encoder gained 80 correct answers on 460 indirect development tasks. It lost seven decisions on product. Adapting a smaller reranker also failed to improve the named menus.
