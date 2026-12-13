@@ -4,6 +4,7 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| R334 | Trained both readers on matched evidence changes across 20 languages. The archive improved overall, but rejection and confidence errors prevented release. [Paired results](docs/r334.md) |
 | R333 | Trained both encoders on shorter inputs and traced false selections to their original menus. [Findings](docs/r333.md) |
 | R331–R332 | Checked eligible checkpoints before selection and measured how removing options changes decisions. [Paired results and chart](docs/r331-r332.md) |
 | R330 | Tested equal loss weights for empty and nonempty answers. Both models missed the required number of correct rejections. [Development results](docs/r330.md) |

@@ -1,0 +1,53 @@
+{
+  "limit": 320,
+  "readers": {
+    "valeya": {
+      "train": {
+        "n": 480,
+        "length_p50_p95_max": [
+          136.5,
+          181.04999999999995,
+          207.0
+        ],
+        "truncated": 0,
+        "invisible_options": 0,
+        "collapsed_families": 0
+      },
+      "holdout": {
+        "n": 120,
+        "length_p50_p95_max": [
+          133.0,
+          177.0,
+          211.0
+        ],
+        "truncated": 0,
+        "invisible_options": 0,
+        "collapsed_families": 0
+      }
+    },
+    "bilge": {
+      "train": {
+        "n": 480,
+        "length_p50_p95_max": [
+          197.0,
+          320.0,
+          320.0
+        ],
+        "truncated": 89,
+        "invisible_options": 71,
+        "collapsed_families": 9
+      },
+      "holdout": {
+        "n": 120,
+        "length_p50_p95_max": [
+          181.0,
+          320.0,
+          320.0
+        ],
+        "truncated": 21,
+        "invisible_options": 16,
+        "collapsed_families": 2
+      }
+    }
+  }
+}

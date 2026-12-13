@@ -1,0 +1,126 @@
+{
+  "fixture": "e99c1b3f39ca423a7d775dfdead3e91e1ab98b54326a723d86d6f454eae4e6f4",
+  "checkpoint": "db62999541e3108ac4d3ad6ccb3637ccbe152caffad07d910364f51debd89254",
+  "scores": {
+    "r334": {
+      "n": 1600,
+      "correct": 598,
+      "documents": 160,
+      "all_correct": 26,
+      "groups": {
+        "selected": {
+          "n": 696,
+          "correct": 47
+        },
+        "count_1": {
+          "n": 482,
+          "correct": 30
+        },
+        "count_2": {
+          "n": 340,
+          "correct": 25
+        },
+        "none_of_the_above": {
+          "n": 491,
+          "correct": 388
+        },
+        "count_0": {
+          "n": 491,
+          "correct": 388
+        },
+        "constraint_conflict": {
+          "n": 158,
+          "correct": 8
+        },
+        "count_3": {
+          "n": 32,
+          "correct": 0
+        },
+        "resolved": {
+          "n": 145,
+          "correct": 24
+        },
+        "needs_clarification": {
+          "n": 255,
+          "correct": 155
+        },
+        "count_pending": {
+          "n": 255,
+          "correct": 155
+        },
+        "pending_remains": {
+          "n": 255,
+          "correct": 155
+        }
+      }
+    }
+  },
+  "paired": {
+    "initial": {
+      "gained": 168,
+      "lost": 98,
+      "net": 70,
+      "ci95_pp": [
+        0.7500000000000001,
+        8.1875
+      ]
+    },
+    "r331": {
+      "gained": 111,
+      "lost": 72,
+      "net": 39,
+      "ci95_pp": [
+        -0.2500000000000001,
+        5.125
+      ]
+    },
+    "r332": {
+      "gained": 111,
+      "lost": 97,
+      "net": 14,
+      "ci95_pp": [
+        -1.9375,
+        3.6875000000000004
+      ]
+    },
+    "r333": {
+      "gained": 168,
+      "lost": 141,
+      "net": 27,
+      "ci95_pp": [
+        -2.125,
+        5.5625
+      ]
+    }
+  },
+  "details": {
+    "empty_source": {
+      "n": 400,
+      "correct": 328,
+      "none": 328,
+      "nonempty": 33,
+      "ask": 39
+    },
+    "positives_omitted": {
+      "n": 48,
+      "correct": 38,
+      "none": 38,
+      "ask": 5,
+      "nonempty": 5
+    },
+    "uncertainty_omitted": {
+      "n": 43,
+      "correct": 22,
+      "ask": 19,
+      "none": 22,
+      "nonempty": 2
+    },
+    "one_match": {
+      "n": 482,
+      "correct": 30,
+      "none": 326,
+      "ask": 92,
+      "nonempty": 64
+    }
+  }
+}

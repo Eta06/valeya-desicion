@@ -1,0 +1,115 @@
+{
+  "raw": 762,
+  "unusable_batches": 1,
+  "agreed": 715,
+  "disagreement": 10,
+  "invalid": 10,
+  "authored": 735,
+  "reviewed": 735,
+  "developer_prefixes": {
+    "sol": "1378925df7ac0a435b1426704134261688e6f0c32071718000871dac57282fd9",
+    "astra": "90d8385035c24ec9e007b4327943d38c7454c3678d532567f1df489ff82c4400"
+  },
+  "complete_families": 232,
+  "rejected_families": {
+    "semantic": 32
+  },
+  "accepted": 600,
+  "family_count": 200,
+  "sha256": "c50c32532539cb6f2b1f13d91140a5bc7be539f74c7e7943d6315172482240ee",
+  "distribution": {
+    "train": 480,
+    "dev": 120
+  },
+  "languages": {
+    "tr": 30,
+    "en": 30,
+    "es": 30,
+    "fr": 30,
+    "de": 30,
+    "ja": 30,
+    "ar": 30,
+    "id": 30,
+    "pt": 30,
+    "nl": 30,
+    "zh": 30,
+    "it": 30,
+    "ru": 30,
+    "ko": 30,
+    "hi": 30,
+    "bn": 30,
+    "ur": 30,
+    "vi": 30,
+    "sw": 30,
+    "pl": 30
+  },
+  "categories": {
+    "model-routing": 60,
+    "software": 60,
+    "math": 60,
+    "computer-use": 60,
+    "general-knowledge": 60,
+    "logic": 60,
+    "tools": 60,
+    "classification": 60,
+    "constraints": 60,
+    "documents": 60
+  },
+  "statuses": {
+    "selected": 200,
+    "needs_clarification": 200,
+    "none_of_the_above": 200
+  },
+  "usage": {
+    "sol": {
+      "reported": 67,
+      "input": 204345,
+      "output": 98185,
+      "cached": 149028,
+      "hits": 66,
+      "usd": 1.1085157999999993
+    },
+    "astra": {
+      "reported": 81,
+      "input": 296971,
+      "output": 59897,
+      "cached": 158960,
+      "hits": 80,
+      "usd": 3.5675259999999995
+    }
+  },
+  "inventory": {
+    "benchmark_fixtures": {
+      "file_count": 315,
+      "requests": 10347,
+      "decisions": 15246,
+      "unique_requests": 9990,
+      "unique_decisions": 14518
+    },
+    "synthetic_candidate_training": {
+      "file_count": 12,
+      "requests": 10942,
+      "decisions": 10950,
+      "unique_requests": 10942,
+      "unique_decisions": 10950
+    },
+    "historical_api_staging": {
+      "file_count": 3,
+      "requests": 90,
+      "decisions": 90,
+      "unique_requests": 90,
+      "unique_decisions": 90
+    }
+  },
+  "exact_overlap": 0,
+  "history": 26685,
+  "center": 0.7978224754333496,
+  "maximum": {
+    "lexical_history": 0.49479353427886963,
+    "semantic_history": 0.8501211404800415,
+    "semantic_unrelated": 0.8500683307647705,
+    "centered_history": 0.5364434123039246,
+    "centered_unrelated": 0.5311729907989502,
+    "masked_unrelated": 0.3250550329685211
+  }
+}
