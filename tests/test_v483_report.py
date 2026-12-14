@@ -206,7 +206,18 @@ class Release483(unittest.TestCase):
             self.assertEqual(proof["bytes"], m["bytes"])
             self.assertEqual(proof["report"], digest(B / "v483-comparison.json"))
             self.assertEqual(proof["replay"], r)
-            self.assertEqual(sum(p["changes"] for p in proof["panels"].values()), 0)
+            self.assertEqual(set(proof["panels"]), set(D["panels"]))
+            for label, panel in proof["panels"].items():
+                expected = D["panels"][label]
+                for key in ("fixture", "n", "requests"):
+                    self.assertEqual(panel[key], expected[key])
+                for key in ("exact", "inkling", "additional"):
+                    self.assertEqual(panel[key], expected["v483"][key])
+                self.assertEqual(panel["actions_changed"], 0)
+                self.assertLessEqual(panel["maximum_error"], r["maximum_error"])
+            self.assertEqual(
+                sum(p["n"] for p in proof["panels"].values()), r["decisions"]
+            )
 
     def test_error_attribution(self):
         a = json.loads((B / "v483-diagnosis.json").read_bytes())

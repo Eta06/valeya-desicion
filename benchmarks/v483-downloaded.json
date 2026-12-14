@@ -1,0 +1,148 @@
+{
+  "version": "v483",
+  "bytes": 5214465,
+  "report": "d614d52d470ebc8f6d06b3b79aa909928532652d33e5f361b146d8eb89d472f9",
+  "file": "valeya-v483-expert.zip",
+  "sha256": "27202b489df3bb5064d9a726f1aabe9e4d2aed51d53fcb0e54ea34cd9a617f21",
+  "replay": {
+    "script": "dfd38586009c827ce829ec3a92014c06df4ff0af72b4439050e7bfb69fb55f9d",
+    "archive": "27202b489df3bb5064d9a726f1aabe9e4d2aed51d53fcb0e54ea34cd9a617f21",
+    "previous": "edc9cb321da167124784057533484186fb538aba0922e72b9bfc51500d6d90f3",
+    "qualification": "0bb0a5d0362a706c90026dea3dbe4ec04d31654cf6580fb3dedaf5d24c1b5014",
+    "source": {
+      "expert_head": "c8b02a38e4f97ae4bd4b602077082e65b793cd032b52995ce438173b4a46d6d9",
+      "expert": "1de9b03c2da429f75e0c9f859b2f31f905f9536e03d4d15a668c78ebcf1867ed",
+      "dynamic": "0a79afd61dcb317011c2eafc1f398ead37b5414c7a230383e94392b884b22e1b",
+      "direct": "f33b92754e31f5ba0830670197b2b39e5999b5d6068ca741518eb9f020d11bd6",
+      "set_scores": "ed27c457398feb4e74fab9fd7c1fe5efc7817034d5a6b310b9026a9e49c911df",
+      "set_mlx": "70116199e4d2dad654985462a6d956f8b9ffbb260c40f195d4ec0881fae7bf6e",
+      "mapped_embeddings": "e721bd7d6143e5f12385c181e5431e093aaa3e212f7075f85aee939373695bc2",
+      "expert_v443": "417b1b28820323d88a3c084de8f830e8e783cfafb64aec8b9fad7f1a74bd3430",
+      "expert_v467": "b38346239577cd4c5a10dd73916d9afac55f318182c4b624de7b5d3ba196aa1d",
+      "menu_context": "4cf37d2640a6b1ac7b7c33326587bb1975d439a10f998a19e7caf19e9b4ad2ad",
+      "expert_v483": "092f5935c06288fa354c3842de133427a21bfa1e92613715b3067907d0e3e372",
+      "semantic_support": "af1aeb409b4477035116fa386383b3b72fd3c9726e320a1007fddfd948996795",
+      "inkling": "a7be75e6b85a0d28f1c5c16fef027684feef9de69cad52dae4e73c13a08d13c5",
+      "tools/inkling_adapter.cpp": "8238e7dad23e7b23b5bc9aee70a6519f41b2d40ebfc3815842d160b27a3f437e",
+      "tools/prepare_inkling.py": "c33da73cde65f32abd374ba6ee9964acc7f224d6aa43444247f276efb89e5ebc"
+    },
+    "decisions": 6715,
+    "changes": 0,
+    "maximum_error": 1.4901161193847656e-06,
+    "provider_calls": 0,
+    "inkling": 945,
+    "context": 4157
+  },
+  "panels": {
+    "documents": {
+      "fixture": "d3a6a45d93035817d6fe21a73ea85088f12351dc1122d44d1d281765481cdf54",
+      "n": 127,
+      "requests": 127,
+      "exact": 122,
+      "fresh": 0,
+      "actions_changed": 0,
+      "maximum_error": 0.0,
+      "inkling": 0,
+      "additional": 0
+    },
+    "shared": {
+      "fixture": "f3be5f4de2f7506c41d4f27361eb40cb9e5f470e39ae9a4f4ec1bb153c2fbe83",
+      "n": 135,
+      "requests": 135,
+      "exact": 112,
+      "fresh": 0,
+      "actions_changed": 0,
+      "maximum_error": 0.0,
+      "inkling": 0,
+      "additional": 0
+    },
+    "visible": {
+      "fixture": "44d74acae986865653a87c7cdddc3674d78c0fe7f21cf21a26b8959a04817003",
+      "n": 135,
+      "requests": 135,
+      "exact": 114,
+      "fresh": 0,
+      "actions_changed": 0,
+      "maximum_error": 0.0,
+      "inkling": 0,
+      "additional": 0
+    },
+    "archive": {
+      "fixture": "92f5628a24c2c5974f3931cb237928a25b361c4fd3f630c38e1f68c1214b011e",
+      "n": 281,
+      "requests": 257,
+      "exact": 212,
+      "fresh": 48,
+      "actions_changed": 0,
+      "maximum_error": 1.7881393432617188e-07,
+      "inkling": 40,
+      "additional": 8
+    },
+    "diagnostic": {
+      "fixture": "ac1d6caf74068f69734596df6b073687dd108b6a49c90464272e0cdaaa3a3b9d",
+      "n": 160,
+      "requests": 160,
+      "exact": 92,
+      "fresh": 160,
+      "actions_changed": 0,
+      "maximum_error": 4.172325134277344e-07,
+      "inkling": 0,
+      "additional": 160
+    },
+    "product": {
+      "fixture": "aacb9b3bfb189f73a5ef94949aa5e73b8d56a9d545dd07e901ce83bbfbac37aa",
+      "n": 353,
+      "requests": 305,
+      "exact": 254,
+      "fresh": 96,
+      "actions_changed": 0,
+      "maximum_error": 1.7881393432617188e-07,
+      "inkling": 94,
+      "additional": 2
+    },
+    "turkish": {
+      "fixture": "a0a6a3e13990dd54271f777ff8a0c4fc2da4dfbbfd7fb6c5169a89efc0b65ce9",
+      "n": 608,
+      "requests": 608,
+      "exact": 387,
+      "fresh": 409,
+      "actions_changed": 0,
+      "maximum_error": 8.940696716308594e-07,
+      "inkling": 86,
+      "additional": 323
+    },
+    "labels": {
+      "fixture": "23c3bef6f7b955d978e918e1e5ef54adc3fa55cfb0fea29ec8ef3884170fe36e",
+      "n": 384,
+      "requests": 384,
+      "exact": 217,
+      "fresh": 0,
+      "actions_changed": 0,
+      "maximum_error": 0.0,
+      "inkling": 0,
+      "additional": 0
+    },
+    "contrast": {
+      "fixture": "bd4a913d8f468d132deafd7f5bebf3e2ef29c24facc971c0c8cb7bdf67533525",
+      "n": 120,
+      "requests": 120,
+      "exact": 86,
+      "fresh": 120,
+      "actions_changed": 0,
+      "maximum_error": 2.5331974029541016e-07,
+      "inkling": 0,
+      "additional": 120
+    },
+    "multiple": {
+      "fixture": "42065ad9a1d4dfe56d19982f39c13e6281bfc0ed18fe4ff0ea976d9b3be5c7ef",
+      "n": 4412,
+      "requests": 3490,
+      "exact": 2899,
+      "fresh": 4269,
+      "actions_changed": 0,
+      "maximum_error": 1.4901161193847656e-06,
+      "inkling": 725,
+      "additional": 3544
+    }
+  }
+}
