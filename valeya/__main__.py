@@ -20,10 +20,20 @@ def _run(stack):
     parser.add_argument("--request", required=True, type=Path)
     parser.add_argument("--base-dir", type=Path)
     parser.add_argument(
-        "--parent-bundle", type=Path, help="v400 bundle for v431, v443 or v467 Expert"
+        "--parent-bundle",
+        type=Path,
+        help="v400 bundle for v431, v443, v467 or v483 Expert",
     )
     parser.add_argument(
-        "--gemma-dir", type=Path, help="Local 4-bit Gemma 4 E4B for v431, v443 or v467"
+        "--gemma-dir",
+        type=Path,
+        help="Local 4-bit Gemma 4 E4B for v431, v443, v467 or v483",
+    )
+    parser.add_argument(
+        "--inkling-dir", type=Path, help="Prepared local Inkling runtime for v483"
+    )
+    parser.add_argument(
+        "--adapter-sha256", help="SHA-256 printed by your local v483 build"
     )
     parser.add_argument(
         "--device",
@@ -52,30 +62,38 @@ def _run(stack):
     )
     args = parser.parse_args()
     version = json.loads((args.bundle / "manifest.json").read_bytes())["version"]
-    extended = version in ("v378", "v400", "v431", "v443", "v467")
+    extended = version in ("v378", "v400", "v431", "v443", "v467", "v483")
     opts = {}
+    if version == "v483":
+        if not args.inkling_dir or not args.adapter_sha256:
+            parser.error("v483 requires --inkling-dir and --adapter-sha256")
+        opts.update(inkling_dir=args.inkling_dir, adapter_sha256=args.adapter_sha256)
+    elif args.inkling_dir or args.adapter_sha256:
+        parser.error("--inkling-dir and --adapter-sha256 require v483")
     if args.profile is not None and version != "v400":
         parser.error("--profile requires v400")
-    if version in ("v431", "v443", "v467"):
+    if version in ("v431", "v443", "v467", "v483"):
         if not args.parent_bundle or not args.gemma_dir:
             parser.error(f"{version} requires --parent-bundle and --gemma-dir")
         if args.device not in ("auto", "mlx"):
             parser.error(f"{version} requires MLX. Use v400 for CPU inference.")
     elif args.parent_bundle or args.gemma_dir:
-        parser.error("--parent-bundle and --gemma-dir require v431, v443 or v467")
+        parser.error("--parent-bundle and --gemma-dir require v431, v443, v467 or v483")
     if (
         args.clarification_fallback
         and not extended
         and version not in CLARIFICATION_VERSIONS
     ):
         parser.error(
-            "--clarification-fallback requires v321, v327, v339, v356, v378, v400, v431, v443 or v467"
+            "--clarification-fallback requires v321, v327, v339, v356, v378, v400, v431, v443, v467 or v483"
         )
     if args.device == "mlx" and not extended and version not in DIRECT_VERSIONS:
         parser.error("--device mlx requires a direct text bundle")
     if extended or version in DIRECT_VERSIONS:
-        if version in ("v431", "v443", "v467"):
-            if version == "v467":
+        if version in ("v431", "v443", "v467", "v483"):
+            if version == "v483":
+                from .expert_v483 import ExpertModel
+            elif version == "v467":
                 from .expert_v467 import ExpertModel
             elif version == "v443":
                 from .expert_v443 import ExpertModel
@@ -98,6 +116,8 @@ def _run(stack):
         else:
             runner = DirectModel
         model = runner(args.bundle, base_dir=args.base_dir, device=args.device, **opts)
+        if version == "v483":
+            stack.callback(model.close)
         settings = {
             "single_evidence": args.single_evidence,
             "pair_contrast": args.pair_contrast,

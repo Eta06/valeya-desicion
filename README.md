@@ -2,6 +2,8 @@
 
 Valeya chooses among 2–8 options supplied with each question. It reads multilingual text and returns structured decisions without generating tokens. Multiple questions can share a passage. A caller can enable empty answers and clarification, limit selections and inspect every supported option when the limit is exceeded.
 
+**[v483 Expert](docs/releases/v483.md)** adds a local model for option descriptions. It solves **2,899/4,412 (65.71%)**, up 92 from v467, and both questions on **385/922** requests. Median latency on the same M4 Max run was 500.53 ms versus 436.25 ms for v467. Setup requires a separate 10.6 GB Inkling model. [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v483) · [Chart](benchmarks/v483.svg) · [Hashes](benchmarks/v483-model-manifest.json) · [Scores and latency](benchmarks/v483-comparison.json) · [Error audit](benchmarks/v483-diagnosis.json)
+
 **[v467 Expert](docs/releases/v467.md)** adds a whole-menu read on named choices. It solves **2,807/4,412 (63.62%)**, up 90 from v443, and both questions on **381/922** requests, up 32. The warmed median rose from 178.46 to 417.29 ms in the same M4 Max run. Use v400 for lower latency. [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v467) · [Chart](benchmarks/v467.svg) · [Verified files](benchmarks/v467-model-manifest.json) · [Scores and paired latency](benchmarks/v467-comparison.json)
 
 **[v443 Expert](docs/releases/v443.md)** solves **2,717/4,412 (61.58%)** multi-select questions, up 168 from v431. It now reads descriptions for choices whose labels are absent from the text. On 256 warmed requests its median was 216.94 ms on an M4 Max with AC power. It uses the v400 parent and a separate Gemma checkpoint. [Download the extension](https://github.com/Eta06/valeya-desicion/releases/tag/v443) · [Chart](benchmarks/v443.svg) · [Weights and hashes](benchmarks/v443-model-manifest.json) · [Matched comparison](benchmarks/v443-comparison.json)
@@ -96,6 +98,7 @@ For single-choice extraction, [R313](docs/releases/policy-r313.md) remains optio
 | Capability | Published status |
 | --- | --- |
 | Dynamic options and descriptions | Available, 2–8 options per question |
+| v483 Expert | Optional semantic reader for described choices, with v467 on named choices. Requires an additional local Inkling runtime. [Installation](docs/releases/v483.md#run-locally) |
 | v467 Expert | Optional Apple silicon profile. Adds a whole-menu read with one local Gemma checkpoint. Uses the v400 parent. [Setup and limits](docs/releases/v467.md) |
 | v400 profiles | Pro adds a calibrated prior. Flash uses two readers and marks option names in the passage. Both run locally with the same bundle. |
 | Multiple selection and caps | Available. A cap conflict includes the supported set before the cap. |
@@ -112,7 +115,7 @@ The v400 multi-select panel covers 23 language tags with sample sizes from 1 to 
 
 ## Run locally
 
-Use [v467 Expert](docs/releases/v467.md#run-locally) for the contextual reader. The commands below use the lighter v400 bundle.
+See [v483 Expert](docs/releases/v483.md#run-locally) for the additional semantic reader. Use [v467 Expert](docs/releases/v467.md#run-locally) for the contextual reader. The commands below use the lighter v400 bundle.
 
 Install the runner with Python 3.11 or later and unzip a `valeya-v*-model.zip` file from [Releases](https://github.com/Eta06/valeya-desicion/releases).
 
@@ -129,7 +132,7 @@ The direct runner returns selected IDs, the active reader and model scores for t
 
 ## Benchmarks
 
-The [v467 comparison](docs/releases/v467.md#matched-results) includes 4,412 decisions on 3,490 shared requests across 23 locale tags. Turkish has a separate 608-decision panel. Group results by fixture to keep the denominators comparable.
+The [v483 comparison](docs/releases/v483.md#matched-results) and [v467 comparison](docs/releases/v467.md#matched-results) include 4,412 decisions on 3,490 shared requests across 23 locale tags. Turkish has a separate 608-decision panel. Group results by fixture to keep the denominators comparable.
 
 On the common archive Pro and Flash scored **203/281**. The four-decision lead over d1.3 Ultra lies within sampling uncertainty. On the balanced 160-question diagnostic Ultra led with **94**, followed by Pro **86**, Flash **83**, Jev **80** and Laya **41**. The panels overlap. Each has its own task mix and denominator.
 
@@ -174,6 +177,7 @@ The chart compares identical inputs on Apple M4 Max. These are research workflow
 
 | Version | Change | Artifacts |
 | --- | --- | --- |
+| v483 | Contextual decisions and a second model for described options | [Download](https://github.com/Eta06/valeya-desicion/releases/tag/v483) · [Report](docs/releases/v483.md) |
 | v467 | Context and number of supported choices | [Download](https://github.com/Eta06/valeya-desicion/releases/tag/v467) · [Report](docs/releases/v467.md) |
 | v443 | Descriptions and whole-set agreement | [Download](https://github.com/Eta06/valeya-desicion/releases/tag/v443) · [Report](docs/releases/v443.md) |
 | v431 | First optional Gemma reader for named options | [Download](https://github.com/Eta06/valeya-desicion/releases/tag/v431) · [Report](docs/releases/v431.md) |
