@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1176" viewBox="0 0 1200 1176" role="img" aria-labelledby="title desc"><title id="title">Where does Valeya v483 lose ground?</title><desc id="desc">Of the 295 fewer correct decisions than Jev, 282 come from two-question requests.</desc><rect width="1200" height="1176" fill="#fff"/><g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-variant-numeric="tabular-nums">
+<text x="40" y="49" fill="#102e39" font-size="34" font-weight="700" text-anchor="start">Where does Valeya v483 lose ground?</text>
+<text x="1160" y="46" fill="#48636e" font-size="16" font-weight="600" text-anchor="end">VALEYA    /    R503–R506</text>
+<text x="40" y="87" fill="#102e39" font-size="23" font-weight="400" text-anchor="start">Of the 295 fewer correct decisions than Jev, 282 come from two-question requests.</text>
+<rect x="40.00" y="115.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="154" fill="#102e39" font-size="24" font-weight="700" text-anchor="start">Correct decisions by request type</text>
+<text x="244" y="194" fill="#48636e" font-size="18" font-weight="600" text-anchor="start">One question    ·    2,568 decisions</text>
+<text x="722" y="194" fill="#48636e" font-size="18" font-weight="600" text-anchor="start">Two questions    ·    1,844 decisions</text>
+<text x="40" y="239" fill="#006e66" font-size="21" font-weight="700" text-anchor="start">Valeya v483</text>
+<rect x="244.00" y="222.00" width="319.00" height="18.00" fill="#e2e9ea"/>
+<rect x="244.00" y="222.00" width="227.08" height="18.00" fill="#006e66"/>
+<text x="674" y="239" fill="#006e66" font-size="21" font-weight="700" text-anchor="end">71.18%</text>
+<rect x="722.00" y="222.00" width="319.00" height="18.00" fill="#e2e9ea"/>
+<rect x="722.00" y="222.00" width="185.28" height="18.00" fill="#006e66"/>
+<text x="1152" y="239" fill="#006e66" font-size="21" font-weight="700" text-anchor="end">58.08%</text>
+<text x="40" y="287" fill="#986110" font-size="21" font-weight="500" text-anchor="start">R477 full *</text>
+<rect x="244.00" y="270.00" width="319.00" height="18.00" fill="#e2e9ea"/>
+<rect x="244.00" y="270.00" width="238.88" height="18.00" fill="#986110"/>
+<text x="674" y="287" fill="#986110" font-size="21" font-weight="700" text-anchor="end">74.88%</text>
+<rect x="722.00" y="270.00" width="319.00" height="18.00" fill="#e2e9ea"/>
+<rect x="722.00" y="270.00" width="196.69" height="18.00" fill="#986110"/>
+<text x="1152" y="287" fill="#986110" font-size="21" font-weight="700" text-anchor="end">61.66%</text>
+<text x="40" y="335" fill="#102e39" font-size="21" font-weight="500" text-anchor="start">Jev 1.14</text>
+<rect x="244.00" y="318.00" width="319.00" height="18.00" fill="#e2e9ea"/>
+<rect x="244.00" y="318.00" width="228.69" height="18.00" fill="#102e39"/>
+<text x="674" y="335" fill="#102e39" font-size="21" font-weight="700" text-anchor="end">71.69%</text>
+<rect x="722.00" y="318.00" width="319.00" height="18.00" fill="#e2e9ea"/>
+<rect x="722.00" y="318.00" width="234.06" height="18.00" fill="#102e39"/>
+<text x="1152" y="335" fill="#102e39" font-size="21" font-weight="700" text-anchor="end">73.37%</text>
+<text x="40" y="383" fill="#102e39" font-size="21" font-weight="500" text-anchor="start">d1.3 Ultra</text>
+<rect x="244.00" y="366.00" width="319.00" height="18.00" fill="#e2e9ea"/>
+<rect x="244.00" y="366.00" width="238.26" height="18.00" fill="#102e39"/>
+<text x="674" y="383" fill="#102e39" font-size="21" font-weight="700" text-anchor="end">74.69%</text>
+<rect x="722.00" y="366.00" width="319.00" height="18.00" fill="#e2e9ea"/>
+<rect x="722.00" y="366.00" width="266.58" height="18.00" fill="#102e39"/>
+<text x="1152" y="383" fill="#102e39" font-size="21" font-weight="700" text-anchor="end">83.57%</text>
+<text x="40" y="427" fill="#48636e" font-size="18" font-weight="400" text-anchor="start">* R477 full is experimental. One question can still require multiple options.</text>
+<rect x="40.00" y="455.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="497" fill="#102e39" font-size="24" font-weight="700" text-anchor="start">Breakdown of all 1,513 errors</text>
+<text x="40" y="532" fill="#ae412c" font-size="19" font-weight="600" text-anchor="start">In 772 cases there was a supported choice, but the model made no selection.</text>
+<text x="40" y="575" fill="#102e39" font-size="19" font-weight="400" text-anchor="start">Incorrect “none”</text>
+<rect x="360.00" y="560.00" width="610.00" height="15.00" fill="#e2e9ea"/>
+<rect x="360.00" y="560.00" width="610.00" height="15.00" fill="#ae412c"/>
+<text x="1046" y="575" fill="#ae412c" font-size="19" font-weight="700" text-anchor="end">514</text>
+<text x="1160" y="575" fill="#48636e" font-size="18" font-weight="500" text-anchor="end">33.97%</text>
+<text x="40" y="616" fill="#102e39" font-size="19" font-weight="400" text-anchor="start">Unnecessary clarification</text>
+<rect x="360.00" y="601.00" width="610.00" height="15.00" fill="#e2e9ea"/>
+<rect x="360.00" y="601.00" width="306.19" height="15.00" fill="#ae412c"/>
+<text x="1046" y="616" fill="#ae412c" font-size="19" font-weight="700" text-anchor="end">258</text>
+<text x="1160" y="616" fill="#48636e" font-size="18" font-weight="500" text-anchor="end">17.05%</text>
+<text x="40" y="657" fill="#102e39" font-size="19" font-weight="400" text-anchor="start">Wrong number of options</text>
+<rect x="360.00" y="642.00" width="610.00" height="15.00" fill="#e2e9ea"/>
+<rect x="360.00" y="642.00" width="334.67" height="15.00" fill="#986110"/>
+<text x="1046" y="657" fill="#986110" font-size="19" font-weight="700" text-anchor="end">282</text>
+<text x="1160" y="657" fill="#48636e" font-size="18" font-weight="500" text-anchor="end">18.64%</text>
+<text x="40" y="698" fill="#102e39" font-size="19" font-weight="400" text-anchor="start">Wrong option or action</text>
+<rect x="360.00" y="683.00" width="610.00" height="15.00" fill="#e2e9ea"/>
+<rect x="360.00" y="683.00" width="27.30" height="15.00" fill="#986110"/>
+<text x="1046" y="698" fill="#986110" font-size="19" font-weight="700" text-anchor="end">23</text>
+<text x="1160" y="698" fill="#48636e" font-size="18" font-weight="500" text-anchor="end">1.52%</text>
+<text x="40" y="739" fill="#102e39" font-size="19" font-weight="400" text-anchor="start">Missed clarification</text>
+<rect x="360.00" y="724.00" width="610.00" height="15.00" fill="#e2e9ea"/>
+<rect x="360.00" y="724.00" width="421.30" height="15.00" fill="#48636e"/>
+<text x="1046" y="739" fill="#48636e" font-size="19" font-weight="700" text-anchor="end">355</text>
+<text x="1160" y="739" fill="#48636e" font-size="18" font-weight="500" text-anchor="end">23.46%</text>
+<text x="40" y="780" fill="#102e39" font-size="19" font-weight="400" text-anchor="start">Missed “none”</text>
+<rect x="360.00" y="765.00" width="610.00" height="15.00" fill="#e2e9ea"/>
+<rect x="360.00" y="765.00" width="96.13" height="15.00" fill="#48636e"/>
+<text x="1046" y="780" fill="#48636e" font-size="19" font-weight="700" text-anchor="end">81</text>
+<text x="1160" y="780" fill="#48636e" font-size="18" font-weight="500" text-anchor="end">5.35%</text>
+<rect x="40.00" y="817.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="858" fill="#102e39" font-size="24" font-weight="700" text-anchor="start">When two questions need different answers</text>
+<text x="40" y="894" fill="#48636e" font-size="19" font-weight="400" text-anchor="start">Same options, different targets. How often did the model repeat its answer across 766 pairs?</text>
+<text x="40" y="941" fill="#ae412c" font-size="18" font-weight="600" text-anchor="start">Valeya v483</text>
+<text x="40" y="984" fill="#ae412c" font-size="33" font-weight="700" text-anchor="start">257</text>
+<text x="122" y="982" fill="#48636e" font-size="18" font-weight="400" text-anchor="start">33.55%</text>
+<rect x="40.00" y="1006.00" width="247.00" height="11.00" fill="#e2e9ea"/>
+<rect x="40.00" y="1006.00" width="82.87" height="11.00" fill="#ae412c"/>
+<text x="328" y="941" fill="#986110" font-size="18" font-weight="600" text-anchor="start">R506 *</text>
+<text x="328" y="984" fill="#986110" font-size="33" font-weight="700" text-anchor="start">147</text>
+<text x="410" y="982" fill="#48636e" font-size="18" font-weight="400" text-anchor="start">19.19%</text>
+<rect x="328.00" y="1006.00" width="247.00" height="11.00" fill="#e2e9ea"/>
+<rect x="328.00" y="1006.00" width="47.40" height="11.00" fill="#986110"/>
+<text x="616" y="941" fill="#102e39" font-size="18" font-weight="600" text-anchor="start">Jev 1.14</text>
+<text x="616" y="984" fill="#102e39" font-size="33" font-weight="700" text-anchor="start">28</text>
+<text x="698" y="982" fill="#48636e" font-size="18" font-weight="400" text-anchor="start">3.66%</text>
+<rect x="616.00" y="1006.00" width="247.00" height="11.00" fill="#e2e9ea"/>
+<rect x="616.00" y="1006.00" width="9.03" height="11.00" fill="#102e39"/>
+<text x="904" y="941" fill="#102e39" font-size="18" font-weight="600" text-anchor="start">d1.3 Ultra</text>
+<text x="904" y="984" fill="#102e39" font-size="33" font-weight="700" text-anchor="start">19</text>
+<text x="986" y="982" fill="#48636e" font-size="18" font-weight="400" text-anchor="start">2.48%</text>
+<rect x="904.00" y="1006.00" width="247.00" height="11.00" fill="#e2e9ea"/>
+<rect x="904.00" y="1006.00" width="6.13" height="11.00" fill="#102e39"/>
+<text x="40" y="1058" fill="#48636e" font-size="17" font-weight="400" text-anchor="start">* R506 fixed 74 decisions and spoiled 38, including one legitimate same-answer pair. It did not ship.</text>
+<rect x="40.00" y="1088.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="1124" fill="#006e66" font-size="19" font-weight="700" text-anchor="start">Reversing or splitting 71 pairs changed 0 of 142 v483 decisions.</text>
+<text x="40" y="1154" fill="#48636e" font-size="16" font-weight="400" text-anchor="start">Fixed internal multi-select panel. Complete answer required. Hosted results use archived responses.</text>
+</g></svg>
