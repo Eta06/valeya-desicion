@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1176" viewBox="0 0 1200 1176" role="img" aria-labelledby="title desc"><title id="title">When is another read worth the wait?</title><desc id="desc">R509 fixed 140 more decisions than it lost. It fell short on contrast.</desc><rect width="1200" height="1176" fill="#fff"/><g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-variant-numeric="tabular-nums">
+<text x="40" y="49" fill="#102e39" font-size="34" font-weight="700" text-anchor="start">When is another read worth the wait?</text>
+<text x="1160" y="46" fill="#48636e" font-size="16" font-weight="600" text-anchor="end">VALEYA    /    R498–R511</text>
+<text x="40" y="87" fill="#102e39" font-size="22" font-weight="400" text-anchor="start">R509 fixed 140 more decisions than it lost. It fell short on contrast.</text>
+<rect x="40.00" y="115.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="154" fill="#102e39" font-size="24" font-weight="700" text-anchor="start">Exact answers on the same 4,412 questions</text>
+<text x="1160" y="154" fill="#48636e" font-size="18" font-weight="600" text-anchor="end">Both questions</text>
+<text x="40" y="202" fill="#102e39" font-size="20" font-weight="650" text-anchor="start">Valeya v483</text>
+<rect x="220.00" y="186.00" width="498.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="186.00" width="327.22" height="16.00" fill="#102e39"/>
+<text x="801" y="202" fill="#102e39" font-size="19" font-weight="600" text-anchor="end">2,899</text>
+<text x="915" y="202" fill="#102e39" font-size="20" font-weight="700" text-anchor="end">65.71%</text>
+<text x="1160" y="202" fill="#102e39" font-size="19" font-weight="500" text-anchor="end">385 / 922</text>
+<text x="40" y="244" fill="#006e66" font-size="20" font-weight="650" text-anchor="start">R498</text>
+<rect x="220.00" y="228.00" width="498.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="228.00" width="335.46" height="16.00" fill="#006e66"/>
+<text x="801" y="244" fill="#006e66" font-size="19" font-weight="600" text-anchor="end">2,972</text>
+<text x="915" y="244" fill="#006e66" font-size="20" font-weight="700" text-anchor="end">67.36%</text>
+<text x="1160" y="244" fill="#102e39" font-size="19" font-weight="500" text-anchor="end">394 / 922</text>
+<text x="40" y="286" fill="#006e66" font-size="20" font-weight="650" text-anchor="start">R509</text>
+<rect x="220.00" y="270.00" width="498.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="270.00" width="343.02" height="16.00" fill="#006e66"/>
+<text x="801" y="286" fill="#006e66" font-size="19" font-weight="600" text-anchor="end">3,039</text>
+<text x="915" y="286" fill="#006e66" font-size="20" font-weight="700" text-anchor="end">68.88%</text>
+<text x="1160" y="286" fill="#102e39" font-size="19" font-weight="500" text-anchor="end">425 / 922</text>
+<text x="40" y="328" fill="#986110" font-size="20" font-weight="650" text-anchor="start">R477 full</text>
+<rect x="220.00" y="312.00" width="498.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="312.00" width="345.39" height="16.00" fill="#986110"/>
+<text x="801" y="328" fill="#986110" font-size="19" font-weight="600" text-anchor="end">3,060</text>
+<text x="915" y="328" fill="#986110" font-size="20" font-weight="700" text-anchor="end">69.36%</text>
+<text x="1160" y="328" fill="#102e39" font-size="19" font-weight="500" text-anchor="end">433 / 922</text>
+<text x="40" y="370" fill="#48636e" font-size="20" font-weight="650" text-anchor="start">Jev 1.14</text>
+<rect x="220.00" y="354.00" width="498.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="354.00" width="360.52" height="16.00" fill="#48636e"/>
+<text x="801" y="370" fill="#48636e" font-size="19" font-weight="600" text-anchor="end">3,194</text>
+<text x="915" y="370" fill="#48636e" font-size="20" font-weight="700" text-anchor="end">72.39%</text>
+<text x="1160" y="370" fill="#102e39" font-size="19" font-weight="500" text-anchor="end">504 / 922</text>
+<text x="40" y="412" fill="#48636e" font-size="20" font-weight="650" text-anchor="start">d1.3 Ultra</text>
+<rect x="220.00" y="396.00" width="498.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="396.00" width="390.43" height="16.00" fill="#48636e"/>
+<text x="801" y="412" fill="#48636e" font-size="19" font-weight="600" text-anchor="end">3,459</text>
+<text x="915" y="412" fill="#48636e" font-size="20" font-weight="700" text-anchor="end">78.40%</text>
+<text x="1160" y="412" fill="#102e39" font-size="19" font-weight="500" text-anchor="end">651 / 922</text>
+<text x="40" y="453" fill="#48636e" font-size="18" font-weight="400" text-anchor="start">R505 matched v483 on every decision. R511 and R509 tied on the main panel.</text>
+<rect x="40.00" y="484.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="526" fill="#102e39" font-size="24" font-weight="700" text-anchor="start">Local latency on 256 requests</text>
+<text x="1160" y="524" fill="#48636e" font-size="17" font-weight="500" text-anchor="end">Apple M4 Max   /   AC power   /   ms</text>
+<text x="220" y="570" fill="#48636e" font-size="17" font-weight="600" text-anchor="start">Median</text>
+<text x="692" y="570" fill="#48636e" font-size="17" font-weight="600" text-anchor="start">95th percentile</text>
+<text x="40" y="611" fill="#102e39" font-size="20" font-weight="650" text-anchor="start">Valeya v483</text>
+<rect x="220.00" y="595.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="595.00" width="152.44" height="16.00" fill="#102e39"/>
+<text x="671" y="611" fill="#102e39" font-size="20" font-weight="700" text-anchor="end">503.6</text>
+<text x="40" y="654" fill="#006e66" font-size="20" font-weight="650" text-anchor="start">R505</text>
+<rect x="220.00" y="638.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="638.00" width="132.60" height="16.00" fill="#006e66"/>
+<text x="671" y="654" fill="#006e66" font-size="20" font-weight="700" text-anchor="end">438.0</text>
+<text x="40" y="697" fill="#006e66" font-size="20" font-weight="650" text-anchor="start">R498</text>
+<rect x="220.00" y="681.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="681.00" width="107.83" height="16.00" fill="#006e66"/>
+<text x="671" y="697" fill="#006e66" font-size="20" font-weight="700" text-anchor="end">356.2</text>
+<text x="40" y="740" fill="#006e66" font-size="20" font-weight="650" text-anchor="start">R509</text>
+<rect x="220.00" y="724.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="724.00" width="175.84" height="16.00" fill="#006e66"/>
+<text x="671" y="740" fill="#006e66" font-size="20" font-weight="700" text-anchor="end">580.8</text>
+<text x="40" y="783" fill="#986110" font-size="20" font-weight="650" text-anchor="start">R477 full</text>
+<rect x="220.00" y="767.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="220.00" y="767.00" width="330.00" height="16.00" fill="#986110"/>
+<text x="671" y="783" fill="#986110" font-size="20" font-weight="700" text-anchor="end">1,090.1</text>
+<rect x="692.00" y="595.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="692.00" y="595.00" width="161.19" height="16.00" fill="#102e39"/>
+<text x="1143" y="611" fill="#102e39" font-size="20" font-weight="700" text-anchor="end">1,290.6</text>
+<rect x="692.00" y="638.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="692.00" y="638.00" width="150.43" height="16.00" fill="#006e66"/>
+<text x="1143" y="654" fill="#006e66" font-size="20" font-weight="700" text-anchor="end">1,204.5</text>
+<rect x="692.00" y="681.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="692.00" y="681.00" width="158.93" height="16.00" fill="#006e66"/>
+<text x="1143" y="697" fill="#006e66" font-size="20" font-weight="700" text-anchor="end">1,272.5</text>
+<rect x="692.00" y="724.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="692.00" y="724.00" width="197.76" height="16.00" fill="#006e66"/>
+<text x="1143" y="740" fill="#006e66" font-size="20" font-weight="700" text-anchor="end">1,583.5</text>
+<rect x="692.00" y="767.00" width="330.00" height="16.00" fill="#e2e9ea"/>
+<rect x="692.00" y="767.00" width="330.00" height="16.00" fill="#986110"/>
+<text x="1143" y="783" fill="#986110" font-size="20" font-weight="700" text-anchor="end">2,642.3</text>
+<text x="40" y="824" fill="#48636e" font-size="17" font-weight="400" text-anchor="start">Each column has its own scale. Shorter times are better. Online API requests include network time and are omitted.</text>
+<rect x="40.00" y="854.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="896" fill="#102e39" font-size="24" font-weight="700" text-anchor="start">What kept the research models from release?</text>
+<text x="40" y="940" fill="#006e66" font-size="19" font-weight="700" text-anchor="start">R498</text>
+<text x="204" y="940" fill="#102e39" font-size="19" font-weight="400" text-anchor="start">Gained 73 decisions. The minimum was 89. Contrast reached 87/120.</text>
+<text x="40" y="983" fill="#006e66" font-size="19" font-weight="700" text-anchor="start">R509</text>
+<text x="204" y="983" fill="#102e39" font-size="19" font-weight="400" text-anchor="start">Saved 2,208 Inkling reads vs R477 full and trailed by 21 correct decisions.</text>
+<text x="40" y="1026" fill="#006e66" font-size="19" font-weight="700" text-anchor="start">R511</text>
+<text x="204" y="1026" fill="#102e39" font-size="19" font-weight="400" text-anchor="start">Scored 85/120 on contrast. R509 and R477 full scored 84. The minimum was 86.</text>
+<rect x="40.00" y="1070.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="1114" fill="#102e39" font-size="18" font-weight="600" text-anchor="start">All paths used the same requests. Each local run used 12 warmups and shuffled execution order.</text>
+<text x="40" y="1151" fill="#48636e" font-size="17" font-weight="400" text-anchor="start">Internal tests with archived hosted predictions. Exact scoring requires the whole set and the correct action.</text>
+</g></svg>
