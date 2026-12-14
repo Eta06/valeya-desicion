@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="944" viewBox="0 0 1200 944" role="img" aria-labelledby="title description">
+<title id="title">Where does the accuracy gap come from?</title>
+<desc id="description">Correct answers by locale. Points show the difference in accuracy between R448 and each rival.</desc>
+<rect width="1200" height="944" fill="#ffffff"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" font-variant-numeric="tabular-nums">
+<text x="36" y="38" fill="#006d60" font-size="15" font-weight="700" text-anchor="start">VALEYA    /    R480    •    4,412 DECISIONS    /    3,490 REQUESTS</text>
+<text x="1164" y="38" fill="#4a6075" font-size="15" font-weight="500" text-anchor="end">Exact match  ·  Multiple selection</text>
+<text x="35" y="89" fill="#173454" font-size="37" font-weight="700" text-anchor="start">Where does the accuracy gap come from?</text>
+<text x="36" y="125" fill="#4a6075" font-size="20" font-weight="400" text-anchor="start">English, Spanish and French account for 216 of the 226 decisions separating R448 from Jev.</text>
+<text x="36" y="169" fill="#4a6075" font-size="14" font-weight="700" text-anchor="start">CORRECT ANSWERS</text>
+<text x="540" y="169" fill="#4a6075" font-size="15" font-weight="700" text-anchor="start">R448  −  JEV 1.14</text>
+<text x="866" y="169" fill="#4a6075" font-size="15" font-weight="700" text-anchor="start">R448  −  d1.3 ULTRA</text>
+<text x="36" y="204" fill="#4a6075" font-size="16" font-weight="600" text-anchor="start">Locale</text>
+<text x="200" y="204" fill="#4a6075" font-size="16" font-weight="500" text-anchor="end">Total</text>
+<text x="274" y="204" fill="#4a6075" font-size="16" font-weight="500" text-anchor="end">v443</text>
+<text x="348" y="204" fill="#006d60" font-size="16" font-weight="700" text-anchor="end">R448</text>
+<text x="417" y="204" fill="#4a6075" font-size="16" font-weight="500" text-anchor="end">Jev</text>
+<text x="492" y="204" fill="#4a6075" font-size="16" font-weight="500" text-anchor="end">Ultra</text>
+<path d="M36.00 218H1164.00" stroke="#173454" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="25" y="219" width="1150" height="48" fill="#fcf3ee"/>
+<text x="36" y="250" fill="#173454" font-size="17" font-weight="600" text-anchor="start">English</text>
+<text x="200" y="250" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">906</text>
+<text x="274" y="250" fill="#173454" font-size="18" font-weight="400" text-anchor="end">520</text>
+<text x="348" y="250" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">574</text>
+<text x="417" y="250" fill="#173454" font-size="18" font-weight="400" text-anchor="end">654</text>
+<text x="492" y="250" fill="#173454" font-size="18" font-weight="400" text-anchor="end">717</text>
+<rect x="25" y="267" width="1150" height="48" fill="#fcf3ee"/>
+<text x="36" y="298" fill="#173454" font-size="17" font-weight="600" text-anchor="start">Spanish</text>
+<text x="200" y="298" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">736</text>
+<text x="274" y="298" fill="#173454" font-size="18" font-weight="400" text-anchor="end">431</text>
+<text x="348" y="298" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">464</text>
+<text x="417" y="298" fill="#173454" font-size="18" font-weight="400" text-anchor="end">541</text>
+<text x="492" y="298" fill="#173454" font-size="18" font-weight="400" text-anchor="end">571</text>
+<rect x="25" y="315" width="1150" height="48" fill="#fcf3ee"/>
+<text x="36" y="346" fill="#173454" font-size="17" font-weight="600" text-anchor="start">French</text>
+<text x="200" y="346" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">658</text>
+<text x="274" y="346" fill="#173454" font-size="18" font-weight="400" text-anchor="end">348</text>
+<text x="348" y="346" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">395</text>
+<text x="417" y="346" fill="#173454" font-size="18" font-weight="400" text-anchor="end">454</text>
+<text x="492" y="346" fill="#173454" font-size="18" font-weight="400" text-anchor="end">495</text>
+<text x="36" y="394" fill="#173454" font-size="17" font-weight="600" text-anchor="start">Japanese</text>
+<text x="200" y="394" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">452</text>
+<text x="274" y="394" fill="#173454" font-size="18" font-weight="400" text-anchor="end">337</text>
+<text x="348" y="394" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">363</text>
+<text x="417" y="394" fill="#173454" font-size="18" font-weight="400" text-anchor="end">351</text>
+<text x="492" y="394" fill="#173454" font-size="18" font-weight="400" text-anchor="end">360</text>
+<rect x="25" y="411" width="1150" height="48" fill="#f4f7f9"/>
+<text x="36" y="442" fill="#173454" font-size="17" font-weight="600" text-anchor="start">Indonesian</text>
+<text x="200" y="442" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">382</text>
+<text x="274" y="442" fill="#173454" font-size="18" font-weight="400" text-anchor="end">197</text>
+<text x="348" y="442" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">202</text>
+<text x="417" y="442" fill="#173454" font-size="18" font-weight="400" text-anchor="end">221</text>
+<text x="492" y="442" fill="#173454" font-size="18" font-weight="400" text-anchor="end">268</text>
+<text x="36" y="490" fill="#173454" font-size="17" font-weight="600" text-anchor="start">German</text>
+<text x="200" y="490" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">344</text>
+<text x="274" y="490" fill="#173454" font-size="18" font-weight="400" text-anchor="end">232</text>
+<text x="348" y="490" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">255</text>
+<text x="417" y="490" fill="#173454" font-size="18" font-weight="400" text-anchor="end">267</text>
+<text x="492" y="490" fill="#173454" font-size="18" font-weight="400" text-anchor="end">283</text>
+<rect x="25" y="507" width="1150" height="48" fill="#f4f7f9"/>
+<text x="36" y="538" fill="#173454" font-size="17" font-weight="600" text-anchor="start">Arabic</text>
+<text x="200" y="538" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">296</text>
+<text x="274" y="538" fill="#173454" font-size="18" font-weight="400" text-anchor="end">189</text>
+<text x="348" y="538" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">220</text>
+<text x="417" y="538" fill="#173454" font-size="18" font-weight="400" text-anchor="end">223</text>
+<text x="492" y="538" fill="#173454" font-size="18" font-weight="400" text-anchor="end">241</text>
+<text x="36" y="586" fill="#173454" font-size="17" font-weight="600" text-anchor="start">Hindi</text>
+<text x="200" y="586" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">190</text>
+<text x="274" y="586" fill="#173454" font-size="18" font-weight="400" text-anchor="end">130</text>
+<text x="348" y="586" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">150</text>
+<text x="417" y="586" fill="#173454" font-size="18" font-weight="400" text-anchor="end">173</text>
+<text x="492" y="586" fill="#173454" font-size="18" font-weight="400" text-anchor="end">178</text>
+<rect x="25" y="603" width="1150" height="48" fill="#f4f7f9"/>
+<text x="36" y="634" fill="#173454" font-size="17" font-weight="600" text-anchor="start">Korean</text>
+<text x="200" y="634" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">98</text>
+<text x="274" y="634" fill="#173454" font-size="18" font-weight="400" text-anchor="end">83</text>
+<text x="348" y="634" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">88</text>
+<text x="417" y="634" fill="#173454" font-size="18" font-weight="400" text-anchor="end">69</text>
+<text x="492" y="634" fill="#173454" font-size="18" font-weight="400" text-anchor="end">85</text>
+<text x="36" y="682" fill="#173454" font-size="17" font-weight="600" text-anchor="start">Portuguese</text>
+<text x="200" y="682" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">96</text>
+<text x="274" y="682" fill="#173454" font-size="18" font-weight="400" text-anchor="end">63</text>
+<text x="348" y="682" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">66</text>
+<text x="417" y="682" fill="#173454" font-size="18" font-weight="400" text-anchor="end">66</text>
+<text x="492" y="682" fill="#173454" font-size="18" font-weight="400" text-anchor="end">71</text>
+<rect x="25" y="699" width="1150" height="48" fill="#f4f7f9"/>
+<text x="36" y="730" fill="#173454" font-size="17" font-weight="600" text-anchor="start">Dutch</text>
+<text x="200" y="730" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">62</text>
+<text x="274" y="730" fill="#173454" font-size="18" font-weight="400" text-anchor="end">36</text>
+<text x="348" y="730" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">38</text>
+<text x="417" y="730" fill="#173454" font-size="18" font-weight="400" text-anchor="end">38</text>
+<text x="492" y="730" fill="#173454" font-size="18" font-weight="400" text-anchor="end">43</text>
+<text x="36" y="778" fill="#173454" font-size="17" font-weight="600" text-anchor="start">Chinese</text>
+<text x="200" y="778" fill="#4a6075" font-size="17" font-weight="400" text-anchor="end">58</text>
+<text x="274" y="778" fill="#173454" font-size="18" font-weight="400" text-anchor="end">42</text>
+<text x="348" y="778" fill="#006d60" font-size="18" font-weight="700" text-anchor="end">44</text>
+<text x="417" y="778" fill="#173454" font-size="18" font-weight="400" text-anchor="end">38</text>
+<text x="492" y="778" fill="#173454" font-size="18" font-weight="400" text-anchor="end">38</text>
+<path d="M568.40 218V795" stroke="#e0e6ea" stroke-width="1"/>
+<text x="568.4" y="204" fill="#4a6075" font-size="15" font-weight="500" text-anchor="middle">−20</text>
+<path d="M642.00 218V795" stroke="#a4b2bd" stroke-width="1.6"/>
+<text x="642.0" y="204" fill="#4a6075" font-size="15" font-weight="500" text-anchor="middle">0</text>
+<path d="M715.60 218V795" stroke="#e0e6ea" stroke-width="1"/>
+<text x="715.6" y="204" fill="#4a6075" font-size="15" font-weight="500" text-anchor="middle">+20</text>
+<text x="836" y="204" fill="#4a6075" font-size="15" font-weight="500" text-anchor="end">pp</text>
+<path d="M595.95 243H623.07" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="609.51" cy="243" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="249" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−8.8</text>
+<path d="M589.36 291H617.97" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="603.50" cy="291" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="297" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−10.5</text>
+<path d="M592.56 339H625.53" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="609.00" cy="339" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="345" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−9.0</text>
+<path d="M632.21 387H671.57" stroke="#006d60" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="651.77" cy="387" r="5.2" fill="#006d60" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="393" fill="#006d60" font-size="17" font-weight="600" text-anchor="end">+2.7</text>
+<path d="M599.57 435H647.89" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="623.70" cy="435" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="441" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−5.0</text>
+<path d="M608.16 483H650.51" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="629.16" cy="483" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="489" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−3.5</text>
+<path d="M614.46 531H662.72" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="638.27" cy="531" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="537" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−1.0</text>
+<path d="M569.19 579H625.02" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="597.45" cy="579" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="585" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−12.1</text>
+<path d="M676.14 627H750.46" stroke="#006d60" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="713.35" cy="627" r="5.2" fill="#006d60" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="633" fill="#006d60" font-size="17" font-weight="600" text-anchor="end">+19.4</text>
+<path d="M596.47 675H687.53" stroke="#4a6075" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="642.00" cy="675" r="5.2" fill="#4a6075" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="681" fill="#4a6075" font-size="17" font-weight="600" text-anchor="end">0.0</text>
+<path d="M588.58 723H695.42" stroke="#4a6075" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="642.00" cy="723" r="5.2" fill="#4a6075" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="729" fill="#4a6075" font-size="17" font-weight="600" text-anchor="end">0.0</text>
+<path d="M622.97 771H738.84" stroke="#006d60" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="680.07" cy="771" r="5.2" fill="#006d60" stroke="#fff" stroke-width="1.2"/>
+<text x="836" y="777" fill="#006d60" font-size="17" font-weight="600" text-anchor="end">+10.3</text>
+<path d="M894.40 218V795" stroke="#e0e6ea" stroke-width="1"/>
+<text x="894.4" y="204" fill="#4a6075" font-size="15" font-weight="500" text-anchor="middle">−20</text>
+<path d="M968.00 218V795" stroke="#a4b2bd" stroke-width="1.6"/>
+<text x="968.0" y="204" fill="#4a6075" font-size="15" font-weight="500" text-anchor="middle">0</text>
+<path d="M1041.60 218V795" stroke="#e0e6ea" stroke-width="1"/>
+<text x="1041.6" y="204" fill="#4a6075" font-size="15" font-weight="500" text-anchor="middle">+20</text>
+<text x="1162" y="204" fill="#4a6075" font-size="15" font-weight="500" text-anchor="end">pp</text>
+<path d="M894.63 243H925.21" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="909.92" cy="243" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="249" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−15.8</text>
+<path d="M898.78 291H930.65" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="914.50" cy="291" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="297" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−14.5</text>
+<path d="M894.29 339H930.04" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="912.07" cy="339" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="345" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−15.2</text>
+<path d="M949.68 387H991.16" stroke="#006d60" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="970.44" cy="387" r="5.2" fill="#006d60" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="393" fill="#006d60" font-size="17" font-weight="600" text-anchor="end">+0.7</text>
+<path d="M879.30 435H930.71" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="904.42" cy="435" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="441" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−17.3</text>
+<path d="M917.28 483H958.34" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="938.05" cy="483" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="489" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−8.1</text>
+<path d="M917.76 531H965.53" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="941.89" cy="531" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="537" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−7.1</text>
+<path d="M886.65 579H939.84" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="913.77" cy="579" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="585" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−14.7</text>
+<path d="M946.97 627H1011.72" stroke="#006d60" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="979.27" cy="627" r="5.2" fill="#006d60" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="633" fill="#006d60" font-size="17" font-weight="600" text-anchor="end">+3.1</text>
+<path d="M906.02 675H991.24" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="948.83" cy="675" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="681" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−5.2</text>
+<path d="M884.90 723H991.74" stroke="#b0402f" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="938.32" cy="723" r="5.2" fill="#b0402f" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="729" fill="#b0402f" font-size="17" font-weight="600" text-anchor="end">−8.1</text>
+<path d="M948.63 771H1064.84" stroke="#006d60" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="1006.07" cy="771" r="5.2" fill="#006d60" stroke="#fff" stroke-width="1.2"/>
+<text x="1162" y="777" fill="#006d60" font-size="17" font-weight="600" text-anchor="end">+10.3</text>
+<path d="M36.00 795H1164.00" stroke="#173454" stroke-width="1.4" stroke-linecap="round"/>
+<text x="36" y="833" fill="#173454" font-size="17" font-weight="500" text-anchor="start">Dots show percentage-point gaps. Lines show 95% intervals from resampling whole requests.</text>
+<text x="36" y="865" fill="#4a6075" font-size="16" font-weight="400" text-anchor="start">Positive values favor R448. Each row has at least 50 decisions. Topics and question types vary by locale.</text>
+<text x="36" y="903" fill="#4a6075" font-size="16" font-weight="400" text-anchor="start">R448 uses the full Inkling reader. v443 is the released comparison model. Both run locally.</text>
+</g></svg>

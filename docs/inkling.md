@@ -53,6 +53,8 @@ We selected the fusion on 633 grouped development decisions and checked it on 37
 
 On the 281-decision archive, Jev had 197 exact decisions and Ultra had 199. Full leads by 13 against Ultra, with a paired interval of −1.37 to +10.32 points. That interval includes zero. The 209 natural cases in the archive are unchanged from v443 at 163 exact.
 
+[Paired results for all 23 tags](locale-gaps.md) cover the wins and losses against both rivals, with an adjustment for 46 comparisons.
+
 The main comparison includes 23 locale tags. Full scored 363/452 on Japanese against 351 for Jev and 360 for Ultra. It scored 88/98 on Korean against 69 and 85. Both differences against Ultra have intervals that include zero. Language slices are exploratory and some are tiny. The Turkish panel above is separate. Per-locale counts and intervals for slices with at least 50 decisions are in the [aggregate data](../benchmarks/r448-comparison.json).
 
 All panels are internal, reused and partly overlapping. Compare each separately. The intervals use 20,000 paired bootstrap draws grouped by normalized passage. They do not account for repeated model selection or multiple comparisons. No new hosted calls were made. These measurements are specific to the Valeya protocol and do not estimate the Artificial Analysis Decision Index.
