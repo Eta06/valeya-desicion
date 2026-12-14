@@ -20,10 +20,10 @@ def _run(stack):
     parser.add_argument("--request", required=True, type=Path)
     parser.add_argument("--base-dir", type=Path)
     parser.add_argument(
-        "--parent-bundle", type=Path, help="v400 bundle for v431 or v443 Expert"
+        "--parent-bundle", type=Path, help="v400 bundle for v431, v443 or v467 Expert"
     )
     parser.add_argument(
-        "--gemma-dir", type=Path, help="Local 4-bit Gemma 4 E4B for v431 or v443"
+        "--gemma-dir", type=Path, help="Local 4-bit Gemma 4 E4B for v431, v443 or v467"
     )
     parser.add_argument(
         "--device",
@@ -52,30 +52,32 @@ def _run(stack):
     )
     args = parser.parse_args()
     version = json.loads((args.bundle / "manifest.json").read_bytes())["version"]
-    extended = version in ("v378", "v400", "v431", "v443")
+    extended = version in ("v378", "v400", "v431", "v443", "v467")
     opts = {}
     if args.profile is not None and version != "v400":
         parser.error("--profile requires v400")
-    if version in ("v431", "v443"):
+    if version in ("v431", "v443", "v467"):
         if not args.parent_bundle or not args.gemma_dir:
             parser.error(f"{version} requires --parent-bundle and --gemma-dir")
         if args.device not in ("auto", "mlx"):
             parser.error(f"{version} requires MLX. Use v400 for CPU inference.")
     elif args.parent_bundle or args.gemma_dir:
-        parser.error("--parent-bundle and --gemma-dir require v431 or v443")
+        parser.error("--parent-bundle and --gemma-dir require v431, v443 or v467")
     if (
         args.clarification_fallback
         and not extended
         and version not in CLARIFICATION_VERSIONS
     ):
         parser.error(
-            "--clarification-fallback requires v321, v327, v339, v356, v378, v400, v431 or v443"
+            "--clarification-fallback requires v321, v327, v339, v356, v378, v400, v431, v443 or v467"
         )
     if args.device == "mlx" and not extended and version not in DIRECT_VERSIONS:
         parser.error("--device mlx requires a direct text bundle")
     if extended or version in DIRECT_VERSIONS:
-        if version in ("v431", "v443"):
-            if version == "v443":
+        if version in ("v431", "v443", "v467"):
+            if version == "v467":
+                from .expert_v467 import ExpertModel
+            elif version == "v443":
                 from .expert_v443 import ExpertModel
             else:
                 from .expert import ExpertModel

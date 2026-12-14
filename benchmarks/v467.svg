@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="944" viewBox="0 0 1200 944" role="img" aria-labelledby="title desc"><title id="title">Valeya v467   /   More complete answers</title><desc id="desc">90 additional exact decisions on the same 4,412 questions. The new reader still avoids some supported answers.</desc><rect width="1200" height="944" fill="#fff"/><g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-variant-numeric="tabular-nums">
+<text x="40" y="46" fill="#102e39" font-size="31" font-weight="700" text-anchor="start">Valeya v467   /   More complete answers</text>
+<text x="1160" y="44" fill="#006e66" font-size="16" font-weight="700" text-anchor="end">TEXT    /    EXPERT</text>
+<rect x="40.00" y="65.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="105" fill="#102e39" font-size="22" font-weight="600" text-anchor="start">Exact decision</text>
+<text x="1160" y="105" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">Both questions correct</text>
+<text x="40" y="149" fill="#102e39" font-size="19" font-weight="500" text-anchor="start">d1.3 Ultra</text>
+<rect x="218.00" y="133.00" width="415.00" height="20.00" fill="#e2e9ea"/>
+<rect x="218.00" y="133.00" width="325.36" height="20.00" fill="#698897"/>
+<text x="736" y="149" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">78.40%</text>
+<text x="896" y="149" fill="#102e39" font-size="18" font-weight="500" text-anchor="end">3,459 / 4,412</text>
+<text x="1160" y="149" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">651 / 922</text>
+<text x="40" y="195" fill="#102e39" font-size="19" font-weight="500" text-anchor="start">Jev 1.14</text>
+<rect x="218.00" y="179.00" width="415.00" height="20.00" fill="#e2e9ea"/>
+<rect x="218.00" y="179.00" width="300.43" height="20.00" fill="#698897"/>
+<text x="736" y="195" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">72.39%</text>
+<text x="896" y="195" fill="#102e39" font-size="18" font-weight="500" text-anchor="end">3,194 / 4,412</text>
+<text x="1160" y="195" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">504 / 922</text>
+<text x="40" y="241" fill="#006e66" font-size="19" font-weight="700" text-anchor="start">Valeya v467</text>
+<rect x="218.00" y="225.00" width="415.00" height="20.00" fill="#e2e9ea"/>
+<rect x="218.00" y="225.00" width="264.03" height="20.00" fill="#006e66"/>
+<text x="736" y="241" fill="#006e66" font-size="20" font-weight="600" text-anchor="end">63.62%</text>
+<text x="896" y="241" fill="#006e66" font-size="18" font-weight="500" text-anchor="end">2,807 / 4,412</text>
+<text x="1160" y="241" fill="#006e66" font-size="20" font-weight="600" text-anchor="end">381 / 922</text>
+<text x="40" y="287" fill="#102e39" font-size="19" font-weight="500" text-anchor="start">Valeya v443</text>
+<rect x="218.00" y="271.00" width="415.00" height="20.00" fill="#e2e9ea"/>
+<rect x="218.00" y="271.00" width="255.57" height="20.00" fill="#96a9b0"/>
+<text x="736" y="287" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">61.58%</text>
+<text x="896" y="287" fill="#102e39" font-size="18" font-weight="500" text-anchor="end">2,717 / 4,412</text>
+<text x="1160" y="287" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">349 / 922</text>
+<rect x="40.00" y="316.00" width="1120.00" height="1.00" fill="#e2e9ea"/>
+<rect x="40.00" y="334.00" width="1120.00" height="72.00" fill="#eef6f3"/>
+<text x="60" y="380" fill="#006e66" font-size="34" font-weight="700" text-anchor="start">+90</text>
+<text x="171" y="362" fill="#006e66" font-size="18" font-weight="600" text-anchor="start">net decisions over v443</text>
+<text x="171" y="386" fill="#48636e" font-size="17" font-weight="400" text-anchor="start">133 fixed, 43 lost</text>
+<text x="558" y="362" fill="#006e66" font-size="18" font-weight="600" text-anchor="start">+2.04 percentage points</text>
+<text x="558" y="386" fill="#48636e" font-size="17" font-weight="400" text-anchor="start">95% paired interval   +1.46 to +2.63</text>
+<text x="1134" y="362" fill="#006e66" font-size="18" font-weight="600" text-anchor="end">Brier score</text>
+<text x="1134" y="386" fill="#48636e" font-size="17" font-weight="500" text-anchor="end">0.1830 → 0.1777</text>
+<text x="40" y="454" fill="#102e39" font-size="22" font-weight="600" text-anchor="start">Why a supported answer was missed</text>
+<text x="1160" y="454" fill="#48636e" font-size="16" font-weight="500" text-anchor="end">v467    /    answerable questions</text>
+<text x="40" y="495" fill="#48636e" font-size="19" font-weight="400" text-anchor="start">1,139 of 2,628 answerable questions were missed.</text>
+<rect x="40.00" y="520.00" width="514.24" height="32.00" fill="#ab4936"/>
+<rect x="556.24" y="520.00" width="263.50" height="32.00" fill="#ce7451"/>
+<rect x="821.74" y="520.00" width="308.73" height="32.00" fill="#ac6716"/>
+<rect x="1132.47" y="520.00" width="25.53" height="32.00" fill="#698897"/>
+<rect x="40.00" y="579.00" width="9.00" height="18.00" fill="#ab4936"/>
+<text x="57" y="594" fill="#ab4936" font-size="21" font-weight="700" text-anchor="start">525</text>
+<text x="105" y="594" fill="#102e39" font-size="17" font-weight="400" text-anchor="start">Chose none</text>
+<rect x="316.00" y="579.00" width="9.00" height="18.00" fill="#ce7451"/>
+<text x="333" y="594" fill="#ce7451" font-size="21" font-weight="700" text-anchor="start">270</text>
+<text x="381" y="594" fill="#102e39" font-size="17" font-weight="400" text-anchor="start">Asked for details</text>
+<rect x="592.00" y="579.00" width="9.00" height="18.00" fill="#ac6716"/>
+<text x="609" y="594" fill="#ac6716" font-size="21" font-weight="700" text-anchor="start">316</text>
+<text x="657" y="594" fill="#102e39" font-size="17" font-weight="400" text-anchor="start">Wrong count</text>
+<rect x="868.00" y="579.00" width="9.00" height="18.00" fill="#698897"/>
+<text x="885" y="594" fill="#698897" font-size="21" font-weight="700" text-anchor="start">28</text>
+<text x="933" y="594" fill="#102e39" font-size="17" font-weight="400" text-anchor="start">Wrong set or action</text>
+<rect x="40.00" y="629.00" width="1120.00" height="1.00" fill="#e2e9ea"/>
+<text x="40" y="673" fill="#102e39" font-size="22" font-weight="600" text-anchor="start">Local request latency</text>
+<text x="1160" y="673" fill="#48636e" font-size="17" font-weight="500" text-anchor="end">Warm runs on AC power    /    M4 Max</text>
+<text x="758" y="709" fill="#48636e" font-size="16" font-weight="500" text-anchor="end">p50  (ms)</text>
+<text x="950" y="709" fill="#48636e" font-size="16" font-weight="500" text-anchor="end">p95  (ms)</text>
+<text x="1160" y="709" fill="#48636e" font-size="16" font-weight="500" text-anchor="end">p99  (ms)</text>
+<text x="40" y="754" fill="#102e39" font-size="19" font-weight="600" text-anchor="start">Valeya v467</text>
+<rect x="218.00" y="746.00" width="415.00" height="6.00" fill="#006e66"/>
+<rect x="218.00" y="740.00" width="170.13" height="18.00" fill="#006e66"/>
+<text x="758" y="755" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">417.3</text>
+<text x="950" y="755" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">1,017.9</text>
+<text x="1160" y="755" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">1,407.9</text>
+<text x="40" y="796" fill="#102e39" font-size="19" font-weight="600" text-anchor="start">Valeya v443</text>
+<rect x="218.00" y="788.00" width="180.14" height="6.00" fill="#698897"/>
+<rect x="218.00" y="782.00" width="72.76" height="18.00" fill="#698897"/>
+<text x="758" y="797" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">178.5</text>
+<text x="950" y="797" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">441.9</text>
+<text x="1160" y="797" fill="#102e39" font-size="20" font-weight="600" text-anchor="end">656.9</text>
+<rect x="40.00" y="833.00" width="1120.00" height="1.00" fill="#102e39"/>
+<text x="40" y="870" fill="#102e39" font-size="17" font-weight="400" text-anchor="start">Time includes all local readers and decoding on the same 256 requests. Bars show median and p95.</text>
+<text x="40" y="904" fill="#48636e" font-size="17" font-weight="400" text-anchor="start">Scores use the full fixed panel. Jev and Ultra results come from saved API responses. No new calls.</text>
+</g></svg>
