@@ -1,0 +1,112 @@
+{
+  "bytes": 5790537,
+  "contents": {
+    "NOTICES.txt": {
+      "bytes": 649,
+      "sha256": "3992ec30de9ac5e7ae417c2f31a01989b00f6d5baa6f2df7244808a2d5995daa"
+    },
+    "expert/NOTICES.txt": {
+      "bytes": 999,
+      "sha256": "7f9ba4e00b10336bd67b1072af906cadbffd36917dcb6694977d599f99413eab"
+    },
+    "expert/expert/NOTICES.txt": {
+      "bytes": 783,
+      "sha256": "1ff5b024af3167f19600c09b6f3d814a670f3b7eb0f3be6a07a97055e220e646"
+    },
+    "expert/expert/context.safetensors": {
+      "bytes": 284,
+      "sha256": "414984c85a6179c1ea689eca39946de279c21454bb16bb79628af404446b0994"
+    },
+    "expert/expert/expert/NOTICES.txt": {
+      "bytes": 1027,
+      "sha256": "3c84084191d0f0b2c2b8bf4c6cdff03187b862818d90cf55edd2db9213a700d0"
+    },
+    "expert/expert/expert/head-0.safetensors": {
+      "bytes": 1383236,
+      "sha256": "a1bab1e48a475d17233cfe42a3498b44952828e815e742e151a52fbb8718793e"
+    },
+    "expert/expert/expert/head-1.safetensors": {
+      "bytes": 1383236,
+      "sha256": "6e39d7d0941f6ce3ae8d1abd616d752f5a0663ce82f6bafe03492163098bec38"
+    },
+    "expert/expert/expert/manifest.json": {
+      "bytes": 3563,
+      "sha256": "c0f8986e25018b1c910ab794f47529cf40349685476a82068b548a43b6716f3c"
+    },
+    "expert/expert/expert/menu-0.safetensors": {
+      "bytes": 1383236,
+      "sha256": "11ab270bf43f399ecdaa11049e2e07da7ea4ca2fe1a392456ced57dc6c7cd03c"
+    },
+    "expert/expert/expert/menu-1.safetensors": {
+      "bytes": 1383236,
+      "sha256": "5e386f7e1bd8bcf0b71067d110e7dc4885cb4647e2ac089486025a20707a5963"
+    },
+    "expert/expert/expert/moments.safetensors": {
+      "bytes": 20616,
+      "sha256": "e1a7fd175146c7e7c8ef97b7e24e167fab89bd50e644f556c2c95989acb93d88"
+    },
+    "expert/expert/manifest.json": {
+      "bytes": 528,
+      "sha256": "72ad756beb913bf12994f328fc4d23b57c77254d7775efaa2e3e7a09b89407c5"
+    },
+    "expert/manifest.json": {
+      "bytes": 2949,
+      "sha256": "d348c981d71668178e4ed5dcab735273ae183812e62e667e8624c6a0ca8c801c"
+    },
+    "expert/semantic.safetensors": {
+      "bytes": 61844,
+      "sha256": "61e2addf699e40855eaaa25330a721b844e146e6d25a54d3a866d2ce6aaf9a74"
+    },
+    "router.safetensors": {
+      "bytes": 621552,
+      "sha256": "c5f5fac53038297fffe9314968501dec02b73417787429073aed2585d6634c0f"
+    }
+  },
+  "expert_sha256": "d348c981d71668178e4ed5dcab735273ae183812e62e667e8624c6a0ca8c801c",
+  "external": {
+    "gguf": {
+      "adapted": "c419c87df0488a849fea6e80ec988887b828c8b69091ebea9b3a5b9554d901f6",
+      "file": "Inkling-2-Mini-GSQ-RCO-IQ3_XXS.gguf",
+      "original": "f6533d05a0f01d6187160a51dc43e136b39dcc69485c2b819fda7ade0f4611ea",
+      "repository": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "revision": "f0da1097633dd7c2f5733e4077cff861be122245"
+    },
+    "runtime": {
+      "archive": "llama-b13171-bin-macos-arm64.tar.gz",
+      "headers": {
+        "ggml-alloc.h": "d114067f9099c4a0e2bbc0625c676d4894d9cf0ea27168ee072c7de0e71bb51d",
+        "ggml-backend.h": "31879e16308b7894f2156d34d0fb4fbf62e919c11799ebe656e5f9b2d2415052",
+        "ggml-cpp.h": "bc15ba002c68685df23faae42df0d2b3d58032011f88b649021ab92485862c72",
+        "ggml-cpu.h": "316279e004cdeb8e6ef78599acb602bf79a8abdf897fed9fd1914808c1518c6e",
+        "ggml-opt.h": "3586de1bc8a934b5c72339e2b6937b0641e8f149b512231e666f67de0736eea2",
+        "ggml.h": "2c37ae7e63c6b1db28891fea892d5001d24c27b9bc13dfad8b487f3909b2ba35",
+        "gguf.h": "108cb431b4e2c04e1ff1f1f21a8588a019da7d1f24ceca610d0d1ff0e24769fa",
+        "llama.h": "95139e4abb8300c3d2b13b37499a834bf8cf1a3bb00a53b93f133ab48632c8a4"
+      },
+      "libraries": {
+        "libggml-base.1.dylib": "0f51759555ae79a31a2af5ded1a40742a73ed8eed6c00328220e4cc66056785a",
+        "libggml-blas.1.dylib": "4b9151acb5060111cb53a78b0e05ae12f713fb2aeb8f7932072ba4818d1e26bc",
+        "libggml-cpu.1.dylib": "f31da83539d94c34957eec3604c27d8fd35995535ac04bf629bd6b16b7bd78a9",
+        "libggml-metal.1.dylib": "cf2b6f2b60b698bd5a9d7e709857b24d4606525a0c26410058383b1e9c58fb15",
+        "libggml-rpc.1.dylib": "21fd7cccd50ea60487fabb89ebe2da98bdbcec1b61a2272d0c71879c03e65415",
+        "libggml.1.dylib": "584c41dd68ce78b360f4e979217b1510b4b95624de2374fbec8e8db97d46980d",
+        "libllama.1.dylib": "8852c9b6e5a2a795f9e645420a835800c7846652decaad08988f53624ce4a17f"
+      },
+      "revision": "88405c1afe4557e6e90e078650d94d61a3a568aa",
+      "sha256": "2aabc6be47f7287c30c734c6af2118a765b8e1db17bde84af3a34c134561d84b",
+      "source": "8238e7dad23e7b23b5bc9aee70a6519f41b2d40ebfc3815842d160b27a3f437e"
+    },
+    "tokenizer": {
+      "file": "tokenizer.json",
+      "repository": "thinkingmachines/Inkling-2-Mini",
+      "revision": "5703cc202c340ac1bfcaa761345d5fd4cfc1d21c",
+      "sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6"
+    }
+  },
+  "file": "valeya-v525-expert.zip",
+  "manifest_sha256": "4932f90de3359451740c2f4d0252c3c19937caf892b344caf9ed6b48d6cabbf0",
+  "parent_sha256": "9bceec1d3cc6a3023b2a0a8402d4af04b547ed0e6eb8760c5091e8791be6e6e4",
+  "sha256": "7bbf1608ead50566346e45d28d0b28320ed956e8a5be45c629b10aba70a96066",
+  "unpacked": 6250687,
+  "version": "v525"
+}

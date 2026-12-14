@@ -4,6 +4,9 @@ Each result below belongs to the named experiment's panel. See [matched Mac data
 
 | Experiment | Change and outcome |
 | --- | --- |
+| v525 | Use agreement and estimated score changes to choose an extra reader. Gained 106 decisions over v483 with 20 more exact pairs. Lower observed median, longer p95 and p99. [Results and installation](docs/releases/v525.md) · [Weights](https://github.com/Eta06/valeya-desicion/releases/tag/v525) |
+| v483 | Added a local Inkling reader for descriptions. Gained 92 decisions over v467. [Report](docs/releases/v483.md) |
+| v467 | Added a second Gemma read with full menu context. Gained 90 decisions over v443. [Report](docs/releases/v467.md) |
 | R448 and R456 | R448 used local Inkling scores to gain 251 exact answers over v443. The smaller R456 approximation gained 71. Both lost ground on contrast. [Full comparison](docs/inkling.md) · [Error analysis](docs/decision-errors.md) |
 | v443 | Read option descriptions with a second pair of heads, combined named choices using member agreement and mapped both input tables. On 4,412 common decisions, 258 gains and 90 losses against v431. [Report](docs/releases/v443.md) · [Download](https://github.com/Eta06/valeya-desicion/releases/tag/v443) |
 | v431 | Added an optional local Expert extension. It gained 368 multi-select decisions over Pro at higher latency. The ZIP contains only Valeya heads, statistics, calibration and notices. [Setup and measurements](docs/releases/v431.md) · [Extension](https://github.com/Eta06/valeya-desicion/releases/tag/v431) |
