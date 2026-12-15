@@ -1,0 +1,296 @@
+{
+  "schedule": {
+    "epochs": 6,
+    "head_lr": 0.0007,
+    "body_lr": 1.6e-05,
+    "steps": 1200,
+    "seed": 629332,
+    "batch": 32
+  },
+  "initial": {
+    "n": 800,
+    "exact": 200,
+    "brier": 0.1899666041135788,
+    "nll": 2.871194839477539,
+    "temperature": 1.2,
+    "counts": {
+      "positive": [
+        0,
+        400
+      ],
+      "empty": [
+        0,
+        200
+      ],
+      "ask": [
+        200,
+        200
+      ]
+    },
+    "chosen": {
+      "ask": 800
+    }
+  },
+  "history": [
+    {
+      "n": 800,
+      "exact": 309,
+      "brier": 0.22095631062984467,
+      "nll": 2.3457441329956055,
+      "temperature": 1.2,
+      "counts": {
+        "positive": [
+          0,
+          400
+        ],
+        "empty": [
+          161,
+          200
+        ],
+        "ask": [
+          148,
+          200
+        ]
+      },
+      "chosen": {
+        "ask": 259,
+        "0": 541
+      },
+      "epoch": 1,
+      "loss": 3.6379866003990173,
+      "steps": 200
+    },
+    {
+      "n": 800,
+      "exact": 315,
+      "brier": 0.2120535969734192,
+      "nll": 2.2111258506774902,
+      "temperature": 0.9,
+      "counts": {
+        "positive": [
+          3,
+          400
+        ],
+        "empty": [
+          139,
+          200
+        ],
+        "ask": [
+          173,
+          200
+        ]
+      },
+      "chosen": {
+        "ask": 329,
+        "0": 453,
+        "4": 13,
+        "2": 5
+      },
+      "epoch": 2,
+      "loss": 3.285308643579483,
+      "steps": 400
+    },
+    {
+      "n": 800,
+      "exact": 323,
+      "brier": 0.2048933357000351,
+      "nll": 2.1616175174713135,
+      "temperature": 0.9,
+      "counts": {
+        "positive": [
+          7,
+          400
+        ],
+        "empty": [
+          136,
+          200
+        ],
+        "ask": [
+          180,
+          200
+        ]
+      },
+      "chosen": {
+        "ask": 329,
+        "0": 433,
+        "4": 21,
+        "2": 14,
+        "3": 3
+      },
+      "epoch": 3,
+      "loss": 3.112614858150482,
+      "steps": 600
+    },
+    {
+      "n": 800,
+      "exact": 327,
+      "brier": 0.20429524779319763,
+      "nll": 2.1646780967712402,
+      "temperature": 1.0,
+      "counts": {
+        "positive": [
+          14,
+          400
+        ],
+        "empty": [
+          136,
+          200
+        ],
+        "ask": [
+          177,
+          200
+        ]
+      },
+      "chosen": {
+        "ask": 309,
+        "2": 32,
+        "0": 432,
+        "4": 21,
+        "3": 6
+      },
+      "epoch": 4,
+      "loss": 2.9596019232273103,
+      "steps": 800
+    },
+    {
+      "n": 800,
+      "exact": 307,
+      "brier": 0.19483493268489838,
+      "nll": 2.188214063644409,
+      "temperature": 1.0,
+      "counts": {
+        "positive": [
+          21,
+          400
+        ],
+        "empty": [
+          106,
+          200
+        ],
+        "ask": [
+          180,
+          200
+        ]
+      },
+      "chosen": {
+        "ask": 319,
+        "2": 35,
+        "0": 337,
+        "4": 79,
+        "5": 3,
+        "3": 13,
+        "8": 9,
+        "6": 5
+      },
+      "epoch": 5,
+      "loss": 2.8175104987621307,
+      "steps": 1000
+    },
+    {
+      "n": 800,
+      "exact": 312,
+      "brier": 0.19193017482757568,
+      "nll": 2.2011611461639404,
+      "temperature": 1.1,
+      "counts": {
+        "positive": [
+          18,
+          400
+        ],
+        "empty": [
+          130,
+          200
+        ],
+        "ask": [
+          164,
+          200
+        ]
+      },
+      "chosen": {
+        "0": 419,
+        "ask": 265,
+        "4": 56,
+        "2": 31,
+        "3": 15,
+        "5": 4,
+        "8": 6,
+        "6": 2,
+        "7": 1,
+        "1": 1
+      },
+      "epoch": 6,
+      "loss": 2.692250608205795,
+      "steps": 1200
+    }
+  ],
+  "winner": {
+    "n": 800,
+    "exact": 327,
+    "brier": 0.20429524779319763,
+    "nll": 2.1646780967712402,
+    "temperature": 1.0,
+    "counts": {
+      "positive": [
+        14,
+        400
+      ],
+      "empty": [
+        136,
+        200
+      ],
+      "ask": [
+        177,
+        200
+      ]
+    },
+    "chosen": {
+      "ask": 309,
+      "2": 32,
+      "0": 432,
+      "4": 21,
+      "3": 6
+    },
+    "epoch": 4,
+    "loss": 2.9596019232273103,
+    "steps": 800
+  },
+  "changes": {
+    "before_sha256": "1a02014b83a9d6e9c5d7c608b719005c4cca1541e3bb6befe6786b65766d86da",
+    "after_sha256": "eca1632704673057e51a7092d9af51d8b335f3747134a556e9107fe3450cc711",
+    "l2_by_tensor": {
+      "out_proj.weight": 0.9322143197059631,
+      "post_norm.weight": 0.023392796516418457,
+      "down_proj.weight": 2.022787094116211,
+      "final_norm.weight": 0.023078443482518196
+    },
+    "l2": 2.2275033116631704,
+    "trainable": 20975616
+  },
+  "head_parameters": 261677,
+  "train": 6400,
+  "omitted": 0,
+  "validation": 800,
+  "selected_rows": "06b42acbd382ba08f6fafe1975b540e3cd64be7f5aa92598926dedadf4773ede",
+  "training_records": "c23ee60b4a2bffb56dc5471fb5749ce149925e1e5e1967708a06c78716b9a132",
+  "sources": "0b08df44dbf8f64e66a2910b305648aaea235e8b73e30728eabd510cc00b697e",
+  "model": {
+    "name": "Valeya Set Reader B02",
+    "base": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "license": "bilge-community-1.0",
+    "attribution": "Built with Bilge - https://bilge.gov.tr/license",
+    "temperature": 1.0,
+    "sha256": "d2316b32412cf15c496bfd4b328b8f59e554a0bae749e5834236be72d5351448"
+  },
+  "versions": {
+    "torch": "2.14.0",
+    "device": "mps"
+  },
+  "seconds": 410.9285335839959,
+  "scripts": {
+    "train.py": "de607d609fd4bde7159c639b5905b879c9a431beb1ae413da6d2dc6103f91341",
+    "reader.py": "eb376f0962e63f355dbfa458a660c40872f86052b584166be38eeedba56f6d48",
+    "b02_clean.py": "cac5e951e8cc80416fa9d3b6339688bd12e22456db3be79b780278e585df3be7",
+    "b02_source.py": "db5a0c66cbfbac28ac7daed49e9902294eddb61c5cc16966ba4ff667af67081f"
+  }
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "text": "Önceki\nKuzey: Kapalı | Güney: Açık | Batı: Kapalı\n\nŞimdi\nKuzey: Açık | Güney: Kapalı | Batı: Açık",
+    "question": "Şimdi hangi girişler açık?",
+    "options": [
+      {
+        "id": "N",
+        "label": "Kuzey"
+      },
+      {
+        "id": "S",
+        "label": "Güney"
+      },
+      {
+        "id": "W",
+        "label": "Batı"
+      }
+    ],
+    "selection_mode": "multiple",
+    "none_of_the_above": true,
+    "ask_clarification": true,
+    "max_selections": 2
+  },
+  {
+    "text": "Şimdi\nAtlas: Kapalı\nLale: Bilinmiyor\nKoru: Kapalı",
+    "question": "Şimdi hangi şubeler açık?",
+    "options": [
+      "Koru",
+      "Lale",
+      "Atlas"
+    ]
+  },
+  {
+    "text": "Now\nMaple [Closed]\nAcorn [Closed]",
+    "question": "Which counters are open?",
+    "options": [
+      "Maple",
+      "Acorn"
+    ]
+  },
+  {
+    "text": "Jetzt\nLinden: Geschlossen | Markt: Offen | Park: Geschlossen",
+    "question": "Welcher Eingang ist offen?",
+    "options": [
+      "Linden",
+      "Markt",
+      "Park"
+    ],
+    "selection_mode": "single"
+  },
+  {
+    "text": "Ada atölyeye geldi. Ekin gelmedi. Deniz de atölyeye katıldı.",
+    "question": "Atölyeye kim geldi?",
+    "options": [
+      "Ada",
+      "Ekin",
+      "Deniz"
+    ]
+  }
+]

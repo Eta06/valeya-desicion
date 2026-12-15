@@ -1,0 +1,12 @@
+{
+  "recipe": "B03",
+  "model": "a83ded132c5b38644f656f970495be2cf23b0ae9b6dd0e5f621bd24464fc4dcb",
+  "observations": "2cd38f93c58e66f693e82110b9bb17eb94380f68dea59412b4dbe53c85857d9e",
+  "fit": "a6400e5b6dea5ef03d95df6b71ecc1e664da940ef0f4f2d72e1e22d674cf9e3b",
+  "code": {
+    "reader.py": "eb376f0962e63f355dbfa458a660c40872f86052b584166be38eeedba56f6d48",
+    "concepts.py": "ca1ddbb155a12205266c0a9bf6470f809b19606ada2e5ce78c0f4acdf183a900",
+    "evidence.py": "3746b8e4fbfb8d3253c31af270d22087e640b47d9cbc9c6d9d9135fb8689a7ea",
+    "decide.py": "fdda89632f63d607bfa771f7e22d623ebfb0c881fbfdcad7b993a97ca33bd0b0"
+  }
+}

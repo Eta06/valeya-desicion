@@ -1,0 +1,9 @@
+{
+  "name": "Valeya Set Reader B02",
+  "base": "BILGEM-AI/Bilge-embedding-1B",
+  "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+  "license": "bilge-community-1.0",
+  "attribution": "Built with Bilge - https://bilge.gov.tr/license",
+  "temperature": 1.0,
+  "sha256": "d2316b32412cf15c496bfd4b328b8f59e554a0bae749e5834236be72d5351448"
+}
